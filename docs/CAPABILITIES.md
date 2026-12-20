@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 22 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 23 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 23 · Can fewer multiplications cost more time? | Outside the portable API | [Recorded comparison](../cycle-23.html) · [Data](../catalog/cycle23.json) | Separate private checks only |
 | Cycle 22 · Can an earlier proof settle just the question a machine faces now? | Outside the portable API | [Recorded comparison](../cycle-22.html) · [Data](../catalog/cycle22.json) | Separate private checks only |
 | Cycle 21 · Can a machine recognize a familiar process after every state gets a new name? | Outside the portable API | [Recorded comparison](../cycle-21.html) · [Data](../catalog/cycle21.json) | Separate private checks only |
 | Cycle 20 · Can a solver find more useful rules and still spend more time? | Outside the portable API | [Recorded comparison](../cycle-20.html) · [Data](../catalog/cycle20.json) | Conventional method fastest. No change shipped. |
@@ -33,6 +34,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 23
+
+**[Can fewer multiplications cost more time?](../cycle-23.html)** A checked shortcut answered 112 more requests after four rows changed. Across the full workloads, the adaptive method used 51.15% and 50.09% more CPU time than direct calculation, the fastest method in both cohorts.
+
+In a 512 by 384 matrix, the solver checked an earlier rank-eight factorization against the current entries. Four rows needed a separate calculation. This reduced multiplication terms per answer from 196,608 to 8,704. On the next version the earlier pivots failed at row 81. The solver rejected them and returned to exact calculation.
+
+The adaptive method lost all 12 paired comparisons against direct calculation in each cohort. Even excluding the recorded acquisition and observation phases in a diagnostic calculation left 18.39% and 20.48% more CPU time. The experiment found no replicated economic advantage or new algebraic law.
+
+A separate simulation used two groups of 24 worlds. In one recorded comparison, an apparent 10.889 percentage point saving came with 70 fewer movements despite matching final output. It earned zero positive credit. Neither cohort met the movement requirement. Modeled activity does not measure energy.
+
+A separate local test covered 18,432 comparison slots, including observed, inactive and withheld cases. All four supplied model families could agree on wrong answers. After 63 observations, seven held-out answers were unanimously wrong for an unfamiliar target. The next observation eliminated all four families and the system withheld the remaining answers. The published Engine interface is unchanged.
 
 ## Cycle 22
 

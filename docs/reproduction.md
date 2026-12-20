@@ -2,7 +2,7 @@
 
 Work from the Research root. Use Python 3.11 or later on Unix for the panel tools. The native studies used CPython 3.14.6 on arm64 macOS. Preserve recorded files, original line endings and Python assertions. The checks use the standard library.
 
-**Studies through Cycle 22** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 23** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Choose your source
 
@@ -11,6 +11,14 @@ For the current studies, [download the Research main branch](https://github.com/
 The [signed v0.1.0 source](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) preserves the earlier studies through Cycle 14. Its checker predates the Cycle 19 option. If the command below reports an unknown option, check which copy you opened. Keep the release unchanged in its own folder.
 
 ## Inspect the later research record
+
+In [Cycle 23](../cycle-23.html#walkthrough), count terms in one verified change to an integer matrix. Inspect the recorded execution costs and fallback paths. Compare the [complete costs](../cycle-23.html#cost) across both cohorts. Recompute the arithmetic in the [selected observations](../catalog/cycle23.json) using a current source copy.
+
+~~~sh
+python3.11 -B tools/check_catalog.py --explain-23
+~~~
+
+The check uses recorded measurements. The original test systems and grading programs remain private.
 
 In [Cycle 22](../cycle-22.html#walkthrough), compare a recorded proof with direct verification. Inspect a conflict and a word that fails on a new version. Compare the [complete costs](../cycle-22.html#cost) across both cohorts. Recompute the arithmetic in the [selected observations](../catalog/cycle22.json) using a current source copy.
 

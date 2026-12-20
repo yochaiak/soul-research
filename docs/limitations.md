@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 22** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 23** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -51,3 +51,9 @@ The map check reads every current edge. Direct queries can inspect a smaller par
 [Cycle 22](../cycle-22.html#cost) distinguishes successful reuse from lower total CPU cost. Complete CPU includes parsing, validation, acquisition, selection, failed attempts, direct fallback, cache updates and output. Direct verification caches current results. Other conventional methods reuse separating sequences or stable identifiers. The fixed and guided selectors have the same choices. Always trying eligible proofs cost slightly more than recording knowledge with reuse disabled. Neither interval excluded zero for that comparison.
 
 The 57 transfers count successful current requests. Counting each shape once per history and summing across histories gives 24 and 25 shapes. An ordinary incremental method verified 42 positive transfers per cohort with stable identifiers. The guided solver lost to direct verification in 31 of 32 histories in both cohorts. Its comparison with the fixed rule crossed zero in both intervals. The registered requirement of at least 5% lower CPU with a positive paired interval in both cohorts failed.
+
+## Arithmetic work and processor time
+
+[Cycle 23](../cycle-23.html#cost) counts multiplications and measures CPU time separately. An equally informed conventional adaptive solver matched the 76 verified factors, 3,552 factored answers and 448 cross-version applications per cohort. These counts describe events. Total CPU covers acquisition, checking, rejected attempts, fallback and output. Multiplication terms measure only part of the work.
+
+The adaptive method lost all 12 paired comparisons against direct calculation in each cohort. Even excluding the recorded acquisition and observation phases in a diagnostic calculation left 18.39% and 20.48% more CPU time. The experiment found no replicated economic advantage or new algebraic law.
