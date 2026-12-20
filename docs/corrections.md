@@ -12,6 +12,12 @@ Record a correction under a new identifier that cites the affected study, files,
 | `transfer-64-v1` | Development 01 attempted malformed imports while observation locking could already reject them. | [Development 02](../studies/transfer/dev-02/summary.json) added unlocked checks before qualification. Both development runs stay outside the prospective counts. |
 | `transfer-32-v1` | The smaller budget was selected after seeing the 64-setting tie. | The [separate registration](../studies/budget/registration.json) binds the second protocol. Its results never revise the primary result. |
 
+## Study record · record-18.1
+
+Shared prefixes reuse request IDs. Cycle 17 has 526 request positions and 478 distinct IDs. The initial report described the positions as distinct. Cycle 18 has 566 positions and 518 distinct IDs. In both cases each position still incurs work. An ID does not guarantee a mathematically unique task. Repeated timings and audit passes count as checks only.
+
+Cycle 15 corrected evaluator serialization and placeholder ordering after the predictions were sealed. Cycle 16 corrected ordering in the evaluator. These were internal audit corrections. In Cycle 18 the 664 changed applications include structural **or coefficient** changes beyond simple renaming. The 271 admissions are counted by instance. See the [counting rules](../cycle-18.html#counts) and [original release](site-record.md).
+
 ## Audit of the original assignment
 
 The first two comparisons scheduled opposite families. Under that promise 29 measurements from a single recipient panel sufficed to reproduce the imported forecast using the same target observations. At 32 observations, a conventional pair-first rule tied 95 whole solves with 576 wrong predictions. The [full audit](../studies/learning/FINDINGS.md) separates this reanalysis from a later 256-history study. That study records 81 matched successes and 642 wrong answers on switched targets. [Inspect all outcomes](../studies/learning/explore.html) or run `python3.11 -B tools/check_learning.py` at the Research root. Neither comparison changes the original denominator.

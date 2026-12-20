@@ -2,6 +2,14 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
+**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+
+## Where the proof evidence stops
+
+Cycle 15 separated a useful rule from a costly policy. Cycle 16 measured proof reuse across two implementations. Cycle 17 studied explicitly submitted equations. Cycle 18 found relationships inside other equations with deliberately planted opportunities. People chose the representation, exact checker and search strategy. An admission is an instance in a history. Repeated or familiar identities can qualify. Independent internal audits use separately authored checks. No outside replication is claimed.
+
+A smaller expression can save formal operations while total CPU rises. The financial workload, physical organization and polynomial study use different controls. None establishes a general application speedup, energy benefit, spontaneous learning or a new theorem.
+
 ## Three ways to challenge the claim
 
 1. **Remove the history requirement.** In the [64-observation study](../studies/transfer/report.md), an ordinary solver knew the two candidate families and used no history. It matched all 255 completed panels. Both the donor and the original recipient had each consumed 1,152 practice labels per trial.

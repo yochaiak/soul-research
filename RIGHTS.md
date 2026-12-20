@@ -12,4 +12,6 @@ Original explanatory prose, documentation, illustrations, recordings, captions a
 
 This grant excludes software, third-party works, names, logos and trademarks. It makes no ownership claim over mathematical facts, ideas or measurements themselves. Redistribution does not confer endorsement or official status.
 
+The new study pages use original prose, selected aggregate measurements and an original recorded walkthrough. The private study programs and application bundles are excluded. [Evidence levels and sources](docs/lineage.md) explain the selection.
+
 The Cycle 13 and 14 explorers select recorded evidence. The controls and charts are original presentation code. See the [source records for Cycle 13](data/cycle13-sources.json) and [Cycle 14](data/cycle14-sources.json). References to research inputs identify sources of evidence. Third-party articles and linked works remain subject to their own terms.

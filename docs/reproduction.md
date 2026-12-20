@@ -2,6 +2,14 @@
 
 Work from the Research root. Use Python 3.11 or later on Unix for the panel tools. The native studies used CPython 3.14.6 on arm64 macOS. Preserve recorded files, original line endings and Python assertions. The checks use the standard library.
 
+**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+
+## Inspect the later research record
+
+Run `python3.11 -B tools/check_catalog.py` from this Research checkout. It verifies the original ledger separately, then checks the later extracts, counts, control ratios and links to each study. The JSON fields give CPU in milliseconds unless the factor diagnostic explicitly says microseconds. Its arrays are ordered target only, then with source. The cost table reports one median per panel. No arithmetic on summaries reruns the original studies.
+
+Open [the recorded proof](../cycle-18.html#walkthrough) locally. Choose **Reuse**, disable discovery and compare the recorded work. In **Test**, question the proposed rule. The three examples and controls work offline. The complete generators, hidden inputs, application and physical experiments are outside this distribution. The [live switch lab](../soul-demo.html) runs a different experiment.
+
 ## Regrade without an Engine installation
 
 ```sh

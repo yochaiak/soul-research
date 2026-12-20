@@ -1,0 +1,170 @@
+{
+  "id": 18,
+  "date": "2026-12-20",
+  "question": "Can a solver find a rule nobody asked for?",
+  "status": "Completed · independent internal checks",
+  "scope": "We gave the solver an equation to check. Along the way, two smaller expressions turned out to be equal. Could the solver turn that coincidence into a general rule and use it later?",
+  "finding": "The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.",
+  "example": "The two smaller expressions came from a task with a different goal. The solver suggested a shorter way to write one of them. A separate polynomial check had to prove the suggestion for every allowed substitution. A later problem could then use the shorter form.",
+  "method": "People designed the algebra, exact arithmetic, search for equal intermediate values, abstraction, shortening test, proof checker, memory limits and interpreter. They constructed tasks with useful hidden equalities. The solver selected particular subexpressions and proposed relationships during its work. It received no list of the target laws. Many are familiar mathematical identities.",
+  "limitation": "Only 108 of the 271 admitted instances were used later. The other 163 never helped a later request. Of 17 procedures built from earlier rules, only three were reused, for seven applications in B. All 17 were one generation beyond the original rules. A conventional search with the same opportunity achieved similar reuse.",
+  "next": "Can the solver spend less time looking for rules it will never use?",
+  "reproduction": "Recorded evidence. Outside replication remains open.",
+  "denominator": "Two internal panels each contained 283 request positions, grouped into six pairs of histories. They shared some initial requests. Across both panels there were 518 distinct IDs. The 39,620 exact answer checks count 566 positions × 14 methods × five passes, including audit and memory passes. The proposal and use counts come from one audited candidate run per panel.",
+  "comparators": "Full CPU includes startup, searching, proof, retention, execution and answer transport. Disabling discovery was faster in both panels. Removing knowledge after each request was slower because it could trigger repeated acquisition. The conventional winner was a direct method in each panel. In B the disabled control was faster still.",
+  "metrics": [
+    {
+      "panel": "A",
+      "positions": 283,
+      "distinct_ids": 259,
+      "histories": 12,
+      "best_conventional": "legacy-direct",
+      "cpu_ms": {
+        "candidate": 103.498,
+        "legacy-direct": 77.025,
+        "ordinary": 104.093,
+        "equal-knowledge": 102.188,
+        "disabled": 80.01,
+        "removed": 134.126
+      },
+      "proposed": 146,
+      "verified": 136,
+      "rejected": 10,
+      "strict": 118,
+      "distinct_within_panel": 64,
+      "later_uses": 345,
+      "changed": 319,
+      "requests_with_use": 189,
+      "reused": 49,
+      "unused": 87,
+      "depth_two": 3,
+      "reused_depth_two": 0,
+      "depth_two_applications": 0,
+      "recorded_work": {
+        "candidate": 142,
+        "ordinary": 142,
+        "disabled": 159
+      },
+      "application_cpu_ms": {
+        "direct": 2975.236,
+        "disabled": 2988.148,
+        "conventional": 2563.852,
+        "candidate": 2573.014,
+        "removal": 2574.499
+      },
+      "queries": {
+        "direct": 18,
+        "disabled": 18,
+        "conventional": 10,
+        "candidate": 10,
+        "removal": 10
+      }
+    },
+    {
+      "panel": "B",
+      "positions": 283,
+      "distinct_ids": 259,
+      "histories": 12,
+      "best_conventional": "direct-shared",
+      "cpu_ms": {
+        "candidate": 113.567,
+        "direct-shared": 87.01,
+        "ordinary": 104.269,
+        "equal-knowledge": 108.226,
+        "disabled": 81.249,
+        "removed": 136.644
+      },
+      "proposed": 143,
+      "verified": 135,
+      "rejected": 8,
+      "strict": 117,
+      "distinct_within_panel": 61,
+      "later_uses": 363,
+      "changed": 345,
+      "requests_with_use": 191,
+      "reused": 59,
+      "unused": 76,
+      "depth_two": 14,
+      "reused_depth_two": 3,
+      "depth_two_applications": 7,
+      "application_cpu_ms": {
+        "direct": 2949.446,
+        "disabled": 2891.498,
+        "conventional": 2507.026,
+        "candidate": 2479.377,
+        "removal": 2491.492
+      },
+      "queries": {
+        "direct": 18,
+        "disabled": 18,
+        "conventional": 10,
+        "candidate": 10,
+        "removal": 10
+      }
+    }
+  ],
+  "application": "A separate synthetic financial workload had 18 useful aggregate requests and one denial per panel. Reusing exact dependencies reduced CPU by 13.5% and 15.9% against direct calculation. Both the candidate and conventional elimination avoided eight of the 18 queries. Elimination won A and lost B. Five methods across three runs produced 570 repeated turns. Costs exclude common import and bundling. These are CPU savings on this workload, with no claim about money saved or general product performance.",
+  "physical": "In two panels of 64 worlds, neighboring cells gradually aligned. That organization reduced active interior work by 17.188 and 17.665 percentage points versus a reset, while the raw signal stayed unchanged by design. The advantage of structured over shuffled history was −0.070 and +0.004 points. Both intervals included zero. The result supports passive organization. It leaves history-specific learning and energy savings open.",
+  "evidence": [
+    {
+      "source": "Research summary",
+      "sha256": "5fadd423dd1678fcd951113cf98ad861e7d730313050873a92acdab21ae71753"
+    },
+    {
+      "source": "Study assessment",
+      "sha256": "1565d72ac0d4fce1eb7d449d2121d365a3d0dc1cdf228ab444c2d2d06ea23229"
+    },
+    {
+      "source": "Internal evaluation",
+      "sha256": "c60be6cc99a08626f80879b9f7b9e271564c516f16e8bc980cdccdc839979b2a"
+    },
+    {
+      "source": "Mechanism",
+      "sha256": "2fb73b56ff3db907335a6d4e0fe49f3e9a2711e875544b18c1e4bc4ce39da307"
+    },
+    {
+      "source": "Physical controls",
+      "sha256": "ec1a16f3d6b01a08f003080026c2583db300201cedb9ce4143189da42e42fb76"
+    },
+    {
+      "source": "Application evaluation",
+      "sha256": "25fed3a4a6f667c74e702dc1f98a121db40bc5ae008a7c0e4ce3d304b7626939"
+    },
+    {
+      "source": "A · independent internal grade",
+      "sha256": "fcc6e9296ddf216d34d7611b2baea26fe764a2691b4c22c8ab5d7d0b13578488"
+    },
+    {
+      "source": "A · independent transfer audit",
+      "sha256": "7deccfaa1eee2b51d98840463eec1b8252150b5d0099a689a449179dbd0283b3"
+    },
+    {
+      "source": "A · recorded proof trace",
+      "sha256": "521c98487c28ad65815eb91ec46db58d4936283d7386e1857db069a3f9112795"
+    },
+    {
+      "source": "A · application grade",
+      "sha256": "24539ee8f8198e352b79f37194f406b2ed29c600a1ee8b4ad1cff7d4ee456d34"
+    },
+    {
+      "source": "A · internal application check",
+      "sha256": "5819ad30026ecc7afe673fd1fa9485a244fd63a25a2d90ec35644739ffc15fbd"
+    },
+    {
+      "source": "B · independent internal grade",
+      "sha256": "2bc930f1878819edb21c96216e58d547e1e6008e211d66d1ed6525155db83e28"
+    },
+    {
+      "source": "B · independent transfer audit",
+      "sha256": "b51f82eec72012e9e9e15edb9193311d00495322d4df8c10598fcdc78d9e528e"
+    },
+    {
+      "source": "B · application grade",
+      "sha256": "f0901d2b1d1f0387c0f76ab9fffde38cf9a2daa8ad2331a98db630b98bfb2d12"
+    },
+    {
+      "source": "B · internal application check",
+      "sha256": "01cc9353a047ff1cbb92ec46234e70fd2897628b1dd548ed1143b3ef327ae89c"
+    }
+  ]
+}

@@ -39,7 +39,7 @@
       if (!entry.hidden) shown += 1;
     }
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.srView === view));
-    count.textContent = shown + ' of ' + entries.length + ' notes shown.';
+    count.textContent = shown + ' of ' + entries.length + ' entries shown.';
   }
   for (const b of buttons) b.addEventListener('click', () => select(b.dataset.srView));
   select('all');

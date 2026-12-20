@@ -26,4 +26,10 @@ project=soul-research
 python3.11 -IBS tools/release.py verify "signed/$project" --root "public/$project-root.pub" --policy "policies/$project" --pin "$PIN" --product "$project" --version 0.1.0 --sequence 1 --epoch 1
 ~~~
 
-Use independently authenticated copies of both release guides. Compare each verified `PAIR.json` with its companion. Both must list the same two source digests and two ZIP digests. `SOURCE.tar.gz` in each release corresponds to its named project tarball. Check the website against the verified `SITE-FILES.json`. Stop if the verification fails, trust has expired or either product, version or source differs.
+Use independently authenticated copies of both release guides. Compare each verified `PAIR.json` with its companion. Both must list the same two source digests and two ZIP digests. `SOURCE.tar.gz` in each release corresponds to its named project tarball. Check only the original 406-file site ZIP against the verified `SITE-FILES.json`. Later [research editions](https://yochaiak.github.io/soul-research/docs/site-record.md.html) have separate inventories. Stop if the verification fails, trust has expired or either product, version or source differs.
+
+## Research record
+
+[Research record record-18.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 18. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).

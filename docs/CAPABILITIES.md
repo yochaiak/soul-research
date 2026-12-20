@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX has a separate application release. The additional Cycle 11, 12, 13 and 14 findings below summarize completed work from the research archive. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 18 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,10 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 18 · Can a solver find a rule nobody asked for? | Outside the portable API | [Recorded 18 study](../cycle-18.html) · [Data](../catalog/cycle18.json) | Separate application study only |
+| Cycle 17 · Can two shortcuts work together? | Outside the portable API | [Recorded 17 study](../cycle-17.html) · [Data](../catalog/cycle17.json) | Separate application study only |
+| Cycle 16 · Can today’s proof help tomorrow? | Outside the portable API | [Recorded 16 study](../cycle-16.html) · [Data](../catalog/cycle16.json) | Separate application study only |
+| Cycle 15 · When is a proof worth learning? | Outside the portable API | [Recorded 15 study](../cycle-15.html) · [Data](../catalog/cycle15.json) | Separate application study only |
 | Learn interaction sizes, transfer a profile, restore the earlier profile | Rust library, native command and WebAssembly | Local lab, independent checks, original evidence and the [learning audit](../studies/learning/FINDINGS.md) | The teaching lab runs independently of the application. |
 | Exact bounded numerical inference and candidate checks | Library and selected command-line operations. WebAssembly exposes the transfer interface. | [Historical evidence guide](lineage.md) | Application logic controls evidence, access and final publication. |
 | Study the effect of order | Outside the transfer interface | [Order demonstration and replay](order.md) | No application prerequisite |
@@ -25,6 +29,38 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 18
+
+**[Can a solver find a rule nobody asked for?](../cycle-18.html)** The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.
+
+Only 108 of the 271 admitted instances were used later. The other 163 never helped a later request. Of 17 procedures built from earlier rules, only three were reused, for seven applications in B. All 17 were one generation beyond the original rules. A conventional search with the same opportunity achieved similar reuse.
+
+[Costs and controls](../cycle-18.html#cost) · [Counting rules](../cycle-18.html#counts) · [Application and physical evidence](../cycle-18.html#other)
+
+## Cycle 17
+
+**[Can two shortcuts work together?](../cycle-17.html)** On one family of products, keeping the factors intact avoids an exponential expansion. An ordinary rewriter given the same knowledge was faster.
+
+The expansion bound applies to explicit monomial expansion of this family. Factored representations can also avoid it. On the main panels the generic rewriter reproduced the rule sequence and beat compiled execution both times. Only two new admissions arose from composed proofs in A and none in B.
+
+[Costs and controls](../cycle-17.html#cost) · [Counting rules](../cycle-17.html#counts) · [Application and physical evidence](../cycle-17.html#other)
+
+## Cycle 16
+
+**[Can today’s proof help tomorrow?](../cycle-16.html)** Across four panels, 265 certificate admissions led to reuse on 985 of 1,796 request positions. Keeping proofs helped every panel. Conventional adaptive methods still finished ahead.
+
+The original design and the compact refinement each used two fresh panels. Both reduced CPU versus their own retention-off controls. The strongest adaptive solver beat each version in both panels. The new tasks prevent attributing any change across panels to compression alone.
+
+[Costs and controls](../cycle-16.html#cost) · [Counting rules](../cycle-16.html#counts) · [Application and physical evidence](../cycle-16.html#other)
+
+## Cycle 15
+
+**[When is a proof worth learning?](../cycle-15.html)** Using acquired rules saved CPU. Training a policy to decide when to acquire them cost more than those savings could cover.
+
+Disabling execution of acquired rules added 21.283 and 23.530 ms. Erasing the fitted policy after paying for it actually saved 2.408 and 2.032 ms. The learned policy lost to the eager conventional solver in all six paired groups in both panels. A correct answer gives no guarantee that a useful pattern will recur.
+
+[Costs and controls](../cycle-15.html#cost) · [Counting rules](../cycle-15.html#counts) · [Application and physical evidence](../cycle-15.html#other)
 
 ## Cycle 14
 
