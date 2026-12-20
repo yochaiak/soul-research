@@ -2,7 +2,7 @@
 
 # SOUL Research
 
-[Study record through Cycle 20](../../cycle-20.html) · [Versioned software and website editions](../../docs/site-record.md)
+[Study record through Cycle 21](../../cycle-21.html) · [Versioned software and website editions](../../docs/site-record.md)
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 

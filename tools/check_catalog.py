@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="ed457407bb496385701c5d0a15d54150b9827b1620de2000b8d1dfdb79c34a8f", "extended study record")
+    require(digest(CATALOG)=="29d3b35aac460657c0029f7d933a5cf91bb977405e5c05d0901e6b27271fa260", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -197,6 +197,51 @@ def study_record():
                 tuple(later[k]["applications"] for k in ("guided","base","conventional")) == uses and
                 later["direct"]["full_cpu_ms"] < later["base"]["full_cpu_ms"] < later["guided"]["full_cpu_ms"],
                 "20 A recorded continuations")
+    panels = read("catalog/cycle21.json")["metrics"]
+    require(len(panels) == 2 and sum(p["repeated_answer_checks"] for p in panels) == 466560, "21 repeats")
+    for i,p in enumerate(panels):
+        cpu, comparisons = p["cpu_ms"], p["comparisons"]
+        require(p["histories"] == 2*p["independent_pairs"] == 32 and
+                (p["positions"],p["distinct_ids"],p["requests"],p["distinct_requests"]) == (120,88,5832,4392) and
+                len(cpu) == 8 and p["requests"]*8*5 == p["repeated_answer_checks"], "21 denominators")
+        require(min(cpu,key=cpu.get) == p["best_conventional"] == "direct" and
+                p["losses_vs_direct"] == (30,28)[i], "21 strongest comparator")
+        for key, method, ref in (
+            ("always_vs_disabled","cover-always","cover-disabled"),
+            ("selective_vs_always","cover-selective","cover-always"),
+            ("selective_vs_adaptive","cover-selective","adaptive"),
+            ("selective_vs_direct","cover-selective","direct"),
+        ):
+            c = comparisons[key]
+            lo,hi = c["interval95_ms"]
+            require(round(100*(1-cpu[method]/cpu[ref]),2) == c["saving_pct"] and
+                    round((cpu[ref]-cpu[method])/p["independent_pairs"],3) == c["mean_pair_saving_ms"] and
+                    lo < c["mean_pair_saving_ms"] < hi, "21 paired CPU savings")
+        require(comparisons["always_vs_disabled"]["interval95_ms"][0] > 0 and
+                comparisons["always_vs_disabled"]["saving_pct"] == (11.23,9.94)[i] and
+                comparisons["selective_vs_direct"]["saving_pct"] == (-14.75,-12.39)[i] and
+                (comparisons["selective_vs_direct"]["interval95_ms"][1] > 0) == bool(i), "21 conditional result")
+        for key,attempts,accepted in (("always",84,66),("selective",5,3)):
+            c = p[key]
+            require(c["attempts"] == attempts == c["accepted"]+c["rejected"] and c["accepted"] == accepted,
+                    "21 accepted and rejected maps")
+        require((p["always"]["accepted_output_checks"],p["always"]["accepted_transition_checks"]) == (26832,93424)
+                and (p["always"]["distinct_current"],p["always"]["distinct_sources"]) == (50,16), "21 map receipts")
+        example, bad = p["recorded_example"], p["rejected_example"]
+        a = example["branches"]
+        require(a["retained"] == a["restored"] and a["retained"]["verified"] and
+                a["retained"]["output_checks"] == example["states"] == 24 and
+                a["retained"]["transition_checks"] == example["states"]*example["actions"] == 72 and
+                a["retained"]["seeds"] == 5+i and not a["output_only"]["verified"] and
+                a["output_only"]["reason"] == ("transition-conflict","output-mismatch")[i] and
+                example["cold_classes"] == example["prior_classes"] == 6 and example["cold_equivalent"] and
+                not example["donor_available"], "21 recorded control")
+        require(bad["fallback_exact"] and (bad["prior_classes"],bad["states"]) == (12,192)
+                and bad["reason"] == ("unknown-class","output-mismatch")[i], "21 rejection")
+        g = p["physical"]
+        require(g["worlds"] == g["exact_predictor_matches"] == 36 and not g["qualified"] and
+                g["crossed_minus_matched_pp"]["mean"] == (-2.588,-7.637)[i] and
+                g["shuffled_minus_matched_pp"]["interval95"][1] < 0, "21 steady activity")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -263,6 +308,31 @@ def explain20():
     print("These checks use recorded aggregates. Independent reproduction of the experiments remains open.")
 
 
+def explain21():
+    """Check transfer savings against each named comparator using the recorded totals."""
+    panels = read("catalog/cycle21.json")["metrics"]
+    print("Cycle 21 · recorded results · arithmetic only")
+    print("A positive saving means less CPU. The intervals use paired histories and are recorded in ms.")
+    for p in panels:
+        cpu = p["cpu_ms"]
+        print(f'{p["panel"]} · {p["requests"]:,} requests × 8 methods × 5 passes'
+              f' = {p["repeated_answer_checks"]:,} repeated answer checks')
+        print(f'  Mandatory classification · {p["always"]["accepted"]} accepted maps'
+              f' in {p["always"]["attempts"]} attempts')
+        for label, key, method, ref in (
+            ("Mandatory reuse vs disabled","always_vs_disabled","cover-always","cover-disabled"),
+            ("Selective vs always","selective_vs_always","cover-selective","cover-always"),
+            ("Selective vs adaptive","selective_vs_adaptive","cover-selective","adaptive"),
+            ("Selective vs direct","selective_vs_direct","cover-selective","direct"),
+        ):
+            delta = cpu[ref]-cpu[method]
+            lo,hi = p["comparisons"][key]["interval95_ms"]
+            print(f"  {label} · {cpu[method]:.3f} vs {cpu[ref]:.3f} ms · saving {delta/cpu[ref]:+.2%}")
+            print(f'    Mean per pair {delta/p["independent_pairs"]:+.3f} ms · recorded 95% interval [{lo:.3f}, {hi:.3f}]')
+    print("Reuse saved CPU when both methods classified the full graph. Direct queries took the least CPU.")
+    print("These extracts support arithmetic checks. Full outside reproduction remains open.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -290,11 +360,14 @@ if __name__ == "__main__":
     parser.add_argument("--regrade", action="store_true", help="recompute both synthetic panel studies")
     parser.add_argument("--explain-19", action="store_true", help="show Cycle 19 arithmetic and interpreted checks")
     parser.add_argument("--explain-20", action="store_true", help="show Cycle 20 arithmetic and interpreted checks")
+    parser.add_argument("--explain-21", action="store_true", help="show Cycle 21 arithmetic and interpreted checks")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
         explain19()
     if args.explain_20:
         explain20()
+    if args.explain_21:
+        explain21()
     if args.regrade:
         regrade()

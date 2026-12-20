@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 20 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 21 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 21 · Can a machine recognize a familiar process after every state gets a new name? | Outside the portable API | [Recorded comparison](../cycle-21.html) · [Data](../catalog/cycle21.json) | Separate private checks only |
 | Cycle 20 · Can a solver find more useful rules and still spend more time? | Outside the portable API | [Recorded comparison](../cycle-20.html) · [Data](../catalog/cycle20.json) | Conventional method fastest. No change shipped. |
 | Cycle 19 · Can a rule learned yesterday help a machine discover a different rule today? | Outside the portable API | [Recorded comparison](../cycle-19.html) · [Data](../catalog/cycle19.json) | Conventional method fastest. No deployment. |
 | Cycle 18 · Can a solver find a rule nobody asked for? | Outside the portable API | [Recorded 18 study](../cycle-18.html) · [Data](../catalog/cycle18.json) | Separate application study only |
@@ -31,6 +32,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 21
+
+**[Can a machine recognize a familiar process after every state gets a new name?](../cycle-21.html)** Reusing the earlier description cut total CPU by 11.23% and 9.94% when both methods had to classify the full process. For the questions actually asked, direct verification was fastest. Even selective reuse used 14.75% and 12.39% more CPU than direct verification.
+
+On the first recorded case the solver started from five states and verified all 24 outputs and 72 transitions. With only the current output to guide its starting guesses, it ran into a transition conflict. Restoring the earlier distinguishing tests recovered the map. Starting fresh found the same six groups. A different 192-state process rejected the earlier map and required a fresh calculation.
+
+The map check reads every current edge. Direct queries can inspect a smaller part of the graph. Deferring full classification also helped an ordinary adaptive method. No independent ability to learn when to transfer was established. No alternative donor met the matching rule in any of the four recorded cases.
+
+Across two cohorts of 36 simulated worlds, matching the earlier direction increased average steady activity. Crossed minus matched activity was −2.588 and −7.637 percentage points. Conserved counts in the lanes predicted all 72 steady outcomes. The learning test failed. Physical energy was not measured.
+
+Separate private tests covered a scoped transfer fixture with matching native and WebAssembly results. A misleading profile still produced an error before a contradiction triggered withdrawal. A Desktop test used an isolated browser and native bridge in English and Hebrew with no model requests. An eight-source synthetic Enterprise workflow checked denial, recovery and revocation. These functional checks changed no public API or release.
 
 ## Cycle 20
 
