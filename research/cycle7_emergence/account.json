@@ -1,0 +1,8 @@
+{
+  "table_generations": 3104,
+  "table_entries": 111744,
+  "forward_contacts": 376261,
+  "inverse_contacts": 157568,
+  "scalar_product_calls": 934138,
+  "inverse_table_lookup_candidates": 504814
+}

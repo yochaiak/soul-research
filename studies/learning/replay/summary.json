@@ -1,0 +1,6014 @@
+{
+  "results": {
+    "n": 256,
+    "informative": {
+      "1": 69,
+      "3": 148,
+      "9": 230
+    },
+    "matched": {
+      "all": {
+        "n": 256,
+        "totals": {
+          "donor": [
+            81,
+            11135,
+            0,
+            13441
+          ],
+          "imported": [
+            81,
+            11135,
+            0,
+            13441
+          ],
+          "distractor": [
+            44,
+            6202,
+            245,
+            18129
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            24576
+          ],
+          "own": [
+            48,
+            6680,
+            411,
+            17485
+          ],
+          "first": [
+            22,
+            3269,
+            0,
+            21307
+          ],
+          "third": [
+            51,
+            7002,
+            0,
+            17574
+          ],
+          "learned": [
+            81,
+            11135,
+            0,
+            13441
+          ],
+          "public": [
+            21,
+            4590,
+            0,
+            19986
+          ],
+          "fallback": [
+            83,
+            11587,
+            0,
+            12989
+          ],
+          "invert": [
+            34,
+            5765,
+            415,
+            18396
+          ],
+          "pair_first": [
+            87,
+            12445,
+            524,
+            11607
+          ],
+          "support": [
+            21,
+            4591,
+            0,
+            19985
+          ],
+          "map_family": [
+            87,
+            12391,
+            531,
+            11654
+          ],
+          "oracle": [
+            87,
+            12067,
+            0,
+            12509
+          ]
+        },
+        "vs_imported": {
+          "donor": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "imported": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "distractor": {
+            "wins": 40,
+            "ties": 213,
+            "losses": 3
+          },
+          "cold": {
+            "wins": 81,
+            "ties": 175,
+            "losses": 0
+          },
+          "own": {
+            "wins": 37,
+            "ties": 215,
+            "losses": 4
+          },
+          "first": {
+            "wins": 59,
+            "ties": 197,
+            "losses": 0
+          },
+          "third": {
+            "wins": 30,
+            "ties": 226,
+            "losses": 0
+          },
+          "learned": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "public": {
+            "wins": 62,
+            "ties": 192,
+            "losses": 2
+          },
+          "fallback": {
+            "wins": 0,
+            "ties": 254,
+            "losses": 2
+          },
+          "invert": {
+            "wins": 49,
+            "ties": 205,
+            "losses": 2
+          },
+          "pair_first": {
+            "wins": 0,
+            "ties": 250,
+            "losses": 6
+          },
+          "support": {
+            "wins": 62,
+            "ties": 192,
+            "losses": 2
+          },
+          "map_family": {
+            "wins": 1,
+            "ties": 248,
+            "losses": 7
+          },
+          "oracle": {
+            "wins": 0,
+            "ties": 250,
+            "losses": 6
+          }
+        }
+      },
+      "batch": {
+        "1": {
+          "n": 128,
+          "totals": {
+            "donor": [
+              25,
+              4249,
+              0,
+              8039
+            ],
+            "imported": [
+              25,
+              4249,
+              0,
+              8039
+            ],
+            "distractor": [
+              18,
+              2862,
+              142,
+              9284
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "own": [
+              16,
+              2594,
+              247,
+              9447
+            ],
+            "first": [
+              8,
+              1400,
+              0,
+              10888
+            ],
+            "third": [
+              19,
+              2976,
+              0,
+              9312
+            ],
+            "learned": [
+              25,
+              4249,
+              0,
+              8039
+            ],
+            "public": [
+              8,
+              2162,
+              0,
+              10126
+            ],
+            "fallback": [
+              27,
+              4561,
+              0,
+              7727
+            ],
+            "invert": [
+              12,
+              2564,
+              214,
+              9510
+            ],
+            "pair_first": [
+              30,
+              5185,
+              400,
+              6703
+            ],
+            "support": [
+              8,
+              2162,
+              0,
+              10126
+            ],
+            "map_family": [
+              30,
+              5185,
+              400,
+              6703
+            ],
+            "oracle": [
+              30,
+              4883,
+              0,
+              7405
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 10,
+              "ties": 115,
+              "losses": 3
+            },
+            "cold": {
+              "wins": 25,
+              "ties": 103,
+              "losses": 0
+            },
+            "own": {
+              "wins": 12,
+              "ties": 113,
+              "losses": 3
+            },
+            "first": {
+              "wins": 17,
+              "ties": 111,
+              "losses": 0
+            },
+            "third": {
+              "wins": 6,
+              "ties": 122,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "public": {
+              "wins": 19,
+              "ties": 107,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 2
+            },
+            "invert": {
+              "wins": 15,
+              "ties": 111,
+              "losses": 2
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 123,
+              "losses": 5
+            },
+            "support": {
+              "wins": 19,
+              "ties": 107,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 123,
+              "losses": 5
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 123,
+              "losses": 5
+            }
+          }
+        },
+        "2": {
+          "n": 128,
+          "totals": {
+            "donor": [
+              56,
+              6886,
+              0,
+              5402
+            ],
+            "imported": [
+              56,
+              6886,
+              0,
+              5402
+            ],
+            "distractor": [
+              26,
+              3340,
+              103,
+              8845
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "own": [
+              32,
+              4086,
+              164,
+              8038
+            ],
+            "first": [
+              14,
+              1869,
+              0,
+              10419
+            ],
+            "third": [
+              32,
+              4026,
+              0,
+              8262
+            ],
+            "learned": [
+              56,
+              6886,
+              0,
+              5402
+            ],
+            "public": [
+              13,
+              2428,
+              0,
+              9860
+            ],
+            "fallback": [
+              56,
+              7026,
+              0,
+              5262
+            ],
+            "invert": [
+              22,
+              3201,
+              201,
+              8886
+            ],
+            "pair_first": [
+              57,
+              7260,
+              124,
+              4904
+            ],
+            "support": [
+              13,
+              2429,
+              0,
+              9859
+            ],
+            "map_family": [
+              57,
+              7206,
+              131,
+              4951
+            ],
+            "oracle": [
+              57,
+              7184,
+              0,
+              5104
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 30,
+              "ties": 98,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 56,
+              "ties": 72,
+              "losses": 0
+            },
+            "own": {
+              "wins": 25,
+              "ties": 102,
+              "losses": 1
+            },
+            "first": {
+              "wins": 42,
+              "ties": 86,
+              "losses": 0
+            },
+            "third": {
+              "wins": 24,
+              "ties": 104,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "public": {
+              "wins": 43,
+              "ties": 85,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 34,
+              "ties": 94,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 127,
+              "losses": 1
+            },
+            "support": {
+              "wins": 43,
+              "ties": 85,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 1,
+              "ties": 125,
+              "losses": 2
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 127,
+              "losses": 1
+            }
+          }
+        }
+      },
+      "target_order": {
+        "3": {
+          "n": 130,
+          "totals": {
+            "donor": [
+              0,
+              1271,
+              0,
+              11209
+            ],
+            "imported": [
+              0,
+              1271,
+              0,
+              11209
+            ],
+            "distractor": [
+              0,
+              744,
+              104,
+              11632
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12480
+            ],
+            "own": [
+              0,
+              919,
+              276,
+              11285
+            ],
+            "first": [
+              0,
+              293,
+              0,
+              12187
+            ],
+            "third": [
+              0,
+              834,
+              0,
+              11646
+            ],
+            "learned": [
+              0,
+              1271,
+              0,
+              11209
+            ],
+            "public": [
+              0,
+              1380,
+              0,
+              11100
+            ],
+            "fallback": [
+              0,
+              1438,
+              0,
+              11042
+            ],
+            "invert": [
+              0,
+              979,
+              192,
+              11309
+            ],
+            "pair_first": [
+              0,
+              1821,
+              524,
+              10135
+            ],
+            "support": [
+              0,
+              1380,
+              0,
+              11100
+            ],
+            "map_family": [
+              0,
+              1821,
+              524,
+              10135
+            ],
+            "oracle": [
+              0,
+              1443,
+              0,
+              11037
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "first": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "support": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            }
+          }
+        },
+        "2": {
+          "n": 126,
+          "totals": {
+            "donor": [
+              81,
+              9864,
+              0,
+              2232
+            ],
+            "imported": [
+              81,
+              9864,
+              0,
+              2232
+            ],
+            "distractor": [
+              44,
+              5458,
+              141,
+              6497
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12096
+            ],
+            "own": [
+              48,
+              5761,
+              135,
+              6200
+            ],
+            "first": [
+              22,
+              2976,
+              0,
+              9120
+            ],
+            "third": [
+              51,
+              6168,
+              0,
+              5928
+            ],
+            "learned": [
+              81,
+              9864,
+              0,
+              2232
+            ],
+            "public": [
+              21,
+              3210,
+              0,
+              8886
+            ],
+            "fallback": [
+              83,
+              10149,
+              0,
+              1947
+            ],
+            "invert": [
+              34,
+              4786,
+              223,
+              7087
+            ],
+            "pair_first": [
+              87,
+              10624,
+              0,
+              1472
+            ],
+            "support": [
+              21,
+              3211,
+              0,
+              8885
+            ],
+            "map_family": [
+              87,
+              10570,
+              7,
+              1519
+            ],
+            "oracle": [
+              87,
+              10624,
+              0,
+              1472
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 40,
+              "ties": 83,
+              "losses": 3
+            },
+            "cold": {
+              "wins": 81,
+              "ties": 45,
+              "losses": 0
+            },
+            "own": {
+              "wins": 37,
+              "ties": 85,
+              "losses": 4
+            },
+            "first": {
+              "wins": 59,
+              "ties": 67,
+              "losses": 0
+            },
+            "third": {
+              "wins": 30,
+              "ties": 96,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "public": {
+              "wins": 62,
+              "ties": 62,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 124,
+              "losses": 2
+            },
+            "invert": {
+              "wins": 49,
+              "ties": 75,
+              "losses": 2
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 120,
+              "losses": 6
+            },
+            "support": {
+              "wins": 62,
+              "ties": 62,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 1,
+              "ties": 118,
+              "losses": 7
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 120,
+              "losses": 6
+            }
+          }
+        }
+      },
+      "same_context": {
+        "1": {
+          "n": 134,
+          "totals": {
+            "donor": [
+              46,
+              5926,
+              0,
+              6938
+            ],
+            "imported": [
+              46,
+              5926,
+              0,
+              6938
+            ],
+            "distractor": [
+              28,
+              3681,
+              115,
+              9068
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12864
+            ],
+            "own": [
+              48,
+              6267,
+              0,
+              6597
+            ],
+            "first": [
+              9,
+              1424,
+              0,
+              11440
+            ],
+            "third": [
+              24,
+              3246,
+              0,
+              9618
+            ],
+            "learned": [
+              46,
+              5926,
+              0,
+              6938
+            ],
+            "public": [
+              12,
+              2598,
+              0,
+              10266
+            ],
+            "fallback": [
+              47,
+              6233,
+              0,
+              6631
+            ],
+            "invert": [
+              0,
+              499,
+              415,
+              11950
+            ],
+            "pair_first": [
+              50,
+              6683,
+              192,
+              5989
+            ],
+            "support": [
+              12,
+              2598,
+              0,
+              10266
+            ],
+            "map_family": [
+              49,
+              6597,
+              199,
+              6068
+            ],
+            "oracle": [
+              50,
+              6532,
+              0,
+              6332
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 20,
+              "ties": 112,
+              "losses": 2
+            },
+            "cold": {
+              "wins": 46,
+              "ties": 88,
+              "losses": 0
+            },
+            "own": {
+              "wins": 2,
+              "ties": 128,
+              "losses": 4
+            },
+            "first": {
+              "wins": 37,
+              "ties": 97,
+              "losses": 0
+            },
+            "third": {
+              "wins": 22,
+              "ties": 112,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "public": {
+              "wins": 35,
+              "ties": 98,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 133,
+              "losses": 1
+            },
+            "invert": {
+              "wins": 46,
+              "ties": 88,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 4
+            },
+            "support": {
+              "wins": 35,
+              "ties": 98,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 1,
+              "ties": 129,
+              "losses": 4
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 4
+            }
+          }
+        },
+        "0": {
+          "n": 122,
+          "totals": {
+            "donor": [
+              35,
+              5209,
+              0,
+              6503
+            ],
+            "imported": [
+              35,
+              5209,
+              0,
+              6503
+            ],
+            "distractor": [
+              16,
+              2521,
+              130,
+              9061
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              11712
+            ],
+            "own": [
+              0,
+              413,
+              411,
+              10888
+            ],
+            "first": [
+              13,
+              1845,
+              0,
+              9867
+            ],
+            "third": [
+              27,
+              3756,
+              0,
+              7956
+            ],
+            "learned": [
+              35,
+              5209,
+              0,
+              6503
+            ],
+            "public": [
+              9,
+              1992,
+              0,
+              9720
+            ],
+            "fallback": [
+              36,
+              5354,
+              0,
+              6358
+            ],
+            "invert": [
+              34,
+              5266,
+              0,
+              6446
+            ],
+            "pair_first": [
+              37,
+              5762,
+              332,
+              5618
+            ],
+            "support": [
+              9,
+              1993,
+              0,
+              9719
+            ],
+            "map_family": [
+              38,
+              5794,
+              332,
+              5586
+            ],
+            "oracle": [
+              37,
+              5535,
+              0,
+              6177
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 20,
+              "ties": 101,
+              "losses": 1
+            },
+            "cold": {
+              "wins": 35,
+              "ties": 87,
+              "losses": 0
+            },
+            "own": {
+              "wins": 35,
+              "ties": 87,
+              "losses": 0
+            },
+            "first": {
+              "wins": 22,
+              "ties": 100,
+              "losses": 0
+            },
+            "third": {
+              "wins": 8,
+              "ties": 114,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "public": {
+              "wins": 27,
+              "ties": 94,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 121,
+              "losses": 1
+            },
+            "invert": {
+              "wins": 3,
+              "ties": 117,
+              "losses": 2
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 120,
+              "losses": 2
+            },
+            "support": {
+              "wins": 27,
+              "ties": 94,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 119,
+              "losses": 3
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 120,
+              "losses": 2
+            }
+          }
+        }
+      },
+      "reveal": {
+        "3": {
+          "n": 28,
+          "totals": {
+            "donor": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "imported": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "distractor": [
+              10,
+              1132,
+              10,
+              1546
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2688
+            ],
+            "own": [
+              9,
+              1022,
+              6,
+              1660
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2688
+            ],
+            "third": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "learned": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "public": [
+              2,
+              503,
+              0,
+              2185
+            ],
+            "fallback": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "invert": [
+              3,
+              573,
+              45,
+              2070
+            ],
+            "pair_first": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "support": [
+              2,
+              503,
+              0,
+              2185
+            ],
+            "map_family": [
+              12,
+              1524,
+              0,
+              1164
+            ],
+            "oracle": [
+              12,
+              1524,
+              0,
+              1164
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 2,
+              "ties": 26,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 12,
+              "ties": 16,
+              "losses": 0
+            },
+            "own": {
+              "wins": 3,
+              "ties": 25,
+              "losses": 0
+            },
+            "first": {
+              "wins": 12,
+              "ties": 16,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "public": {
+              "wins": 10,
+              "ties": 18,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 9,
+              "ties": 19,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "support": {
+              "wins": 10,
+              "ties": 18,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            }
+          }
+        },
+        "1": {
+          "n": 69,
+          "totals": {
+            "donor": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "imported": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "distractor": [
+              9,
+              1493,
+              58,
+              5073
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              6624
+            ],
+            "own": [
+              9,
+              1513,
+              97,
+              5014
+            ],
+            "first": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "third": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "learned": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "public": [
+              2,
+              1016,
+              0,
+              5608
+            ],
+            "fallback": [
+              22,
+              3269,
+              0,
+              3355
+            ],
+            "invert": [
+              12,
+              1935,
+              158,
+              4531
+            ],
+            "pair_first": [
+              22,
+              3362,
+              124,
+              3138
+            ],
+            "support": [
+              2,
+              1016,
+              0,
+              5608
+            ],
+            "map_family": [
+              22,
+              3362,
+              124,
+              3138
+            ],
+            "oracle": [
+              22,
+              3269,
+              0,
+              3355
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 13,
+              "ties": 56,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 22,
+              "ties": 47,
+              "losses": 0
+            },
+            "own": {
+              "wins": 13,
+              "ties": 56,
+              "losses": 0
+            },
+            "first": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "public": {
+              "wins": 20,
+              "ties": 49,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 10,
+              "ties": 59,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "support": {
+              "wins": 20,
+              "ties": 49,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            }
+          }
+        },
+        "4": {
+          "n": 22,
+          "totals": {
+            "donor": [
+              13,
+              1389,
+              0,
+              723
+            ],
+            "imported": [
+              13,
+              1389,
+              0,
+              723
+            ],
+            "distractor": [
+              6,
+              694,
+              5,
+              1413
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "own": [
+              10,
+              1081,
+              5,
+              1026
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "learned": [
+              13,
+              1389,
+              0,
+              723
+            ],
+            "public": [
+              3,
+              457,
+              0,
+              1655
+            ],
+            "fallback": [
+              13,
+              1389,
+              0,
+              723
+            ],
+            "invert": [
+              2,
+              286,
+              77,
+              1749
+            ],
+            "pair_first": [
+              13,
+              1431,
+              52,
+              629
+            ],
+            "support": [
+              3,
+              457,
+              0,
+              1655
+            ],
+            "map_family": [
+              12,
+              1345,
+              59,
+              708
+            ],
+            "oracle": [
+              13,
+              1389,
+              0,
+              723
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 7,
+              "ties": 15,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 13,
+              "ties": 9,
+              "losses": 0
+            },
+            "own": {
+              "wins": 3,
+              "ties": 19,
+              "losses": 0
+            },
+            "first": {
+              "wins": 13,
+              "ties": 9,
+              "losses": 0
+            },
+            "third": {
+              "wins": 13,
+              "ties": 9,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "public": {
+              "wins": 10,
+              "ties": 12,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 11,
+              "ties": 11,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "support": {
+              "wins": 10,
+              "ties": 12,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 1,
+              "ties": 21,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            }
+          }
+        },
+        "5": {
+          "n": 20,
+          "totals": {
+            "donor": [
+              6,
+              1083,
+              0,
+              837
+            ],
+            "imported": [
+              6,
+              1083,
+              0,
+              837
+            ],
+            "distractor": [
+              0,
+              165,
+              20,
+              1735
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "own": [
+              2,
+              429,
+              12,
+              1479
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "learned": [
+              6,
+              1083,
+              0,
+              837
+            ],
+            "public": [
+              1,
+              304,
+              0,
+              1616
+            ],
+            "fallback": [
+              6,
+              1083,
+              0,
+              837
+            ],
+            "invert": [
+              3,
+              586,
+              10,
+              1324
+            ],
+            "pair_first": [
+              6,
+              1083,
+              0,
+              837
+            ],
+            "support": [
+              1,
+              305,
+              0,
+              1615
+            ],
+            "map_family": [
+              7,
+              1115,
+              0,
+              805
+            ],
+            "oracle": [
+              6,
+              1083,
+              0,
+              837
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 6,
+              "ties": 14,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 6,
+              "ties": 14,
+              "losses": 0
+            },
+            "own": {
+              "wins": 4,
+              "ties": 16,
+              "losses": 0
+            },
+            "first": {
+              "wins": 6,
+              "ties": 14,
+              "losses": 0
+            },
+            "third": {
+              "wins": 6,
+              "ties": 14,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "public": {
+              "wins": 5,
+              "ties": 15,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 3,
+              "ties": 17,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "support": {
+              "wins": 5,
+              "ties": 15,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 19,
+              "losses": 1
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            }
+          }
+        },
+        "2": {
+          "n": 51,
+          "totals": {
+            "donor": [
+              17,
+              2209,
+              0,
+              2687
+            ],
+            "imported": [
+              17,
+              2209,
+              0,
+              2687
+            ],
+            "distractor": [
+              9,
+              1157,
+              33,
+              3706
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              4896
+            ],
+            "own": [
+              6,
+              851,
+              73,
+              3972
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              4896
+            ],
+            "third": [
+              17,
+              2209,
+              0,
+              2687
+            ],
+            "learned": [
+              17,
+              2209,
+              0,
+              2687
+            ],
+            "public": [
+              7,
+              1148,
+              0,
+              3748
+            ],
+            "fallback": [
+              17,
+              2209,
+              0,
+              2687
+            ],
+            "invert": [
+              9,
+              1246,
+              15,
+              3635
+            ],
+            "pair_first": [
+              17,
+              2249,
+              48,
+              2599
+            ],
+            "support": [
+              7,
+              1148,
+              0,
+              3748
+            ],
+            "map_family": [
+              17,
+              2249,
+              48,
+              2599
+            ],
+            "oracle": [
+              17,
+              2209,
+              0,
+              2687
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 8,
+              "ties": 43,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 17,
+              "ties": 34,
+              "losses": 0
+            },
+            "own": {
+              "wins": 11,
+              "ties": 40,
+              "losses": 0
+            },
+            "first": {
+              "wins": 17,
+              "ties": 34,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "public": {
+              "wins": 10,
+              "ties": 41,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 8,
+              "ties": 43,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "support": {
+              "wins": 10,
+              "ties": 41,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            }
+          }
+        },
+        "7": {
+          "n": 12,
+          "totals": {
+            "donor": [
+              3,
+              465,
+              0,
+              687
+            ],
+            "imported": [
+              3,
+              465,
+              0,
+              687
+            ],
+            "distractor": [
+              2,
+              273,
+              48,
+              831
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "own": [
+              3,
+              321,
+              0,
+              831
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "learned": [
+              3,
+              465,
+              0,
+              687
+            ],
+            "public": [
+              2,
+              302,
+              0,
+              850
+            ],
+            "fallback": [
+              3,
+              465,
+              0,
+              687
+            ],
+            "invert": [
+              0,
+              198,
+              53,
+              901
+            ],
+            "pair_first": [
+              3,
+              497,
+              48,
+              607
+            ],
+            "support": [
+              2,
+              302,
+              0,
+              850
+            ],
+            "map_family": [
+              3,
+              497,
+              48,
+              607
+            ],
+            "oracle": [
+              3,
+              465,
+              0,
+              687
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 1,
+              "ties": 11,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "first": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "third": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "public": {
+              "wins": 1,
+              "ties": 11,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "support": {
+              "wins": 1,
+              "ties": 11,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "6": {
+          "n": 13,
+          "totals": {
+            "donor": [
+              1,
+              329,
+              0,
+              919
+            ],
+            "imported": [
+              1,
+              329,
+              0,
+              919
+            ],
+            "distractor": [
+              1,
+              320,
+              56,
+              872
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "own": [
+              0,
+              194,
+              112,
+              942
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "learned": [
+              1,
+              329,
+              0,
+              919
+            ],
+            "public": [
+              1,
+              191,
+              0,
+              1057
+            ],
+            "fallback": [
+              1,
+              329,
+              0,
+              919
+            ],
+            "invert": [
+              1,
+              220,
+              2,
+              1026
+            ],
+            "pair_first": [
+              1,
+              427,
+              164,
+              657
+            ],
+            "support": [
+              1,
+              191,
+              0,
+              1057
+            ],
+            "map_family": [
+              1,
+              427,
+              164,
+              657
+            ],
+            "oracle": [
+              1,
+              329,
+              0,
+              919
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 1,
+              "ties": 12,
+              "losses": 0
+            },
+            "own": {
+              "wins": 1,
+              "ties": 12,
+              "losses": 0
+            },
+            "first": {
+              "wins": 1,
+              "ties": 12,
+              "losses": 0
+            },
+            "third": {
+              "wins": 1,
+              "ties": 12,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "support": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            }
+          }
+        },
+        "0": {
+          "n": 26,
+          "totals": {
+            "donor": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "imported": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "distractor": [
+              3,
+              483,
+              8,
+              2005
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "own": [
+              4,
+              672,
+              48,
+              1776
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "learned": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "public": [
+              2,
+              452,
+              0,
+              2044
+            ],
+            "fallback": [
+              2,
+              452,
+              0,
+              2044
+            ],
+            "invert": [
+              2,
+              354,
+              19,
+              2123
+            ],
+            "pair_first": [
+              6,
+              973,
+              44,
+              1479
+            ],
+            "support": [
+              2,
+              452,
+              0,
+              2044
+            ],
+            "map_family": [
+              6,
+              973,
+              44,
+              1479
+            ],
+            "oracle": [
+              6,
+              932,
+              0,
+              1564
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 23,
+              "losses": 3
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 4
+            },
+            "first": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 2
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 2
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 6
+            },
+            "support": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 6
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 6
+            }
+          }
+        },
+        "9": {
+          "n": 9,
+          "totals": {
+            "donor": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "imported": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "distractor": [
+              1,
+              172,
+              3,
+              689
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "own": [
+              3,
+              336,
+              0,
+              528
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "learned": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "public": [
+              1,
+              172,
+              0,
+              692
+            ],
+            "fallback": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "invert": [
+              0,
+              141,
+              21,
+              702
+            ],
+            "pair_first": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "support": [
+              1,
+              172,
+              0,
+              692
+            ],
+            "map_family": [
+              3,
+              461,
+              0,
+              403
+            ],
+            "oracle": [
+              3,
+              461,
+              0,
+              403
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 2,
+              "ties": 7,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 3,
+              "ties": 6,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "first": {
+              "wins": 3,
+              "ties": 6,
+              "losses": 0
+            },
+            "third": {
+              "wins": 3,
+              "ties": 6,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "public": {
+              "wins": 2,
+              "ties": 7,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 3,
+              "ties": 6,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "support": {
+              "wins": 2,
+              "ties": 7,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            }
+          }
+        },
+        "8": {
+          "n": 6,
+          "totals": {
+            "donor": [
+              4,
+              406,
+              0,
+              170
+            ],
+            "imported": [
+              4,
+              406,
+              0,
+              170
+            ],
+            "distractor": [
+              3,
+              313,
+              4,
+              259
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "own": [
+              2,
+              261,
+              58,
+              257
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "learned": [
+              4,
+              406,
+              0,
+              170
+            ],
+            "public": [
+              0,
+              45,
+              0,
+              531
+            ],
+            "fallback": [
+              4,
+              406,
+              0,
+              170
+            ],
+            "invert": [
+              2,
+              226,
+              15,
+              335
+            ],
+            "pair_first": [
+              4,
+              438,
+              44,
+              94
+            ],
+            "support": [
+              0,
+              45,
+              0,
+              531
+            ],
+            "map_family": [
+              4,
+              438,
+              44,
+              94
+            ],
+            "oracle": [
+              4,
+              406,
+              0,
+              170
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 1,
+              "ties": 5,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 4,
+              "ties": 2,
+              "losses": 0
+            },
+            "own": {
+              "wins": 2,
+              "ties": 4,
+              "losses": 0
+            },
+            "first": {
+              "wins": 4,
+              "ties": 2,
+              "losses": 0
+            },
+            "third": {
+              "wins": 4,
+              "ties": 2,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "public": {
+              "wins": 4,
+              "ties": 2,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 2,
+              "ties": 4,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "support": {
+              "wins": 4,
+              "ties": 2,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            }
+          }
+        }
+      }
+    },
+    "shift": {
+      "all": {
+        "n": 256,
+        "totals": {
+          "donor": [
+            0,
+            702,
+            642,
+            23232
+          ],
+          "imported": [
+            0,
+            702,
+            642,
+            23232
+          ],
+          "distractor": [
+            46,
+            5981,
+            354,
+            18241
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            24576
+          ],
+          "own": [
+            49,
+            6376,
+            375,
+            17825
+          ],
+          "first": [
+            0,
+            265,
+            227,
+            24084
+          ],
+          "third": [
+            0,
+            506,
+            473,
+            23597
+          ],
+          "learned": [
+            0,
+            702,
+            642,
+            23232
+          ],
+          "public": [
+            36,
+            5707,
+            0,
+            18869
+          ],
+          "fallback": [
+            4,
+            1231,
+            642,
+            22703
+          ],
+          "invert": [
+            45,
+            6570,
+            330,
+            17676
+          ],
+          "pair_first": [
+            100,
+            13115,
+            400,
+            11061
+          ],
+          "support": [
+            36,
+            5707,
+            0,
+            18869
+          ],
+          "map_family": [
+            100,
+            13073,
+            364,
+            11139
+          ],
+          "oracle": [
+            100,
+            12751,
+            0,
+            11825
+          ]
+        },
+        "vs_imported": {
+          "donor": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "imported": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "distractor": {
+            "wins": 0,
+            "ties": 210,
+            "losses": 46
+          },
+          "cold": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "own": {
+            "wins": 0,
+            "ties": 207,
+            "losses": 49
+          },
+          "first": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "third": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "learned": {
+            "wins": 0,
+            "ties": 256,
+            "losses": 0
+          },
+          "public": {
+            "wins": 0,
+            "ties": 220,
+            "losses": 36
+          },
+          "fallback": {
+            "wins": 0,
+            "ties": 252,
+            "losses": 4
+          },
+          "invert": {
+            "wins": 0,
+            "ties": 211,
+            "losses": 45
+          },
+          "pair_first": {
+            "wins": 0,
+            "ties": 156,
+            "losses": 100
+          },
+          "support": {
+            "wins": 0,
+            "ties": 220,
+            "losses": 36
+          },
+          "map_family": {
+            "wins": 0,
+            "ties": 156,
+            "losses": 100
+          },
+          "oracle": {
+            "wins": 0,
+            "ties": 156,
+            "losses": 100
+          }
+        }
+      },
+      "batch": {
+        "1": {
+          "n": 128,
+          "totals": {
+            "donor": [
+              0,
+              315,
+              283,
+              11690
+            ],
+            "imported": [
+              0,
+              315,
+              283,
+              11690
+            ],
+            "distractor": [
+              31,
+              3570,
+              149,
+              8569
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "own": [
+              32,
+              3759,
+              146,
+              8383
+            ],
+            "first": [
+              0,
+              142,
+              113,
+              12033
+            ],
+            "third": [
+              0,
+              203,
+              189,
+              11896
+            ],
+            "learned": [
+              0,
+              315,
+              283,
+              11690
+            ],
+            "public": [
+              26,
+              3592,
+              0,
+              8696
+            ],
+            "fallback": [
+              3,
+              692,
+              283,
+              11313
+            ],
+            "invert": [
+              27,
+              3818,
+              229,
+              8241
+            ],
+            "pair_first": [
+              63,
+              7684,
+              144,
+              4460
+            ],
+            "support": [
+              26,
+              3592,
+              0,
+              8696
+            ],
+            "map_family": [
+              63,
+              7642,
+              108,
+              4538
+            ],
+            "oracle": [
+              63,
+              7535,
+              0,
+              4753
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 97,
+              "losses": 31
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 96,
+              "losses": 32
+            },
+            "first": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 102,
+              "losses": 26
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 125,
+              "losses": 3
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 101,
+              "losses": 27
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 65,
+              "losses": 63
+            },
+            "support": {
+              "wins": 0,
+              "ties": 102,
+              "losses": 26
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 65,
+              "losses": 63
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 65,
+              "losses": 63
+            }
+          }
+        },
+        "2": {
+          "n": 128,
+          "totals": {
+            "donor": [
+              0,
+              387,
+              359,
+              11542
+            ],
+            "imported": [
+              0,
+              387,
+              359,
+              11542
+            ],
+            "distractor": [
+              15,
+              2411,
+              205,
+              9672
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "own": [
+              17,
+              2617,
+              229,
+              9442
+            ],
+            "first": [
+              0,
+              123,
+              114,
+              12051
+            ],
+            "third": [
+              0,
+              303,
+              284,
+              11701
+            ],
+            "learned": [
+              0,
+              387,
+              359,
+              11542
+            ],
+            "public": [
+              10,
+              2115,
+              0,
+              10173
+            ],
+            "fallback": [
+              1,
+              539,
+              359,
+              11390
+            ],
+            "invert": [
+              18,
+              2752,
+              101,
+              9435
+            ],
+            "pair_first": [
+              37,
+              5431,
+              256,
+              6601
+            ],
+            "support": [
+              10,
+              2115,
+              0,
+              10173
+            ],
+            "map_family": [
+              37,
+              5431,
+              256,
+              6601
+            ],
+            "oracle": [
+              37,
+              5216,
+              0,
+              7072
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 113,
+              "losses": 15
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 111,
+              "losses": 17
+            },
+            "first": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 128,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 118,
+              "losses": 10
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 127,
+              "losses": 1
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 110,
+              "losses": 18
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 91,
+              "losses": 37
+            },
+            "support": {
+              "wins": 0,
+              "ties": 118,
+              "losses": 10
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 91,
+              "losses": 37
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 91,
+              "losses": 37
+            }
+          }
+        }
+      },
+      "target_order": {
+        "2": {
+          "n": 130,
+          "totals": {
+            "donor": [
+              0,
+              302,
+              306,
+              11872
+            ],
+            "imported": [
+              0,
+              302,
+              306,
+              11872
+            ],
+            "distractor": [
+              46,
+              5211,
+              158,
+              7111
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12480
+            ],
+            "own": [
+              49,
+              5514,
+              211,
+              6755
+            ],
+            "first": [
+              0,
+              53,
+              55,
+              12372
+            ],
+            "third": [
+              0,
+              154,
+              185,
+              12141
+            ],
+            "learned": [
+              0,
+              302,
+              306,
+              11872
+            ],
+            "public": [
+              36,
+              4339,
+              0,
+              8141
+            ],
+            "fallback": [
+              4,
+              734,
+              306,
+              11440
+            ],
+            "invert": [
+              45,
+              5589,
+              138,
+              6753
+            ],
+            "pair_first": [
+              100,
+              11328,
+              0,
+              1152
+            ],
+            "support": [
+              36,
+              4339,
+              0,
+              8141
+            ],
+            "map_family": [
+              100,
+              11328,
+              0,
+              1152
+            ],
+            "oracle": [
+              100,
+              11328,
+              0,
+              1152
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 84,
+              "losses": 46
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 81,
+              "losses": 49
+            },
+            "first": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 130,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 94,
+              "losses": 36
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 4
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 85,
+              "losses": 45
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 30,
+              "losses": 100
+            },
+            "support": {
+              "wins": 0,
+              "ties": 94,
+              "losses": 36
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 30,
+              "losses": 100
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 30,
+              "losses": 100
+            }
+          }
+        },
+        "3": {
+          "n": 126,
+          "totals": {
+            "donor": [
+              0,
+              400,
+              336,
+              11360
+            ],
+            "imported": [
+              0,
+              400,
+              336,
+              11360
+            ],
+            "distractor": [
+              0,
+              770,
+              196,
+              11130
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12096
+            ],
+            "own": [
+              0,
+              862,
+              164,
+              11070
+            ],
+            "first": [
+              0,
+              212,
+              172,
+              11712
+            ],
+            "third": [
+              0,
+              352,
+              288,
+              11456
+            ],
+            "learned": [
+              0,
+              400,
+              336,
+              11360
+            ],
+            "public": [
+              0,
+              1368,
+              0,
+              10728
+            ],
+            "fallback": [
+              0,
+              497,
+              336,
+              11263
+            ],
+            "invert": [
+              0,
+              981,
+              192,
+              10923
+            ],
+            "pair_first": [
+              0,
+              1787,
+              400,
+              9909
+            ],
+            "support": [
+              0,
+              1368,
+              0,
+              10728
+            ],
+            "map_family": [
+              0,
+              1745,
+              364,
+              9987
+            ],
+            "oracle": [
+              0,
+              1423,
+              0,
+              10673
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "first": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "support": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 126,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "same_context": {
+        "1": {
+          "n": 134,
+          "totals": {
+            "donor": [
+              0,
+              367,
+              340,
+              12157
+            ],
+            "imported": [
+              0,
+              367,
+              340,
+              12157
+            ],
+            "distractor": [
+              22,
+              2973,
+              230,
+              9661
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              12864
+            ],
+            "own": [
+              0,
+              382,
+              375,
+              12107
+            ],
+            "first": [
+              0,
+              73,
+              73,
+              12718
+            ],
+            "third": [
+              0,
+              284,
+              277,
+              12303
+            ],
+            "learned": [
+              0,
+              367,
+              340,
+              12157
+            ],
+            "public": [
+              16,
+              2841,
+              0,
+              10023
+            ],
+            "fallback": [
+              3,
+              755,
+              340,
+              11769
+            ],
+            "invert": [
+              42,
+              5840,
+              0,
+              7024
+            ],
+            "pair_first": [
+              47,
+              6451,
+              164,
+              6249
+            ],
+            "support": [
+              16,
+              2841,
+              0,
+              10023
+            ],
+            "map_family": [
+              47,
+              6451,
+              164,
+              6249
+            ],
+            "oracle": [
+              47,
+              6297,
+              0,
+              6567
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 112,
+              "losses": 22
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "first": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 134,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 118,
+              "losses": 16
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 131,
+              "losses": 3
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 92,
+              "losses": 42
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 87,
+              "losses": 47
+            },
+            "support": {
+              "wins": 0,
+              "ties": 118,
+              "losses": 16
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 87,
+              "losses": 47
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 87,
+              "losses": 47
+            }
+          }
+        },
+        "0": {
+          "n": 122,
+          "totals": {
+            "donor": [
+              0,
+              335,
+              302,
+              11075
+            ],
+            "imported": [
+              0,
+              335,
+              302,
+              11075
+            ],
+            "distractor": [
+              24,
+              3008,
+              124,
+              8580
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              11712
+            ],
+            "own": [
+              49,
+              5994,
+              0,
+              5718
+            ],
+            "first": [
+              0,
+              192,
+              154,
+              11366
+            ],
+            "third": [
+              0,
+              222,
+              196,
+              11294
+            ],
+            "learned": [
+              0,
+              335,
+              302,
+              11075
+            ],
+            "public": [
+              20,
+              2866,
+              0,
+              8846
+            ],
+            "fallback": [
+              1,
+              476,
+              302,
+              10934
+            ],
+            "invert": [
+              3,
+              730,
+              330,
+              10652
+            ],
+            "pair_first": [
+              53,
+              6664,
+              236,
+              4812
+            ],
+            "support": [
+              20,
+              2866,
+              0,
+              8846
+            ],
+            "map_family": [
+              53,
+              6622,
+              200,
+              4890
+            ],
+            "oracle": [
+              53,
+              6454,
+              0,
+              5258
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 98,
+              "losses": 24
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 73,
+              "losses": 49
+            },
+            "first": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 122,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 102,
+              "losses": 20
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 121,
+              "losses": 1
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 119,
+              "losses": 3
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 53
+            },
+            "support": {
+              "wins": 0,
+              "ties": 102,
+              "losses": 20
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 53
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 53
+            }
+          }
+        }
+      },
+      "reveal": {
+        "3": {
+          "n": 28,
+          "totals": {
+            "donor": [
+              0,
+              115,
+              103,
+              2470
+            ],
+            "imported": [
+              0,
+              115,
+              103,
+              2470
+            ],
+            "distractor": [
+              4,
+              645,
+              85,
+              1958
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2688
+            ],
+            "own": [
+              4,
+              562,
+              91,
+              2035
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2688
+            ],
+            "third": [
+              0,
+              115,
+              103,
+              2470
+            ],
+            "learned": [
+              0,
+              115,
+              103,
+              2470
+            ],
+            "public": [
+              2,
+              465,
+              0,
+              2223
+            ],
+            "fallback": [
+              0,
+              115,
+              103,
+              2470
+            ],
+            "invert": [
+              3,
+              521,
+              11,
+              2156
+            ],
+            "pair_first": [
+              10,
+              1335,
+              76,
+              1277
+            ],
+            "support": [
+              2,
+              465,
+              0,
+              2223
+            ],
+            "map_family": [
+              10,
+              1335,
+              76,
+              1277
+            ],
+            "oracle": [
+              10,
+              1256,
+              0,
+              1432
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 4
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 24,
+              "losses": 4
+            },
+            "first": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 28,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 25,
+              "losses": 3
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 10
+            },
+            "support": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 10
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 10
+            }
+          }
+        },
+        "1": {
+          "n": 69,
+          "totals": {
+            "donor": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "imported": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "distractor": [
+              10,
+              1332,
+              72,
+              5220
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              6624
+            ],
+            "own": [
+              12,
+              1757,
+              73,
+              4794
+            ],
+            "first": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "third": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "learned": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "public": [
+              10,
+              1611,
+              0,
+              5013
+            ],
+            "fallback": [
+              0,
+              265,
+              227,
+              6132
+            ],
+            "invert": [
+              10,
+              1542,
+              110,
+              4972
+            ],
+            "pair_first": [
+              23,
+              3326,
+              172,
+              3126
+            ],
+            "support": [
+              10,
+              1611,
+              0,
+              5013
+            ],
+            "map_family": [
+              23,
+              3284,
+              136,
+              3204
+            ],
+            "oracle": [
+              23,
+              3190,
+              0,
+              3434
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 59,
+              "losses": 10
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 57,
+              "losses": 12
+            },
+            "first": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 59,
+              "losses": 10
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 69,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 59,
+              "losses": 10
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 46,
+              "losses": 23
+            },
+            "support": {
+              "wins": 0,
+              "ties": 59,
+              "losses": 10
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 46,
+              "losses": 23
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 46,
+              "losses": 23
+            }
+          }
+        },
+        "4": {
+          "n": 22,
+          "totals": {
+            "donor": [
+              0,
+              27,
+              21,
+              2064
+            ],
+            "imported": [
+              0,
+              27,
+              21,
+              2064
+            ],
+            "distractor": [
+              1,
+              238,
+              18,
+              1856
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "own": [
+              2,
+              293,
+              10,
+              1809
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              2112
+            ],
+            "learned": [
+              0,
+              27,
+              21,
+              2064
+            ],
+            "public": [
+              1,
+              290,
+              0,
+              1822
+            ],
+            "fallback": [
+              0,
+              27,
+              21,
+              2064
+            ],
+            "invert": [
+              4,
+              543,
+              11,
+              1558
+            ],
+            "pair_first": [
+              6,
+              809,
+              0,
+              1303
+            ],
+            "support": [
+              1,
+              290,
+              0,
+              1822
+            ],
+            "map_family": [
+              6,
+              809,
+              0,
+              1303
+            ],
+            "oracle": [
+              6,
+              809,
+              0,
+              1303
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 21,
+              "losses": 1
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 2
+            },
+            "first": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 21,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 4
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 16,
+              "losses": 6
+            },
+            "support": {
+              "wins": 0,
+              "ties": 21,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 16,
+              "losses": 6
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 16,
+              "losses": 6
+            }
+          }
+        },
+        "5": {
+          "n": 20,
+          "totals": {
+            "donor": [
+              0,
+              11,
+              11,
+              1898
+            ],
+            "imported": [
+              0,
+              11,
+              11,
+              1898
+            ],
+            "distractor": [
+              4,
+              524,
+              0,
+              1396
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "own": [
+              2,
+              280,
+              7,
+              1633
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1920
+            ],
+            "learned": [
+              0,
+              11,
+              11,
+              1898
+            ],
+            "public": [
+              2,
+              362,
+              0,
+              1558
+            ],
+            "fallback": [
+              0,
+              11,
+              11,
+              1898
+            ],
+            "invert": [
+              3,
+              435,
+              4,
+              1481
+            ],
+            "pair_first": [
+              5,
+              704,
+              0,
+              1216
+            ],
+            "support": [
+              2,
+              362,
+              0,
+              1558
+            ],
+            "map_family": [
+              5,
+              704,
+              0,
+              1216
+            ],
+            "oracle": [
+              5,
+              704,
+              0,
+              1216
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 16,
+              "losses": 4
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 2
+            },
+            "first": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 20,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 17,
+              "losses": 3
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 15,
+              "losses": 5
+            },
+            "support": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 15,
+              "losses": 5
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 15,
+              "losses": 5
+            }
+          }
+        },
+        "2": {
+          "n": 51,
+          "totals": {
+            "donor": [
+              0,
+              126,
+              143,
+              4627
+            ],
+            "imported": [
+              0,
+              126,
+              143,
+              4627
+            ],
+            "distractor": [
+              12,
+              1455,
+              46,
+              3395
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              4896
+            ],
+            "own": [
+              14,
+              1686,
+              112,
+              3098
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              4896
+            ],
+            "third": [
+              0,
+              126,
+              143,
+              4627
+            ],
+            "learned": [
+              0,
+              126,
+              143,
+              4627
+            ],
+            "public": [
+              12,
+              1610,
+              0,
+              3286
+            ],
+            "fallback": [
+              0,
+              126,
+              143,
+              4627
+            ],
+            "invert": [
+              10,
+              1375,
+              31,
+              3490
+            ],
+            "pair_first": [
+              24,
+              2980,
+              40,
+              1876
+            ],
+            "support": [
+              12,
+              1610,
+              0,
+              3286
+            ],
+            "map_family": [
+              24,
+              2980,
+              40,
+              1876
+            ],
+            "oracle": [
+              24,
+              2935,
+              0,
+              1961
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 39,
+              "losses": 12
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 37,
+              "losses": 14
+            },
+            "first": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 39,
+              "losses": 12
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 51,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 41,
+              "losses": 10
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 27,
+              "losses": 24
+            },
+            "support": {
+              "wins": 0,
+              "ties": 39,
+              "losses": 12
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 27,
+              "losses": 24
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 27,
+              "losses": 24
+            }
+          }
+        },
+        "7": {
+          "n": 12,
+          "totals": {
+            "donor": [
+              0,
+              33,
+              26,
+              1093
+            ],
+            "imported": [
+              0,
+              33,
+              26,
+              1093
+            ],
+            "distractor": [
+              4,
+              424,
+              1,
+              727
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "own": [
+              4,
+              416,
+              18,
+              718
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1152
+            ],
+            "learned": [
+              0,
+              33,
+              26,
+              1093
+            ],
+            "public": [
+              2,
+              292,
+              0,
+              860
+            ],
+            "fallback": [
+              0,
+              33,
+              26,
+              1093
+            ],
+            "invert": [
+              3,
+              356,
+              7,
+              789
+            ],
+            "pair_first": [
+              8,
+              835,
+              0,
+              317
+            ],
+            "support": [
+              2,
+              292,
+              0,
+              860
+            ],
+            "map_family": [
+              8,
+              835,
+              0,
+              317
+            ],
+            "oracle": [
+              8,
+              835,
+              0,
+              317
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 4
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 4
+            },
+            "first": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 10,
+              "losses": 2
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 3
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 4,
+              "losses": 8
+            },
+            "support": {
+              "wins": 0,
+              "ties": 10,
+              "losses": 2
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 4,
+              "losses": 8
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 4,
+              "losses": 8
+            }
+          }
+        },
+        "6": {
+          "n": 13,
+          "totals": {
+            "donor": [
+              0,
+              64,
+              55,
+              1129
+            ],
+            "imported": [
+              0,
+              64,
+              55,
+              1129
+            ],
+            "distractor": [
+              3,
+              373,
+              30,
+              845
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "own": [
+              3,
+              378,
+              20,
+              850
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              1248
+            ],
+            "learned": [
+              0,
+              64,
+              55,
+              1129
+            ],
+            "public": [
+              1,
+              245,
+              0,
+              1003
+            ],
+            "fallback": [
+              0,
+              64,
+              55,
+              1129
+            ],
+            "invert": [
+              3,
+              465,
+              28,
+              755
+            ],
+            "pair_first": [
+              7,
+              875,
+              0,
+              373
+            ],
+            "support": [
+              1,
+              245,
+              0,
+              1003
+            ],
+            "map_family": [
+              7,
+              875,
+              0,
+              373
+            ],
+            "oracle": [
+              7,
+              875,
+              0,
+              373
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 10,
+              "losses": 3
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 10,
+              "losses": 3
+            },
+            "first": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 10,
+              "losses": 3
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 7
+            },
+            "support": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 7
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 7
+            }
+          }
+        },
+        "0": {
+          "n": 26,
+          "totals": {
+            "donor": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "imported": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "distractor": [
+              7,
+              809,
+              49,
+              1638
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "own": [
+              5,
+              620,
+              44,
+              1832
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "learned": [
+              0,
+              0,
+              0,
+              2496
+            ],
+            "public": [
+              4,
+              529,
+              0,
+              1967
+            ],
+            "fallback": [
+              4,
+              529,
+              0,
+              1967
+            ],
+            "invert": [
+              8,
+              1050,
+              72,
+              1374
+            ],
+            "pair_first": [
+              13,
+              1616,
+              64,
+              816
+            ],
+            "support": [
+              4,
+              529,
+              0,
+              1967
+            ],
+            "map_family": [
+              13,
+              1616,
+              64,
+              816
+            ],
+            "oracle": [
+              13,
+              1541,
+              0,
+              955
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 19,
+              "losses": 7
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 21,
+              "losses": 5
+            },
+            "first": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 26,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 4
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 4
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 18,
+              "losses": 8
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 13
+            },
+            "support": {
+              "wins": 0,
+              "ties": 22,
+              "losses": 4
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 13
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 13,
+              "losses": 13
+            }
+          }
+        },
+        "9": {
+          "n": 9,
+          "totals": {
+            "donor": [
+              0,
+              13,
+              8,
+              843
+            ],
+            "imported": [
+              0,
+              13,
+              8,
+              843
+            ],
+            "distractor": [
+              1,
+              128,
+              5,
+              731
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "own": [
+              2,
+              248,
+              0,
+              616
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              864
+            ],
+            "learned": [
+              0,
+              13,
+              8,
+              843
+            ],
+            "public": [
+              1,
+              158,
+              0,
+              706
+            ],
+            "fallback": [
+              0,
+              13,
+              8,
+              843
+            ],
+            "invert": [
+              1,
+              151,
+              8,
+              705
+            ],
+            "pair_first": [
+              3,
+              386,
+              0,
+              478
+            ],
+            "support": [
+              1,
+              158,
+              0,
+              706
+            ],
+            "map_family": [
+              3,
+              386,
+              0,
+              478
+            ],
+            "oracle": [
+              3,
+              386,
+              0,
+              478
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 1
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 7,
+              "losses": 2
+            },
+            "first": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 9,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 1
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 3
+            },
+            "support": {
+              "wins": 0,
+              "ties": 8,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 3
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 3
+            }
+          }
+        },
+        "8": {
+          "n": 6,
+          "totals": {
+            "donor": [
+              0,
+              48,
+              48,
+              480
+            ],
+            "imported": [
+              0,
+              48,
+              48,
+              480
+            ],
+            "distractor": [
+              0,
+              53,
+              48,
+              475
+            ],
+            "cold": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "own": [
+              1,
+              136,
+              0,
+              440
+            ],
+            "first": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "third": [
+              0,
+              0,
+              0,
+              576
+            ],
+            "learned": [
+              0,
+              48,
+              48,
+              480
+            ],
+            "public": [
+              1,
+              145,
+              0,
+              431
+            ],
+            "fallback": [
+              0,
+              48,
+              48,
+              480
+            ],
+            "invert": [
+              0,
+              132,
+              48,
+              396
+            ],
+            "pair_first": [
+              1,
+              249,
+              48,
+              279
+            ],
+            "support": [
+              1,
+              145,
+              0,
+              431
+            ],
+            "map_family": [
+              1,
+              249,
+              48,
+              279
+            ],
+            "oracle": [
+              1,
+              220,
+              0,
+              356
+            ]
+          },
+          "vs_imported": {
+            "donor": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "imported": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "distractor": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "cold": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "own": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            },
+            "first": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "third": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "learned": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "public": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            },
+            "fallback": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "invert": {
+              "wins": 0,
+              "ties": 6,
+              "losses": 0
+            },
+            "pair_first": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            },
+            "support": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            },
+            "map_family": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            },
+            "oracle": {
+              "wins": 0,
+              "ties": 5,
+              "losses": 1
+            }
+          }
+        }
+      }
+    },
+    "extra_identical_sources": 4966,
+    "extra_identical_targets": 0,
+    "rejected_targets": 0,
+    "workers": {
+      "A": {
+        "cpu_ns": 772256000,
+        "peak_rss_bytes": 1589248,
+        "calls": 19712,
+        "roundtrip_ns": {
+          "launch": 727447960,
+          "learn": 3527087886,
+          "export": 13210995,
+          "observe": 47285753,
+          "predict": 23513092,
+          "reset": 26360377
+        }
+      },
+      "B": {
+        "cpu_ns": 747334000,
+        "peak_rss_bytes": 1622016,
+        "calls": 38144,
+        "roundtrip_ns": {
+          "launch": 680373959,
+          "learn": 271625024,
+          "export": 10475297,
+          "import": 17259881,
+          "observe": 69406403,
+          "predict": 39816369,
+          "reset": 26607261,
+          "restore": 12117544
+        }
+      },
+      "source_C": {
+        "cpu_ns": 673230000,
+        "peak_rss_bytes": 1474560,
+        "calls": 2560,
+        "roundtrip_ns": {
+          "launch": 696731789,
+          "learn": 257845831,
+          "export": 9856452
+        }
+      },
+      "C": {
+        "cpu_ns": 695502000,
+        "peak_rss_bytes": 1605632,
+        "calls": 17664,
+        "roundtrip_ns": {
+          "launch": 666282663,
+          "import": 373023079,
+          "observe": 37320407,
+          "predict": 18330115,
+          "reset": 13276958
+        }
+      },
+      "cold": {
+        "cpu_ns": 680480000,
+        "peak_rss_bytes": 1589248,
+        "calls": 17152,
+        "roundtrip_ns": {
+          "launch": 661637792,
+          "observe": 483055826,
+          "predict": 22536494,
+          "reset": 11184031
+        }
+      }
+    },
+    "source_ns": {
+      "prep": [
+        2558662615,
+        2452584000
+      ],
+      "verify_sources": [
+        2216209422,
+        2117633000
+      ],
+      "scan": [
+        57466454,
+        54679000
+      ]
+    },
+    "decisions_ns": {
+      "generation": [
+        305915120,
+        284419000
+      ],
+      "grading": [
+        233218668,
+        219285000
+      ],
+      "first": [
+        102232638,
+        95958000
+      ],
+      "third": [
+        135734172,
+        128472000
+      ],
+      "learned": [
+        178342889,
+        171652000
+      ],
+      "public": [
+        385844571,
+        372391000
+      ],
+      "fallback": [
+        204431132,
+        199153000
+      ],
+      "invert": [
+        200125373,
+        193896000
+      ],
+      "pair_first": [
+        262187438,
+        250568000
+      ],
+      "support_and_map": [
+        82013037,
+        77530000
+      ],
+      "oracle": [
+        218685671,
+        209252000
+      ]
+    },
+    "native_history_labels": 884736,
+    "native_target_contacts": 81920,
+    "independent_scan_labels": 147456,
+    "logical_packet_bytes": 2048,
+    "import_bytes": 4096
+  },
+  "freeze": "7e7a08d42534f80b50f077c16afb0d3d4921268f6b3151ef079797023969e7b5",
+  "wall_ns": 17038611791,
+  "evaluator_ns": 9153642000,
+  "child_cpu_ns": 3568802000,
+  "peak_rss_bytes": 57049088
+}

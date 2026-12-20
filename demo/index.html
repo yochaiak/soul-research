@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src data:; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciPjx0aXRsZT5TT1VMPC90aXRsZT48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzAwNjg2MCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExIDE0KSIgY29sb3I9IiNmZmYiPjxwYXRoIGQ9Ik0zIDE2djZNMTIgOHYyME0yMSAxMnYxMU0zMCA1djI2TTM5IDE1djYiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjUuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9nPjwvc3ZnPgo=">
+<title>Live transfer lab · SOUL Engine</title>
+<meta name="description" content="Give two copies of SOUL Engine different experience. Transfer four bytes, predict unseen lights and check every answer locally.">
+<style>%%CSS%%</style>
+<body>
+<a class="skip" href="#content">Skip to the experiment</a>
+<header>
+<div class="bar">
+  <a class="wordmark" href="index.html#experiment" aria-label="SOUL · Return to the recorded experiment"><svg viewBox="0 0 44 36" height="33" aria-hidden="true"><path stroke="currentColor" stroke-width="5.8" stroke-linecap="round" d="M3 16v6M12 8v20M21 12v11M30 5v26M39 15v6"/></svg>SOUL</a>
+  <nav aria-label="Lab views"><button data-tab="lab" aria-pressed="true">Transfer lab</button><button data-tab="order">Order study</button><button data-tab="evidence">Evidence</button></nav>
+  <button id="logbutton" class="log"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3v5h5M2 8a8 8 0 1 1 .7 6M10 5v5l3 2"/></svg>Runs <span id="runCount">0</span></button>
+</div>
+</header>
+<main id="content" tabindex="-1">
+<div class="sr" role="status" aria-live="polite" aria-atomic="true" id="announcement"></div>
+<noscript>
+  <style>nav,#logbutton,#lab,#about{display:none}</style>
+  <section class="lab-alternative">
+    <p class="micro">SOUL Research · Archived evidence</p>
+    <h1>Read the recorded result.</h1>
+    <p>Live generation needs JavaScript, WebAssembly and local workers. No new experiment has run here.</p>
+    <p>In trial 131, one computer sent another four bytes describing effects of single switches and pairs. After 32 observations the second computer correctly predicted all 96 hidden lights on a matching panel. On a different panel it got 48 right and 48 wrong. A conventional solver with the same knowledge matched these predictions.</p>
+    <div class="actions"><a href="index.html#experiment">Return to the project</a><a href="./studies/learning/FINDINGS.md">Read the complete audit</a></div>
+  </section>
+</noscript>
+<div id="error" role="alert" hidden></div>
+<section id="lab">
+  <section class="lab-alternative" id="lab-fallback" aria-labelledby="lab-fallback-title" hidden>
+    <p class="micro">SOUL Research · Recorded alternative</p>
+    <h1 id="lab-fallback-title" tabindex="-1">Read the results <em>without running the lab.</em></h1>
+    <p id="lab-unsupported" role="status"></p>
+    <p>For a fresh local run, use a browser with WebAssembly, local workers and secure browser features. From the extracted Research folder, run <code>python3 -B tools/preview.py</code> and visit the loopback address it prints.</p>
+    <div class="actions"><a class="lab-replay-link" href="index.html#experiment">Explore recorded trial 131 <span aria-hidden="true">→</span></a><a href="./studies/learning/explore.html">Browse all 256 histories</a></div>
+    <p class="lab-footnote">Trial 131 is a selected recording. The 96 correct predictions and 48 errors came from two different target families.</p>
+  </section>
+  <aside id="lab-protocol" aria-label="Which experiment is this?" hidden>
+    <p><strong>Fresh run.</strong> Here, the first lesson reveals every interaction size. Recorded trial 131 used a separate protocol where a pair first appeared in lesson eight.</p>
+    <a href="index.html#experiment">View the recording <span aria-hidden="true">↗</span></a>
+  </aside>
+  <ol id="track" aria-label="Experiment progress" hidden></ol>
+  <div id="hero" class="hero">
+    <div class="art"><canvas role="img" id="surface" width="1500" height="890" aria-label="The 128 lights of the current example, arranged in eight rows. Each bright marker is an on value."></canvas>
+      <div id="plotLabel" class="micro"></div></div>
+    <div class="intro" id="intro"><p role="status">Preparing six isolated copies of the portable Engine…</p><a class="lab-wait" href="./studies/learning/explore.html">Prefer to browse the recorded trials?</a></div>
+  </div>
+  <div id="flow"></div>
+  <section id="bench"></section>
+  <section id="report"></section>
+  <div id="learnMore"></div>
+</section>
+<section id="order" hidden></section>
+<section id="evidence" hidden></section>
+</main>
+<footer><span class="micro"><i></i> Local only &nbsp; / &nbsp; SOUL Engine</span><a href="./studies/learning/explore.html">Recorded trials</a><button id="about">Build &amp; source</button></footer>
+<dialog id="modal" aria-label="Experiment details"><form method="dialog"><button class="dismiss" aria-label="Close">×</button></form><div id="inside"></div></dialog>
+<script type="application/octet-stream" id="engine-bytes">%%WASM%%</script>
+<script type="text/plain" id="generator-source">%%ENV%%</script>
+<script type="text/plain" id="grader-source">%%VERIFIER%%</script>
+<script>const REVISION=%%REVISION%%, FORMAL=%%SUMMARY%%;</script>
+<script>%%SESSION%%</script>
+<script>%%ORDER%%</script>
+<script>%%VIEW%%</script>
+</body></html>

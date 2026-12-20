@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SOUL · What did experience change?</title>
+<style>
+*{box-sizing:border-box} :root{--paper:#f6f6ef;--white:#fffefa;--ink:#112c36;--muted:#4c6666;--rule:#cbd7d1;--sea:#006860;--mint:#99efd1;--blue:#2a4e9d;--red:#a53714;--mono:ui-monospace,"SF Mono",Menlo,monospace;--serif:Georgia,serif}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1240px;width:92%;margin:auto}
+header,footer,.line,.brand,.group,.controls,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line,footer{justify-content:space-between}header{padding:19px 0}.brand{font-size:24px;font-weight:760;letter-spacing:.1em}.brand svg{color:var(--sea)}header small{padding-left:15px;border-left:1px solid var(--rule);letter-spacing:0;font-weight:500;color:var(--muted);font-size:14px}
+.tag{font:11.5px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase}button,input{font:inherit;color:inherit}button{cursor:pointer;font-weight:550;border:1px solid var(--rule);background:var(--white);border-radius:8px;font-size:14px;padding:8px 14px}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1779dc;outline-offset:3px}
+button:hover{border-color:var(--sea)}button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+h1,h2{font:normal clamp(36px,4.4vw,60px)/1.06 var(--serif);letter-spacing:-.035em;margin:12px 0}
+h2{font-size:32px;margin:6px 0}p{margin:8px 0 0}.hero{padding:clamp(20px,3vw,40px);background:linear-gradient(112deg,#0c2832,#124343);border-radius:20px;color:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}.hero .tag{color:var(--mint)}.hero p{color:#d9edea;max-width:49ch}.hero strong{color:white}
+.map{display:grid;grid-template-columns:repeat(32,1fr);gap:4px;margin:16px 0}
+.map button{border:none;aspect-ratio:1;width:100%;padding:0;border-radius:25%;background:#486366}
+.map button:hover,.map button.current{box-shadow:0 0 0 2px white}
+.map button.solved,.solved{background:#86f2c3}.map button.error,.error{background:#ff9870}.map button.partial,.partial{background:#83bdec}
+.legend{font-size:12px;color:#dbebec;justify-content:space-between;gap:5px}.swatch{display:inline-block;border-radius:3px;width:10px;height:10px;margin-right:5px}.empty{background:#486366}
+.controls{padding:18px 0;justify-content:space-between}.group{gap:6px}.group span{margin-right:6px;font-size:14px;color:var(--muted);font-weight:550}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}article,details{padding:clamp(17px,2.2vw,29px);border:1px solid var(--rule);background:var(--white);border-radius:16px;min-width:0}
+article .tag{color:var(--sea)}.sub{color:var(--muted);font-size:14px}.plotrow{display:grid;grid-template-columns:32px 1fr 50px;align-items:center;gap:12px;font:14px var(--mono);margin:13px 0}.track{height:18px;background:#e6eeea;border-radius:4px;overflow:hidden}.track div{height:100%;background:#99bfb2}.active .track div{background:var(--sea)}.active{color:var(--sea);font-weight:700}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:19px;border-top:1px solid var(--rule);padding:16px 0 9px}.metrics b{display:block;font-size:27px;line-height:1.15;letter-spacing:-.04em}.metrics small{color:var(--muted);font-size:13px}.wrong{color:var(--red)}.info{font-size:14px;color:var(--muted);line-height:1.45}
+#trial{border:0;background:#eff3ed;font:14px var(--mono);width:65px;padding:6px}#trace{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin:19px 0 9px}
+#trace span{border-radius:6px;background:#e6eeea;padding:7px 0;text-align:center;font:12px/1.7 var(--mono);color:#375858}
+#trace b{display:block;font-size:16px}#trace span.signal{background:#bcead6;color:#07584c}#trace span.future{opacity:.47}#trace span.last{outline:2px solid var(--sea);outline-offset:1px}
+#packet{margin:13px 0;padding:8px 10px;background:#eff3ed;border-radius:7px;font:13px var(--mono)}#outcome{font-weight:600}
+section{margin:26px 0 18px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:var(--muted);font-size:13px}td:not(:first-child){font-family:var(--mono)}tr.mark{background:#e1f4e9;font-weight:600}.scroll{overflow:auto;margin-top:12px}summary{font-weight:600;cursor:pointer}details p{font-size:15px;max-width:88ch;line-height:1.6}details+details{margin-top:10px}footer{margin:25px auto 42px;color:var(--muted);font-size:13px}
+@media(max-width:900px){.hero,.split{grid-template-columns:1fr;gap:20px}.map{gap:5px}.hero p{max-width:none}.controls{gap:12px}.hero br{display:none}}
+@media(max-width:580px){.brand small{display:none}.map{grid-template-columns:repeat(16,1fr);gap:4px}.hero{padding:20px}.group span{min-width:88px}.group button{padding:7px 11px}.legend{font-size:11px}h2{font-size:27px}.metrics b{font-size:23px}th,td{padding:7px 5px;font-size:12px}.controls .tag{display:none}article{padding:16px}.hero p{font-size:14px}.line{gap:6px}.map button{max-height:13px}header{padding:12px 0}.tag{font-size:10.5px}#trace b{font-size:14px}}
+</style><body>
+<header><div class="brand"><svg viewBox="0 0 44 36" height="30" aria-hidden="true"><path stroke="currentColor" stroke-width="5.8" stroke-linecap="round" d="M3 16v6M12 8v20M21 12v11M30 5v26M39 15v6"/></svg>SOUL <small>Learning study</small></div><div class="tag">Private &nbsp; / &nbsp; Recorded trials</div></header>
+<main>
+<div class="hero">
+<div><div class="tag">01 &nbsp; / &nbsp; Acquisition and transfer</div><h1>What did<br> experience change?</h1>
+<p>SOUL learned <strong>which sizes of switch groups mattered</strong>. We chose the language of singles, pairs and triples. Each lesson had a 25% chance to reveal the larger group.</p></div>
+<div><div class="line"><span class="tag">256 trials · Select any square</span><b id="total"></b></div><div id="map" class="map"></div><div class="legend" id="legend"></div></div>
+</div>
+<div class="controls">
+<div class="group" id="lesson"><span>Lessons</span><button data-v="1">1</button><button data-v="3">3</button><button data-v="9">9</button></div>
+<div class="group" id="environment"><span>Target family</span><button data-v="matched">Matched</button><button data-v="shift">Switched</button></div>
+<div class="tag">32 seen &nbsp;/&nbsp; 96 hidden per trial</div></div>
+<div class="split">
+<article><div class="tag">All trials &nbsp; / &nbsp; <span id="mode"></span></div><h2>When evidence arrives</h2>
+<div class="sub">Complete panels out of 256, by lessons seen</div><div id="plot"></div>
+<div id="metrics" class="metrics" aria-live="polite"></div><p class="info" id="why"></p></article>
+<article><div class="line"><label class="tag">Trial <input type="number" min="1" max="256" value="1" id="trial"> / 256</label><div class="group"><button id="prev" aria-label="Previous trial">←</button><button id="next" aria-label="Next trial">→</button></div></div>
+<h2 id="found"></h2><div class="sub">Largest interaction in each of A’s nine source panels</div><div id="trace"></div>
+<div id="packet"></div><div id="outcome"></div><p class="info" id="explain"></p></article>
+</div>
+<section><article><div class="line"><h2>Give another solver the same evidence</h2><span id="tableMode" class="tag"></span></div>
+<p class="sub">One mistake or one refusal fails the entire panel. Every row uses the same target observations. Totals count all 24,576 hidden settings.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Solved</th><th>Correct</th><th>Wrong</th><th>Withheld</th></tr></thead><tbody id="comparisons"></tbody></table></div>
+<p id="equal" class="info"></p></article></section>
+<details><summary>What crossed between engines?</summary>
+<p>A saw nine complete panels. For every panel it recovered the effects that produce the observed lights. It kept the sizes of those effects. A packet of four bytes records a format version, seven inputs, nine lessons and the set of observed sizes. The packet omits switch identities, coefficients and old answers. B must infer all new effects from 32 observations.</p>
+<p>We supplied the mathematical representation, the rule for combining observations, the comparison algorithms and which donor to use. Each target was generated after transfer with new coefficients. The switched condition draws a new target in the other family. A wrong family can survive all observations and mislead the receiver.</p></details>
+<details><summary>Why did we change the original experiment?</summary>
+<p>Every original lesson exposed its family. The recipient always had the other family. A solver knowing this could reproduce all 512 matched predictions, including every refusal, using only 29 readings from one recipient panel and the same target observations. Here each source has an independently sampled family. An example can show only singles. A later example can finally expose a pair or triple.</p>
+<p>Lessons one and three display the actual intermediate Engine masks evaluated by ordinary interpolation. The Engine exports only after nine lessons. The ninth result comes from the native receiver. The conventional learner reads 64 of the 128 settings per lesson using the known degree limit. It reproduces every transferred prediction in both conditions.</p>
+<p>This is a local replay of a separate exploratory study. The 256 donors each face a matched and a switched task. All results are shown, including partial answers, wrong predictions and refusals. Switching views displays recorded outcomes and draws no new data.</p></details>
+</main><footer><span>SOUL Engine · Native study · Local replay</span><button id="download">Save selected trial data ↓</button></footer>
+<script type="application/json" id="records">@@RECORDS@@</script>
+<script>
+const id=k=>document.getElementById(k), trials=JSON.parse(id('records').textContent)
+const n=x=>x.toLocaleString('en-US')
+const families={2:'singles',6:'singles + pairs',10:'singles + triples'}
+const methods={1:'first',3:'third',9:'imported'}
+const metrics=['Complete','Correct','Wrong','Withheld']
+const names={first:'1 lesson · diagnostic',third:'3 lessons · diagnostic',imported:'9 lessons · SOUL transfer',learned:'Conventional · learns from 9 lessons',own:'B · own history only',invert:'B · opposite of own family¹',distractor:'C · independent donor',cold:'No prior · unrestricted',public:'Both families · require agreement',support:'Both families · enforce generator rules',pair_first:'Prefer a consistent pair fit',map_family:'Prefer the more likely family',fallback:'Use both if A saw only singles',oracle:'Given the true target family',donor:'A · donor itself'}
+let step=9,env='matched',i=0
+function totals(method){
+ return trials.reduce((a,c)=>a.map((v,j)=>v+c.tests[env].scores[method][j]),[0,0,0,0])
+}
+function selected(){
+ const c=trials[i], k=methods[step], t=c.tests[env], [done,yes,no,skip]=t.scores[k]
+ const seen=c.prefix[0][step-1], first=c.prefix[0].findIndex(x=>x!==2)+1
+ id('trial').value=i+1
+ const btns=id('map').children
+ for(let j=0;j<btns.length;j++){
+  btns[j].classList.toggle('current',j===i)
+  btns[j].tabIndex=j===i?0:-1
+  btns[j].setAttribute('aria-pressed',j===i)
+ }
+ id('found').textContent=seen===2?'Only singles so far':(seen===6?'Pairs':'Triples')+' appeared in lesson '+first
+ id('trace').innerHTML=c.orders.map((d,j)=>'<span class="'+(d===1?'':'signal ')+(j>=step?'future':j===step-1?'last':'')+'" title="Lesson '+(j+1)+' · '+families[2|(1<<d)]+'">'+(j+1)+'<b>'+['','1','2','3'][d]+'</b></span>').join('')
+ id('packet').textContent=step===9?'Packet '+c.packets[0].match(/../g).join(' ')+' → '+families[seen]:'Intermediate mask '+seen+' → '+families[seen]
+ id('outcome').textContent=yes+' correct · '+no+' wrong · '+skip+' withheld'
+ const target=env==='matched'?c.degrees[0]:5-c.degrees[0]
+ const ranks=t.ranks[k]
+ id('explain').textContent='Target uses '+(target===2?'pairs':'triples')+'. '+(!ranks.length?'The observations contradict this profile. The solver withholds every answer.':no?'The observations still fit the wrong family. Predictions can be certain under a false assumption.':done?'The observed rows fix all '+ranks[0]+' coefficients. Every hidden light follows.':'The observed rows give rank '+ranks[0]+' of '+({2:8,6:29,10:43}[seen])+'. Some lights still depend on an unresolved choice.')
+}
+function move(j,focus=false){i=(j+256)%256;selected();if(focus)id('map').children[i].focus()}
+function draw(){
+ const k=methods[step], [done,yes,no,skip]=totals(k)
+ document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',String(step)===b.dataset.v||env===b.dataset.v))
+ id('mode').textContent=(env==='matched'?'Matched':'Switched')+' · '+(step===9?'Native receiver':'Diagnostic readout')
+ id('total').textContent=done+' solved'
+ const counts={solved:0,partial:0,error:0,empty:0}
+ id('map').innerHTML=trials.map((c,j)=>{
+  const [s,a,b,d]=c.tests[env].scores[k],cls=s?'solved':b?'error':a?'partial':'empty'
+  counts[cls]++
+  const tip='Trial '+(j+1)+' · '+a+' correct, '+b+' wrong, '+d+' withheld'
+  return '<button class="'+cls+'" data-i="'+j+'" aria-label="'+tip+'" title="'+tip+'"></button>'
+ }).join('')
+ id('legend').innerHTML=Object.entries(counts).map(([cl,v])=>'<span><i class="swatch '+cl+'"></i>'+v+' '+({solved:'solved',partial:'partial',error:'with errors',empty:'silent'}[cl])+'</span>').join('')
+ id('plot').innerHTML=[1,3,9].map(x=>{
+  const num=totals(methods[x])[0]
+  return '<div class="plotrow '+(step===x?'active':'')+'"><span>'+x+'</span><div class="track"><div style="width:'+num*100/256+'%"></div></div><span>'+num+'</span></div>'
+ }).join('')
+ id('metrics').innerHTML=[yes,no,skip].map((v,j)=>'<div><b class="'+(v&&j===1?'wrong':'')+'">'+n(v)+'</b><small>'+metrics[j+1]+'</small></div>').join('')
+ const informed=trials.filter(c=>c.prefix[0][step-1]!==2).length
+ id('why').textContent='A saw a pair or triple in '+informed+' of 256 histories by this point. '+(env==='matched'?'Every complete solve used pairs. The triple model has 43 coefficients and only 32 observations.':'The prior points to the wrong family. More exposure to the old environment can increase the number of errors.')+(step===9?'':' The early mask uses a conventional readout. Only lesson nine allows export.')
+ id('tableMode').textContent=env==='matched'?'Matched targets':'Switched targets'
+ id('comparisons').innerHTML=Object.keys(names).map(key=>'<tr class="'+(k===key?'mark':'')+'"><td>'+names[key]+'</td>'+totals(key).map((v,j)=>'<td class="'+(v&&j===2?'wrong':'')+'">'+n(v)+'</td>').join('')+'</tr>').join('')
+ id('equal').textContent='The conventional learner matched every ninth-lesson prediction and refusal with 576 source readings versus 1,152. It knows that no interaction exceeds three switches. ¹ If B saw only singles, the inversion rule keeps both families.'
+ selected()
+}
+id('map').onclick=e=>{if(e.target.dataset.i!==undefined)move(+e.target.dataset.i,true)}
+id('map').onkeydown=e=>{
+ const columns=getComputedStyle(id('map')).gridTemplateColumns.split(' ').length
+ const by={ArrowLeft:-1,ArrowRight:1,ArrowDown:columns,ArrowUp:-columns}[e.key]
+ if(by){e.preventDefault();move(i+by,true)}
+}
+id('lesson').onclick=e=>{if(e.target.dataset.v){step=+e.target.dataset.v;draw()}}
+id('environment').onclick=e=>{if(e.target.dataset.v){env=e.target.dataset.v;draw()}}
+id('trial').onchange=e=>move(Math.min(256,Math.max(1,Math.trunc(Number(e.target.value))))-1)
+id('next').onclick=()=>move(i+1)
+id('prev').onclick=()=>move(i-1)
+id('download').onclick=()=>{
+ const a=document.createElement('a')
+ const {orders,...receipt}=trials[i]
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(receipt)+'\n'],{type:'application/json'}))
+ a.download='soul-trial-'+(i+1)+'.jsonl';a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+draw()
+</script></body></html>

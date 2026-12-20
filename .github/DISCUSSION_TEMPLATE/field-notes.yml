@@ -1,0 +1,32 @@
+title: "[Field note] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Public report.** Use only synthetic examples. Keep credentials, local paths, chats, grants, customer files, learned profiles and full receipts private. For exposure, permission bypass or unsafe verification, follow SECURITY.md instead."
+  - type: dropdown
+    id: project
+    attributes:
+      label: "Project"
+      description: "Which component does this concern?"
+      options: ["SOUL Research","SOUL Engine","SOULDEX","Shared project"]
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: "What did you use?"
+      description: "Describe the project version and the synthetic task. Separate a replay from independent evidence."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "How can someone check it?"
+      description: "Give one safe instruction, failure and limitation. For evidence disagreements please use the reproduction form."
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: "Safe to share"
+      options: [{"label":"I removed private and sensitive details. This report can be public.","required":true}]

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.500
+SOULDEX can quote a named field from an attached Word file.
+
+2
+00:00:04.500 --> 00:00:09.000
+It finds the literal value in the current text and cites its line.
+
+3
+00:00:09.000 --> 00:00:13.500
+The model-backed workflow took 82.877 seconds in total.
+
+4
+00:00:13.500 --> 00:00:18.500
+Exact lookup took 0.076 seconds in total, with zero model calls.
+
+5
+00:00:18.500 --> 00:00:23.000
+A separate check traced every citation back to the current source.
+
+6
+00:00:23.000 --> 00:00:27.000
+These timings apply only to the four tested field requests.

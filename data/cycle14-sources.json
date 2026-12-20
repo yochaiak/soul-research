@@ -1,0 +1,172 @@
+{
+  "creator": "Yochai Akoka",
+  "cycle": 14,
+  "inputs": {
+    "docs/cycle-14-evidence-brief.md": {
+      "project": "souldex",
+      "sha256": "a60280dd30e793df27f48efb2a81ef3c69c5f2a35fa219ed72b499b11c8c11c2"
+    },
+    "docs/cycle-14.md": {
+      "project": "souldex",
+      "sha256": "4bb6059db6fe3673f80569ccfbd31ea8f9e1ee5184a6770b94a00e9ea2853f08"
+    },
+    "qa/cycle14-production/live-independent-grade.json": {
+      "project": "souldex",
+      "sha256": "bdd54cd3ded79d41e7496d897ba114550b07c0199d5569d6c352adfe366778ba"
+    },
+    "qa/cycle14-production/live-independent-report.md": {
+      "project": "souldex",
+      "sha256": "003e053de481eaf7eb0f0971395d07980801cdf8cba60d7e06867e8e584e7751"
+    },
+    "qa/cycle14-production/report.md": {
+      "project": "souldex",
+      "sha256": "f8ec8fd5277a03dc10248281d086d6dcb5f8248593bb002dfe7fbae80d8a051a"
+    },
+    "qa/cycle14-production/revisions/cohort1/grade.json": {
+      "project": "souldex",
+      "sha256": "05735f4ec3cdf32957c79fe23f654ac07a548e9b04d5e82069a2cd358564b7e7"
+    },
+    "qa/cycle14-production/revisions/cohort2/grade.json": {
+      "project": "souldex",
+      "sha256": "5d0c102d5afe3157317a27b363f673720865ed331cae07510b5124a5d7f2a7e9"
+    },
+    "research/cycle14_acquisition/cohort3-continuation-predictions.json": {
+      "project": "soul-engine",
+      "sha256": "6c164a9559f976ae3f6747e0e00ac89680b5b1f11ee7725caab94c1c1ad943bb"
+    },
+    "research/cycle14_acquisition/cohort4-continuation-predictions.json": {
+      "project": "soul-engine",
+      "sha256": "2011188abd10e4667c8b0f9f569918916218616ed3874dd04b349c3c3a7871e1"
+    },
+    "research/cycle14_acquisition/report.md": {
+      "project": "soul-engine",
+      "sha256": "1e3b3eda84be471ed65b47e800cdeb3ba60ceeb4a2d7fefabecc33e55714db90"
+    },
+    "research/cycle14_acquisition/trust_challenge/cohort3/grade.json": {
+      "project": "soul-engine",
+      "sha256": "cb37e6ebc049b8eb9e2af335867741f07011dd81b860ee7f17b6b8752b6cf9ce"
+    },
+    "research/cycle14_emergence/primary-grade.json": {
+      "project": "soul-engine",
+      "sha256": "0b1b4fcd92736ac6912c5866ca2ebac7841eafa7b18132700be1d9a7120f8eec"
+    },
+    "research/cycle14_emergence/replication-grade.json": {
+      "project": "soul-engine",
+      "sha256": "5bedceec29d537a8040ffd45cc75d9c8a9401b19589d65bf33541d7f87fc9e81"
+    },
+    "research/cycle14_emergence/report.md": {
+      "project": "soul-engine",
+      "sha256": "5e7617b29a1c5e35e4d93df628efae2071707df29aae9fc84f9e6d38138269be"
+    },
+    "research/cycle14_independent/equal-cohort/answer-grade.json": {
+      "project": "soul-engine",
+      "sha256": "280ab6763a3a06c2efcd39f3394a7c28458c97beec8b5b0ceb86ddfcccffb6b9"
+    },
+    "research/cycle14_independent/equal-cohort/public.json": {
+      "project": "soul-engine",
+      "sha256": "1876ae0c570adf0fec5203d4b70c409d04f140a8b20881a78e6ccd9b4d655ed8"
+    },
+    "research/cycle14_independent/equal-cohort/truth.json": {
+      "project": "soul-engine",
+      "sha256": "550d16845bff0b3f48e40d38c92b37b5c33400aca3932ed2c932d7a6ae5ed0f4"
+    },
+    "research/cycle14_independent/rewrite-cohort1/answer-grade.json": {
+      "project": "soul-engine",
+      "sha256": "c2d65f9bd13fc757c248ba3952f152d77fc889d31d286e18a94f0d5ed3d6b59e"
+    },
+    "research/cycle14_independent/rewrite-cohort1/public.json": {
+      "project": "soul-engine",
+      "sha256": "0f313b90c6a32590a9683619ce1a46260d7d9cd9d6f8a0b3dd7347ca66c04aa9"
+    },
+    "research/cycle14_independent/rewrite-cohort1/truth.json": {
+      "project": "soul-engine",
+      "sha256": "435ea0047eeafed3f799f4f9e37f1bc4ea8ad5122b92d5e36bfb1e5ae77f38e8"
+    },
+    "research/cycle14_independent/rewrite-cohort2/answer-grade.json": {
+      "project": "soul-engine",
+      "sha256": "206080f7367f015b73cb4e5586baccd3e0c23e9b946d07ec3d04dfad755d5d41"
+    },
+    "research/cycle14_independent/rewrite-cohort2/public.json": {
+      "project": "soul-engine",
+      "sha256": "228ad6a397c369bb8b80ae85ae11ba76911f71621c29c56c5c52d26e2b8a5a38"
+    },
+    "research/cycle14_independent/rewrite-cohort2/truth.json": {
+      "project": "soul-engine",
+      "sha256": "4f9d72c32db9b086822d34999977216d4f43e4c6521c3d56c3049d7e625c2d9b"
+    },
+    "research/cycle14_rewrite/equal-grade.json": {
+      "project": "soul-engine",
+      "sha256": "28ded2b34ecdc7c4d96283e41b0ae806fa08ff00f3189809bfe07d248ab7108a"
+    },
+    "research/cycle14_rewrite/equal-predictions.json": {
+      "project": "soul-engine",
+      "sha256": "7a870cd60df098d414fa462943c7fb35c316c7ff15bf92c9711f7a8f56306408"
+    },
+    "research/cycle14_rewrite/equal-protocol.md": {
+      "project": "soul-engine",
+      "sha256": "58dc2a65672523673e82fabdb698b228a8bc045c74c0c16de2a02355006c820c"
+    },
+    "research/cycle14_rewrite/equal-report.md": {
+      "project": "soul-engine",
+      "sha256": "7c10134093f5caa3558357e5caa5c2954b84014692a89b405c8ee32baff28e5d"
+    },
+    "research/cycle14_rewrite/equal_run.py": {
+      "project": "soul-engine",
+      "sha256": "1c9adbf3a2214a3734f76215c043300605c31ca53a257473519c2ee2ce588c31"
+    },
+    "research/cycle14_rewrite/primary-grade.json": {
+      "project": "soul-engine",
+      "sha256": "e56a176a744c32f539fd4eee26fced2316e052917f43ceb7b7e0fa5ed76f9781"
+    },
+    "research/cycle14_rewrite/primary.json": {
+      "project": "soul-engine",
+      "sha256": "4935042fe1cbf904eb1151d77549dc68b095268f07b3e61f80376b0424de70a9"
+    },
+    "research/cycle14_rewrite/protocol.md": {
+      "project": "soul-engine",
+      "sha256": "04dc7aba792ec0aeb0f36a2496e623313f526b58443d2092812048b2aad226b1"
+    },
+    "research/cycle14_rewrite/replication-grade.json": {
+      "project": "soul-engine",
+      "sha256": "43320ea4a2e65802b442c3f37462e2e47536b220a9a78cf1c0f8d5a5b368edda"
+    },
+    "research/cycle14_rewrite/replication.json": {
+      "project": "soul-engine",
+      "sha256": "0083bc67619b0429c8b1d2434bfc050f95a02eb9b5247abc2a87d35dc75dc320"
+    },
+    "research/cycle14_rewrite/report.md": {
+      "project": "soul-engine",
+      "sha256": "007df5f0a3ac0082fabda7f084d9af6f9a1c0559541487d0b02bbfa59881101f"
+    },
+    "research/cycle14_rewrite/run.py": {
+      "project": "soul-engine",
+      "sha256": "5f7ef90a3b8e04220352bdcad89114021a64b9c7a70bece017f28c6ae7e49c74"
+    },
+    "research/cycle14_trust/acquisition_challenge/cohort-3/grade.json": {
+      "project": "soul-engine",
+      "sha256": "821f1d09f7ef1bb9d4f8aa77528d2afae5a2cac03b9c8be7125480eff91027e0"
+    },
+    "research/cycle14_trust/acquisition_challenge/cohort-4/grade.json": {
+      "project": "soul-engine",
+      "sha256": "b503e60aa068622eefc8b284ab6debb1720de277536df8f079932e65002b26aa"
+    },
+    "research/cycle14_trust/report.md": {
+      "project": "soul-engine",
+      "sha256": "1a3a603776513144fc3862e3ed19267b65da4fc9da063ea6909969a114c6c1cc"
+    },
+    "research/cycle14_trust/visualization-data.json": {
+      "project": "soul-engine",
+      "sha256": "77eb62b6190d82647a88384fb4df560086094cc0d62fed666745b1e59cf24ac0"
+    }
+  },
+  "mapping": {
+    "docs/CAPABILITIES.md": "Proof, transfer, inquiry, physics and product evidence from distinct reports and grade files. All synthetic and experimental records stay within their respective workload.",
+    "payback.html#proofs": "Cycle 14 matched cohorts. One history from each cohort for the commutation control. The extension has its own denominator and method set.",
+    "proofs.json + proofs.js": "Projection of the two matched proof panels plus the separate extension. Three ordinary CPU rotations in nanoseconds. The middle complete run per history supplies both its total and its components. Traced outcomes count for correctness only. Per-task timers include verification. Residual time covers transfer, setup and bookkeeping.",
+    "word.html": "A later measurement of the previous six Word requests on installed 0.73.0. Neither the initial-timing candidate nor the 69-case coverage screen."
+  },
+  "revisions": {
+    "soul-engine": "a79467c63309f2a0f78e574fd67edf759f941928",
+    "souldex": "3eb3ac7d4feceff103a96947e3bb552eb21b5856"
+  }
+}

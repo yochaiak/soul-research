@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "cycle11-context",
+  "level": "ledger",
+  "published_scope": "Summary and source locators only. Historical reports, raw product data, research implementations and grading inputs are outside this package.",
+  "record": "docs/CAPABILITIES.md",
+  "method": "SHA-256 of the original committed report bytes at the indicated Git revision and path. No independent replication is claimed.",
+  "reports": [
+    {
+      "id": "product",
+      "source": "souldex",
+      "revision": "58bf132521d691ff2b67773f6c92a4f3aca358bb",
+      "path": "docs/cycle-11.md",
+      "sha256": "187da844991157adc60e8ad2fba986844dc8c0b109a021ba4688291c76ca7895",
+      "bytes": 21624
+    },
+    {
+      "id": "retention",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_emergence/report.md",
+      "sha256": "76430f0154b4cc3b42d5ffbd4e37031a71930c69346ebd72a6fe791542af5de4",
+      "bytes": 20323
+    },
+    {
+      "id": "adaptive",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_adaptive_inquiry/report.md",
+      "sha256": "32ba100aee84ca9d8be3633dda70158240c7bf1dee8021e3d5d533db50d3910c",
+      "bytes": 12678
+    },
+    {
+      "id": "targeted",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_representation/targeted_challenge/report.md",
+      "sha256": "66f96dcf40ed57268b1d96b90134ffafebf40b5dbed1dc95994bcf82541d6503",
+      "bytes": 3838
+    },
+    {
+      "id": "representation",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_representation/report.md",
+      "sha256": "d757a4ca7b3a33e9f528ff7cea63a915131f0db851c205bf6eab06cd26cb0b6e",
+      "bytes": 10657
+    },
+    {
+      "id": "templates",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_symbolic_templates/report.md",
+      "sha256": "08dad7a83f0f8bd908b96241c365cf104bf96ef0cf08c1f8acdaf5407b89b2b5",
+      "bytes": 7584
+    },
+    {
+      "id": "template_grade",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_adaptive_inquiry/template_challenge/report.md",
+      "sha256": "934487e75539a632b21e922d728bbab0c5169bfe802c95b29a824188da749b9c",
+      "bytes": 3371
+    },
+    {
+      "id": "identity_cost",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_emergence/language_panel/math-cost-report.md",
+      "sha256": "453c032e4b471afb5574738e43dcb7a13d13f5dc07243ecf621fc5c137a429a8",
+      "bytes": 2398
+    },
+    {
+      "id": "identity_variant",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_emergence/language_panel/variant-panel/report.md",
+      "sha256": "e8bd81dcb319e3ea9d567a67d47aa83977e28db868fefa3d385cac767b4f9bc2",
+      "bytes": 5559
+    },
+    {
+      "id": "identity_pre_release",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_emergence/language_panel/release-parity-report.md",
+      "sha256": "e352a033e862d2067be4ad4c6631859e93e26de8f62dcb7f1790396b39da793c",
+      "bytes": 1968
+    },
+    {
+      "id": "hebrew_variant",
+      "source": "soul-engine",
+      "revision": "207d48858aa540e7adb8c8afd025ed20a825cc75",
+      "path": "research/cycle11_emergence/language_panel/hebrew-variant/report.md",
+      "sha256": "37541029e085d25b699e964e62b73ff12cc1fb2eee32b34733df613048c3413e",
+      "bytes": 5352
+    }
+  ],
+  "records": [
+    {
+      "area": "retention",
+      "sources": [
+        "retention",
+        "product"
+      ],
+      "scope": "Two supplied laws. No new runtime interface.",
+      "worlds_per_law": 192,
+      "alternate_restorations_per_law": 1728,
+      "reconstructed_symbols_per_law": 3968,
+      "conditional_erasure_bits_uniform_fixed_input": {
+        "quadratic": 0.8,
+        "quartic": 1.6
+      },
+      "full_state_spontaneous_merges_per_law": 0,
+      "limit": "The emitted carrier must be preserved for exact inversion. No energy measurement."
+    },
+    {
+      "area": "inquiry",
+      "sources": [
+        "adaptive",
+        "targeted"
+      ],
+      "scope": "Archived research",
+      "phases": 23,
+      "forecast_order": [
+        "correct",
+        "wrong",
+        "withheld"
+      ],
+      "shared_cold": [
+        530,
+        70,
+        136
+      ],
+      "gated": [
+        524,
+        46,
+        166
+      ],
+      "unrelated": [
+        569,
+        27,
+        140
+      ],
+      "followup_phases": 12,
+      "followup_all_policies": [
+        320,
+        11,
+        53
+      ],
+      "paired_contacts": 282,
+      "limit": "The stronger conventional packed method tied at lower measured CPU. No incremental forecast gain in the paired pilot."
+    },
+    {
+      "area": "representation",
+      "sources": [
+        "representation",
+        "adaptive"
+      ],
+      "scope": "Archived research",
+      "separating_witnesses": 72,
+      "measured_law_rows": 2476,
+      "forecast_order": [
+        "correct",
+        "wrong",
+        "withheld"
+      ],
+      "primal": [
+        486,
+        58,
+        128
+      ],
+      "partial": [
+        465,
+        149,
+        58
+      ],
+      "post_hoc_supported": [
+        317,
+        16,
+        339
+      ],
+      "limit": "More abstentions accompany lower error in the diagnostic. The earlier primal learner used much less CPU."
+    },
+    {
+      "area": "templates",
+      "sources": [
+        "templates",
+        "template_grade"
+      ],
+      "scope": "Archived research",
+      "examples": 50,
+      "methods": 10,
+      "exact_classifications": 500,
+      "verified_certificates_all_induction_methods": 134,
+      "verified_templates": 24,
+      "later_applications": 9,
+      "cold_hits": 8,
+      "unrelated_hits": 8,
+      "limit": "Ordinary induction matched template counts and reuse. Direct normalization was faster."
+    },
+    {
+      "area": "product",
+      "sources": [
+        "product",
+        "identity_cost",
+        "identity_variant",
+        "identity_pre_release",
+        "hebrew_variant"
+      ],
+      "scope": "Separate SOULDEX versioned replay",
+      "version": "0.71.0",
+      "default": "Conventional current-query exact checks within the supported polynomial syntax",
+      "acquired_point_ranking": "Evaluation only. Unqualified for automatic use.",
+      "correct": 30,
+      "total": 30,
+      "automatic_native_ranking_contacts": 0,
+      "model_calls_for_exact_path": 0,
+      "limit": "Existing graded cases. Language generation remains fallible. Hebrew prompt variant rejected. No consumer distribution claim."
+    }
+  ]
+}

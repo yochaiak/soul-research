@@ -1,0 +1,1140 @@
+{
+  "version": "transfer-receipt/1",
+  "mode": "replay",
+  "compiler": "rustc 1.97.1 (8bab26f4f 2026-07-14)\nbinary: rustc\ncommit-hash: 8bab26f4f68e0e26f0bb7960be334d5b520ea452\ncommit-date: 2026-07-14\nhost: aarch64-apple-darwin\nrelease: 1.97.1\nLLVM version: 22.1.6",
+  "python": "3.14.6",
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "cpu": "arm64",
+  "threads": 1,
+  "revision": {
+    "soul-engine/Cargo.lock": "c8fbbd7bd818f25a04576625abdeedb83791a8a8522fb69923bfc4ed3aa7aadd",
+    "soul-engine/Cargo.toml": "93a06a87e7bcb63e9ece0a7283810a95e1e3aa2ac448cfe91b68c2e182bfd075",
+    "soul-engine/cli/Cargo.toml": "c675db1a1feefc1348ddb1692b2cd488072a94dc37df08a09b4007be39ab6ccb",
+    "soul-engine/cli/src/main.rs": "efbcb0c4e0285e8c3a1405a7462827db1e14ffcd6ff7fe712cdb5707f70aab1a",
+    "soul-engine/cli/src/numeric.rs": "c09a10a6bcfbd3c924c6b7a2423f652033e05c4fa2e627c04abf3fd7b4ee1601",
+    "soul-engine/core/Cargo.toml": "57f848285232c2320a4d06d3ca21a3b2a125df26ea2bc6d407d95bea36b8e188",
+    "soul-engine/core/src/affine.rs": "54fc6139cd92c399a46e7128ef73407570919b7f2ab35270820e6f183207b149",
+    "soul-engine/core/src/affine_keys.rs": "0afc409afbb4a85f82d056e0ec7285051d9d2ae63d1d1bf1e9825ffde343bb7e",
+    "soul-engine/core/src/lib.rs": "9fd7395d5658ad0d41da5ba16729c95b019e8eafbaea19474e9f974fcddd5d26",
+    "soul-engine/core/src/polynomial.rs": "bb10afa19e856e339dd8ad21ada7a3da4d1ed33ec45eb90c0ee1015607462ad6",
+    "soul-engine/core/src/relations.rs": "a1f54971c661a2c3d11101307c795d02ea93d3f136e2a020b6e76a70850a8d2b",
+    "soul-engine/core/src/transfer/acquire.rs": "4d3246c226bbb3900a6ee60d8cb26d91db132a09e97d6881bd0117add305bc0e",
+    "soul-engine/core/src/transfer/mod.rs": "899ad6f36c8a547b340e99b0738571a47c6a4dab6d6a0aada7495b3073b601c8",
+    "soul-engine/core/src/transfer/predict.rs": "efe2eba4b31a58e730e00d1838004d24ff9e539207dbb10b7b55a9c1ef936f2a",
+    "soul-engine/core/src/transfer/profile.rs": "d2c1f4e2fa7f733c81991b790da416c5c77dcd888139d538bf1294cd20555751",
+    "soul-engine/target/release/soul": "6021719828ba9dea13ceb1787f2f900ad4635fbd58387c630cce9dbdb024aacd",
+    "soul-engine/target/wasm32-unknown-unknown/release/soul_wasm.wasm": "a4705f33d8ccbbe6763abfe9692c6f926a446479fee6b342c55c8e2716dc618f",
+    "soul-engine/wasm/Cargo.toml": "84e403d6d9808e7dc0ff0b827640bbad706f924ed7ba7a6cbe7641c55356e9f2",
+    "soul-engine/wasm/src/lib.rs": "3df63723ce5997cce55f391d5f2951eeb892d065025339b1ba580014ba4e4c8e",
+    "soul-research/studies/transfer/protocol.md": "c799ef078ddb656bd9553ae2351f0019104d24a4d39de9c073c66d938b6e3518",
+    "soul-research/tools/panel.py": "10ab029348e517526d7683d7922fae9e2b1ab5607cb19b0b6be00c15ccbd93cd",
+    "soul-research/tools/panel_math.py": "7aa6c43717262772c0d013b7deaf5bc3bd8a0fc92c9df825fc3246a68d3662d6",
+    "soul-research/tools/verify_transfer.py": "ce6992c91f989ce4153b7fbc5337072de583bc16c9b824f4f4e4b68b0308d47b"
+  },
+  "utc": "2026-12-20T16:57:04Z",
+  "small_cases": 2688,
+  "malformed": 10,
+  "engine_bytes": 4224,
+  "explicit_disagreements": 16,
+  "disjoint_histories": 12,
+  "forced_duplicate": 1,
+  "cross_trial_repeats": [],
+  "wall_ns": 1990800833,
+  "parent_cpu_ns": 1793418000,
+  "child_cpu_ns": 323619000,
+  "parent_peak_rss_bytes": 31244288,
+  "replayed_mode": "development",
+  "summary": {
+    "pass": true,
+    "columns": [
+      "solved",
+      "correct",
+      "wrong",
+      "withheld"
+    ],
+    "primary": {
+      "donor": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "imported": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "clean_copy": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "unrelated": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "original": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "restored": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "replaced": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "reimported": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "conflict": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "public_families": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "same_profile": [
+        12,
+        768,
+        0,
+        0
+      ],
+      "minimum_degree": [
+        9,
+        660,
+        0,
+        108
+      ],
+      "learned_bound": [
+        9,
+        660,
+        0,
+        108
+      ],
+      "learned_profile": [
+        12,
+        768,
+        0,
+        0
+      ]
+    },
+    "by_batch_direction": {
+      "1A>B": {
+        "totals": {
+          "donor": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "imported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "clean_copy": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "unrelated": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "original": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "restored": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "replaced": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "reimported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "conflict": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "public_families": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "same_profile": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "minimum_degree": [
+            2,
+            150,
+            0,
+            42
+          ],
+          "learned_bound": [
+            2,
+            150,
+            0,
+            42
+          ],
+          "learned_profile": [
+            3,
+            192,
+            0,
+            0
+          ]
+        },
+        "pairs": {
+          "original": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "cold": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "unrelated": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          }
+        }
+      },
+      "1B>A": {
+        "totals": {
+          "donor": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "imported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "clean_copy": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "unrelated": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "original": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "restored": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "replaced": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "reimported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "conflict": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "public_families": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "same_profile": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "minimum_degree": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "learned_bound": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "learned_profile": [
+            3,
+            192,
+            0,
+            0
+          ]
+        },
+        "pairs": {
+          "original": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "cold": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "unrelated": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          }
+        }
+      },
+      "2A>B": {
+        "totals": {
+          "donor": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "imported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "clean_copy": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "unrelated": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "original": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "restored": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "replaced": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "reimported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "conflict": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "public_families": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "same_profile": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "minimum_degree": [
+            2,
+            154,
+            0,
+            38
+          ],
+          "learned_bound": [
+            2,
+            154,
+            0,
+            38
+          ],
+          "learned_profile": [
+            3,
+            192,
+            0,
+            0
+          ]
+        },
+        "pairs": {
+          "original": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "cold": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "unrelated": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          }
+        }
+      },
+      "2B>A": {
+        "totals": {
+          "donor": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "imported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "clean_copy": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "unrelated": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "cold": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "original": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "restored": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "replaced": [
+            0,
+            0,
+            0,
+            192
+          ],
+          "reimported": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "conflict": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "public_families": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "same_profile": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "minimum_degree": [
+            2,
+            164,
+            0,
+            28
+          ],
+          "learned_bound": [
+            2,
+            164,
+            0,
+            28
+          ],
+          "learned_profile": [
+            3,
+            192,
+            0,
+            0
+          ]
+        },
+        "pairs": {
+          "original": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "cold": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          },
+          "unrelated": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 0,
+            "gain": 1.0,
+            "percentile95": [
+              1.0,
+              1.0
+            ],
+            "one_sided_exact": 0.125,
+            "passed": false
+          }
+        }
+      }
+    },
+    "challenges": {
+      "reliable": {
+        "donor": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "imported": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "clean_copy": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "unrelated": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "cold": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "restored": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "replaced": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "reimported": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "conflict": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "public_families": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "same_profile": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "minimum_degree": [
+          3,
+          240,
+          0,
+          16
+        ],
+        "learned_bound": [
+          3,
+          240,
+          0,
+          16
+        ],
+        "learned_profile": [
+          4,
+          256,
+          0,
+          0
+        ]
+      },
+      "reversed": {
+        "donor": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "clean_copy": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "unrelated": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "cold": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "original": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "restored": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "replaced": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "reimported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "conflict": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "public_families": [
+          4,
+          256,
+          0,
+          0
+        ],
+        "same_profile": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "minimum_degree": [
+          3,
+          224,
+          0,
+          32
+        ],
+        "learned_bound": [
+          0,
+          57,
+          0,
+          199
+        ],
+        "learned_profile": [
+          0,
+          0,
+          0,
+          256
+        ]
+      },
+      "unrelated": {
+        "donor": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "clean_copy": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "unrelated": [
+          0,
+          180,
+          0,
+          76
+        ],
+        "cold": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "restored": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "replaced": [
+          0,
+          180,
+          0,
+          76
+        ],
+        "reimported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "conflict": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "public_families": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "same_profile": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "minimum_degree": [
+          0,
+          6,
+          10,
+          240
+        ],
+        "learned_bound": [
+          0,
+          6,
+          10,
+          240
+        ],
+        "learned_profile": [
+          0,
+          0,
+          0,
+          256
+        ]
+      },
+      "ambiguous": {
+        "donor": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "clean_copy": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "unrelated": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "cold": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "restored": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "replaced": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "reimported": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "conflict": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "public_families": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "same_profile": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "minimum_degree": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "learned_bound": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "learned_profile": [
+          0,
+          0,
+          0,
+          256
+        ]
+      },
+      "invisible": {
+        "donor": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "imported": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "clean_copy": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "unrelated": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "cold": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "restored": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "replaced": [
+          0,
+          0,
+          0,
+          256
+        ],
+        "reimported": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "conflict": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "public_families": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "same_profile": [
+          0,
+          252,
+          4,
+          0
+        ],
+        "minimum_degree": [
+          0,
+          208,
+          4,
+          44
+        ],
+        "learned_bound": [
+          0,
+          208,
+          4,
+          44
+        ],
+        "learned_profile": [
+          0,
+          252,
+          4,
+          0
+        ]
+      }
+    }
+  }
+}

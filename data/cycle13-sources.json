@@ -1,0 +1,127 @@
+{
+  "credit": "Yochai Akoka \u00b7 SOUL / Cycle 13 \u00b7 Private first-party adaptation",
+  "inputs": {
+    "docs/cycle-13.md": {
+      "project": "souldex",
+      "sha256": "9775a3660c16b315b5a5a4af49edac0106ff7c5b0ea5c758298f1154d4c147b4"
+    },
+    "qa/cycle13-production/build-development-view.py": {
+      "project": "souldex",
+      "sha256": "cfae7203a0bc065ecd32605473407d55d6fdc8826977fa66e26a76f53a522c08"
+    },
+    "qa/cycle13-production/developmental-learning.html": {
+      "project": "souldex",
+      "sha256": "f7fb9ce447bcbbe4d06a7898b9b3b37dd0d0a9cbe8b65de4c840bf12e98c1070"
+    },
+    "qa/cycle13-production/independent/duration-public.json": {
+      "project": "souldex",
+      "sha256": "5af0aca4059780dcd0550358d55375135078974978c75d724bd1144b404abc5f"
+    },
+    "qa/cycle13-production/independent/final-duration-grade.json": {
+      "project": "souldex",
+      "sha256": "83893900550e3fd0d02394c98d2ee1404f9545ea3a80a34a431216595c039bdc"
+    },
+    "qa/cycle13-production/independent/final-grade.json": {
+      "project": "souldex",
+      "sha256": "320d999b6f086d9df809a9d2bc50bd9259b44bacc56319139181d010e9987628"
+    },
+    "qa/cycle13-production/independent/final-numeral-grade.json": {
+      "project": "souldex",
+      "sha256": "be4f1fa8c9af883b689e67d098a965f5eba1f35558214eee145f45b26090625a"
+    },
+    "qa/cycle13-production/independent/live-grade.json": {
+      "project": "souldex",
+      "sha256": "b5c1c329bfccaba8a08e23fe58c230ef7f4ce098f43816c71a0e2bcf81313dbe"
+    },
+    "qa/cycle13-production/independent/numeral-public.json": {
+      "project": "souldex",
+      "sha256": "a7c6dbcf41074248e89a476897c322cad87c42c9ea1f45ae89b5d39827e5a7eb"
+    },
+    "qa/cycle13-production/independent/public.json": {
+      "project": "souldex",
+      "sha256": "e55c56da3f52ef205e6465e9ec3af785625678434ed459214be3c3f415906ede"
+    },
+    "qa/cycle13-production/independent/report.md": {
+      "project": "souldex",
+      "sha256": "e305d5861e60715ad5f0229a96e14d44a2ef306820f9265a47e82c13692d0166"
+    },
+    "qa/cycle13-production/method.md": {
+      "project": "souldex",
+      "sha256": "f49271155ed070fa1f2c7c471e2385b391ba02c6a5ce1622e759cb63edd63dc6"
+    },
+    "qa/cycle13-production/release-duration-predictions.json": {
+      "project": "souldex",
+      "sha256": "7a3d799ef5532c378035f12c5785b54e4badf5899e57ebec2832936b44bd17fd"
+    },
+    "qa/cycle13-production/release-numeral-predictions.json": {
+      "project": "souldex",
+      "sha256": "8021447d9308de3b87c391aeda1b33df1e679f43f6d95265e1f6d15a2ec9732f"
+    },
+    "qa/cycle13-production/release-predictions.json": {
+      "project": "souldex",
+      "sha256": "2c2c6eec4873ab300d697bae75dc81ea97169684f73993a6be9c5a8b7f3c3ab7"
+    },
+    "research/cycle13_adaptation/developmental_v2/grade.json": {
+      "project": "soul-engine",
+      "sha256": "857acf2959b63397b0850ef9b8fc10f8e87df8199eb8f5b7dbec04cc752ba85d"
+    },
+    "research/cycle13_adaptation/developmental_v2/public.json": {
+      "project": "soul-engine",
+      "sha256": "7d5c3044c74d473bc14b6f5c2c539c3da10153ffb86230ce680550c3a5f7a5b3"
+    },
+    "research/cycle13_adaptation/developmental_v2/truth.json": {
+      "project": "soul-engine",
+      "sha256": "d05adaf9cc20eedfb0a2c9d7c1c09f36aa7bae64f7c5809dacdce8cb735b1196"
+    },
+    "research/cycle13_adaptation/developmental_v2/v1-grade.json": {
+      "project": "soul-engine",
+      "sha256": "a95a25f19d41f7b15e08a6d3a804fe575be62debd6db87f12ecf4851b2f9afbf"
+    },
+    "research/cycle13_adaptation/report.md": {
+      "project": "soul-engine",
+      "sha256": "bc3934177a7a1437eb6ac9c3a46f121d22584a8b9eaed7bbb89f3425319bca92"
+    },
+    "research/cycle13_developmental/economic-predictions.json": {
+      "project": "soul-engine",
+      "sha256": "0514636320590ca5794af37d4ba176d1ea0fde23cf016de7edbd84bdb6c489a6"
+    },
+    "research/cycle13_developmental/economical-protocol.md": {
+      "project": "soul-engine",
+      "sha256": "d1a6b6ef8039a631b10e50ea284979de959b2a815503a7b9dc86aa6176b6fd6c"
+    },
+    "research/cycle13_developmental/engine.py": {
+      "project": "soul-engine",
+      "sha256": "749d477572c23f57fe96862460dfecaf4a96981b82d1e8b17859238d592cf7e8"
+    },
+    "research/cycle13_developmental/protocol.md": {
+      "project": "soul-engine",
+      "sha256": "fc15fff9b4e808465789c8f453eda85f1375ff5636978b1972b692a4b84ce60c"
+    },
+    "research/cycle13_developmental/report.md": {
+      "project": "soul-engine",
+      "sha256": "7627baea847c708746b7de3bbf5a22019ff52c592b8af017e8c1526340ea66be"
+    },
+    "research/cycle13_developmental/v1-fresh-predictions.json": {
+      "project": "soul-engine",
+      "sha256": "6b8ca5ed7fdc2ddef10fe364520d50b98c86feabe40b43e20d77c604f5fbbd90"
+    },
+    "research/cycle13_developmental/visualization-data.json": {
+      "project": "soul-engine",
+      "sha256": "0689a8809be5d774e1cb559e752cb3edb5bb211fea92b5b2d1e0f6217a67565b"
+    },
+    "research/cycle13_emergence/report.md": {
+      "project": "soul-engine",
+      "sha256": "7dc19294d7ace80f4a3aea81ac1034cf2011b11cf6c65347ff38418b8babf054"
+    }
+  },
+  "mapping": {
+    "Cycle 13 editorial text": "First-party summaries of docs/cycle-13.md and the corresponding reports. The original HTML shell and private workspace are excluded.",
+    "procedure-*.md": "Unmodified V1 and V2 protocols from research/cycle13_developmental. References remain with the authors.",
+    "questions.json + questions.js": "Selected fields from the two matched 160-target datasets embedded in developmental-learning.html. Joined to the raw V1/V2 test query sequences, proposals and CPU samples by panel, world, test index, ID and arm. Contacted coefficient rows and computed parity bits come from the frozen public fixtures. No source answers, hidden vectors or training tables. Grades checked independently of the page.",
+    "word.json + word.js": "Whitelisted synthetic questions, original line references, response text, disposition and grade from three final application panels. Omitted internal identifiers, paths, model logs, traces and timing. Historical timing comes from the initial study in docs/cycle-13.md only."
+  },
+  "revisions": {
+    "soul-engine": "9e0d960c39fd770993ac5064deff63655bada7b7",
+    "souldex": "6ce6769641e46647255e6fd6f2731605968dfbd6"
+  }
+}

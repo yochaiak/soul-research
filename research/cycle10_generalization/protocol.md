@@ -1,0 +1,42 @@
+# Cycle 10 — exact contextual projection and paired hypothesis representation
+
+## Objective
+
+Cycle 9's strongest ordinary coordinate challenger retained both guarded joint laws and counterfactual outcome alternatives. It lowered error and CPU relative to the old guard policy, but retained Python-object memory increased from 870,748 to 1,349,576 bytes on the fresh cohort. Inaccessible changed outcomes still caused six errors. This cycle derives an exact more economical representation of the same acquired context and applicability hypotheses. It uses frozen observed source-law discovery and no hidden target family or target identity.
+
+Retain C9's exact graph correspondence, corroborated partial action subsets, inferred pair/single-bit guard predicates, affine source laws and conditional outcome gate. Inputs supply finite binary response coordinates, observable graph action destinations, measured source episodes, accessible coordinates and contact budget. All four methods receive the same information and must produce exactly the same queries, including initial guard contacts, diagnostic and gated forecast values, model multiplicities, and revision decisions. No generalization guarantee outside the acquired union is added.
+
+## Mathematical reduction
+
+Consider a current set of joint affine laws A_i = o_i + U_i on outcome Y and probe coordinates G, after observing the selected bounded learned guard experiment. Let pi map a vector to its outcome coordinates. Each subsequent outcome-coordinate observation imposes a constraint C determined solely by pi. For every law,
+
+    pi(A_i intersect pi^-1(C)) = pi(A_i) intersect C.
+
+The forward direction follows directly. Conversely a member y of the right-hand side has a preimage a in A_i by definition of the image; because the constraint depends only on y, a satisfies it. Therefore projecting the guard-conditioned joint laws before later outcome-only contacts is exact, including successive conditional updates and emptiness. Projection may identify several distinct joint laws. Preserve their multiplicities rather than deduplicate. For the counterfactual family the prior algorithm uses distinct outcome affine spaces from the original joint law union, before guard conditioning; retain exactly that set, with one initial copy per distinct projection. Compatible laws can converge after observations.
+
+The C9 coordinate policy queries one bounded guard program initially and prioritizes further outcome queries until accessible outcomes are exhausted. A phase of only outcome contacts admits the exact reduction. Fixed-0/fixed-1 model disagreement and variation masks agree on every outcome coordinate, so the acquisition policy selects the same next contact. If accessible outcome coordinates have been consumed but budget and some probe coordinates remain, the original joint representation is reconstructed from immutable acquired laws and the complete actual transcript before late probe audits. The counterfactual outcome family is never conditioned on those probes. The reconstruction cost is included. The reconstructed joint model count must agree with projected multiplicity.
+
+Within a projected affine union, group all models sharing packed basis U. For queried coordinate r, conditioning on x_r=v requires at most one pivot p in U with p_r=1. If no pivot exists an offset is retained precisely when it agrees at r. Otherwise all offsets survive and those differing at r are XORed with p; U is restricted once. For a group's offsets their OR is its existential fixed-one mask and complement of their AND is its existential fixed-zero mask, both restricted to coordinates not touched by the variation basis. These masks equal the independent per-model calculation. Multiplicities add when restricted offset representations agree. No unproved inclusion or subsumption condition is needed.
+
+The paired representation fuses the grouped guarded and counterfactual views. A basis and offset occur once when both views contain them. Each key carries two nonnegative exact multiplicities, bounded by their respective original populations. Store these counts in separate integer fields of sufficient width. Conditioning never increases total surviving multiplicity, so adding tags during coalescence cannot carry between fields. Conditioning, pivot construction and offset XOR execute once per shared entry. Recover separate masks by view membership. This is a sparse two-component multiset over shared affine support, preserving the distinct applicability assumptions.
+
+Exact source interning reuses identical canonical basis tuples, laws, context families and witness tuples. It avoids retaining physically duplicated equal objects without changing candidates. The strong grouped comparison receives identical interning. Target-local memoization and contact-local shared restriction/variation caching are explicit engineering choices. The new representation is equally available in conventional exact software.
+
+## Matched comparisons
+
+- coordinate: unchanged C9 ordinary coordinate challenger, including persistent memoization.
+- ordinary-local: same full joint/outcome conditioning and query policy, with exact source interning and target-local memoization.
+- projected-separate: ordinary outcome projection plus separate grouped affine hypothesis multisets, source interning, shared contact-local memo.
+- paired-shared: identical projection, source interning, contact-local shared memo and acquisition policy, with paired multisets.
+
+All methods receive the same target-independent source acquisition algorithm, observed graph, guard expressions and affine laws. Source acquisition is charged. The local control tests how much improvement is ordinary cache lifetime management. Projected-separate is the strongest explicit same-information comparison for pairing. Report Python resident payload (identity-deduplicated size), temporary traced Python peak additions, CPU and wall, all graph and bit contacts, late replay costs, source interning and whole lifetime. Exact operation counts may not translate to CPU improvement. No software timing is a hardware power or energy measurement.
+
+## Fresh challenge and independent checks
+
+C9 manifest schema retained: sources [{id,graph,episodes:[{outcome:[bits],probes:[[bits]]}]}] and targets [{id,graph,probe_count,accessible:[[channel,row]],budget}]. Oracle JSON lines {method,target,channel,row} -> {value}; methods exactly as named above. Receipts preserve C9 challenger fields. Forecast is the gated prediction. Unguarded audit forecast is diagnostic only and never counted twice. Fresh independent generator should include multiple law families, overlapping projected contexts, relabeled/symmetric graphs, guard swaps, inaccessible changes, unknown/changed structure, late-probe audits (ideally full-observation revisions). Preserve all actual oracle contacts, all wrong and withheld forecasts, source acquisition and costs. Freeze ordinary and separate memory-traced receipts before grading. Hidden labels/values cannot enter selection.
+
+Development verifier uses 2,000 independent affine families (duplicates, guard constraints, full outcome enumeration), 7,490 conditional multiset/status checkpoints, 128 generated end-to-end target episodes including 95 late reconstructions and 25 full revisions. Independent fresh audit must check exact acquisition, every actual query and model multiplicity, conditional statuses with separately implemented coefficient logic and where tractable finite enumeration. Every non-cost conditional field must match the frozen ordinary control, not merely aggregate accuracy.
+
+The information-theoretic limit remains: a target outside the acquired union can be identical on all available observations and modified in an inaccessible coordinate. A definite forecast in that case can fail. Exact conditional inference does not establish universal truth. Broader causal applicability requires distinguishing evidence or an independently established invariant.
+
+Relevant conventional work: [Olteanu and Závodný, Factorised Representations of Query Results: Size Bounds and Readability (ICDT 2012)](https://www.cs.ox.ac.uk/dan.olteanu/papers/oz-icdt12.pdf), on compact regular structure and provenance in relational results. This derivation concerns the current acquired affine-family substrate; general conventional algorithms can implement it too.

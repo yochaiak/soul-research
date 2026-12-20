@@ -1,0 +1,674 @@
+[
+  {
+    "prediction_sha256": "b7062911d4dda1a338fbe0180376c3da6c82fae47ece616e73655f803d6c22f1",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      }
+    }
+  },
+  {
+    "prediction_sha256": "b24d881c8c2ab45058fbd6b69c2e67347d63fd8d3e0998e0c18c6ad7c4c3f500",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      }
+    }
+  },
+  {
+    "prediction_sha256": "05d214025eff9ed5193c544d086ab6f22d4f0450d2109d3d5efc08d7c9d4f479",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      }
+    }
+  },
+  {
+    "prediction_sha256": "4c1454d3d0928d41325c6121e20b83206e5948efc870f388e83046bedaa1e84a",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      }
+    }
+  },
+  {
+    "prediction_sha256": "807e3de68cde42600594e95650f57d83428552134468e9c59afc410f8f902d6b",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      }
+    }
+  },
+  {
+    "prediction_sha256": "3985088daba1e61b0abd56e54767e569b615642a311d1aa6666ddca4b71624de",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      }
+    }
+  },
+  {
+    "prediction_sha256": "11e139ea0cb30939bb9cc1e89018ef53dc5f37a01f7a7b7bc97c4ed9e0a3b35d",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      }
+    }
+  },
+  {
+    "prediction_sha256": "f0c301bfc01d5048c9c82cc470e281474f77c0e0cdd6b9f0e21f144740c4aea1",
+    "substantive_sha256": "b176282921b86151ac73c39f5852d954e35ecd16f561d8d504bd705f522995a9",
+    "totals": {
+      "composed_no_gate": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "composed": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "irrelevant": {
+        "local_certificates": 11,
+        "source_equations": 390,
+        "joint_certificates": 11,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 15,
+        "correct": 300
+      },
+      "direct": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cached": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "blocks": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "correct": 300
+      },
+      "cold": {
+        "worlds": 5,
+        "target_tasks": 300,
+        "target_certificates": 11,
+        "target_equations": 514,
+        "correct": 300,
+        "rejected_guards": 4
+      },
+      "pooled": {
+        "joint_certificates": 11,
+        "source_equations": 225,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      },
+      "pooled_final": {
+        "joint_certificates": 5,
+        "source_equations": 126,
+        "worlds": 5,
+        "target_tasks": 300,
+        "rejected_guards": 13,
+        "correct": 300,
+        "accepted_guards": 2,
+        "target_certificates": 2,
+        "target_equations": 90
+      }
+    }
+  }
+]

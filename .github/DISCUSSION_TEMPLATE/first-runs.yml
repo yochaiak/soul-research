@@ -1,0 +1,47 @@
+title: "[First run] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Public report.** Use only synthetic examples. Keep credentials, local paths, chats, grants, customer files, learned profiles and full receipts private. For exposure, permission bypass or unsafe verification, follow SECURITY.md instead."
+  - type: dropdown
+    id: project
+    attributes:
+      label: "Project"
+      description: "Which component does this concern?"
+      options: ["SOUL Research","SOUL Engine","SOULDEX","Shared project"]
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: "Release and platform"
+      description: "Version or source revision, operating system, architecture and relevant tool versions. Omit account and host names."
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "How far did you get?"
+      description: "Include download, verification, setup and retries."
+      options: ["Reached a checked result and undid the transfer","Reached a result with help","Stopped before completion","Tried a different example"]
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: "Elapsed time"
+      description: "Seconds from starting acquisition through undo. Say unknown if untimed."
+    validations:
+      required: false
+  - type: textarea
+    id: friction
+    attributes:
+      label: "First difficult step"
+      description: "Describe the first thing to improve, help needed or a successful step."
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: "Safe to share"
+      options: [{"label":"I removed private and sensitive details. This report can be public.","required":true}]

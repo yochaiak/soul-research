@@ -1,0 +1,1540 @@
+{
+  "columns": [
+    "whole_panels",
+    "correct",
+    "wrong",
+    "withheld"
+  ],
+  "complement_assumption": "Donor and recipient are always opposite classes.",
+  "controls_64": {
+    "ambiguous": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 8,
+      "cases": 8,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 4,
+          "ties": 8
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 144,
+      "other_family_rank_in_additional_solves": {},
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_29_labels": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_one_panel": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_pair_first": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_public": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_same_profile": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "own_29_labels_complement": [
+          0,
+          0,
+          0,
+          512
+        ]
+      }
+    },
+    "invisible": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 0,
+      "cases": 8,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 8,
+          "same_status_and_rank": 8,
+          "ties": 8
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 144,
+      "other_family_rank_in_additional_solves": {},
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_29_labels": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "donor_one_panel": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "imported": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "ordinary_pair_first": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "ordinary_public": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "ordinary_same_profile": [
+          0,
+          504,
+          8,
+          0
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "own_29_labels_complement": [
+          0,
+          504,
+          8,
+          0
+        ]
+      }
+    },
+    "reliable": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 0,
+      "cases": 8,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 8,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 0
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 8,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 0
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 144,
+      "other_family_rank_in_additional_solves": {},
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_29_labels": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "donor_one_panel": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "imported": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "ordinary_pair_first": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "ordinary_public": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "ordinary_same_profile": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "own_29_labels_complement": [
+          8,
+          512,
+          0,
+          0
+        ]
+      }
+    },
+    "reversed": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 0,
+      "cases": 8,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_pair_first": {
+          "import_losses": 8,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 0
+        },
+        "ordinary_public": {
+          "import_losses": 8,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 0
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "original": {
+          "import_losses": 8,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 0
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 144,
+      "other_family_rank_in_additional_solves": {},
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_29_labels": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_one_panel": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_pair_first": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "ordinary_public": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "ordinary_same_profile": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "original": [
+          8,
+          512,
+          0,
+          0
+        ],
+        "own_29_labels_complement": [
+          0,
+          0,
+          0,
+          512
+        ]
+      }
+    },
+    "unrelated": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 0,
+      "cases": 8,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 8
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 8,
+          "ties": 8
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 144,
+      "other_family_rank_in_additional_solves": {},
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_29_labels": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "donor_one_panel": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "imported": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_pair_first": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_public": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "ordinary_same_profile": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          512
+        ],
+        "own_29_labels_complement": [
+          0,
+          0,
+          0,
+          512
+        ]
+      }
+    }
+  },
+  "inputs_sha256": {
+    "studies/budget/formal/summary.json": "4273ad8e19b535d0c9a7e45ba86ff28d810e8cdb18dec206a7f519a5900a66d5",
+    "studies/budget/formal/trials.jsonl": "6b744ba099d181d1ceece191b5d3a745cf318fa40648eae308e2323442d13af4",
+    "studies/budget/registration.json": "4770de7f2413b3c4f10e443c25dac4b9119eba263a097cb377ed51cffedf2b8b",
+    "studies/transfer/formal-01/receipt.json": "73c12e24e9f8f8b0aeb951fda366d5f5fc289be2818e6333e9551746a8fecb8e",
+    "studies/transfer/freeze-01/freeze.json": "147beb4d155d117ce8004e6d5af5a98579ed75f1dce48792a63aa62641a91382",
+    "tools/panel_math.py": "7aa6c43717262772c0d013b7deaf5bc3bd8a0fc92c9df825fc3246a68d3662d6"
+  },
+  "matched": {
+    "32": {
+      "additional_solves_with_both_surviving": 63,
+      "both_survive": 99,
+      "by_family": {
+        "pairs": {
+          "additional_solves_with_both_surviving": 63,
+          "both_survive": 87,
+          "cases": 128,
+          "comparisons": {
+            "cold": {
+              "import_losses": 0,
+              "import_wins": 95,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 0,
+              "ties": 33
+            },
+            "donor_29_labels": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "donor_one_panel": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "imported": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_pair_first": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_public": {
+              "import_losses": 0,
+              "import_wins": 63,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 41,
+              "ties": 65
+            },
+            "ordinary_same_profile": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "original": {
+              "import_losses": 0,
+              "import_wins": 95,
+              "panels_with_wrong_labels": 76,
+              "same_status_and_rank": 0,
+              "ties": 33
+            },
+            "own_29_labels_complement": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            }
+          },
+          "donor_and_recipient_panels_rechecked": 2304,
+          "other_family_rank_in_additional_solves": {
+            "[29]": 2,
+            "[30]": 4,
+            "[31]": 9,
+            "[32]": 48
+          },
+          "totals": {
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "donor_29_labels": [
+              95,
+              11032,
+              0,
+              1256
+            ],
+            "donor_one_panel": [
+              95,
+              11032,
+              0,
+              1256
+            ],
+            "imported": [
+              95,
+              11032,
+              0,
+              1256
+            ],
+            "ordinary_pair_first": [
+              95,
+              11032,
+              0,
+              1256
+            ],
+            "ordinary_public": [
+              32,
+              3978,
+              0,
+              8310
+            ],
+            "ordinary_same_profile": [
+              95,
+              11032,
+              0,
+              1256
+            ],
+            "original": [
+              0,
+              418,
+              420,
+              11450
+            ],
+            "own_29_labels_complement": [
+              95,
+              11032,
+              0,
+              1256
+            ]
+          }
+        },
+        "triples": {
+          "additional_solves_with_both_surviving": 0,
+          "both_survive": 12,
+          "cases": 128,
+          "comparisons": {
+            "cold": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 7,
+              "ties": 128
+            },
+            "donor_29_labels": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "donor_one_panel": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "imported": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_pair_first": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 12,
+              "same_status_and_rank": 116,
+              "ties": 128
+            },
+            "ordinary_public": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 116,
+              "ties": 128
+            },
+            "ordinary_same_profile": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "original": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 12,
+              "same_status_and_rank": 0,
+              "ties": 128
+            },
+            "own_29_labels_complement": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            }
+          },
+          "donor_and_recipient_panels_rechecked": 2304,
+          "other_family_rank_in_additional_solves": {},
+          "totals": {
+            "cold": [
+              0,
+              0,
+              0,
+              12288
+            ],
+            "donor_29_labels": [
+              0,
+              1222,
+              0,
+              11066
+            ],
+            "donor_one_panel": [
+              0,
+              1222,
+              0,
+              11066
+            ],
+            "imported": [
+              0,
+              1222,
+              0,
+              11066
+            ],
+            "ordinary_pair_first": [
+              0,
+              1689,
+              576,
+              10023
+            ],
+            "ordinary_public": [
+              0,
+              1161,
+              0,
+              11127
+            ],
+            "ordinary_same_profile": [
+              0,
+              1222,
+              0,
+              11066
+            ],
+            "original": [
+              0,
+              576,
+              576,
+              11136
+            ],
+            "own_29_labels_complement": [
+              0,
+              1222,
+              0,
+              11066
+            ]
+          }
+        }
+      },
+      "cases": 256,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 95,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 7,
+          "ties": 161
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 12,
+          "same_status_and_rank": 244,
+          "ties": 256
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 63,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 157,
+          "ties": 193
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 95,
+          "panels_with_wrong_labels": 88,
+          "same_status_and_rank": 0,
+          "ties": 161
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 4608,
+      "other_family_rank_in_additional_solves": {
+        "[29]": 2,
+        "[30]": 4,
+        "[31]": 9,
+        "[32]": 48
+      },
+      "pair_first_error_ids": [
+        [
+          1,
+          "A>B",
+          21
+        ],
+        [
+          1,
+          "A>B",
+          41
+        ],
+        [
+          1,
+          "A>B",
+          45
+        ],
+        [
+          1,
+          "B>A",
+          5
+        ],
+        [
+          1,
+          "B>A",
+          55
+        ],
+        [
+          2,
+          "A>B",
+          7
+        ],
+        [
+          2,
+          "A>B",
+          23
+        ],
+        [
+          2,
+          "A>B",
+          25
+        ],
+        [
+          2,
+          "A>B",
+          57
+        ],
+        [
+          2,
+          "A>B",
+          63
+        ],
+        [
+          2,
+          "B>A",
+          13
+        ],
+        [
+          2,
+          "B>A",
+          57
+        ]
+      ],
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          24576
+        ],
+        "donor_29_labels": [
+          95,
+          12254,
+          0,
+          12322
+        ],
+        "donor_one_panel": [
+          95,
+          12254,
+          0,
+          12322
+        ],
+        "imported": [
+          95,
+          12254,
+          0,
+          12322
+        ],
+        "ordinary_pair_first": [
+          95,
+          12721,
+          576,
+          11279
+        ],
+        "ordinary_public": [
+          32,
+          5139,
+          0,
+          19437
+        ],
+        "ordinary_same_profile": [
+          95,
+          12254,
+          0,
+          12322
+        ],
+        "original": [
+          0,
+          994,
+          996,
+          22586
+        ],
+        "own_29_labels_complement": [
+          95,
+          12254,
+          0,
+          12322
+        ]
+      }
+    },
+    "64": {
+      "additional_solves_with_both_surviving": 0,
+      "both_survive": 0,
+      "by_family": {
+        "pairs": {
+          "additional_solves_with_both_surviving": 0,
+          "both_survive": 0,
+          "cases": 128,
+          "comparisons": {
+            "cold": {
+              "import_losses": 0,
+              "import_wins": 128,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 0,
+              "ties": 0
+            },
+            "donor_29_labels": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "donor_one_panel": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "imported": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_pair_first": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_public": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_same_profile": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "original": {
+              "import_losses": 0,
+              "import_wins": 128,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 0,
+              "ties": 0
+            },
+            "own_29_labels_complement": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            }
+          },
+          "donor_and_recipient_panels_rechecked": 2304,
+          "other_family_rank_in_additional_solves": {},
+          "totals": {
+            "cold": [
+              0,
+              0,
+              0,
+              8192
+            ],
+            "donor_29_labels": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "donor_one_panel": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "imported": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "ordinary_pair_first": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "ordinary_public": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "ordinary_same_profile": [
+              128,
+              8192,
+              0,
+              0
+            ],
+            "original": [
+              0,
+              0,
+              0,
+              8192
+            ],
+            "own_29_labels_complement": [
+              128,
+              8192,
+              0,
+              0
+            ]
+          }
+        },
+        "triples": {
+          "additional_solves_with_both_surviving": 0,
+          "both_survive": 0,
+          "cases": 128,
+          "comparisons": {
+            "cold": {
+              "import_losses": 0,
+              "import_wins": 127,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 0,
+              "ties": 1
+            },
+            "donor_29_labels": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "donor_one_panel": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "imported": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_pair_first": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_public": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "ordinary_same_profile": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            },
+            "original": {
+              "import_losses": 0,
+              "import_wins": 127,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 0,
+              "ties": 1
+            },
+            "own_29_labels_complement": {
+              "import_losses": 0,
+              "import_wins": 0,
+              "panels_with_wrong_labels": 0,
+              "same_status_and_rank": 128,
+              "ties": 128
+            }
+          },
+          "donor_and_recipient_panels_rechecked": 2304,
+          "other_family_rank_in_additional_solves": {},
+          "totals": {
+            "cold": [
+              0,
+              0,
+              0,
+              8192
+            ],
+            "donor_29_labels": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "donor_one_panel": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "imported": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "ordinary_pair_first": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "ordinary_public": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "ordinary_same_profile": [
+              127,
+              8176,
+              0,
+              16
+            ],
+            "original": [
+              0,
+              0,
+              0,
+              8192
+            ],
+            "own_29_labels_complement": [
+              127,
+              8176,
+              0,
+              16
+            ]
+          }
+        }
+      },
+      "cases": 256,
+      "comparisons": {
+        "cold": {
+          "import_losses": 0,
+          "import_wins": 255,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 1
+        },
+        "donor_29_labels": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "donor_one_panel": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "imported": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "ordinary_pair_first": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "ordinary_public": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "ordinary_same_profile": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        },
+        "original": {
+          "import_losses": 0,
+          "import_wins": 255,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 0,
+          "ties": 1
+        },
+        "own_29_labels_complement": {
+          "import_losses": 0,
+          "import_wins": 0,
+          "panels_with_wrong_labels": 0,
+          "same_status_and_rank": 256,
+          "ties": 256
+        }
+      },
+      "donor_and_recipient_panels_rechecked": 4608,
+      "other_family_rank_in_additional_solves": {},
+      "pair_first_error_ids": [],
+      "totals": {
+        "cold": [
+          0,
+          0,
+          0,
+          16384
+        ],
+        "donor_29_labels": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "donor_one_panel": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "imported": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "ordinary_pair_first": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "ordinary_public": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "ordinary_same_profile": [
+          255,
+          16368,
+          0,
+          16
+        ],
+        "original": [
+          0,
+          0,
+          0,
+          16384
+        ],
+        "own_29_labels_complement": [
+          255,
+          16368,
+          0,
+          16
+        ]
+      }
+    }
+  },
+  "pair_first": "Choose the pair family if consistent, otherwise the triple family. Never use source data.",
+  "probe_settings": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    3,
+    5,
+    9,
+    17,
+    33,
+    65,
+    6,
+    10,
+    18,
+    34,
+    66,
+    12,
+    20,
+    36,
+    68,
+    24,
+    40,
+    72,
+    48,
+    80,
+    96
+  ],
+  "scope": "retrospective only, no new trials",
+  "shortcut_assumption": "Each source panel contains nonempty singles and exactly one nonempty higher order, either 2 or 3."
+}
