@@ -2,11 +2,35 @@
 
 Work from the Research root. Use Python 3.11 or later on Unix for the panel tools. The native studies used CPython 3.14.6 on arm64 macOS. Preserve recorded files, original line endings and Python assertions. The checks use the standard library.
 
-**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 20** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+
+## Choose your source
+
+For the current studies, [download the Research main branch](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) and extract it. Open a terminal inside the extracted folder, usually `soul-research-main`. You should see `catalog`, `tools` and `soul-demo.html`. A clone works too. For a repeatable comparison, save the revision and use that same copy throughout.
+
+The [signed v0.1.0 source](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) preserves the earlier studies through Cycle 14. Its checker predates the Cycle 19 option. If the command below reports an unknown option, check which copy you opened. Keep the release unchanged in its own folder.
 
 ## Inspect the later research record
 
+Open [Cycle 20](../cycle-20.html#walkthrough). Remove a parent, restore it and compare raw search. Then [change the recorded continuation](../cycle-20.html#decision). Check the [selected measurements](../catalog/cycle20.json) with the command below. It recomputes the displayed arithmetic, including how higher discovery rates coexist with higher total costs. It cannot repeat private experiments or regenerate uncertainty intervals.
+
+~~~sh
+python3.11 -B tools/check_catalog.py --explain-20
+~~~
+
 Run `python3.11 -B tools/check_catalog.py` from this Research checkout. It verifies the original ledger separately, then checks the later extracts, counts, control ratios and links to each study. The JSON fields give CPU in milliseconds unless the factor diagnostic explicitly says microseconds. Its arrays are ordered target only, then with source. The cost table reports one median per panel. No arithmetic on summaries reruns the original studies.
+
+Open [the Cycle 19 replay](../cycle-19.html#walkthrough). Remove P, remove Q, delete two unused rules and restore both parents. The buttons select recorded results. The displayed expansion lets you verify the identity by hand. The [extract](../catalog/cycle19.json) includes the trigger checks in microseconds and separate continuation times in milliseconds. In the trigger data, parent 0 means P and parent 1 means Q. The matched deletion in that one task removes two unused rules. The separate continuation control removes one rule at the start and can change the subsequent course of the search.
+
+To see the arithmetic on your machine, run this from the Research root with Python 3.11 or later. It needs no packages, network or Engine installation.
+
+~~~sh
+python3.11 -B tools/check_catalog.py --explain-19
+~~~
+
+Look for the two rates, the paired intervals and the additional cost over each baseline. The last line should say that the registered rate test failed. That is the recorded outcome of the study. A successful catalog check exits with code zero.
+
+For each cohort divide the later-used class count by total CPU in seconds. For example, the repeat compares 25 ÷ 0.187543 with 20 ÷ 0.180004. The catalog checker verifies the ratios, denominators and signs of the reported bounds. Rebuilding the intervals requires the original paired histories. Those histories, the full graders and operational records remain unavailable in this edition.
 
 Open [the recorded proof](../cycle-18.html#walkthrough) locally. Choose **Reuse**, disable discovery and compare the recorded work. In **Test**, question the proposed rule. The three examples and controls work offline. The complete generators, hidden inputs, application and physical experiments are outside this distribution. The [live switch lab](../soul-demo.html) runs a different experiment.
 
@@ -44,10 +68,20 @@ Save a run from the [local demo](../soul-demo.html). Substitute its file name be
 python3.11 -B tools/verify_browser.py FILE
 ```
 
-For a source build, keep the directory name `soul-research` and supply the exact path-remapped Wasm module from the matching release. The initial native study inventory retained the pre-remapping module digest. Only the native executable was used to measure those panels. The bundled copy is in `artifacts`. The Node integration test exercises both directions, both budgets and five conditions. Use new output filenames.
+## Rebuild the lab from a local copy
+
+With the current sources, keep the folder name you have. The builder checks the four registered Research inputs inside that copy. In the original v0.1.0 kit, keep its supplied folder name `soul-research`. See the [checkout correction](corrections.md#local-lab-rebuild).
+
+To compare the rebuilt page with the bundled one, use a new filename. This step needs only Python 3.11+ and the included files. A successful `cmp` prints nothing and exits with status zero.
+
+~~~sh
+python3.11 -B tools/build_demo.py --out rebuilt.html
+cmp rebuilt.html soul-demo.html
+~~~
+
+If a registered input differs, check the named file against the same revision. Keep your edits separate. The lab needs the exact path-remapped Wasm module from the matching release. The initial native study inventory retained the pre-remapping module digest. Only the native executable was used to measure those panels. The bundled copy is in `artifacts`. The Node 24 integration test exercises both directions, both budgets and five conditions. Use new output filenames.
 
 ```sh
-python3.11 -B tools/build_demo.py --wasm artifacts/soul_wasm.wasm --out rebuilt.html
 SOUL_WASM=artifacts/soul_wasm.wasm node tests/live.mjs browser-check.json
 python3.11 -B tools/verify_browser.py browser-check.json
 ```

@@ -19,15 +19,25 @@ def compact(data):
     return json.dumps(data, separators=(',', ':'), sort_keys=True, allow_nan=False)
 
 
+def verify_research_inputs(revision, root):
+    # Frozen names carry a project prefix even when a checkout is renamed.
+    prefix = 'soul-research/'
+    for name, digest in revision.items():
+        if not name.startswith(prefix):
+            continue
+        path = root / name.removeprefix(prefix)
+        if (not path.is_relative_to(root) or path.resolve() != path
+                or not path.is_file() or sha(path) != digest):
+            raise ValueError('Registered input changed: ' + name)
+
+
 def build(wasm, output):
     native = json.loads((TRANSFER / 'formal-01' / 'summary.json').read_text())
     frozen = json.loads((TRANSFER / 'freeze-01' / 'freeze.json').read_text())['revision']
     budget = json.loads((STUDIES / 'budget' / 'formal' / 'summary.json').read_text())
     if not native['summary']['pass'] or native['revision'] != frozen:
         raise ValueError('Primary qualification or freeze mismatch')
-    for name, digest in frozen.items():
-        if name.startswith('soul-research/') and sha(ROOT.parent / name) != digest:
-            raise ValueError('Registered input changed: ' + name)
+    verify_research_inputs(frozen, ROOT)
     if sha(wasm) != 'eb4e064bab53b4ad26c4e6d415eb7379393f8d7ac9f288d71c84e4b328a027b7':
         raise ValueError('Supply the path-remapped distribution module. A replacement needs separate validation.')
     identities = {'wasm':sha(wasm),'protocol':sha(TRANSFER / 'protocol.md'),

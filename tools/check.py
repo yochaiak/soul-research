@@ -29,6 +29,7 @@ if __name__=='__main__':
         python('tools/verify_browser.py','media/run.json')
         python('tests/test_order.py')
         python('tools/replay.py','cycle7-emergence')
+        python('tests/test_build_demo.py')
         python('tools/build_demo.py','--out',dest)
         if dest.read_bytes()!=(ROOT/'soul-demo.html').read_bytes():
             sys.exit('Bundled lab differs from source')

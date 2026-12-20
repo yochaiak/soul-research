@@ -12,6 +12,16 @@ Record a correction under a new identifier that cites the affected study, files,
 | `transfer-64-v1` | Development 01 attempted malformed imports while observation locking could already reject them. | [Development 02](../studies/transfer/dev-02/summary.json) added unlocked checks before qualification. Both development runs stay outside the prospective counts. |
 | `transfer-32-v1` | The smaller budget was selected after seeing the 64-setting tie. | The [separate registration](../studies/budget/registration.json) binds the second protocol. Its results never revise the primary result. |
 
+## Local lab rebuild
+
+Before this edition, the builder interpreted four registered Research paths relative to the parent of the checkout. A renamed copy could fail to build or check a neighboring copy named `soul-research`. The updated builder reads the inputs inside the active copy. The four expected digests, the bundled page and the reported results are unchanged.
+
+[Rebuild and compare the lab](reproduction.md#rebuild-the-lab-from-a-local-copy). Run `python3.11 -B tests/test_build_demo.py` from the Research root to check a renamed copy, a neighboring checkout and missing or linked files. Keep the original directory name when using the archived v0.1.0 builder.
+
+## Study record · Cycle 19
+
+[Cycle 19](../cycle-19.html#counts) counts 34 parent-enabled admission events and 15 later-used instances. A rule may recur across histories. Grouping those 34 instances across both cohorts by consistent placeholder renaming yields 15 structures. Six of the structures saw later use, for 72 applications. The rate calculation groups equivalent rewrites within each history. Percent changes use the unrounded rates. The [second cohort](../cycle-19.html#rate) gives (25 × 180.004) ÷ (20 × 187.543) − 1, or 19.98% to two decimals. The registered test missed its threshold.
+
 ## Study record · record-18.1
 
 Shared prefixes reuse request IDs. Cycle 17 has 526 request positions and 478 distinct IDs. The initial report described the positions as distinct. Cycle 18 has 566 positions and 518 distinct IDs. In both cases each position still incurs work. An ID does not guarantee a mathematically unique task. Repeated timings and audit passes count as checks only.
@@ -27,3 +37,7 @@ The first two comparisons scheduled opposite families. Under that promise 29 mea
 The final reveal in earlier lab previews reversed the displayed arrow. A zero source index meant A in the committed record but the heading formatted it as B. Both directions were affected. The recipient, packet, target, locked predictions and grades agreed with the record. The view now takes its role names, direction and packet from the committed trial. No historical result was changed.
 
 The earlier RC03 lab had SHA-256 `c8df19d1f4b57d6a799c2a6320864ac522c5cfad675bf4b1f9eae26680b8bbfb`. Its walkthrough receipt `2b325b715b9201febf358507a6cd7fa7051ea8ac790f7bbcd5626e4afa88395d` replays with the corrected lab. A fresh first run replaced the affected video and its derived illustrations. The earlier originals are preserved privately. Check the [current walkthrough receipt](../media/run.json) with `python3.11 -B tools/verify_browser.py media/run.json`. Both directions were checked with matched families, 64 observations, lock, reveal, history, receipt export and replay. The four-byte trial 131 and the inquiry study use different records.
+
+## Cycle 20 · reading the sign
+
+The [physical comparison](../cycle-20.html#other) reports lower activity as crossed activity minus matched activity in percentage points. A positive value means less activity under matching conditions. The comparison against shuffled histories still failed the learning criterion.
