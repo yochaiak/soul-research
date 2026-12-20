@@ -45,3 +45,7 @@ python3 -B tools/preview.py
 The preview listens only on your computer. Stop it with Control-C. If **Run stopped** appears, the lab did not accept a result. Keep the message and retry with the matching kit in a browser supporting WebAssembly and workers. Leave browser security settings intact.
 
 Use Tab to move between actions, Space to flip a switch, Escape to close a dialog and arrow keys to navigate hidden settings. The lab follows the system’s reduced-motion preference. Tables can scroll horizontally. The five-minute goal includes acquisition, verification, setup and the first checked removal. The full study replay is separate.
+
+## After your first run
+
+A clear report of a failed step helps the next person. [Share a reproduction](../CONTRIBUTING.md) or [support independent maintenance on GitHub](https://github.com/sponsors/yochaiak). All examples are available without sponsorship.
