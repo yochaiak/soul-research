@@ -1,0 +1,534 @@
+{
+  "id": 24,
+  "date": "2026-12-21",
+  "question": "Can a useful shortcut still cost more overall?",
+  "status": "Recorded study · useful execution, higher adaptive cost",
+  "scope": "Two groups of synthetic integer matrix workloads on one Mac. Separate internal grading. No change to the released Engine.",
+  "finding": "After both methods paid to learn and check the same shortcuts, using them saved 3.649% and 5.013% of total operating CPU time. The adaptive system used 39.42% and 40.19% more CPU time than the fastest conventional method.",
+  "example": "An earlier denominator of 6 failed a check on a new matrix. The system derived 60 and proved it worked. On the next matrix, 60 passed a fresh proof and the resulting formula answered 434 of 1,536 requests.",
+  "method": "The researchers supplied the matrix problem, native arithmetic, factorization and reconstruction algorithms, safety checks, caches and decision rules. The program derived the particular rows, coefficients and denominators from the matrices it received. It verified each new representation before using it.",
+  "limitation": "The adaptive system lost all 12 paired comparisons in each cohort against the fastest conventional method. The registered test required at least 5% lower operating CPU time and a positive paired interval in both cohorts. Neither cohort passed.",
+  "next": "Can choosing when to use a shortcut cost less than the work it saves?",
+  "reproduction": "An internal checker compared sealed outputs with independently calculated exact answers and verified proofs and routing decisions. This is internal verification. External replication remains open. The public calculator checks arithmetic on published aggregates. Raw histories and the native study are private.",
+  "denominator": "Each cohort had 12 independent pairs, 24 histories and 96 version positions covering 72 distinct versions. Each method handled 104,872 scheduled requests, including 82,904 positions across unique versions. Fifteen methods ran three timing rotations and one audit each. All 12,584,640 repeated result-vector checks passed.",
+  "comparators": "Conventional eager factorization had the lowest operating cost in both cohorts. When one native build was charged to each native method, direct NumPy was cheapest. The matched control acquired and stored the same factors with their execution switched off.",
+  "metrics": [
+    {
+      "histories": 24,
+      "independent_pairs": 12,
+      "version_positions": 96,
+      "unique_versions": 72,
+      "requests_per_mode": 104872,
+      "wide_answers_per_mode": 20,
+      "field_unsafe_requests_per_mode": 170,
+      "repeated_exact_answer_checks": 6292320,
+      "primary_gate_passed": false,
+      "costs": {
+        "numpy-direct": {
+          "ordinary": 982.231,
+          "cold": 982.231,
+          "rotations": [
+            982.231,
+            961.277,
+            982.588
+          ]
+        },
+        "native-direct": {
+          "ordinary": 944.117,
+          "cold": 1554.253,
+          "rotations": [
+            944.117,
+            951.731,
+            935.05
+          ]
+        },
+        "native-memo": {
+          "ordinary": 1059.59,
+          "cold": 1669.726,
+          "rotations": [
+            1059.59,
+            1059.015,
+            1066.097
+          ]
+        },
+        "eager-field": {
+          "ordinary": 900.8,
+          "cold": 1510.936,
+          "rotations": [
+            900.265,
+            900.8,
+            917.898
+          ],
+          "selection": 70.149
+        },
+        "eager-lift": {
+          "ordinary": 902.882,
+          "cold": 1513.018,
+          "rotations": [
+            891.086,
+            902.882,
+            917.392
+          ]
+        },
+        "warm-lift": {
+          "ordinary": 903.325,
+          "cold": 1513.461,
+          "rotations": [
+            911.989,
+            903.325,
+            892.635
+          ]
+        },
+        "warm-memo": {
+          "ordinary": 1020.19,
+          "cold": 1630.326,
+          "rotations": [
+            1016.573,
+            1034.707,
+            1020.19
+          ]
+        },
+        "adaptive-field": {
+          "ordinary": 1254.243,
+          "cold": 1864.379,
+          "rotations": [
+            1254.549,
+            1246.057,
+            1254.243
+          ]
+        },
+        "fixed-ski": {
+          "ordinary": 1177.807,
+          "cold": 1787.943,
+          "rotations": [
+            1177.807,
+            1174.71,
+            1177.852
+          ]
+        },
+        "conventional-adaptive": {
+          "ordinary": 1251.31,
+          "cold": 1861.446,
+          "rotations": [
+            1251.31,
+            1255.49,
+            1244.072
+          ]
+        },
+        "conventional-hint": {
+          "ordinary": 1258.782,
+          "cold": 1868.918,
+          "rotations": [
+            1262.556,
+            1252.087,
+            1258.782
+          ]
+        },
+        "fixed-acquired": {
+          "ordinary": 1181.051,
+          "cold": 1791.187,
+          "rotations": [
+            1177.057,
+            1187.754,
+            1181.051
+          ]
+        },
+        "adaptive-acquired": {
+          "ordinary": 1255.931,
+          "cold": 1866.067,
+          "rotations": [
+            1243.248,
+            1255.931,
+            1258.609
+          ],
+          "selection": 315.687
+        },
+        "acquired-no-hint": {
+          "ordinary": 1265.016,
+          "cold": 1875.152,
+          "rotations": [
+            1265.016,
+            1269.483,
+            1243.656
+          ]
+        },
+        "fixed-disabled": {
+          "ordinary": 1225.778,
+          "cold": 1835.914,
+          "rotations": [
+            1225.778,
+            1243.247,
+            1221.006
+          ]
+        }
+      },
+      "comparisons": {
+        "matched": {
+          "candidate": "fixed-acquired",
+          "baseline": "fixed-disabled",
+          "savings_pct": 3.649,
+          "mean_ms": 4.005,
+          "ci95_ms": [
+            2.219,
+            5.963
+          ],
+          "wins": 10
+        },
+        "adaptive": {
+          "candidate": "adaptive-acquired",
+          "baseline": "eager-field",
+          "savings_pct": -39.424,
+          "mean_ms": -28.856,
+          "ci95_ms": [
+            -41.449,
+            -18.264
+          ],
+          "wins": 0
+        },
+        "cold": {
+          "candidate": "adaptive-acquired",
+          "baseline": "numpy-direct",
+          "savings_pct": -89.982,
+          "mean_ms": -73.947,
+          "ci95_ms": [
+            -83.249,
+            -66.31
+          ],
+          "wins": 0
+        }
+      },
+      "audit": {
+        "factor_answers": 23035,
+        "direct_answers": 70133,
+        "memo_hits": 11704,
+        "field_answers": 8554,
+        "lift_answers": 14481,
+        "lift_hint_verified": 2,
+        "lift_hint_rejected": 3,
+        "cross_version_lift_answers": 1440,
+        "lift_field_unsafe_answers": 70,
+        "wide_bound_direct": 20
+      },
+      "compile_ms": 610.136,
+      "movement": {
+        "worlds": 24,
+        "pulses": 299520,
+        "passed": 0,
+        "conditions": 8,
+        "extra_vs_frozen_pp": 10.077,
+        "extra_vs_stripe_pp": 13.503
+      },
+      "positions": 96,
+      "distinct_ids": 72,
+      "best_conventional": "eager-field",
+      "cpu_ms": {
+        "numpy-direct": 982.231,
+        "native-direct": 944.117,
+        "native-memo": 1059.59,
+        "eager-field": 900.8,
+        "eager-lift": 902.882,
+        "warm-lift": 903.325,
+        "warm-memo": 1020.19,
+        "adaptive-field": 1254.243,
+        "fixed-ski": 1177.807,
+        "conventional-adaptive": 1251.31,
+        "conventional-hint": 1258.782,
+        "fixed-acquired": 1181.051,
+        "adaptive-acquired": 1255.931,
+        "acquired-no-hint": 1265.016,
+        "fixed-disabled": 1225.778
+      }
+    },
+    {
+      "histories": 24,
+      "independent_pairs": 12,
+      "version_positions": 96,
+      "unique_versions": 72,
+      "requests_per_mode": 104872,
+      "wide_answers_per_mode": 20,
+      "field_unsafe_requests_per_mode": 170,
+      "repeated_exact_answer_checks": 6292320,
+      "primary_gate_passed": false,
+      "costs": {
+        "adaptive-field": {
+          "ordinary": 1229.351,
+          "cold": 1865.775,
+          "rotations": [
+            1229.351,
+            1242.145,
+            1218.013
+          ]
+        },
+        "fixed-ski": {
+          "ordinary": 1158.407,
+          "cold": 1794.831,
+          "rotations": [
+            1160.284,
+            1154.727,
+            1158.407
+          ]
+        },
+        "conventional-adaptive": {
+          "ordinary": 1233.921,
+          "cold": 1870.345,
+          "rotations": [
+            1250.294,
+            1233.921,
+            1225.033
+          ]
+        },
+        "conventional-hint": {
+          "ordinary": 1226.636,
+          "cold": 1863.06,
+          "rotations": [
+            1240.772,
+            1226.636,
+            1217.437
+          ]
+        },
+        "fixed-acquired": {
+          "ordinary": 1156.29,
+          "cold": 1792.714,
+          "rotations": [
+            1156.29,
+            1164.019,
+            1155.789
+          ]
+        },
+        "adaptive-acquired": {
+          "ordinary": 1232.143,
+          "cold": 1868.567,
+          "rotations": [
+            1232.143,
+            1225.0,
+            1235.696
+          ],
+          "selection": 304.945
+        },
+        "acquired-no-hint": {
+          "ordinary": 1238.092,
+          "cold": 1874.516,
+          "rotations": [
+            1231.385,
+            1238.092,
+            1242.616
+          ]
+        },
+        "fixed-disabled": {
+          "ordinary": 1217.312,
+          "cold": 1853.736,
+          "rotations": [
+            1207.674,
+            1219.07,
+            1217.312
+          ]
+        },
+        "numpy-direct": {
+          "ordinary": 942.923,
+          "cold": 942.923,
+          "rotations": [
+            939.521,
+            960.645,
+            942.923
+          ]
+        },
+        "native-direct": {
+          "ordinary": 924.987,
+          "cold": 1561.411,
+          "rotations": [
+            932.027,
+            924.696,
+            924.987
+          ]
+        },
+        "native-memo": {
+          "ordinary": 1032.057,
+          "cold": 1668.481,
+          "rotations": [
+            1031.685,
+            1043.038,
+            1032.057
+          ]
+        },
+        "eager-field": {
+          "ordinary": 878.885,
+          "cold": 1515.309,
+          "rotations": [
+            876.787,
+            887.081,
+            878.885
+          ],
+          "selection": 67.754
+        },
+        "eager-lift": {
+          "ordinary": 885.546,
+          "cold": 1521.97,
+          "rotations": [
+            898.986,
+            885.546,
+            881.431
+          ]
+        },
+        "warm-lift": {
+          "ordinary": 886.878,
+          "cold": 1523.302,
+          "rotations": [
+            886.878,
+            887.732,
+            880.285
+          ]
+        },
+        "warm-memo": {
+          "ordinary": 1019.42,
+          "cold": 1655.844,
+          "rotations": [
+            1011.791,
+            1020.644,
+            1019.42
+          ]
+        }
+      },
+      "comparisons": {
+        "matched": {
+          "candidate": "fixed-acquired",
+          "baseline": "fixed-disabled",
+          "savings_pct": 5.013,
+          "mean_ms": 4.666,
+          "ci95_ms": [
+            3.006,
+            6.323
+          ],
+          "wins": 12
+        },
+        "adaptive": {
+          "candidate": "adaptive-acquired",
+          "baseline": "eager-field",
+          "savings_pct": -40.194,
+          "mean_ms": -29.169,
+          "ci95_ms": [
+            -41.574,
+            -18.747
+          ],
+          "wins": 0
+        },
+        "cold": {
+          "candidate": "adaptive-acquired",
+          "baseline": "numpy-direct",
+          "savings_pct": -98.168,
+          "mean_ms": -76.639,
+          "ci95_ms": [
+            -86.418,
+            -68.452
+          ],
+          "wins": 0
+        }
+      },
+      "audit": {
+        "factor_answers": 21994,
+        "direct_answers": 71174,
+        "memo_hits": 11704,
+        "field_answers": 7467,
+        "lift_answers": 14527,
+        "lift_hint_verified": 1,
+        "lift_hint_rejected": 2,
+        "cross_version_lift_answers": 1557,
+        "lift_field_unsafe_answers": 70,
+        "wide_bound_direct": 20
+      },
+      "compile_ms": 636.424,
+      "movement": {
+        "worlds": 24,
+        "pulses": 299520,
+        "passed": 0,
+        "conditions": 8,
+        "extra_vs_frozen_pp": 15.698,
+        "extra_vs_stripe_pp": 19.447
+      },
+      "example": {
+        "requests": 1536,
+        "direct": 653,
+        "memo": 449,
+        "lift": 434,
+        "previous_lift": 116,
+        "rejected": 6,
+        "proved": 60
+      },
+      "positions": 96,
+      "distinct_ids": 72,
+      "best_conventional": "eager-field",
+      "cpu_ms": {
+        "adaptive-field": 1229.351,
+        "fixed-ski": 1158.407,
+        "conventional-adaptive": 1233.921,
+        "conventional-hint": 1226.636,
+        "fixed-acquired": 1156.29,
+        "adaptive-acquired": 1232.143,
+        "acquired-no-hint": 1238.092,
+        "fixed-disabled": 1217.312,
+        "numpy-direct": 942.923,
+        "native-direct": 924.987,
+        "native-memo": 1032.057,
+        "eager-field": 878.885,
+        "eager-lift": 885.546,
+        "warm-lift": 886.878,
+        "warm-memo": 1019.42
+      }
+    }
+  ],
+  "application": "Separate local software checks used synthetic data. A gateway extracted English and Hebrew text from two authored PDFs. Scans and OCR were outside the test. Two attempts to create a project with a local model stopped under memory pressure before a completed response. Neither test establishes a benefit from the operator study.",
+  "physical": "In a separate simulation of 48 worlds, the required movements and raw outputs agreed across 599,040 checked pulses. The active method used more modeled activity than frozen or prearranged alternatives. All eight benefit tests failed in both cohorts. These are model counts, not measured electricity use.",
+  "evidence": [
+    {
+      "source": "Disclosed execution cases",
+      "sha256": "fa75c1d95cfae1787013dd8b850515c663ad9ab3d16f3b68fd32bebe6e4eb12d"
+    },
+    {
+      "source": "Full operator study",
+      "sha256": "04063d3735783ea4e87f7cab0bc030af2ca0c35a80de81da14af1400b7a7de1d"
+    },
+    {
+      "source": "First prediction seal",
+      "sha256": "663b5365f53a95a69725e0b69e3ff1c6e92d589b043acc33f462576fe7a41653"
+    },
+    {
+      "source": "Second prediction seal",
+      "sha256": "f01ab7e552b15d055e033dcc3674e8265127ed4678cff13c17e81bba40500a59"
+    },
+    {
+      "source": "Independent internal grading report",
+      "sha256": "ced8905b06119c1cee5d43bac3ea33baee9af4557b750b999aea6d8e6bb188a2"
+    },
+    {
+      "source": "First operator grade",
+      "sha256": "a9dcf1f4c3910710282996c6299090ef87e49603cce34c2a6fbf2e94e0e5fd39"
+    },
+    {
+      "source": "Second operator grade",
+      "sha256": "91617bad91903cd654523293b8219ce58c7957eb24a241e95300905ecf84506a"
+    },
+    {
+      "source": "Movement study report",
+      "sha256": "0b00c32ff0d5b8ba8b47de4197f3b979a801806f02e8dd3fb7b095258fede118"
+    },
+    {
+      "source": "Movement commitments",
+      "sha256": "13b2930c7c64680ca55003c4d23751743428104ba92b94bd60aef115823ce083"
+    },
+    {
+      "source": "First movement grade",
+      "sha256": "26326f7e9af07912806451a8604c7f5469ed7421f80dce731aa276333ee7ce61"
+    },
+    {
+      "source": "Second movement grade",
+      "sha256": "c58edb767293ba1e5bff30968f008ae10ca085050a41a9e0796bff1c58458015"
+    },
+    {
+      "source": "Preregistered internal decision rule",
+      "sha256": "f6e11305ce81ab916d37d9e60cd52c05cb22ea9c0c78b9560c06b49f5b0ed8ce"
+    },
+    {
+      "source": "Recorded fixed schedule audit from the second cohort",
+      "sha256": "9363bb9c3d39563de32324d9c0246516d1c8bf42516dfcb5bdcce0321463f9b4"
+    }
+  ]
+}

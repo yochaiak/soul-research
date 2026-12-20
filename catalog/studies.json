@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 23,
+  "latest_cycle": 24,
   "record": [
     {
       "cycle": 11,
@@ -383,6 +383,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "d11bf2f2120fe56d723a19960cb35ca4e0dc9c8e1aeea9ee0ee0998206d80ab7"
+    },
+    {
+      "cycle": 24,
+      "source": "catalog/cycle24.json",
+      "page": "cycle-24.html",
+      "question": "Can a useful shortcut still cost more overall?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "53e75305f8404d130ce19c98b0fe2a9ec684553e680b42e098fef70250449166"
     }
   ]
 }

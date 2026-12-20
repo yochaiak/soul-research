@@ -2,15 +2,15 @@
 
 # SOUL Research
 
-## New in the research record · Cycle 23
+## New in the research record · Cycle 24
 
-**[Can fewer multiplications cost more time?](https://yochaiak.github.io/soul-research/cycle-23.html)** A checked shortcut answered 112 more requests after four rows changed. Across the full workloads, the adaptive method used 51.15% and 50.09% more CPU time than direct calculation, the fastest method in both cohorts.
+**[Can a useful shortcut still cost more overall?](https://yochaiak.github.io/soul-research/cycle-24.html)** After both methods paid to learn and check the same shortcuts, using them saved 3.649% and 5.013% of total operating CPU time. The adaptive system used 39.42% and 40.19% more CPU time than the fastest conventional method.
 
-[Count the multiplications](https://yochaiak.github.io/soul-research/cycle-23.html#walkthrough) · [Selected measurements](catalog/cycle23.json) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
+[Compare both costs](https://yochaiak.github.io/soul-research/cycle-24.html#walkthrough) · [Selected measurements](catalog/cycle24.json) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
 
-[Research edition · record-23.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research edition · record-24.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 23. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 24. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
@@ -97,7 +97,7 @@ Across 256 fresh worlds, 1,536 of 1,536 original outlets matched the target. Shu
 
 ## Verify locally
 
-[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–23. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
+[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–24. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
 
 Run the complete offline suite with Python 3.11+ and Node 24 using `python3.11 -B tools/check.py`. It replays the remapped Engine module against 552 native trials, rebuilds the lab, checks saved receipts and repeats the material study.
 

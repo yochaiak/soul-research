@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 23 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 24 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 24 · Can a useful shortcut still cost more overall? | Outside the portable API | [Recorded comparison](../cycle-24.html) · [Data](../catalog/cycle24.json) | Separate private checks only |
 | Cycle 23 · Can fewer multiplications cost more time? | Outside the portable API | [Recorded comparison](../cycle-23.html) · [Data](../catalog/cycle23.json) | Separate private checks only |
 | Cycle 22 · Can an earlier proof settle just the question a machine faces now? | Outside the portable API | [Recorded comparison](../cycle-22.html) · [Data](../catalog/cycle22.json) | Separate private checks only |
 | Cycle 21 · Can a machine recognize a familiar process after every state gets a new name? | Outside the portable API | [Recorded comparison](../cycle-21.html) · [Data](../catalog/cycle21.json) | Separate private checks only |
@@ -34,6 +35,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 24
+
+**[Can a useful shortcut still cost more overall?](../cycle-24.html)** After both methods paid to learn and check the same shortcuts, using them saved 3.649% and 5.013% of total operating CPU time. The adaptive system used 39.42% and 40.19% more CPU time than the fastest conventional method.
+
+An earlier denominator of 6 failed a check on a new matrix. The system derived 60 and proved it worked. On the next matrix, 60 passed a fresh proof and the resulting formula answered 434 of 1,536 requests.
+
+The adaptive system lost all 12 paired comparisons in each cohort against the fastest conventional method. The registered test required at least 5% lower operating CPU time and a positive paired interval in both cohorts. Neither cohort passed.
+
+In a separate simulation of 48 worlds, the required movements and raw outputs agreed across 599,040 checked pulses. The active method used more modeled activity than frozen or prearranged alternatives. All eight benefit tests failed in both cohorts. These are model counts, not measured electricity use.
+
+Separate local software checks used synthetic data. A gateway extracted English and Hebrew text from two authored PDFs. Scans and OCR were outside the test. Two attempts to create a project with a local model stopped under memory pressure before a completed response. Neither test establishes a benefit from the operator study.
 
 ## Cycle 23
 
