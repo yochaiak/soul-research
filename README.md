@@ -2,6 +2,16 @@
 
 # SOUL Research
 
+## New in the research record · Cycle 18
+
+**[Can a solver find a rule nobody asked for?](https://yochaiak.github.io/soul-research/cycle-18.html)** The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.
+
+[Follow one recorded proof](cycle-18.html#walkthrough) · [Study timeline](updates.html) · [Earlier identifiers](docs/earlier.md) · [Evidence and limitations](docs/CAPABILITIES.md)
+
+[Research record record-18.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 18. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
 **Can intelligence emerge from mathematics alone?** Yochai Akoka started SOUL as an independent, open-source investigation of that question. Here you can inspect a smaller result in full. One machine learns something about how switches interact. Another receives just four bytes and applies that knowledge to a different problem.

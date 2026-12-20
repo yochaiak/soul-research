@@ -25,7 +25,12 @@ def read(name):
 
 
 def catalog():
-    require(digest(CATALOG) == CATALOG_DIGEST, "catalog/studies.json")
+    data = read("catalog/studies.json")
+    base = {k:data[k] for k in ("schema","studies")}
+    original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
+    require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
+    require(digest(CATALOG)=="24ed347fb5a74d1e34f7e1ed2753d44887dee051c8dff21b29c0558b36b2ecd0", "extended study record")
+    study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
     require(len(ids) == len(studies) and all(f"engine-cycle-{i}" in ids for i in range(1, 11)),
@@ -56,6 +61,48 @@ def catalog():
     print(f"Checked {len(ids)} catalog entries and {len(checked)} distinct files. "
           "Historical aggregates checked as records only.", flush=True)
 
+
+
+def study_record():
+    """Validate the dated editorial projection separately from the original 17 records."""
+    data = read("catalog/studies.json")
+    rows = data["record"]
+    latest = data["latest_cycle"]
+    require([r["cycle"] for r in rows] == list(range(11,latest+1)), "missing study")
+    for r in rows:
+        require(r["source"] in (f"catalog/cycle{r['cycle']}.json", f"data/cycle{r['cycle']}-sources.json"), "source")
+        require(digest(ROOT/r["source"]) == r["sha256"], r["source"])
+        require((ROOT/r["page"].split("#")[0]).is_file(), "no study page")
+        if r["cycle"] <= 14:
+            continue
+        v = read(r["source"])
+        require(v["id"] == r["cycle"] and v["question"] == r["question"], "study mismatch")
+        for metric in v["metrics"]:
+            require(metric["distinct_ids"] <= metric["positions"] and
+                    metric["cpu_ms"][metric["best_conventional"]] > 0, "cost denominator")
+    for file in ("index.html","updates.html","science.html"):
+        text = (ROOT/file).read_text()
+        require(f'data-latest="{latest}"' in text and f'href="cycle-{latest}.html"' in text, file)
+    def total(n, field):
+        return sum(p[field] for p in read(f"catalog/cycle{n}.json")["metrics"])
+    require([total(16,k) for k in ("positions","accepted","reuse_requests")] == [1796,265,985], "16 counts")
+    for n, a, b in ((15,720,656),(16,1796,1684),(17,526,478),(18,566,518)):
+        require((total(n,"positions"),total(n,"distinct_ids")) == (a,b), f"{n} prefixes")
+    timing = read("catalog/cycle17.json")["metrics"][0]["separate_n11_median_us"]
+    require(round(timing["disabled"][0]/timing["candidate"][0],1) == 11.7
+            and timing["generic"][0] < timing["candidate"][0], "17 controls")
+    keys = ("proposed","verified","rejected","strict","later_uses","changed","unused",
+            "depth_two","reused_depth_two","depth_two_applications")
+    require([total(18,k) for k in keys] == [289,271,18,235,708,664,163,17,3,7], "18 counts")
+    panels = read("catalog/cycle18.json")["metrics"]
+    require(panels[0]["recorded_work"] == dict(candidate=142,ordinary=142,disabled=159), "18 example")
+    for m, overhead, saving in zip(panels, (34.4,30.5), (13.5,15.9), strict=True):
+        c, a = m["cpu_ms"], m["application_cpu_ms"]
+        require(m["proposed"] == m["verified"] + m["rejected"] and
+                m["reused"] + m["unused"] == m["verified"] and
+                round((c["candidate"]/c[m["best_conventional"]]-1)*100,1) == overhead and
+                round((1-a["candidate"]/a["direct"])*100,1) == saving, "18 comparisons")
+    print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def regrade():
     # Run only the original grading routines. This path does not check a local

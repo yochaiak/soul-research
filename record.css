@@ -1,0 +1,47 @@
+/* SOUL Research · AGPL-3.0-only */
+.record{--rl:clamp(38px,5vw,76px);font:17px/1.58 var(--sans);color:var(--ink)}
+.record h1,.record h2,.record h3,.record p{margin:0}
+.record h1,.record h2,.record h3{font:400 clamp(32px,3.8vw,62px)/1.035 var(--serif);letter-spacing:-.045em;text-wrap:balance}
+.record h1{font-size:clamp(45px,5.7vw,90px);line-height:.99;margin-block:20px 24px}
+.record a,.rec-nav a,.rec-more a{color:var(--teal);text-underline-offset:4px}
+.rec-nav,.rec-more{display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap;font:500 14px/1.6 var(--sans)}
+.rec-nav{border-block:1px solid var(--edge);padding-block:14px}
+.rec-nav [aria-current]{color:var(--ink);text-decoration:underline 2px var(--red);text-underline-offset:6px}
+.rec-nav a:first-child{margin-right:auto}
+.rec-intro,.rec-pair{display:grid;grid-template-columns:1.34fr 1fr;align-items:center;gap:5vw;padding-block:var(--rl);border-bottom:1px solid var(--edge)}
+.rec-intro .kicker{letter-spacing:.045em}
+.rec-lead{font:400 clamp(21px,1.84vw,29px)/1.34 var(--serif);letter-spacing:-.015em;color:var(--soft)}
+.rec-more{margin-top:25px}
+.rec-more a.action{color:var(--paper)}
+.rec-art{margin:0;display:grid;gap:26px;align-items:center;grid-template-columns:1fr 1fr;padding:clamp(22px,2.6vw,40px);background:#e4ece1;border-radius:3px}
+.rec-art svg{width:100%;height:auto}
+.rec-art figcaption{display:grid;gap:17px;color:var(--soft);font:14px/1.3 var(--sans)}
+.rec-art b{display:block;color:var(--ink);font:400 33px/1 var(--serif);margin-bottom:5px}
+.rec-art small,.rec-card small,.rec-unit{font:11px/1.55 var(--mono);letter-spacing:.045em;text-transform:uppercase}
+.rec-art small{grid-column:1/-1}
+.rec-art b:before{content:"";display:inline-block;width:10px;height:10px;margin-right:10px;vertical-align:middle;border-radius:50%;background:var(--teal)}
+.rec-art span:nth-child(2) b:before{background:#8faca3}
+.rec-art span:nth-child(3) b:before{background:var(--red)}
+.rec-card{background:var(--ink);color:var(--paper);padding:clamp(25px,3.5vw,55px);border-radius:3px}
+.rec-card small{color:#97d6c2}.rec-card p{font:400 clamp(22px,2vw,32px)/1.32 var(--serif);margin-top:25px}
+.rec-pair{grid-template-columns:.87fr 1.23fr;align-items:start;scroll-margin-top:12px}
+.rec-pair h2{margin:16px 0 22px}
+.rec-pair h3{font-size:clamp(25px,2.5vw,39px);margin-bottom:17px}
+.rec-pair p+p,.rec-pair table+p,.rec-pair p+h3{margin-top:20px}
+.rec-pair table{width:100%;text-align:left;table-layout:fixed;border-collapse:collapse;margin:14px 0 24px;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
+.rec-pair caption{text-align:left;color:var(--teal);font:12px/1.5 var(--mono);margin:0 0 10px}
+.rec-pair th,.rec-pair td{padding:11px 6px;border-bottom:1px solid var(--edge);overflow-wrap:anywhere}
+.rec-pair th{font-weight:500}.rec-pair td,.rec-pair th:not(:first-child){text-align:right}
+.rec-pair th:first-child{width:48%;padding-left:3px}.rec-pair tr.accent{background:#deebdc;color:#15453b}
+.rec-pair aside{border-left:3px solid var(--red);padding-left:19px;font-size:16px;margin-top:24px}
+.rec-pair .rec-unit{color:var(--red)}
+.rec-pair summary{font-weight:600;color:var(--teal);cursor:pointer;padding:16px 0}
+.rec-pair code{overflow-wrap:anywhere;font:12px/1.4 var(--mono)}
+.rec-pair ol{padding-left:23px;font-size:14px}.rec-pair li{margin-bottom:9px}
+.rec-tail{padding-top:var(--rl)}.rec-tail h2{max-width:24ch;margin:18px 0 32px}
+.rec-links{display:flex;gap:10px 22px;flex-wrap:wrap;margin:18px 0;font:500 15px/1.5 var(--sans)}
+.rec-links a{color:var(--teal);text-underline-offset:4px}
+.rec-hero-link{margin-top:19px;font:500 15px/1.5 var(--sans);display:inline-block;text-underline-offset:4px;color:var(--teal)}
+@media(max-width:1020px){.rec-intro{gap:3vw}.rec-art{gap:14px;padding:18px}}
+@media(max-width:850px){.rec-intro,.rec-pair{grid-template-columns:100%;gap:28px}.rec-art{grid-template-columns:minmax(120px,210px) 1fr;gap:20px 8vw;justify-content:center}.rec-intro h1{max-width:16ch}.rec-nav a:first-child{flex-basis:100%}.rec-pair h2{max-width:21ch}.rec-pair table{font-size:14px}}
+@media(max-width:480px){.rec-art{grid-template-columns:1.12fr 1fr;padding:17px;gap:14px}.rec-art b{font-size:24px}.rec-art figcaption{font-size:13px;gap:11px}.rec-art small{font-size:10px}.rec-pair th,.rec-pair td{padding:10px 2px}.rec-intro h1{font-size:clamp(38px,11vw,53px)}.rec-nav{gap:10px 16px}.rec-pair .kicker{letter-spacing:.03em}.record{font-size:16px}}

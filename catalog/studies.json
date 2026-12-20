@@ -272,5 +272,72 @@
         "tools/verify_transfer.py": "ce6992c91f989ce4153b7fbc5337072de583bc16c9b824f4f4e4b68b0308d47b"
       }
     }
+  ],
+  "latest_cycle": 18,
+  "record": [
+    {
+      "cycle": 11,
+      "source": "catalog/cycle11.json",
+      "page": "docs/CAPABILITIES.md",
+      "question": "Which observations help?",
+      "sha256": "0f8ff258100d18e0b4d2988b0ae7e786a1841e65911584c2e8192eee5e75222e"
+    },
+    {
+      "cycle": 12,
+      "source": "catalog/cycle12.json",
+      "page": "payback.html#cycle12",
+      "question": "When does learning pay off?",
+      "sha256": "dbb084623701dbcc8b32ec195972df9477aaee617d7236def990bca134d09cbf"
+    },
+    {
+      "cycle": 13,
+      "source": "data/cycle13-sources.json",
+      "page": "questions.html",
+      "question": "Can inquiry procedures travel?",
+      "sha256": "b54827b994aec8f68d7f014cf31a579915ee0ad3cf243ab9a19886d6334a1992"
+    },
+    {
+      "cycle": 14,
+      "source": "data/cycle14-sources.json",
+      "page": "payback.html#proofs",
+      "question": "What is a rule worth?",
+      "sha256": "eed0d1cb594173a2a8d55630af03df880f86f592328deb6a062653def8d1f198"
+    },
+    {
+      "cycle": 15,
+      "source": "catalog/cycle15.json",
+      "page": "cycle-15.html",
+      "question": "When is a proof worth learning?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "0d45758829c11d1ac6e2fcb05542519eb82f4858e8d54e3bf0e81361f421b174"
+    },
+    {
+      "cycle": 16,
+      "source": "catalog/cycle16.json",
+      "page": "cycle-16.html",
+      "question": "Can today’s proof help tomorrow?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "ffaec7f2cf46927c8c0fd2cfea9c8aada591ec1a393bd7fd7d364410434db556"
+    },
+    {
+      "cycle": 17,
+      "source": "catalog/cycle17.json",
+      "page": "cycle-17.html",
+      "question": "Can two shortcuts work together?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "1ed391358c474c033800364c755c2cfe8ca928e228b8c66e18eedbbe7475daaa"
+    },
+    {
+      "cycle": 18,
+      "source": "catalog/cycle18.json",
+      "page": "cycle-18.html",
+      "question": "Can a solver find a rule nobody asked for?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "481351dc2294ff789f42ceb067bd1144a6a059d56bc57ffc465e3e69b280c773"
+    }
   ]
 }

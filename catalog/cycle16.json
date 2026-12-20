@@ -1,0 +1,133 @@
+{
+  "id": 16,
+  "date": "2026-12-20",
+  "question": "Can today’s proof help tomorrow?",
+  "status": "Completed · independent internal checks",
+  "scope": "Instead of paying a separate teacher, a solver can sometimes prove a more general version of the problem already in front of it. The proof can answer the current question and leave a certificate for later use.",
+  "finding": "Across four panels, 265 certificate admissions led to reuse on 985 of 1,796 request positions. Keeping proofs helped every panel. Conventional adaptive methods still finished ahead.",
+  "example": "In both compact panels a useful task yielded the familiar identity (a − b)(a⁴ + a³b + a²b² + ab³ + b⁴) = a⁵ − b⁵. A later task reused that proof. A failed identity needs more care. The polynomial u − v is nonzero in two independent symbols, but substitute x for both and the result becomes zero.",
+  "method": "The solver abstracted repeated subexpressions, proved the relation and checked the current substitution. For a negative certificate it also needed a guard against collapsing distinct inputs. When the guard could not establish safety, it fell back to a current proof. A compact follow-up stored paths to source nodes instead of copying subtrees.",
+  "limitation": "The original design and the compact refinement each used two fresh panels. Both reduced CPU versus their own retention-off controls. The strongest adaptive solver beat each version in both panels. The new tasks prevent attributing any change across panels to compression alone.",
+  "next": "Can several short proofs work together to avoid constructing a large expression?",
+  "reproduction": "Recorded evidence. Outside replication remains open.",
+  "denominator": "Each panel had 449 useful positions with 421 distinct IDs. Across four panels, 1,796 positions × 18 executed methods × four passes gave 129,312 recipient checks. The audit also counted 2,288 donor answers. A reuse means a request served by an earlier certificate. Equivalent laws can be admitted more than once.",
+  "comparators": "All-in CPU includes proving, retaining, checking and transporting evidence. The incidental method used no separate donor. The trained comparison had 143 donor positions per panel. Compare A and B with their own controls, then repeat for compact A and B.",
+  "metrics": [
+    {
+      "panel": "A",
+      "positions": 449,
+      "distinct_ids": 421,
+      "histories": 12,
+      "best_conventional": "legacy-equal-online",
+      "cpu_ms": {
+        "incidental": 114.644,
+        "legacy-equal-online": 103.389,
+        "disabled": 124.287,
+        "abstract-cache": 118.463
+      },
+      "accepted": 67,
+      "reuse_requests": 247,
+      "fallbacks": 96,
+      "recipient_checks": 32328,
+      "donor_checks": 572
+    },
+    {
+      "panel": "B",
+      "positions": 449,
+      "distinct_ids": 421,
+      "histories": 12,
+      "best_conventional": "legacy-eager-online",
+      "cpu_ms": {
+        "incidental": 115.49,
+        "legacy-eager-online": 100.54,
+        "disabled": 124.877,
+        "abstract-cache": 121.31
+      },
+      "accepted": 63,
+      "reuse_requests": 250,
+      "fallbacks": 105,
+      "recipient_checks": 32328,
+      "donor_checks": 572
+    },
+    {
+      "panel": "Compact A",
+      "positions": 449,
+      "distinct_ids": 421,
+      "histories": 12,
+      "best_conventional": "legacy-eager-online",
+      "cpu_ms": {
+        "incidental": 119.744,
+        "legacy-eager-online": 98.187,
+        "disabled": 123.85,
+        "abstract-cache": 116.362
+      },
+      "accepted": 65,
+      "reuse_requests": 246,
+      "fallbacks": 103,
+      "recipient_checks": 32328,
+      "donor_checks": 572
+    },
+    {
+      "panel": "Compact B",
+      "positions": 449,
+      "distinct_ids": 421,
+      "histories": 12,
+      "best_conventional": "legacy-equal-online",
+      "cpu_ms": {
+        "incidental": 113.133,
+        "legacy-equal-online": 104.264,
+        "disabled": 115.189,
+        "abstract-cache": 109.287
+      },
+      "accepted": 70,
+      "reuse_requests": 242,
+      "fallbacks": 98,
+      "recipient_checks": 32328,
+      "donor_checks": 572
+    }
+  ],
+  "application": "A document reader skipped thousands of repeated normalizations, yet the simpler selective search won both panels. The cost of maintaining the plan exceeded the work it saved.",
+  "physical": "Repeated input produced exact recurrences in a deterministic system. A cycle can shortcut a future state calculation when the input repeats. It does not show that the system learned the delay task.",
+  "evidence": [
+    {
+      "source": "Research summary",
+      "sha256": "7f1b5aa1205bd6fa0aa1261f4102568d2ffd40ebabf3912962d3c9c96aa5de7f"
+    },
+    {
+      "source": "Study assessment",
+      "sha256": "f9bd58b5e3f1a09ca808aefbbe7a4edc0f6792b2e4dca5e91e5eeee3de042a5b"
+    },
+    {
+      "source": "Internal evaluation",
+      "sha256": "e7fcf69d72fb9f8efdf3df6895bcf2116ced4b9fbb65290fddefe666a953732c"
+    },
+    {
+      "source": "Mechanism",
+      "sha256": "085e9c8d20b981bfeb091872276a154ba7951f7ae8876cf7c87d0bb7dd28664c"
+    },
+    {
+      "source": "Physical controls",
+      "sha256": "212823f78709047ad1e6c80f5f06108da818feda44dcdc8bf1adcdbcbcfa253f"
+    },
+    {
+      "source": "Application evaluation",
+      "sha256": "413342aa396938ff7c775553812391b4339678a85a63713227d2b682d27bee7f"
+    },
+    {
+      "source": "A · independent internal grade",
+      "sha256": "e50a708b4c07cddcbeb47a452dbd54c0f628d73fe7806e564b552a3c94cbd982"
+    },
+    {
+      "source": "B · independent internal grade",
+      "sha256": "9c97f112673115b4e34db15dc00512ef2c198ac6e1b58aeb16549deb5c47d717"
+    },
+    {
+      "source": "Compact A · independent internal grade",
+      "sha256": "17b0bab6ff2ac899b4f22ef05c1bee09445288b9355e97dc23dfe841885d9e8e"
+    },
+    {
+      "source": "Compact B · independent internal grade",
+      "sha256": "b28d65123891692fe08499cddf14383b0ed8e71e3c54db6125a06128a5e62d2c"
+    }
+  ]
+}

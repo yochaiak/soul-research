@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="What can you run, and what has only been reported? · Research record through Cycle 18."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="What can you run, and what has only been reported? · Research record through Cycle 18."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="what-can-you-run-and-what-has-only-been-reported">What can you run, and what has only been reported?</h1>
-<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX has a separate application release. The additional Cycle 11, 12, 13 and 14 findings below summarize completed work from the research archive. None of those findings changes the scores of the switch-panel demonstration.</p>
+<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX remains private. The studies through Cycle 18 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.</p>
 <p><a href="../soul-demo.html">Open the lab</a> · <a href="../studies/learning/explore.html">Explore the learning audit</a> · <a href="reproduction.md.html">Check local evidence</a> · <a href="lineage.md.html">Earlier studies</a> · <a href="../catalog/cycle11.json">Cycle 11 report catalog</a></p>
 <h2 id="capability-matrix">Capability matrix</h2>
 <table>
@@ -18,6 +18,30 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Cycle 18 · Can a solver find a rule nobody asked for?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-18.html">Recorded 18 study</a> · <a href="../catalog/cycle18.json">Data</a></td>
+<td>Separate application study only</td>
+</tr>
+<tr>
+<td>Cycle 17 · Can two shortcuts work together?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-17.html">Recorded 17 study</a> · <a href="../catalog/cycle17.json">Data</a></td>
+<td>Separate application study only</td>
+</tr>
+<tr>
+<td>Cycle 16 · Can today’s proof help tomorrow?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-16.html">Recorded 16 study</a> · <a href="../catalog/cycle16.json">Data</a></td>
+<td>Separate application study only</td>
+</tr>
+<tr>
+<td>Cycle 15 · When is a proof worth learning?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-15.html">Recorded 15 study</a> · <a href="../catalog/cycle15.json">Data</a></td>
+<td>Separate application study only</td>
+</tr>
 <tr>
 <td>Learn interaction sizes, transfer a profile, restore the earlier profile</td>
 <td>Rust library, native command and WebAssembly</td>
@@ -111,6 +135,22 @@
 </tbody>
 </table>
 <p>A <strong>replay</strong> lets a reader run supplied inputs locally. A <strong>report</strong> summarizes observations from a separate archive. The <a href="../catalog/cycle11.json">report catalog</a> names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.</p>
+<h2 id="cycle-18">Cycle 18</h2>
+<p><strong><a href="../cycle-18.html">Can a solver find a rule nobody asked for?</a></strong> The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.</p>
+<p>Only 108 of the 271 admitted instances were used later. The other 163 never helped a later request. Of 17 procedures built from earlier rules, only three were reused, for seven applications in B. All 17 were one generation beyond the original rules. A conventional search with the same opportunity achieved similar reuse.</p>
+<p><a href="../cycle-18.html#cost">Costs and controls</a> · <a href="../cycle-18.html#counts">Counting rules</a> · <a href="../cycle-18.html#other">Application and physical evidence</a></p>
+<h2 id="cycle-17">Cycle 17</h2>
+<p><strong><a href="../cycle-17.html">Can two shortcuts work together?</a></strong> On one family of products, keeping the factors intact avoids an exponential expansion. An ordinary rewriter given the same knowledge was faster.</p>
+<p>The expansion bound applies to explicit monomial expansion of this family. Factored representations can also avoid it. On the main panels the generic rewriter reproduced the rule sequence and beat compiled execution both times. Only two new admissions arose from composed proofs in A and none in B.</p>
+<p><a href="../cycle-17.html#cost">Costs and controls</a> · <a href="../cycle-17.html#counts">Counting rules</a> · <a href="../cycle-17.html#other">Application and physical evidence</a></p>
+<h2 id="cycle-16">Cycle 16</h2>
+<p><strong><a href="../cycle-16.html">Can today’s proof help tomorrow?</a></strong> Across four panels, 265 certificate admissions led to reuse on 985 of 1,796 request positions. Keeping proofs helped every panel. Conventional adaptive methods still finished ahead.</p>
+<p>The original design and the compact refinement each used two fresh panels. Both reduced CPU versus their own retention-off controls. The strongest adaptive solver beat each version in both panels. The new tasks prevent attributing any change across panels to compression alone.</p>
+<p><a href="../cycle-16.html#cost">Costs and controls</a> · <a href="../cycle-16.html#counts">Counting rules</a> · <a href="../cycle-16.html#other">Application and physical evidence</a></p>
+<h2 id="cycle-15">Cycle 15</h2>
+<p><strong><a href="../cycle-15.html">When is a proof worth learning?</a></strong> Using acquired rules saved CPU. Training a policy to decide when to acquire them cost more than those savings could cover.</p>
+<p>Disabling execution of acquired rules added 21.283 and 23.530 ms. Erasing the fitted policy after paying for it actually saved 2.408 and 2.032 ms. The learned policy lost to the eager conventional solver in all six paired groups in both panels. A correct answer gives no guarantee that a useful pattern will recur.</p>
+<p><a href="../cycle-15.html#cost">Costs and controls</a> · <a href="../cycle-15.html#counts">Counting rules</a> · <a href="../cycle-15.html#other">Application and physical evidence</a></p>
 <h2 id="cycle-14">Cycle 14</h2>
 <p><a href="../payback.html#proofs">Compare the recorded groups</a> · <a href="../data/proofs.json">CPU records for every method</a> · <a href="../data/cycle14-sources.json">Source revisions and SHA-256</a> · <a href="../word.html#word14">Word follow-up</a></p>
 <h3 id="what-does-an-acquired-proof-save">What does an acquired proof save?</h3>
@@ -406,10 +446,9 @@
 <p><strong>Acquired point ranking remains evaluation-only and unqualified for the automatic path.</strong> The ordinary and acquired methods used equal coefficient work on these panels. On the variant the cold current-query path took 2.585 ms against 3.558 ms with native ranking in the reported comparison. Earlier witnesses were rechecked on current expressions. An identity still requires proof. The parametric-template study above is a separate research track.</p>
 <p>The local language evaluation had a different purpose. In the initial factual grading, the experimental ranking arm and the previous renderer each covered 21 of 22 required components. Definite errors fell from two to zero under that rubric, while three unsupported claims remained. The blinded review counted one definite error for the experimental arm and four for the previous renderer. The removed-history control covered all 22 components. Source-free factual answers remained provisional. An attempted Hebrew prompt change increased unsupported fresh claims from one to four and was reverted. No general factual reliability or learned-ranking advantage follows from these comparisons.</p>
 <p>The application archive and its installed-build checks do not establish public installer availability, operator recovery or independent packaging qualification. See <code>product</code> for the final version, <code>identity_cost</code> and <code>identity_variant</code> for the operation comparisons, <code>identity_pre_release</code> for earlier default parity, and <code>hebrew_variant</code> for the rejection record.</p>
-<p><a href="../README.md.html">Return to Research</a> · <a href="corrections.md.html">Corrections</a> · <a href="../CONTRIBUTING.md.html">Report a discrepancy</a></p>
-</article></main>
+<p><a href="../README.md.html">Return to Research</a> · <a href="corrections.md.html">Corrections</a> · <a href="../CONTRIBUTING.md.html">Report a discrepancy</a></p></article></main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
 <div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
 <div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
 <div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
-<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span>Engine v0.1.0 · record-18.1</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

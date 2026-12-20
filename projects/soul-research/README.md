@@ -2,6 +2,8 @@
 
 # SOUL Research
 
+[Study record through Cycle 18](../../cycle-18.html) · [Versioned software and website editions](../../docs/site-record.md)
+
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
 **Can intelligence emerge from mathematics alone?** Yochai Akoka started SOUL as an independent, open-source investigation of that question. Here you can inspect a smaller result in full. One machine learns something about how switches interact. Another receives just four bytes and applies that knowledge to a different problem.

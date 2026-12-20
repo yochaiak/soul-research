@@ -1,5 +1,9 @@
 # From the earlier experiments to the panel studies
 
+**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+
+The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
+
 [Cycle 14 polynomial proof and separate application checks](CAPABILITIES.md#cycle-14) · [Recorded CPU comparison](../payback.html#proofs) · [Source hashes](../data/cycle14-sources.json)
 
 [Cycle 13 inquiry and SOULDEX 0.73.0](CAPABILITIES.md) · [Pinned sources](../data/cycle13-sources.json) · [Selected target traces](../data/questions.json)

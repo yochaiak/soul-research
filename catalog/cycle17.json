@@ -1,0 +1,150 @@
+{
+  "id": 17,
+  "date": "2026-12-20",
+  "question": "Can two shortcuts work together?",
+  "status": "Completed · independent internal checks",
+  "scope": "Here people explicitly asked for proofs of identities. The solver decided which proved equalities could safely shorten a later calculation, then combined them in new expressions.",
+  "finding": "On one family of products, keeping the factors intact avoids an exponential expansion. An ordinary rewriter given the same knowledge was faster.",
+  "example": "The useful source identities were (u + z) − z = u and (u − z) + z = u. Put different cancelling terms around each factor of two products. With n bounded two-term factors on disjoint variables, explicit sparse expansion has 2ⁿ nonzero terms. Two local contractions per factor expose the same product on both sides. With a bounded rule set, normalization takes O(n) tree operations.",
+  "method": "The solver oriented a proved equality toward a shorter expression only when every output placeholder was bound and none was duplicated more often. An ordinary interpreter received the same rules. The supplied grammar, proof kernel and compiler set the search space.",
+  "limitation": "The expansion bound applies to explicit monomial expansion of this family. Factored representations can also avoid it. On the main panels the generic rewriter reproduced the rule sequence and beat compiled execution both times. Only two new admissions arose from composed proofs in A and none in B.",
+  "next": "What if nobody asks for the useful equality in the first place?",
+  "reproduction": "Recorded evidence. Outside replication remains open.",
+  "denominator": "Two panels of 263 positions contained 478 distinct IDs. Sixteen methods and five passes gave 42,080 answer checks. The 337 and 294 rewrites occurred in 145 and 129 requests. Of those, 86 and 89 requests combined several earlier procedures.",
+  "comparators": "The timed interface carried answers and constructed receipts internally. Separate audit and memory passes were outside the timing. The earlier streamed-evidence protocol charged different work. The factor example below was a separate diagnostic.",
+  "metrics": [
+    {
+      "panel": "A",
+      "positions": 263,
+      "distinct_ids": 239,
+      "histories": 12,
+      "best_conventional": "legacy-direct",
+      "cpu_ms": {
+        "candidate": 74.415,
+        "legacy-direct": 72.402,
+        "generic": 72.749,
+        "disabled": 75.05
+      },
+      "admitted": 57,
+      "rewrites": 337,
+      "requests_with_use": 145,
+      "multiple": 86,
+      "composed_admissions": 2,
+      "separate_n11_median_us": {
+        "candidate": [
+          201.0,
+          267.0
+        ],
+        "generic": [
+          131.0,
+          191.0
+        ],
+        "disabled": [
+          2360.0,
+          2410.0
+        ]
+      },
+      "application_cpu_ms": {
+        "direct": 1609.068,
+        "disabled": 1625.164,
+        "compiled": 1632.513,
+        "generic": 1626.262,
+        "horner": 1617.626
+      },
+      "logical_multiplications": {
+        "direct": 954304,
+        "disabled": 954304,
+        "compiled": 289664,
+        "generic": 289664,
+        "horner": 499664
+      }
+    },
+    {
+      "panel": "B",
+      "positions": 263,
+      "distinct_ids": 239,
+      "histories": 12,
+      "best_conventional": "generic",
+      "cpu_ms": {
+        "candidate": 78.196,
+        "generic": 76.16,
+        "disabled": 77.502
+      },
+      "admitted": 64,
+      "rewrites": 294,
+      "requests_with_use": 129,
+      "multiple": 89,
+      "composed_admissions": 0,
+      "application_cpu_ms": {
+        "direct": 1605.396,
+        "disabled": 1607.211,
+        "compiled": 1592.212,
+        "generic": 1597.244,
+        "horner": 1600.248
+      },
+      "logical_multiplications": {
+        "direct": 954304,
+        "disabled": 954304,
+        "compiled": 289664,
+        "generic": 289664,
+        "horner": 499664
+      }
+    }
+  ],
+  "application": "On document-defined financial expressions, logical row multiplications dropped from 954,304 to 289,664 per panel. The equally informed generic rewriter reached the same count. Full CPU was 1,632.513 and 1,592.212 ms against the best ordinary 1,609.068 and 1,597.244 ms. The winner changed. Logical multiplications are a count in the expression, not measured processor instructions.",
+  "physical": "An exact evaluator could skip compatible contacts. Other histories remained dense, and the test for a useful history-specific improvement failed in both panels.",
+  "evidence": [
+    {
+      "source": "Research summary",
+      "sha256": "f865fbf31fea8f6fc97a0068653fa0f88e061ab62c8cb2419bb349ab0470ed5e"
+    },
+    {
+      "source": "Study assessment",
+      "sha256": "4bdd6ebe424e396d115335064a67eb12e1faa1146033fddb48ae64e55dcfbf2f"
+    },
+    {
+      "source": "Internal evaluation",
+      "sha256": "3129126f37810873af626b32996d65d0e148634086bb6926613e8c6506467d49"
+    },
+    {
+      "source": "Mechanism",
+      "sha256": "8f87ac68d20b04e81cd2c28c7ebb10c5ef44f4aa1af2ce89feb03c7cdddef051"
+    },
+    {
+      "source": "Physical controls",
+      "sha256": "7aca1bc947c5be50398f9f635b4f3d01506d54b02e85fab2dd91ccd51e3581f5"
+    },
+    {
+      "source": "Application evaluation",
+      "sha256": "145b8df99e9ec20bd282d31438e0170891c11fcf81afce8b31c1642b01f7e705"
+    },
+    {
+      "source": "A · independent internal grade",
+      "sha256": "8c1655c8b48ad0f04248881c35c76572cd79b7741afd1c451b6b845cf2610bc9"
+    },
+    {
+      "source": "Separate factor diagnostic",
+      "sha256": "6f2aa4631f217d1522b05cf114be08970db8d9a2fd3f6d22462f28ae8eb9a8eb"
+    },
+    {
+      "source": "A · application grade",
+      "sha256": "3ed30cf86b24d90d4a402936a97263bb9354e1744ddf83e7e1682661857ab6f1"
+    },
+    {
+      "source": "A · internal application check",
+      "sha256": "6c33baa955f139624a3c081cb7ffc2f7423d5a53ce1dd35ddb9183b06b099a06"
+    },
+    {
+      "source": "B · independent internal grade",
+      "sha256": "1edd2933b833ee586912d5de9cd9486e2211b816bf46aa129d88c51265681484"
+    },
+    {
+      "source": "B · application grade",
+      "sha256": "1b8e561e446e26c933d89fcfab7f0a04fe59c9a5fffefc6783ec4411e24047ff"
+    },
+    {
+      "source": "B · internal application check",
+      "sha256": "746a41edaa116e474001f3686171909328064c380e7cd66f8f42381f65242238"
+    }
+  ]
+}
