@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 23** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 24** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -92,3 +92,11 @@ An independent internal grader compared sealed responses with separately prepare
 A checked shortcut answered 112 more requests after four rows changed. Across the full workloads, the adaptive method used 51.15% and 50.09% more CPU time than direct calculation, the fastest method in both cohorts.
 
 An independent internal checker graded sealed predictions against separately prepared answers. It reconstructed proofs from reported pivots without an independent copy of the coefficient bytes. Selected measurements support arithmetic checks. Full inputs and graders remain private. External replication is open. [Selected measurements and fingerprints](../catalog/cycle23.json).
+
+## Using a shortcut and choosing when to use it
+
+[Cycle 24](../cycle-24.html) follows the arithmetic comparison in [Cycle 23](../cycle-23.html#cost). This time the study measured the cost of running the verified factors and the cost of deciding when to use them. The researchers supplied the matrix problem, native arithmetic, factorization and reconstruction algorithms, safety checks, caches and decision rules. The program derived the particular rows, coefficients and denominators from the matrices it received. It verified each new representation before using it.
+
+After both methods paid to learn and check the same shortcuts, using them saved 3.649% and 5.013% of total operating CPU time. The adaptive system used 39.42% and 40.19% more CPU time than the fastest conventional method.
+
+An internal checker compared sealed outputs with independently calculated exact answers and verified proofs and routing decisions. This is internal verification. External replication remains open. The public calculator checks arithmetic on published aggregates. Raw histories and the native study are private. [Selected measurements and fingerprints](../catalog/cycle24.json).

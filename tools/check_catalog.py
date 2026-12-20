@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="b5261db68971e13f3660d6ce22580736eccb5a49faddf986fcc9543cdc2b3a15", "extended study record")
+    require(digest(CATALOG)=="28e46579e877b4c79e36f3ba4ff949f724c02c4dce45b7fbce3793fe2c890cdd", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -345,6 +345,42 @@ def study_record():
     require(round(100*(m["shuffled_activity"]-m["matched_activity"])/m["denominator"],3)==10.889
             and m["shuffled_moves"]-m["matched_moves"]==70 and m["protected_positive_credit"]==0,
             "23 apparent activity gain loses movement")
+    panels = read("catalog/cycle24.json")["metrics"]
+    require(len(panels)==2 and sum(p["repeated_exact_answer_checks"] for p in panels)==12584640,
+            "24 repeated result-vector checks")
+    for i,p in enumerate(panels):
+        costs=p["costs"]
+        require(len(costs)==15 and p["requests_per_mode"]*15*4==p["repeated_exact_answer_checks"]
+                and p["positions"]==p["version_positions"]==96 and p["distinct_ids"]==72
+                and p["independent_pairs"]*2==p["histories"]==24, "24 denominator")
+        for key,c in costs.items():
+            require(len(c["rotations"])==3 and median(c["rotations"])==p["cpu_ms"][key]==c["ordinary"]
+                    and round(c["ordinary"]+(0 if key=="numpy-direct" else p["compile_ms"]),3)==c["cold"],"24 CPU accounting")
+        require(min(costs,key=lambda k:costs[k]["ordinary"])=="eager-field" and
+                min(costs,key=lambda k:costs[k]["cold"])=="numpy-direct","24 observed minima")
+        for view,c in p["comparisons"].items():
+            measure="cold" if view=="cold" else "ordinary"
+            a,b=(costs[c[k]][measure] for k in ("candidate","baseline"))
+            require(round(100*(b-a)/b,3)==c["savings_pct"],"24 whole-run savings")
+            require(c["ci95_ms"][0]<=c["mean_ms"]<=c["ci95_ms"][1] and
+                    (c["ci95_ms"][0]>0 if view=="matched" else c["ci95_ms"][1]<0),"24 paired direction")
+        m=p["comparisons"]
+        require(m["matched"]["wins"]==(10,12)[i] and m["adaptive"]["wins"]==m["cold"]["wins"]==0
+                and m["matched"]["savings_pct"]==(3.649,5.013)[i] and
+                round(-m["adaptive"]["savings_pct"],2)==(39.42,40.19)[i]
+                and p["primary_gate_passed"] is False, "24 conditional benefit and failed primary test")
+        a=p["audit"]
+        require(a["field_answers"]+a["lift_answers"]==a["factor_answers"]
+                and a["direct_answers"]+a["memo_hits"]+a["factor_answers"]==p["requests_per_mode"]
+                and a["cross_version_lift_answers"]<=a["lift_answers"]
+                and a["lift_field_unsafe_answers"]==70 and a["wide_bound_direct"]==20,"24 actual answers")
+        w=p["movement"]
+        require(w["worlds"]==24 and w["pulses"]==299520 and w["passed"]==0 and w["conditions"]==8
+                and min(w["extra_vs_frozen_pp"],w["extra_vs_stripe_pp"])>0,"24 separate simulation")
+    e=panels[1]["example"]
+    require(e["direct"]+e["memo"]+e["lift"]==e["requests"]==1536 and
+            e["rejected"]==6 and e["proved"]==60 and e["previous_lift"]==116 and e["lift"]==434,
+            "24 recorded denominator check")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -498,6 +534,24 @@ def explain23():
     print('The catalog verifies selected arithmetic. It cannot reproduce the private grades or their intervals.')
 
 
+def explain24():
+    """Explain checked aggregate arithmetic, separate from the original study."""
+    data=read("catalog/cycle24.json")["metrics"]
+    print("Cycle 24 · Both fixed routes acquire and verify. Only one uses the factors.")
+    print("Two cohorts × 104,872 scheduled vectors × 15 methods × 4 passes = 12,584,640 repeated checks.")
+    for i,p in enumerate(data,1):
+        print(f'Cohort {i} · 12 independent pairs · three timed runs per method and a separate audit')
+        for name,c in p['comparisons'].items():
+            measure="cold" if name=="cold" else "ordinary"
+            a,b=(p["costs"][c[k]][measure] for k in ("candidate","baseline"))
+            delta=100*(a-b)/b
+            print(f'  {name} · {a:.3f} versus {b:.3f} ms CPU · {abs(delta):.3f}% '+
+                  ('more' if delta>0 else 'less')+f' · {c["wins"]}/12 pairs won')
+    print('The primary adaptive comparison failed in both cohorts. The fixed contrast isolates use after acquisition.')
+    print('A hint of 6 failed. A freshly checked 60 worked. Next version · 653 direct + 449 cached + 434 lifted = 1,536.')
+    print('The separate movement simulation failed all eight conditions in each cohort.')
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -528,6 +582,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-21", action="store_true", help="show Cycle 21 arithmetic and interpreted checks")
     parser.add_argument("--explain-22", action="store_true", help="show Cycle 22 arithmetic and interpreted checks")
     parser.add_argument("--explain-23", action="store_true", help="show Cycle 23 arithmetic and interpreted checks")
+    parser.add_argument("--explain-24", action="store_true", help="compare matched reuse, adaptive selection and cold costs for Cycle 24")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -540,5 +595,7 @@ if __name__ == "__main__":
         explain22()
     if args.explain_23:
         explain23()
+    if args.explain_24:
+        explain24()
     if args.regrade:
         regrade()

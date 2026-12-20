@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 23** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 24** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -57,3 +57,9 @@ The 57 transfers count successful current requests. Counting each shape once per
 [Cycle 23](../cycle-23.html#cost) counts multiplications and measures CPU time separately. An equally informed conventional adaptive solver matched the 76 verified factors, 3,552 factored answers and 448 cross-version applications per cohort. These counts describe events. Total CPU covers acquisition, checking, rejected attempts, fallback and output. Multiplication terms measure only part of the work.
 
 The adaptive method lost all 12 paired comparisons against direct calculation in each cohort. Even excluding the recorded acquisition and observation phases in a diagnostic calculation left 18.39% and 20.48% more CPU time. The experiment found no replicated economic advantage or new algebraic law.
+
+## Why a cheaper operation can cost more overall
+
+[Cycle 24](../cycle-24.html#cost) distinguishes the cost of executing an already acquired factor from the total cost of an adaptive policy. Conventional eager factorization had the lowest operating cost in both cohorts. When one native build was charged to each native method, direct NumPy was cheapest. The matched control acquired and stored the same factors with their execution switched off.
+
+The adaptive system lost all 12 paired comparisons in each cohort against the fastest conventional method. The registered test required at least 5% lower operating CPU time and a positive paired interval in both cohorts. Neither cohort passed.
