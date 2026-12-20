@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 18,
+  "latest_cycle": 20,
   "record": [
     {
       "cycle": 11,
@@ -338,6 +338,24 @@
       "date": "2026-12-20",
       "level": "recorded",
       "sha256": "481351dc2294ff789f42ceb067bd1144a6a059d56bc57ffc465e3e69b280c773"
+    },
+    {
+      "cycle": 19,
+      "source": "catalog/cycle19.json",
+      "page": "cycle-19.html",
+      "question": "Can a rule learned yesterday help a machine discover a different rule today?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "fba0ea25ec995057d0a979ecc80d2c02049082ff9c53e1fc3dfce6cc84939f34"
+    },
+    {
+      "cycle": 20,
+      "source": "catalog/cycle20.json",
+      "page": "cycle-20.html",
+      "question": "Can a solver find more useful rules and still spend more time?",
+      "date": "2026-12-20",
+      "level": "recorded",
+      "sha256": "1c846a7dd020493cca5be456fb9fd4c083f0b4138ba33a531711fa8dfdb5de19"
     }
   ]
 }

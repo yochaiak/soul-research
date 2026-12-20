@@ -1,8 +1,12 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 20** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
+
+[Cycle 18](../cycle-18.html) tracked combinations of earlier rules. Three of 17 combined rule instances ran later, for seven uses. A later internal audit recovered eight of the 17 proposals from the original calculation alone. A recorded chain can show which rule ran without showing whether it was needed.
+
+[Cycle 19](../cycle-19.html) asked that second question in two fresh cohorts. Keep the task fixed, remove a parent rule and check the proposal again. Compare with deleting unused rules and restoring the state. [Replay one case](../cycle-19.html#walkthrough) · [See how events differ from distinct classes](../cycle-19.html#counts) · [Study extract](../catalog/cycle19.json)
 
 [Cycle 14 polynomial proof and separate application checks](CAPABILITIES.md#cycle-14) · [Recorded CPU comparison](../payback.html#proofs) · [Source hashes](../data/cycle14-sources.json)
 
@@ -58,3 +62,9 @@ The new transfer mechanism combines an interaction-size profile, an explicit cho
 ## Audit of the original assignment
 
 The first two comparisons scheduled opposite families. Under that promise 29 measurements from a single recipient panel sufficed to reproduce the imported forecast using the same target observations. At 32 observations, a conventional pair-first rule tied 95 whole solves with 576 wrong predictions. The [full audit](../studies/learning/FINDINGS.md) separates this reanalysis from a later 256-history study. That study records 81 matched successes and 642 wrong answers on switched targets. [Inspect all outcomes](../studies/learning/explore.html) or run `python3.11 -B tools/check_learning.py` at the Research root. Neither comparison changes the original denominator.
+
+## From a single trigger to a larger comparison
+
+[Cycle 20](../cycle-20.html) kept the earlier search mechanism and increased the number of independent shared starts. The original Cycle 19 uncertainty stays in the record. Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.
+
+Recorded local studies. Separate internal graders checked frozen answers and proof records. The published extract supports checks of the arithmetic. A full rerun needs unpublished workloads, code and receipts. External replication remains open. No software release changed. [Inspect the selected measurements and source digests](../catalog/cycle20.json).

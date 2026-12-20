@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="What can you run, and what has only been reported? · Research record through Cycle 18."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="What can you run, and what has only been reported? · Research record through Cycle 18."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="What can you run, and what has only been reported? · Research record through Cycle 20."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="What can you run, and what has only been reported? · Research record through Cycle 20."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="what-can-you-run-and-what-has-only-been-reported">What can you run, and what has only been reported?</h1>
-<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX remains private. The studies through Cycle 18 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.</p>
+<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX remains private. The studies through Cycle 20 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.</p>
 <p><a href="../soul-demo.html">Open the lab</a> · <a href="../studies/learning/explore.html">Explore the learning audit</a> · <a href="reproduction.md.html">Check local evidence</a> · <a href="lineage.md.html">Earlier studies</a> · <a href="../catalog/cycle11.json">Cycle 11 report catalog</a></p>
 <h2 id="capability-matrix">Capability matrix</h2>
 <table>
@@ -18,6 +18,18 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Cycle 20 · Can a solver find more useful rules and still spend more time?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-20.html">Recorded comparison</a> · <a href="../catalog/cycle20.json">Data</a></td>
+<td>Conventional method fastest. No change shipped.</td>
+</tr>
+<tr>
+<td>Cycle 19 · Can a rule learned yesterday help a machine discover a different rule today?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-19.html">Recorded comparison</a> · <a href="../catalog/cycle19.json">Data</a></td>
+<td>Conventional method fastest. No deployment.</td>
+</tr>
 <tr>
 <td>Cycle 18 · Can a solver find a rule nobody asked for?</td>
 <td>Outside the portable API</td>
@@ -135,6 +147,17 @@
 </tbody>
 </table>
 <p>A <strong>replay</strong> lets a reader run supplied inputs locally. A <strong>report</strong> summarizes observations from a separate archive. The <a href="../catalog/cycle11.json">report catalog</a> names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.</p>
+<h2 id="cycle-20">Cycle 20</h2>
+<p><strong><a href="../cycle-20.html">Can a solver find more useful rules and still spend more time?</a></strong> Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.</p>
+<p>The main comparison covers one algebra system. Cycle 19 kept its original inconclusive result. Cycle 20 used fresh histories. In a separate experiment, trying discovery selectively cost 38.07% and 43.39% more CPU than the fastest conventional choices. Later use alone cannot establish savings or general self-improvement.</p>
+<p>Two separate synthetic Word and CSV workflows each had 22 calculations and one revoked request. Nine methods ran three times. All 1,188 repeated answers were exact. All 54 denials prevented reads. Computing ten summaries up front was fastest. Selective guidance used 3.38% and 1.27% more CPU. The private prototype did not qualify for deployment.</p>
+<p>In two groups of 64 simulated worlds, matching the earlier phase reduced activity by 7.072 and 6.244 percentage points compared with the opposite phase. Against shuffled histories the differences fell to 4.034 and 2.206 points, below the required five. The effect did not reliably grow with experience. The learning test failed. A conventional packed simulation was fastest. Physical energy was not measured.</p>
+<h2 id="cycle-19">Cycle 19</h2>
+<p><strong><a href="../cycle-19.html">Can a rule learned yesterday help a machine discover a different rule today?</a></strong> Earlier rules enabled a proposal on 34 occasions. In 15 of those cases the solver used the rule later. Guided search cost more CPU than raw search, and the repeat left the discovery rate gain uncertain.</p>
+<p>The 34 cases are admission events under a four-proposal limit. They span 15 different rule structures across both cohorts. The 15 later-used instances cover six structures and 72 applications. The rate uses a different measure, counting new rule classes used later once per history. Guided and raw search found 28 vs 22 in the first cohort and 25 vs 20 in the repeat. The paired 95% interval for the second rate difference crossed zero. Guided search used 5.39% and 4.19% more CPU than raw search, and 53.68% and 50.98% more than direct calculation.</p>
+<p>In two separate synthetic financial workflows, six methods each ran three times. Each workflow had 22 calculations and one access denial. The 792 repeated calculations were exact and all 36 denials held. Computing all the summaries up front was fastest. The proposed method cost 6.19% and 7.07% more CPU than that conventional method. It did not qualify for deployment.</p>
+<p>Two groups of 64 simulated worlds showed lower activity when the spatial arrangement stayed intact. Matching past exposure to future work gave no reliable advantage. Passive geometry did not establish history-specific learning. Physical energy was not measured.</p>
+<p><a href="../cycle-19.html#walkthrough">Replay the intervention</a> · <a href="../cycle-19.html#counts">Events and classes</a> · <a href="../cycle-19.html#rate">Rate intervals</a> · <a href="../cycle-19.html#cost">Complete CPU</a> · <a href="../cycle-19.html#evidence">Evidence</a></p>
 <h2 id="cycle-18">Cycle 18</h2>
 <p><strong><a href="../cycle-18.html">Can a solver find a rule nobody asked for?</a></strong> The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.</p>
 <p>Only 108 of the 271 admitted instances were used later. The other 163 never helped a later request. Of 17 procedures built from earlier rules, only three were reused, for seven applications in B. All 17 were one generation beyond the original rules. A conventional search with the same opportunity achieved similar reuse.</p>
@@ -451,4 +474,4 @@
 <div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
 <div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
 <div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
-<div class="colophon"><span>Engine v0.1.0 · record-18.2</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span>Engine v0.1.0 · record-20.1</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

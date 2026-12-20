@@ -2,15 +2,15 @@
 
 # SOUL Research
 
-## New in the research record · Cycle 18
+## New in the research record · Cycle 20
 
-**[Can a solver find a rule nobody asked for?](https://yochaiak.github.io/soul-research/cycle-18.html)** The solver proposed 289 relationships, accepted 271 after exact checks and rejected 18. It used the accepted rules 708 times. Total CPU was 30.5–34.4% higher than the best conventional comparison.
+**[Can a solver find more useful rules and still spend more time?](https://yochaiak.github.io/soul-research/cycle-20.html)** Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.
 
-[Follow one recorded proof](cycle-18.html#walkthrough) · [Study timeline](updates.html) · [Earlier identifiers](docs/earlier.md) · [Evidence and limitations](docs/CAPABILITIES.md)
+[Follow the shortcut](https://yochaiak.github.io/soul-research/cycle-20.html#walkthrough) · [Check the arithmetic](catalog/cycle20.json) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
 
-[Research record record-18.2](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research edition · record-20.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 18. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 20. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
@@ -96,6 +96,8 @@ Shuffled     0 → 4 → 5 → 4 → 4     outlet 1
 Across 256 fresh worlds, 1,536 of 1,536 original outlets matched the target. Shuffling left 603 matches. A commuting rule preserved every answer. Reading can erase the material, and direct computation used half as many group operations. [Inspect the rule and the recorded worlds](docs/order.md).
 
 ## Verify locally
+
+[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the Cycle 19 and 20 checks. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
 
 Run the complete offline suite with Python 3.11+ and Node 24 using `python3.11 -B tools/check.py`. It replays the remapped Engine module against 552 native trials, rebuilds the lab, checks saved receipts and repeats the material study.
 

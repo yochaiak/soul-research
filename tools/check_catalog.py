@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="24ed347fb5a74d1e34f7e1ed2753d44887dee051c8dff21b29c0558b36b2ecd0", "extended study record")
+    require(digest(CATALOG)=="ed457407bb496385701c5d0a15d54150b9827b1620de2000b8d1dfdb79c34a8f", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -102,7 +102,166 @@ def study_record():
                 m["reused"] + m["unused"] == m["verified"] and
                 round((c["candidate"]/c[m["best_conventional"]]-1)*100,1) == overhead and
                 round((1-a["candidate"]/a["direct"])*100,1) == saving, "18 comparisons")
+    panels = read("catalog/cycle19.json")["metrics"]
+    require([total(19,k) for k in ("parent_enabled_events","later_used_enabled_events","repeated_answer_checks","matched_traces")] == [34,15,12864,312], "19 events and repeats")
+    for p, gain, passes in zip(panels, (20.76,19.98), (True,False), strict=True):
+        require(p["proposed"] == p["verified"] + p["rejected"] and
+                p["composed_events"] == p["parent_enabled_events"] + p["also_in_raw"] + p["without_matched_control"], "19 controls")
+        require(p["shared_prefix_positions"]*4 + p["target_positions"]*8*5 == p["repeated_answer_checks"], "19 repeated answers")
+        cpu, used = p["cpu_ms"], p["later_used_by_history"]
+        rates = {k:1000*n/cpu[k] for k,n in used.items()}
+        require(p["unused"] + used["guided"] == p["distinct_by_history"]["guided"], "19 within-history classes")
+        require({k:round(v,2) for k,v in rates.items()} == p["useful_per_cpu_second"] and
+                round(100*(rates["guided"]/rates["base"]-1),2) == p["guided_vs_raw_pct"] == gain, "19 rate")
+        for k,control in p["guided_comparisons"].items():
+            require(round(100*(cpu["guided"]/cpu[k]-1),2) == control["extra_cpu_pct"] and
+                    round(rates["guided"]-rates[k],2) == control["difference_per_second"], "19 costs and differences")
+        require((p["guided_comparisons"]["base"]["interval95_per_second"][0] > 0) == passes, "19 registered decision")
+        f = p["finance"]
+        require(f["repeated_calculations"] == 22*6*3 and f["denials"] == 18 and
+                min(f["cpu_ms"], key=f["cpu_ms"].get) == "moment-all" and
+                not p["physical"]["history_specific"], "19 separate comparisons")
+    case = panels[1]["recorded_examples"][0]
+    require({k for k,v in case["fixed_trace"].items() if v["admitted"]} == {"guided","irrelevant","restored"} and
+            case["guided_reuse_positions"] == [6,7,11,12,16] and
+            [case["continuation"][k]["applications"] for k in ("guided","base","conventional","restored")] == [5,0,5,5], "19 recorded replay")
+    delay, final = panels[0]["recorded_examples"]
+    require([delay["continuation"][k]["first_admission"] for k in ("guided","remove","base")] == [1,2,2] and
+            [final["fixed_trace"][k]["extra_proof_work_units"] for k in ("guided","remove")] == [88,0] and
+            final["continuation"]["guided"]["applications"] == 0, "19 counterexamples")
+    pooled = read("catalog/cycle19.json")["pooled_events"]
+    require(pooled["parent_enabled"] == total(19,"parent_enabled_events") and
+            pooled["later_used"] == total(19,"later_used_enabled_events") and
+            pooled["later_applications"] == total(19,"later_enabled_applications") == 72 and
+            (pooled["classes"], pooled["later_used_classes"]) == (15,6), "19 pooled counts")
+    panels = read("catalog/cycle20.json")["metrics"]
+    require(len(panels) == 2 and [sum(p[k] for p in panels) for k in (
+        "parent_enabled_events", "later_used_enabled_events", "later_enabled_applications",
+        "each_single_removal_blocked_admission", "repeated_answer_checks"
+    )] == [136, 63, 299, 133, 51456], "20 admissions, applications and checks")
+    for i, p in enumerate(panels):
+        require(p["histories"] == 2*p["independent_pairs"] == 48 and p["distinct_ids"] == 672 and
+                p["shared_prefix_positions"] + p["target_positions"] == p["positions"] == 816 and
+                p["shared_prefix_positions"]*4 + p["target_positions"]*8*5 == p["repeated_answer_checks"] and
+                p["matched_traces"] == p["target_positions"] == 624, "20 A denominators")
+        require(p["proposed"] == p["verified"] + p["rejected"] and
+                p["composed_events"] == p["parent_enabled_events"] + p["also_in_raw"] + p["without_matched_control"],
+                "20 A control exclusions")
+        cpu, used, controls = p["cpu_ms"], p["later_used_by_history"], p["guided_comparisons"]
+        rates = {k:1000*n/cpu[k] for k,n in used.items()}
+        require(p["unused"] + used["guided"] == p["distinct_by_history"]["guided"] and
+                {k:round(v,3) for k,v in rates.items()} == p["useful_per_cpu_second"] and
+                round(100*(rates["guided"]/rates["base"]-1),2) == p["guided_vs_raw_pct"] == (24.00,24.05)[i],
+                "20 A useful forms per full CPU second")
+        for k in ("base", "conventional", "direct"):
+            require(round(100*(cpu["guided"]/cpu[k]-1),2) == controls[k]["extra_cpu_pct"] > 0, "20 A total CPU")
+            if k != "direct":
+                lo, hi = controls[k]["interval95_per_second"]
+                require(lo < controls[k]["difference_per_second"] < hi and
+                        round(rates["guided"]-rates[k],3) == controls[k]["difference_per_second"] and
+                        (lo > 0) == (k == "base" or i == 0), "20 A recorded rate intervals")
+        require(p["rate_gate"] and not p["payback_gate"] and not p["competitive_gate"] and
+                min(cpu,key=cpu.get) == p["best_conventional"] == "direct", "20 A decisions")
+        b = p["economics"]
+        costs, best = b["cpu_ms"], b["best_conventional"]
+        require((b["shared_prefix_positions"]+b["target_positions"])*8*5 == b["repeated_answer_checks"] == 38080
+                and b["distinct_ids"] == 808 and b["histories"] == 2*b["independent_pairs"] == 48, "20 B denominators")
+        require(min(costs,key=costs.get) == best == ("fast-cache","legacy-direct")[i] and
+                round((costs[best]-costs["selective-guided"])/b["independent_pairs"],3) == b["mean_pair_saving_vs_best_ms"]
+                and b["mean_pair_saving_interval95_ms"][1] < 0, "20 B strongest comparison")
+        for k, change in b["selective_guided_extra_cpu_pct"].items():
+            require(round(100*(costs["selective-guided"]/costs[k]-1),2) == change, "20 B cost differences")
+        loss = b["recorded_loss"]
+        require(loss["applications"] == (4,3)[i] and loss["local_proof_saving_ns"]-loss["allocated_acquisition_ns"]
+                == loss["conditional_net_saving_ns"] < 0, "20 B conditional cost")
+        for future in b["shared_decision"]["futures"]:
+            # Each CPU figure and the difference were rounded independently to 0.001 ms.
+            require(abs(future["fast_off_cpu_ms"] - future["selective_cpu_ms"] -
+                        future["saving_vs_fast_off_ms"]) < 0.00151, "20 B allocated cost")
+        g, f = p["physical"], p["finance"]
+        crossed = g["crossed_minus_matched_pp"]["mean"]
+        require(abs(g["crossed_activity_pct"] - g["matched_activity_pct"] - crossed) < 0.00151 and
+                crossed >= 5 > g["shuffled_minus_matched_pp"]["mean"] and
+                g["progression_pp"]["interval95"][0] <= 0 and not g["qualified"], "20 activity and learning")
+        require(f["repeated_calculations"] == 22*9*3 and f["denials"] == 9*3 and f["repeated_turns"] == 23*9*3
+                and f["current_citations"] == 3*f["repeated_calculations"]
+                and min(f["cpu_ms"],key=f["cpu_ms"].get) == f["best_conventional"] == "moment-all" and
+                round(100*(f["cpu_ms"]["moment-selective-guided"]/f["cpu_ms"]["moment-all"]-1),2)
+                == f["extra_cpu_pct"] == (3.38,1.27)[i], "20 workflow repeats and fastest method")
+    for case, uses in zip(panels[1]["recorded_examples"], ((17,15,17),(4,2,4)), strict=True):
+        trace, later = case["fixed_trace"], case["continuation"]
+        require(set(trace) == {"base","guided","remove-0","remove-1","remove","irrelevant","restored"} and
+                all(v["generated"] == v["admitted"] == (k in ("guided","irrelevant","restored"))
+                    for k,v in trace.items()), "20 A fixed proposal replay")
+        require(tuple(later[k]["first_admission"] for k in ("guided","base","conventional")) == (1,2,1) and
+                tuple(later[k]["applications"] for k in ("guided","base","conventional")) == uses and
+                later["direct"]["full_cpu_ms"] < later["base"]["full_cpu_ms"] < later["guided"]["full_cpu_ms"],
+                "20 A recorded continuations")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
+
+def explain19():
+    """Explain the archived decision offline using only the public extract."""
+    data = read("catalog/cycle19.json")
+    pooled = data["pooled_events"]
+    print("Cycle 19 · recorded results · arithmetic only")
+    print(f'{pooled["parent_enabled"]} enabled events across {pooled["classes"]} patterns')
+    print(f'{pooled["later_used"]} reused instances across {pooled["later_used_classes"]} patterns, '
+          f'{pooled["later_applications"]} applications')
+    print("Rates count useful classes once per history. CPU includes prior learning.")
+    passes = []
+    for p in data["metrics"]:
+        print(p["panel"])
+        seconds = {k:v/1000 for k,v in p["cpu_ms"].items()}
+        rates = {}
+        for k, label in (("guided","Guided"), ("base","Raw")):
+            n = p["later_used_by_history"][k]
+            rates[k] = n / seconds[k]
+            print(f"  {label} · {n} / {seconds[k]:.6f} s = {rates[k]:.2f} useful classes/s")
+        gain = rates["guided"] / rates["base"] - 1
+        lo, hi = p["guided_comparisons"]["base"]["interval95_per_second"]
+        print(f"  Rate change {gain:+.2%} · recorded 95% interval for difference [{lo:.3f}, {hi:.3f}] classes/s")
+        for k, label in (("base","raw discovery"), ("direct","direct calculation"),
+                         ("conventional","cost-ranked search")):
+            extra = seconds["guided"] / seconds[k] - 1
+            print(f"  Total CPU vs {label} {extra:+.2%}")
+        passes.append(lo > 0)
+    print("Registered rate test passed." if all(passes) else
+          "Registered rate test failed. Both lower bounds had to exceed zero.")
+
+
+def explain20():
+    """Recompute the published ratios and read the recorded paired intervals."""
+    panels = read("catalog/cycle20.json")["metrics"]
+    print("Cycle 20 · recorded results · arithmetic only")
+    print("A · Useful rule forms count once per history. Full CPU includes prior learning.")
+    for p in panels:
+        cpu, used = p["cpu_ms"], p["later_used_by_history"]
+        print(p["panel"])
+        rates = {}
+        for k, label in (("guided","Guided"), ("base","Raw"), ("conventional","Conventional composer")):
+            seconds = cpu[k]/1000
+            rates[k] = used[k]/seconds
+            print(f"  {label} · {used[k]} / {seconds:.6f} s = {rates[k]:.3f} useful forms/s")
+        for k, label in (("base","raw search"), ("conventional","conventional composer")):
+            change = rates["guided"]/rates[k]-1
+            difference = rates["guided"]-rates[k]
+            lo, hi = p["guided_comparisons"][k]["interval95_per_second"]
+            print(f"  Guided vs {label} · rate {change:+.2%} · difference {difference:+.3f} forms/s")
+            print(f"  Recorded paired 95% interval for the difference [{lo:.3f}, {hi:.3f}] forms/s")
+        for k, label in (("base","raw search"), ("direct","direct verification"), ("conventional","composer")):
+            print(f'  Full CPU vs {label} {cpu["guided"]/cpu[k]-1:+.2%}')
+    print("Both rate intervals against raw search exclude zero. The second interval against the composer spans zero.")
+    print("Guided search took more total CPU than raw search or direct verification in both cohorts.")
+    print("B · Separate selective discovery study · complete CPU")
+    for p in panels:
+        b = p["economics"]
+        cpu, best = b["cpu_ms"], b["best_conventional"]
+        lo, hi = b["mean_pair_saving_interval95_ms"]
+        print(f'  {p["panel"]} · selective {cpu["selective-guided"]:.3f} ms vs {best} {cpu[best]:.3f} ms'
+              f' · {cpu["selective-guided"]/cpu[best]-1:+.2%}')
+        print(f"  Recorded 95% interval for mean saving per pair [{lo:.3f}, {hi:.3f}] ms")
+    print("These checks use recorded aggregates. Independent reproduction of the experiments remains open.")
+
 
 def regrade():
     # Run only the original grading routines. This path does not check a local
@@ -129,7 +288,13 @@ def regrade():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--regrade", action="store_true", help="recompute both synthetic panel studies")
+    parser.add_argument("--explain-19", action="store_true", help="show Cycle 19 arithmetic and interpreted checks")
+    parser.add_argument("--explain-20", action="store_true", help="show Cycle 20 arithmetic and interpreted checks")
     args = parser.parse_args()
     catalog()
+    if args.explain_19:
+        explain19()
+    if args.explain_20:
+        explain20()
     if args.regrade:
         regrade()

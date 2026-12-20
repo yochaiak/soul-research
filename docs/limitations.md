@@ -2,11 +2,13 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 18** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 20** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
 Cycle 15 separated a useful rule from a costly policy. Cycle 16 measured proof reuse across two implementations. Cycle 17 studied explicitly submitted equations. Cycle 18 found relationships inside other equations with deliberately planted opportunities. People chose the representation, exact checker and search strategy. An admission is an instance in a history. Repeated or familiar identities can qualify. Independent internal audits use separately authored checks. No outside replication is claimed.
+
+[Cycle 19](../cycle-19.html) tested whether those earlier rules mattered to the proposal. The removal result concerns a particular search under a fixed budget. Familiar identities can be found in other ways. Later use does not measure net savings. The evidence leaves general self-improvement and a consistent economic advantage open. Two internal cohorts gave positive point estimates for useful classes per CPU second. The second interval included zero. Direct computation remained fastest.
 
 A smaller expression can save formal operations while total CPU rises. The financial workload, physical organization and polynomial study use different controls. None establishes a general application speedup, energy benefit, spontaneous learning or a new theorem.
 
@@ -31,3 +33,9 @@ The browser demonstrates interventions on synthetic examples. A local receipt ca
 ## Audit of the original assignment
 
 The first two comparisons scheduled opposite families. Under that promise 29 measurements from a single recipient panel sufficed to reproduce the imported forecast using the same target observations. At 32 observations, a conventional pair-first rule tied 95 whole solves with 576 wrong predictions. The [full audit](../studies/learning/FINDINGS.md) separates this reanalysis from a later 256-history study. That study records 81 matched successes and 642 wrong answers on switched targets. [Inspect all outcomes](../studies/learning/explore.html) or run `python3.11 -B tools/check_learning.py` at the Research root. Neither comparison changes the original denominator.
+
+## A discovery rate and a computation budget
+
+[Cycle 20](../cycle-20.html#rate) measured later-used forms per history and divided the count by total CPU seconds. More forms per second can coexist with greater total cost. Raw search (B) and guided search (C) began with the same inherited state and could both apply earlier rules. B proposed new rules from the original proof steps. C could also inspect rewritten expressions. The conventional composer (D) had the same evidence and ranked proposals by cost. Direct verification built no library. The study charged all four methods for the shared history. The rate test required a positive lower bound in both paired 95% intervals for C minus B.
+
+The main comparison covers one algebra system. Cycle 19 kept its original inconclusive result. Cycle 20 used fresh histories. In a separate experiment, trying discovery selectively cost 38.07% and 43.39% more CPU than the fastest conventional choices. Later use alone cannot establish savings or general self-improvement.

@@ -1,0 +1,635 @@
+{
+  "id": 19,
+  "date": "2026-12-20",
+  "question": "Can a rule learned yesterday help a machine discover a different rule today?",
+  "status": "Recorded · bounded effect, replication criterion missed",
+  "scope": "Two familiar ways to factor a sum helped the solver spot a larger pattern. Removing either rule made the proposal disappear. The solver still answered the original question correctly.",
+  "finding": "Earlier rules enabled a proposal on 34 occasions. In 15 of those cases the solver used the rule later. Guided search cost more CPU than raw search, and the repeat left the discovery rate gain uncertain.",
+  "example": "The solver combined xy + zy → (x + z)y and xy + xz → x(y + z). It proposed (ab + cb) + (ad + cd) + e → (a + c)(b + d) + e. The exact expansion on both sides is ab + ad + cb + cd + e. The new rule ran on five later tasks. The conventional composer also found and used it.",
+  "method": "People supplied structured algebra tasks, integer arithmetic, the expression grammar, the search for equal intermediate values, placeholder substitution, the shortening test, exact polynomial proof, the interpreter, search order and memory limits. The solver chose the specific parents and proposed the combined rule while solving a different problem. Each search could propose up to four candidates per task.",
+  "limitation": "The removal result concerns a particular search under a fixed budget. Familiar identities can be found in other ways. Later use does not measure net savings. The evidence leaves general self-improvement and a consistent economic advantage open.",
+  "next": "Can a solver skip costly proposals that will never help again?",
+  "reproduction": "Recorded internal study. Separate internal checks covered frozen answers, proof steps and interventions. The task author and grader were separate from the learner. The extracts support arithmetic checks. Full independent reproduction needs the unpublished workloads and grading records. External replication remains open.",
+  "denominator": "Each cohort had six independent pairs of histories. Each pair shared a beginning and then faced two continuations. Per cohort, 48 shared prefix positions and 156 target positions covered 168 different request IDs. Four passes over the prefix plus five target passes for each of eight methods gave 6,432 repeated answer checks per cohort. All 12,864 answers were exact, with zero errors or abstentions. Separate intervention checks are excluded.",
+  "comparators": "Raw search (B) and guided search (C) started from the same learned state and could both use the rules to solve tasks. B proposed rules from the original proof trace. C could also propose rules from rewritten expressions. All 312 original target traces matched. A conventional alternative (D) used the same information and ranked proposals greedily by cost. Direct verification built no new library.",
+  "metrics": [
+    {
+      "panel": "First",
+      "positions": 204,
+      "distinct_ids": 168,
+      "histories": 12,
+      "independent_pairs": 6,
+      "shared_prefix_positions": 48,
+      "target_positions": 156,
+      "repeated_answer_checks": 6432,
+      "matched_traces": 156,
+      "best_conventional": "direct",
+      "common_cpu_ms": 62.959,
+      "cpu_ms": {
+        "cold": 178.885,
+        "base": 186.001,
+        "guided": 196.035,
+        "conventional": 200.525,
+        "remove": 188.988,
+        "irrelevant": 187.709,
+        "restored": 196.531,
+        "direct": 127.558
+      },
+      "distinct_by_history": {
+        "cold": 169,
+        "base": 175,
+        "guided": 187,
+        "conventional": 190,
+        "remove": 172,
+        "irrelevant": 173,
+        "restored": 187,
+        "direct": 0
+      },
+      "later_used_by_history": {
+        "cold": 22,
+        "base": 22,
+        "guided": 28,
+        "conventional": 26,
+        "remove": 22,
+        "irrelevant": 22,
+        "restored": 28,
+        "direct": 0
+      },
+      "useful_per_cpu_second": {
+        "cold": 122.98,
+        "base": 118.28,
+        "guided": 142.83,
+        "conventional": 129.66,
+        "remove": 116.41,
+        "irrelevant": 117.2,
+        "restored": 142.47,
+        "direct": 0.0
+      },
+      "guided_vs_raw_pct": 20.76,
+      "guided_comparisons": {
+        "base": {
+          "difference_per_second": 24.55,
+          "interval95_per_second": [
+            4.328,
+            47.187
+          ],
+          "extra_cpu_pct": 5.39
+        },
+        "conventional": {
+          "difference_per_second": 13.17,
+          "interval95_per_second": [
+            1.927,
+            34.539
+          ],
+          "extra_cpu_pct": -2.24
+        },
+        "direct": {
+          "difference_per_second": 142.83,
+          "interval95_per_second": [
+            73.426,
+            216.007
+          ],
+          "extra_cpu_pct": 53.68
+        }
+      },
+      "proposed": 253,
+      "verified": 195,
+      "rejected": 58,
+      "unused": 159,
+      "composed_events": 23,
+      "also_in_raw": 1,
+      "without_matched_control": 4,
+      "parent_enabled_events": 18,
+      "later_used_enabled_events": 7,
+      "finance": {
+        "repeated_calculations": 396,
+        "denials": 18,
+        "cpu_ms": {
+          "moment-guided": 3102.599,
+          "moment-all": 2921.709,
+          "moment-frequency": 3099.1,
+          "direct": 3648.247
+        }
+      },
+      "physical": {
+        "worlds": 64,
+        "exposure": 8,
+        "full_output_cpu_ms": {
+          "literal": 2405.733,
+          "gauge-dense": 1832.282,
+          "gauge-sparse": 1219.303,
+          "gauge-hybrid": 1330.44
+        },
+        "history_specific": false,
+        "interaction": {
+          "mean": 0.096,
+          "low": -0.123,
+          "high": 0.323
+        },
+        "spatialSaving": {
+          "mean": 1.874,
+          "low": 1.126,
+          "high": 2.642
+        }
+      },
+      "enabled_classes_in_cohort": 10,
+      "reused_enabled_classes_in_cohort": 4,
+      "later_enabled_applications": 42,
+      "recorded_examples": [
+        {
+          "case": "earlier-discovery-reacquired-by-base",
+          "trigger_position": 1,
+          "fixed_trace": {
+            "base": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 78,
+              "extra_proof_work_units": null
+            },
+            "guided": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 244,
+              "extra_proof_work_units": 38
+            },
+            "remove": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 67,
+              "extra_proof_work_units": null
+            },
+            "irrelevant": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 233,
+              "extra_proof_work_units": 38
+            },
+            "restored": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 838,
+              "extra_proof_work_units": 38
+            },
+            "remove-0": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 76,
+              "extra_proof_work_units": null
+            },
+            "remove-1": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 68,
+              "extra_proof_work_units": null
+            }
+          },
+          "continuation": {
+            "cold": {
+              "tasks": 16,
+              "first_admission": 2,
+              "applications": 20,
+              "target_body_cpu_ms": 7.005
+            },
+            "base": {
+              "tasks": 16,
+              "first_admission": 2,
+              "applications": 20,
+              "target_body_cpu_ms": 7.042
+            },
+            "guided": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 22,
+              "target_body_cpu_ms": 8.205
+            },
+            "conventional": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 22,
+              "target_body_cpu_ms": 8.26
+            },
+            "remove": {
+              "tasks": 16,
+              "first_admission": 2,
+              "applications": 20,
+              "target_body_cpu_ms": 7.096
+            },
+            "irrelevant": {
+              "tasks": 16,
+              "first_admission": 2,
+              "applications": 20,
+              "target_body_cpu_ms": 7.094
+            },
+            "restored": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 22,
+              "target_body_cpu_ms": 8.173
+            },
+            "direct": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 1.166
+            }
+          }
+        },
+        {
+          "case": "parent-not-needed",
+          "trigger_position": 20,
+          "fixed_trace": {
+            "base": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1191,
+              "extra_proof_work_units": 0
+            },
+            "guided": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1251,
+              "extra_proof_work_units": 88
+            },
+            "remove": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1380,
+              "extra_proof_work_units": 0
+            },
+            "irrelevant": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1249,
+              "extra_proof_work_units": 88
+            },
+            "restored": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 2059,
+              "extra_proof_work_units": 88
+            },
+            "remove-0": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1056,
+              "extra_proof_work_units": 0
+            },
+            "remove-1": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 1047,
+              "extra_proof_work_units": 0
+            }
+          },
+          "continuation": {
+            "cold": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 15.751
+            },
+            "base": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 15.966
+            },
+            "guided": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 19.714
+            },
+            "conventional": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 24.784
+            },
+            "remove": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 20.616
+            },
+            "irrelevant": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 16.507
+            },
+            "restored": {
+              "tasks": 20,
+              "first_admission": 20,
+              "applications": 0,
+              "target_body_cpu_ms": 21.554
+            },
+            "direct": {
+              "tasks": 20,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 6.299
+            }
+          }
+        }
+      ]
+    },
+    {
+      "panel": "Replication",
+      "positions": 204,
+      "distinct_ids": 168,
+      "histories": 12,
+      "independent_pairs": 6,
+      "shared_prefix_positions": 48,
+      "target_positions": 156,
+      "repeated_answer_checks": 6432,
+      "matched_traces": 156,
+      "best_conventional": "direct",
+      "common_cpu_ms": 62.589,
+      "cpu_ms": {
+        "cold": 172.175,
+        "base": 180.004,
+        "guided": 187.543,
+        "conventional": 189.893,
+        "remove": 180.752,
+        "irrelevant": 178.757,
+        "restored": 185.026,
+        "direct": 124.219
+      },
+      "distinct_by_history": {
+        "cold": 153,
+        "base": 159,
+        "guided": 171,
+        "conventional": 173,
+        "remove": 155,
+        "irrelevant": 157,
+        "restored": 171,
+        "direct": 0
+      },
+      "later_used_by_history": {
+        "cold": 20,
+        "base": 20,
+        "guided": 25,
+        "conventional": 24,
+        "remove": 20,
+        "irrelevant": 20,
+        "restored": 25,
+        "direct": 0
+      },
+      "useful_per_cpu_second": {
+        "cold": 116.16,
+        "base": 111.11,
+        "guided": 133.3,
+        "conventional": 126.39,
+        "remove": 110.65,
+        "irrelevant": 111.88,
+        "restored": 135.12,
+        "direct": 0.0
+      },
+      "guided_vs_raw_pct": 19.98,
+      "guided_comparisons": {
+        "base": {
+          "difference_per_second": 22.19,
+          "interval95_per_second": [
+            -1.799,
+            50.625
+          ],
+          "extra_cpu_pct": 4.19
+        },
+        "conventional": {
+          "difference_per_second": 6.92,
+          "interval95_per_second": [
+            1.767,
+            15.246
+          ],
+          "extra_cpu_pct": -1.24
+        },
+        "direct": {
+          "difference_per_second": 133.3,
+          "interval95_per_second": [
+            74.461,
+            198.128
+          ],
+          "extra_cpu_pct": 50.98
+        }
+      },
+      "proposed": 228,
+      "verified": 183,
+      "rejected": 45,
+      "unused": 146,
+      "composed_events": 20,
+      "also_in_raw": 0,
+      "without_matched_control": 4,
+      "parent_enabled_events": 16,
+      "later_used_enabled_events": 8,
+      "finance": {
+        "repeated_calculations": 396,
+        "denials": 18,
+        "cpu_ms": {
+          "moment-guided": 3114.601,
+          "moment-all": 2908.986,
+          "moment-frequency": 3105.586,
+          "direct": 3675.646
+        }
+      },
+      "physical": {
+        "worlds": 64,
+        "exposure": 8,
+        "full_output_cpu_ms": {
+          "literal": 2409.707,
+          "gauge-dense": 1807.773,
+          "gauge-sparse": 1186.172,
+          "gauge-hybrid": 1307.278
+        },
+        "history_specific": false,
+        "interaction": {
+          "mean": -0.029,
+          "low": -0.212,
+          "high": 0.157
+        },
+        "spatialSaving": {
+          "mean": 1.716,
+          "low": 1.129,
+          "high": 2.331
+        }
+      },
+      "enabled_classes_in_cohort": 8,
+      "reused_enabled_classes_in_cohort": 5,
+      "later_enabled_applications": 30,
+      "recorded_examples": [
+        {
+          "case": "parent-enabled-and-used",
+          "trigger_position": 1,
+          "fixed_trace": {
+            "base": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 121,
+              "extra_proof_work_units": null
+            },
+            "guided": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 301,
+              "extra_proof_work_units": 51
+            },
+            "remove": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 88,
+              "extra_proof_work_units": null
+            },
+            "irrelevant": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 548,
+              "extra_proof_work_units": 51
+            },
+            "restored": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 317,
+              "extra_proof_work_units": 51
+            },
+            "remove-0": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 105,
+              "extra_proof_work_units": null
+            },
+            "remove-1": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 106,
+              "extra_proof_work_units": null
+            }
+          },
+          "continuation": {
+            "cold": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 5.12
+            },
+            "base": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 5.852
+            },
+            "guided": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 5,
+              "target_body_cpu_ms": 6.384
+            },
+            "conventional": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 5,
+              "target_body_cpu_ms": 7.607
+            },
+            "remove": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 5.989
+            },
+            "irrelevant": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 6.1
+            },
+            "restored": {
+              "tasks": 16,
+              "first_admission": 1,
+              "applications": 5,
+              "target_body_cpu_ms": 6.813
+            },
+            "direct": {
+              "tasks": 16,
+              "first_admission": null,
+              "applications": 0,
+              "target_body_cpu_ms": 1.682
+            }
+          },
+          "guided_reuse_positions": [
+            6,
+            7,
+            11,
+            12,
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "application": "In two separate synthetic financial workflows, six methods each ran three times. Each workflow had 22 calculations and one access denial. The 792 repeated calculations were exact and all 36 denials held. Computing all the summaries up front was fastest. The proposed method cost 6.19% and 7.07% more CPU than that conventional method. It did not qualify for deployment.",
+  "physical": "Two groups of 64 simulated worlds showed lower activity when the spatial arrangement stayed intact. Matching past exposure to future work gave no reliable advantage. Passive geometry did not establish history-specific learning. Physical energy was not measured.",
+  "pooled_events": {
+    "parent_enabled": 34,
+    "later_used": 15,
+    "classes": 15,
+    "later_used_classes": 6,
+    "later_applications": 72
+  },
+  "evidence": [
+    {
+      "source": "Discovery controls and registered decision",
+      "sha256": "dba4e737a11daae3542cacbd54dd7f8c60cab28be865742a0b7cfb57dfa3cc8f"
+    },
+    {
+      "source": "Retrospective audit of Cycle 18",
+      "sha256": "3bda99613473b66b27ae179534caba56d54260d6a019612cc21775d39faef06d"
+    },
+    {
+      "source": "Discovery grade · first cohort",
+      "sha256": "fd4fd28372f3faa8abc797c2a91e2eaad0c186669ca60b2d35d2874dd13a8fa5"
+    },
+    {
+      "source": "Discovery grade · replication",
+      "sha256": "2869a19492b00275a7631e3fb9e537e6f9bede0f18d1340ebc5574ce4a028a82"
+    },
+    {
+      "source": "Discovery mechanics and accounting",
+      "sha256": "3234f0b4c25bada9c46e85436fcbf31cbdc9efdc073501905ff4217bcc0ef42b"
+    },
+    {
+      "source": "Recorded branch comparisons",
+      "sha256": "8f9a80c1e5942421b5cdfce606bb5072c35da746e0f7a0c53a354c43051cc7a1"
+    },
+    {
+      "source": "Physical study",
+      "sha256": "c3afc143c5c88e6c33c1633825d2bed8ed1536f3c3f81c99c08b26584801aae3"
+    },
+    {
+      "source": "Physical grade · first cohort",
+      "sha256": "4fab92327bf23df2b56b01d1f7125d0fedcf45a01431178911e6977f8f5af28c"
+    },
+    {
+      "source": "Physical grade · replication",
+      "sha256": "276fdcbee093feb7f23e5d67a7352a3700db8fd70c552d471ab571a1694ed21f"
+    },
+    {
+      "source": "Financial comparison",
+      "sha256": "3e033fb51883da0a9eb45087451d8db40649bb23519e58fcfb6b32d7c64170f4"
+    },
+    {
+      "source": "Financial grade · first workflow",
+      "sha256": "f4d147190c659353e78dc207a21ac707692e847942454b9426fe37f453148080"
+    },
+    {
+      "source": "Financial grade · second workflow",
+      "sha256": "8512fa15c3ae54585b18a7e6660f99a5412e9a2743cf6ef6ceb5f569f245feca"
+    },
+    {
+      "source": "Study summary",
+      "sha256": "bd3137ef4682f8f03dcc9690b365e8ebe9cabd0b495bfa969ac0ac01b49105e9"
+    },
+    {
+      "source": "Retrospective count of Cycle 19 events and classes",
+      "sha256": "8713b0e8b710773bcf5eef7a24c65258085f009dcaa6c54b1e7181a3d626bf27"
+    }
+  ]
+}

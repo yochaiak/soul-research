@@ -1,0 +1,719 @@
+{
+  "id": 20,
+  "date": "2026-12-20",
+  "question": "Can a solver find more useful rules and still spend more time?",
+  "status": "Recorded · discovery rate replicated against raw search, cost tests failed",
+  "scope": "Two earlier rules helped the solver find a shortcut one task sooner. A conventional method with the same information found it just as soon. Which approach used the least CPU?",
+  "finding": "Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.",
+  "example": "The solver first learned to simplify a(b+c) − ab to ac and to factor xy + xz as x(y+z). It combined them into a(b+c) − ab + ad → a(c+d). Expanding both sides gives ac + ad. Removing either parent blocked this proposal on the first task. Deleting two unused rules preserved it. Restoring the parents brought it back. Raw search found the rule on task two. Guided search used it 17 times across 10 later tasks in one continuation and four times across two in the other.",
+  "method": "People supplied the integer grammar, exact polynomial checker, search order, way to abstract expressions and limits on work and storage. The solver chose the particular earlier rules and proposed a shorter expression. Both searches could retain 16 rules and check up to four proposed proofs per task. A useful discovery is a new rule form that runs on a later task. Count it once per history, allowing consistent renaming of variables while keeping operators and order. Exclude earlier rules and assigned equations.",
+  "limitation": "The main comparison covers one algebra system. Cycle 19 kept its original inconclusive result. Cycle 20 used fresh histories. In a separate experiment, trying discovery selectively cost 38.07% and 43.39% more CPU than the fastest conventional choices. Later use alone cannot establish savings or general self-improvement.",
+  "next": "Can a solver reuse a structure when the task changes enough to defeat an ordinary cache?",
+  "reproduction": "Recorded local studies. Separate internal graders checked frozen answers and proof records. The published extract supports checks of the arithmetic. A full rerun needs unpublished workloads, code and receipts. External replication remains open. No software release changed.",
+  "denominator": "Each new cohort contained 24 independent pairs of histories. Each pair shared a beginning and had two possible futures. Per cohort, 192 initial positions ran four times and 624 target positions ran five times under each of eight methods. All 51,456 repeated answer checks across both cohorts passed. Parent removal blocked admission at 136 matched events spanning 36 rule forms. Of these, 63 admissions spanning seven forms led to 299 later applications. The same form can appear in several histories.",
+  "comparators": "Raw search (B) and guided search (C) began with the same inherited state and could both apply earlier rules. B proposed new rules from the original proof steps. C could also inspect rewritten expressions. The conventional composer (D) had the same evidence and ranked proposals by cost. Direct verification built no library. The study charged all four methods for the shared history. The rate test required a positive lower bound in both paired 95% intervals for C minus B.",
+  "metrics": [
+    {
+      "panel": "First",
+      "positions": 816,
+      "distinct_ids": 672,
+      "histories": 48,
+      "independent_pairs": 24,
+      "shared_prefix_positions": 192,
+      "target_positions": 624,
+      "repeated_answer_checks": 25728,
+      "matched_traces": 624,
+      "best_conventional": "direct",
+      "common_cpu_ms": 271.721,
+      "cpu_ms": {
+        "cold": 790.123,
+        "base": 821.782,
+        "guided": 859.082,
+        "conventional": 858.543,
+        "remove": 832.771,
+        "irrelevant": 823.538,
+        "restored": 868.169,
+        "direct": 554.937
+      },
+      "distinct_by_history": {
+        "cold": 662,
+        "base": 685,
+        "guided": 733,
+        "conventional": 757,
+        "remove": 676,
+        "irrelevant": 677,
+        "restored": 733,
+        "direct": 0
+      },
+      "later_used_by_history": {
+        "cold": 81,
+        "base": 81,
+        "guided": 105,
+        "conventional": 97,
+        "remove": 81,
+        "irrelevant": 81,
+        "restored": 105,
+        "direct": 0
+      },
+      "useful_per_cpu_second": {
+        "cold": 102.516,
+        "base": 98.566,
+        "guided": 122.223,
+        "conventional": 112.982,
+        "remove": 97.266,
+        "irrelevant": 98.356,
+        "restored": 120.944,
+        "direct": 0.0
+      },
+      "guided_vs_raw_pct": 24.0,
+      "guided_comparisons": {
+        "base": {
+          "extra_cpu_pct": 4.54,
+          "cpu_saving_interval95_ms": [
+            -54.729,
+            -21.799
+          ],
+          "difference_per_second": 23.657,
+          "interval95_per_second": [
+            13.504,
+            34.723
+          ]
+        },
+        "conventional": {
+          "extra_cpu_pct": 0.06,
+          "cpu_saving_interval95_ms": [
+            -8.646,
+            7.971
+          ],
+          "difference_per_second": 9.241,
+          "interval95_per_second": [
+            1.435,
+            19.207
+          ]
+        },
+        "direct": {
+          "extra_cpu_pct": 54.81,
+          "cpu_saving_interval95_ms": [
+            -346.955,
+            -264.825
+          ]
+        }
+      },
+      "proposed": 979,
+      "verified": 768,
+      "rejected": 211,
+      "unused": 628,
+      "composed_events": 82,
+      "also_in_raw": 0,
+      "without_matched_control": 12,
+      "parent_enabled_events": 70,
+      "later_used_enabled_events": 33,
+      "enabled_classes_in_cohort": 22,
+      "reused_enabled_classes_in_cohort": 6,
+      "later_enabled_applications": 163,
+      "rate_gate": true,
+      "payback_gate": false,
+      "competitive_gate": false,
+      "economics": {
+        "independent_pairs": 24,
+        "histories": 48,
+        "shared_prefix_positions": 192,
+        "target_positions": 760,
+        "distinct_ids": 808,
+        "repeated_answer_checks": 38080,
+        "cpu_ms": {
+          "legacy-direct": 300.921,
+          "legacy-conventional": 735.895,
+          "fast-off": 293.074,
+          "fast-cache": 290.436,
+          "always": 457.095,
+          "threshold": 414.545,
+          "selective-base": 410.521,
+          "selective-guided": 401.004
+        },
+        "useful_target_classes": {
+          "legacy-direct": 0,
+          "legacy-conventional": 109,
+          "fast-off": 0,
+          "fast-cache": 0,
+          "always": 94,
+          "threshold": 79,
+          "selective-base": 56,
+          "selective-guided": 69
+        },
+        "attempts": 280,
+        "attempts_without_admission": 134,
+        "admissions": 264,
+        "unused_admissions": 147,
+        "rejected_false": 85,
+        "matching_flag_audit_errors": 45,
+        "best_conventional": "fast-cache",
+        "selective_guided_extra_cpu_pct": {
+          "fast-cache": 38.07,
+          "fast-off": 36.83,
+          "threshold": -3.27,
+          "selective-base": -2.32,
+          "always": -12.27
+        },
+        "mean_pair_saving_vs_best_ms": -4.607,
+        "mean_pair_saving_interval95_ms": [
+          -5.341,
+          -3.889
+        ],
+        "break_even_histories_vs_fast_off": 0,
+        "shared_decision": {
+          "shared_tasks": 6,
+          "decision_position": 4,
+          "attempted": true,
+          "prior_observations": 2,
+          "observed_work_units": 1505,
+          "futures": [
+            {
+              "tasks": 15,
+              "selective_cpu_ms": 4.673,
+              "fast_off_cpu_ms": 3.881,
+              "saving_vs_fast_off_ms": -0.792
+            },
+            {
+              "tasks": 34,
+              "selective_cpu_ms": 20.282,
+              "fast_off_cpu_ms": 12.41,
+              "saving_vs_fast_off_ms": -7.871
+            }
+          ]
+        },
+        "recorded_loss": {
+          "trigger_position": 24,
+          "applications": 4,
+          "allocated_acquisition_ns": 106333,
+          "local_proof_saving_ns": 6000,
+          "conditional_net_saving_ns": -100333
+        }
+      },
+      "physical": {
+        "worlds": 64,
+        "exposure_blocks": 4,
+        "future_pulses": 8,
+        "verified_future_probes": 4864,
+        "exact_output_comparisons": 3840,
+        "matched_activity_pct": 22.089,
+        "crossed_activity_pct": 29.161,
+        "crossed_minus_matched_pp": {
+          "mean": 7.072,
+          "interval95": [
+            6.302,
+            7.88
+          ]
+        },
+        "shuffled_minus_matched_pp": {
+          "mean": 4.034,
+          "interval95": [
+            2.62,
+            5.411
+          ]
+        },
+        "progression_pp": {
+          "mean": 0.008,
+          "interval95": [
+            0.0,
+            0.025
+          ]
+        },
+        "contrast_lost_under_permutation_pp": {
+          "mean": 6.655,
+          "interval95": [
+            5.374,
+            7.918
+          ]
+        },
+        "longer_crossed_minus_matched_pp": {
+          "mean": 3.459,
+          "interval95": [
+            2.634,
+            4.311
+          ]
+        },
+        "qualified": false,
+        "full_output_cpu_ms": {
+          "literal": 2002.463,
+          "dense-gauge": 1749.528,
+          "packed-gauge": 604.429
+        }
+      },
+      "finance": {
+        "repeated_turns": 621,
+        "repeated_calculations": 594,
+        "denials": 27,
+        "current_citations": 1782,
+        "verified_moment_values": 669,
+        "best_conventional": "moment-all",
+        "cpu_ms": {
+          "direct": 3620.8,
+          "c18": 3208.461,
+          "moment-demand": 3171.475,
+          "moment-all": 2919.268,
+          "moment-frequency": 3270.654,
+          "moment-guided": 3187.939,
+          "moment-threshold": 2978.645,
+          "moment-selective-base": 2983.058,
+          "moment-selective-guided": 3017.924
+        },
+        "extra_cpu_pct": 3.38
+      },
+      "each_single_removal_blocked_admission": 69
+    },
+    {
+      "panel": "Replication",
+      "positions": 816,
+      "distinct_ids": 672,
+      "histories": 48,
+      "independent_pairs": 24,
+      "shared_prefix_positions": 192,
+      "target_positions": 624,
+      "repeated_answer_checks": 25728,
+      "matched_traces": 624,
+      "best_conventional": "direct",
+      "common_cpu_ms": 276.356,
+      "cpu_ms": {
+        "cold": 792.387,
+        "base": 823.391,
+        "guided": 872.862,
+        "conventional": 868.482,
+        "remove": 822.749,
+        "irrelevant": 814.405,
+        "restored": 852.686,
+        "direct": 564.608
+      },
+      "distinct_by_history": {
+        "cold": 638,
+        "base": 656,
+        "guided": 712,
+        "conventional": 730,
+        "remove": 647,
+        "irrelevant": 653,
+        "restored": 712,
+        "direct": 0
+      },
+      "later_used_by_history": {
+        "cold": 73,
+        "base": 73,
+        "guided": 96,
+        "conventional": 95,
+        "remove": 73,
+        "irrelevant": 73,
+        "restored": 96,
+        "direct": 0
+      },
+      "useful_per_cpu_second": {
+        "cold": 92.127,
+        "base": 88.658,
+        "guided": 109.983,
+        "conventional": 109.386,
+        "remove": 88.727,
+        "irrelevant": 89.636,
+        "restored": 112.585,
+        "direct": 0.0
+      },
+      "guided_vs_raw_pct": 24.05,
+      "guided_comparisons": {
+        "base": {
+          "extra_cpu_pct": 6.01,
+          "cpu_saving_interval95_ms": [
+            -66.923,
+            -33.297
+          ],
+          "difference_per_second": 21.325,
+          "interval95_per_second": [
+            10.267,
+            32.902
+          ]
+        },
+        "conventional": {
+          "extra_cpu_pct": 0.5,
+          "cpu_saving_interval95_ms": [
+            -15.523,
+            7.107
+          ],
+          "difference_per_second": 0.597,
+          "interval95_per_second": [
+            -1.616,
+            3.303
+          ]
+        },
+        "direct": {
+          "extra_cpu_pct": 54.6,
+          "cpu_saving_interval95_ms": [
+            -349.677,
+            -270.331
+          ]
+        }
+      },
+      "proposed": 947,
+      "verified": 751,
+      "rejected": 196,
+      "unused": 616,
+      "composed_events": 90,
+      "also_in_raw": 6,
+      "without_matched_control": 18,
+      "parent_enabled_events": 66,
+      "later_used_enabled_events": 30,
+      "enabled_classes_in_cohort": 20,
+      "reused_enabled_classes_in_cohort": 7,
+      "later_enabled_applications": 136,
+      "rate_gate": true,
+      "payback_gate": false,
+      "competitive_gate": false,
+      "economics": {
+        "independent_pairs": 24,
+        "histories": 48,
+        "shared_prefix_positions": 192,
+        "target_positions": 760,
+        "distinct_ids": 808,
+        "repeated_answer_checks": 38080,
+        "cpu_ms": {
+          "legacy-direct": 282.477,
+          "legacy-conventional": 728.923,
+          "fast-off": 300.317,
+          "fast-cache": 294.414,
+          "always": 436.521,
+          "threshold": 395.247,
+          "selective-base": 381.664,
+          "selective-guided": 405.041
+        },
+        "useful_target_classes": {
+          "legacy-direct": 0,
+          "legacy-conventional": 101,
+          "fast-off": 0,
+          "fast-cache": 0,
+          "always": 97,
+          "threshold": 85,
+          "selective-base": 70,
+          "selective-guided": 78
+        },
+        "attempts": 301,
+        "attempts_without_admission": 147,
+        "admissions": 274,
+        "unused_admissions": 147,
+        "rejected_false": 92,
+        "matching_flag_audit_errors": 47,
+        "best_conventional": "legacy-direct",
+        "selective_guided_extra_cpu_pct": {
+          "legacy-direct": 43.39,
+          "fast-off": 34.87,
+          "threshold": 2.48,
+          "selective-base": 6.13,
+          "always": -7.21
+        },
+        "mean_pair_saving_vs_best_ms": -5.107,
+        "mean_pair_saving_interval95_ms": [
+          -8.06,
+          -2.778
+        ],
+        "break_even_histories_vs_fast_off": 3,
+        "shared_decision": {
+          "shared_tasks": 6,
+          "decision_position": 5,
+          "attempted": true,
+          "prior_observations": 2,
+          "observed_work_units": 9959,
+          "futures": [
+            {
+              "tasks": 11,
+              "selective_cpu_ms": 4.961,
+              "fast_off_cpu_ms": 3.304,
+              "saving_vs_fast_off_ms": -1.657
+            },
+            {
+              "tasks": 28,
+              "selective_cpu_ms": 15.42,
+              "fast_off_cpu_ms": 28.3,
+              "saving_vs_fast_off_ms": 12.88
+            }
+          ]
+        },
+        "recorded_loss": {
+          "trigger_position": 21,
+          "applications": 3,
+          "allocated_acquisition_ns": 86750,
+          "local_proof_saving_ns": -15000,
+          "conditional_net_saving_ns": -101750
+        }
+      },
+      "physical": {
+        "worlds": 64,
+        "exposure_blocks": 4,
+        "future_pulses": 8,
+        "verified_future_probes": 4864,
+        "exact_output_comparisons": 3840,
+        "matched_activity_pct": 23.217,
+        "crossed_activity_pct": 29.462,
+        "crossed_minus_matched_pp": {
+          "mean": 6.244,
+          "interval95": [
+            5.32,
+            7.173
+          ]
+        },
+        "shuffled_minus_matched_pp": {
+          "mean": 2.206,
+          "interval95": [
+            0.89,
+            3.498
+          ]
+        },
+        "progression_pp": {
+          "mean": -0.066,
+          "interval95": [
+            -0.251,
+            0.052
+          ]
+        },
+        "contrast_lost_under_permutation_pp": {
+          "mean": 6.215,
+          "interval95": [
+            4.424,
+            8.046
+          ]
+        },
+        "longer_crossed_minus_matched_pp": {
+          "mean": 2.536,
+          "interval95": [
+            1.56,
+            3.532
+          ]
+        },
+        "qualified": false,
+        "full_output_cpu_ms": {
+          "literal": 2069.302,
+          "dense-gauge": 1805.814,
+          "packed-gauge": 601.322
+        }
+      },
+      "finance": {
+        "repeated_turns": 621,
+        "repeated_calculations": 594,
+        "denials": 27,
+        "current_citations": 1782,
+        "verified_moment_values": 669,
+        "best_conventional": "moment-all",
+        "cpu_ms": {
+          "direct": 3666.842,
+          "c18": 3326.519,
+          "moment-demand": 3261.792,
+          "moment-all": 2973.243,
+          "moment-frequency": 3125.478,
+          "moment-guided": 3220.589,
+          "moment-threshold": 3071.019,
+          "moment-selective-base": 3015.923,
+          "moment-selective-guided": 3010.961
+        },
+        "extra_cpu_pct": 1.27
+      },
+      "each_single_removal_blocked_admission": 64,
+      "recorded_examples": [
+        {
+          "case": "long",
+          "trigger_position": 1,
+          "fixed_trace": {
+            "base": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 78
+            },
+            "guided": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 245
+            },
+            "remove-0": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 68
+            },
+            "remove-1": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 64
+            },
+            "remove": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 64
+            },
+            "irrelevant": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 226
+            },
+            "restored": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 294
+            }
+          },
+          "continuation": {
+            "guided": {
+              "tasks": 22,
+              "first_admission": 1,
+              "applications": 17,
+              "tasks_with_reuse": 10,
+              "full_cpu_ms": 23.133
+            },
+            "base": {
+              "tasks": 22,
+              "first_admission": 2,
+              "applications": 15,
+              "tasks_with_reuse": 9,
+              "full_cpu_ms": 22.275
+            },
+            "conventional": {
+              "tasks": 22,
+              "first_admission": 1,
+              "applications": 17,
+              "tasks_with_reuse": 10,
+              "full_cpu_ms": 22.671
+            },
+            "direct": {
+              "tasks": 22,
+              "first_admission": null,
+              "applications": 0,
+              "tasks_with_reuse": 0,
+              "full_cpu_ms": 12.577
+            }
+          }
+        },
+        {
+          "case": "short",
+          "trigger_position": 1,
+          "fixed_trace": {
+            "base": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 79
+            },
+            "guided": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 303
+            },
+            "remove-0": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 67
+            },
+            "remove-1": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 64
+            },
+            "remove": {
+              "generated": false,
+              "admitted": false,
+              "cpu_us": 61
+            },
+            "irrelevant": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 233
+            },
+            "restored": {
+              "generated": true,
+              "admitted": true,
+              "cpu_us": 328
+            }
+          },
+          "continuation": {
+            "guided": {
+              "tasks": 8,
+              "first_admission": 1,
+              "applications": 4,
+              "tasks_with_reuse": 2,
+              "full_cpu_ms": 13.766
+            },
+            "base": {
+              "tasks": 8,
+              "first_admission": 2,
+              "applications": 2,
+              "tasks_with_reuse": 1,
+              "full_cpu_ms": 12.88
+            },
+            "conventional": {
+              "tasks": 8,
+              "first_admission": 1,
+              "applications": 4,
+              "tasks_with_reuse": 2,
+              "full_cpu_ms": 13.258
+            },
+            "direct": {
+              "tasks": 8,
+              "first_admission": null,
+              "applications": 0,
+              "tasks_with_reuse": 0,
+              "full_cpu_ms": 10.329
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "application": "Two separate synthetic Word and CSV workflows each had 22 calculations and one revoked request. Nine methods ran three times. All 1,188 repeated answers were exact. All 54 denials prevented reads. Computing ten summaries up front was fastest. Selective guidance used 3.38% and 1.27% more CPU. The private prototype did not qualify for deployment.",
+  "physical": "In two groups of 64 simulated worlds, matching the earlier phase reduced activity by 7.072 and 6.244 percentage points compared with the opposite phase. Against shuffled histories the differences fell to 4.034 and 2.206 points, below the required five. The effect did not reliably grow with experience. The learning test failed. A conventional packed simulation was fastest. Physical energy was not measured.",
+  "evidence": [
+    {
+      "source": "A · Replication report",
+      "sha256": "33149c79f59461118ac7f5120948a784417ccf85f7bd8f1242c54118c126bec3"
+    },
+    {
+      "source": "A · Aggregate discovery grade",
+      "sha256": "8ae68118ae3890d93672456fa835c5ccebe17f50201351dab2e6e4e34cc7334b"
+    },
+    {
+      "source": "B · Selective discovery report",
+      "sha256": "df4c9791627eeb2472911b5da6fa096f2cc0ac74878f6a5caa579d0476ac3298"
+    },
+    {
+      "source": "B · Recorded rule comparisons",
+      "sha256": "8bbf42cc51a36fa3ad1c9ef038f57fc3d485e5c9a4595a583b073eb87cd20ce6"
+    },
+    {
+      "source": "B · First cost grade",
+      "sha256": "31eab2abd1da9805e780bfdd0db8b9129626f0b0b845d394ae80555829518dd6"
+    },
+    {
+      "source": "B · Second cost grade",
+      "sha256": "01f0630d73080482a671eba6960bbd20e069ce2c5462e698a821308c2a51b022"
+    },
+    {
+      "source": "Simulated activity report",
+      "sha256": "8d45329b409283a453e7f589f98df48d3b6688caac59aad8be300672469d347d"
+    },
+    {
+      "source": "Activity grade · first group",
+      "sha256": "baa6877d5b96778b56811c45e5e0ceba1ec176d16f1f9ac64add825e8bb9eee7"
+    },
+    {
+      "source": "Activity grade · second group",
+      "sha256": "e6c5ebfded073d575f7ef8eacfc9c65c92527f5d7ef214cf1d6b274402c1eee6"
+    },
+    {
+      "source": "Financial workflow report",
+      "sha256": "ec160f81bfc96815e44931907e302fc29cd233317bd23e914d8d32b4ace61fc0"
+    },
+    {
+      "source": "First workflow grade",
+      "sha256": "6bbc0b66e06cb6f95d414ee77a1f2848bb71d8afc700e4b91fced6ee0055081b"
+    },
+    {
+      "source": "Second workflow grade",
+      "sha256": "4cbe801c94b2796ad8bafe55bbd9b6622a7952a3e0ca88c09916f7825b1f98d2"
+    },
+    {
+      "source": "Study summary",
+      "sha256": "0597ac65f9348aa08c075ee67ea2b8f053a559aeb29446c1e5202da3fdd6b42f"
+    },
+    {
+      "source": "A · Prospective protocol",
+      "sha256": "6f4915ad6aeed384b0321b0735f99a9413e82d7a3da7faabfee333b5b73cc7f5"
+    }
+  ]
+}

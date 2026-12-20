@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 18 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 20 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,8 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 20 · Can a solver find more useful rules and still spend more time? | Outside the portable API | [Recorded comparison](../cycle-20.html) · [Data](../catalog/cycle20.json) | Conventional method fastest. No change shipped. |
+| Cycle 19 · Can a rule learned yesterday help a machine discover a different rule today? | Outside the portable API | [Recorded comparison](../cycle-19.html) · [Data](../catalog/cycle19.json) | Conventional method fastest. No deployment. |
 | Cycle 18 · Can a solver find a rule nobody asked for? | Outside the portable API | [Recorded 18 study](../cycle-18.html) · [Data](../catalog/cycle18.json) | Separate application study only |
 | Cycle 17 · Can two shortcuts work together? | Outside the portable API | [Recorded 17 study](../cycle-17.html) · [Data](../catalog/cycle17.json) | Separate application study only |
 | Cycle 16 · Can today’s proof help tomorrow? | Outside the portable API | [Recorded 16 study](../cycle-16.html) · [Data](../catalog/cycle16.json) | Separate application study only |
@@ -29,6 +31,28 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 20
+
+**[Can a solver find more useful rules and still spend more time?](../cycle-20.html)** Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.
+
+The main comparison covers one algebra system. Cycle 19 kept its original inconclusive result. Cycle 20 used fresh histories. In a separate experiment, trying discovery selectively cost 38.07% and 43.39% more CPU than the fastest conventional choices. Later use alone cannot establish savings or general self-improvement.
+
+Two separate synthetic Word and CSV workflows each had 22 calculations and one revoked request. Nine methods ran three times. All 1,188 repeated answers were exact. All 54 denials prevented reads. Computing ten summaries up front was fastest. Selective guidance used 3.38% and 1.27% more CPU. The private prototype did not qualify for deployment.
+
+In two groups of 64 simulated worlds, matching the earlier phase reduced activity by 7.072 and 6.244 percentage points compared with the opposite phase. Against shuffled histories the differences fell to 4.034 and 2.206 points, below the required five. The effect did not reliably grow with experience. The learning test failed. A conventional packed simulation was fastest. Physical energy was not measured.
+
+## Cycle 19
+
+**[Can a rule learned yesterday help a machine discover a different rule today?](../cycle-19.html)** Earlier rules enabled a proposal on 34 occasions. In 15 of those cases the solver used the rule later. Guided search cost more CPU than raw search, and the repeat left the discovery rate gain uncertain.
+
+The 34 cases are admission events under a four-proposal limit. They span 15 different rule structures across both cohorts. The 15 later-used instances cover six structures and 72 applications. The rate uses a different measure, counting new rule classes used later once per history. Guided and raw search found 28 vs 22 in the first cohort and 25 vs 20 in the repeat. The paired 95% interval for the second rate difference crossed zero. Guided search used 5.39% and 4.19% more CPU than raw search, and 53.68% and 50.98% more than direct calculation.
+
+In two separate synthetic financial workflows, six methods each ran three times. Each workflow had 22 calculations and one access denial. The 792 repeated calculations were exact and all 36 denials held. Computing all the summaries up front was fastest. The proposed method cost 6.19% and 7.07% more CPU than that conventional method. It did not qualify for deployment.
+
+Two groups of 64 simulated worlds showed lower activity when the spatial arrangement stayed intact. Matching past exposure to future work gave no reliable advantage. Passive geometry did not establish history-specific learning. Physical energy was not measured.
+
+[Replay the intervention](../cycle-19.html#walkthrough) · [Events and classes](../cycle-19.html#counts) · [Rate intervals](../cycle-19.html#rate) · [Complete CPU](../cycle-19.html#cost) · [Evidence](../cycle-19.html#evidence)
 
 ## Cycle 18
 
