@@ -280,6 +280,7 @@ FILES=[
   "questions.js",
   "reading.css",
   "record-18.1.sha256",
+  "record-18.2.sha256",
   "record.css",
   "reports/composition.md",
   "reports/composition.md.html",

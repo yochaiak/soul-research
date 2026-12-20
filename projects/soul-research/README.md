@@ -8,7 +8,7 @@
 
 **Can intelligence emerge from mathematics alone?** Yochai Akoka started SOUL as an independent, open-source investigation of that question. Here you can inspect a smaller result in full. One machine learns something about how switches interact. Another receives just four bytes and applies that knowledge to a different problem.
 
-[Open the local lab](../../soul-demo.html) · [Browse all 256 histories](../../studies/learning/explore.html) · [Read the audit](../../studies/learning/FINDINGS.md) · [Contribute a check](../../CONTRIBUTING.md) · [Support the work](../../SUPPORT.md)
+[Open the local lab](../../soul-demo.html) · [Browse all 256 histories](../../studies/learning/explore.html) · [Read the audit](../../studies/learning/FINDINGS.md) · [Contribute a check](../../CONTRIBUTING.md) · [Sponsor on GitHub](https://github.com/sponsors/yochaiak)
 
 **Research and SOUL Engine are the first two releases.** Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. SOULDEX follows separately as a local application. No model weights, account or remote service are necessary for this experiment.
 
@@ -106,6 +106,12 @@ The first command checks the [catalog](../../catalog/studies.json) and recompute
 
 ## Help check the result
 
-Try to break the claim with a new controlled comparison. Keep the test separate from its development examples. A reproducible failure is a useful contribution. For those who want to fund open work, the [support guide](../../SUPPORT.md) explains the proposed recurring program. Payments are closed.
+Try to break the claim with a new controlled comparison. Keep the test separate from its development examples. A reproducible failure is a useful contribution.
 
 [Corrections](../../docs/corrections.md) · [Contributing](../../CONTRIBUTING.md) · [Security](../../SECURITY.md) · [Support](../../SUPPORT.md) · [License](../../LICENSE) · [Notices](../../THIRD_PARTY_NOTICES.md)
+
+## Keep SOUL independent
+
+I’m Yochai Akoka. I maintain SOUL independently so you can repeat a study, challenge a result or publish a careful negative result. Sponsorship gives me time for that work. The code and evidence are open to everyone.
+
+[Monthly support](https://github.com/sponsors/yochaiak?frequency=recurring) · [Give once](https://github.com/sponsors/yochaiak?frequency=one-time) · [Sponsor as an organization](https://yochaiak.github.io/soul-research/support.html#organization) · [How support helps](https://yochaiak.github.io/soul-research/support.html)
