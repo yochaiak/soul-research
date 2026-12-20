@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="29d3b35aac460657c0029f7d933a5cf91bb977405e5c05d0901e6b27271fa260", "extended study record")
+    require(digest(CATALOG)=="50355aed41668feb2c59e31b5f4b52742c2d3fac24f156a27c92686a17185335", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -242,6 +242,72 @@ def study_record():
         require(g["worlds"] == g["exact_predictor_matches"] == 36 and not g["qualified"] and
                 g["crossed_minus_matched_pp"]["mean"] == (-2.588,-7.637)[i] and
                 g["shuffled_minus_matched_pp"]["interval95"][1] < 0, "21 steady activity")
+    panels = read("catalog/cycle22.json")["metrics"]
+    require(len(panels) == 2 and sum(p["repeated_answer_checks"] for p in panels) == 222880, "22 repeated answers")
+    for i,p in enumerate(panels):
+        cpu = p["cpu_ms"]
+        require(p["histories"] == p["independent_pairs"]*2 == 32 and
+                (p["positions"],p["distinct_ids"],p["requests"],p["distinct_requests"]) == (142,110,2786,2146)
+                and p["requests"]*len(cpu)*(3+1+1) == p["repeated_answer_checks"] == 111440, "22 denominators")
+        require(len(cpu) == 8 and min(cpu,key=cpu.get) == p["best_conventional"] == "direct"
+                and p["losses_vs_direct"] == 31, "22 comparator and losses")
+        for key,method,ref in (
+            ("guided_vs_direct","certificate-guided","direct"),
+            ("guided_vs_unguided","certificate-guided","certificate-unguided"),
+            ("always_vs_disabled","certificate-always","certificate-disabled"),
+            ("template-only_vs_direct","template-only","direct"),
+        ):
+            c = p["comparisons"][key]
+            delta = cpu[ref]-cpu[method]
+            lo,hi = c["interval95_ms"]
+            require(round(100*delta/cpu[ref],2 if ref=="direct" else 3) == c["saving_pct"]
+                    and abs(delta/p["independent_pairs"]-c["mean_pair_saving_ms"]) <= .000051
+                    and lo < c["mean_pair_saving_ms"] < hi, "22 paired cost arithmetic")
+            require(lo < 0 and ((hi > 0) == (ref != "direct" or (method == "template-only" and i == 1))),
+                    "22 direction and uncertainty")
+        require(p["comparisons"]["guided_vs_direct"]["saving_pct"] == (-25.65,-21.08)[i]
+                and p["comparisons"]["guided_vs_unguided"]["saving_pct"] == (-.476,.043)[i], "22 economic result")
+        for key in ("guided","template","incremental","witness","always","fixed"):
+            x = p[key]
+            require(x["attempts"] == x["accepted"]+x["rejected"] and
+                    x["cross_version_negative"]+x["cross_version_positive"] == x["cross_version"] <= x["accepted"]
+                    and x["distinct_shapes"] <= x["cross_version"], "22 reuse events")
+        positive, guided = p["template"], p["guided"]
+        require(positive["cross_version_positive"] == 57 and positive["distinct_shapes"] == 24+i
+                and p["incremental"]["cross_version_positive"] == 42
+                and p["witness"]["cross_version_negative"] == (248,282)[i], "22 transfer controls")
+        require(guided["cross_version"] == guided["cross_version_negative"] == 52 and
+                guided["accepted"] == (55,60)[i] and guided["never_used"] == (700,705)[i] and
+                guided["retained_positive"]+guided["retained_negative"]-guided["never_used"] == (26,33)[i]
+                and guided["incomplete_rejected"] == (3,1)[i], "22 capture and rejection")
+        e,failed,w = p["recorded_example"],p["rejected_example"],p["witness_example"]
+        require(e["equivalent"] and e["states"] == 135 and e["expanded_rows"] == 2*e["relation_pairs"] == 24
+                and e["transitions"] == 48 and e["frontier"] == 2
+                and e["expanded_rows"]+e["frontier"] == e["mapped"] == e["states"]-e["omitted"] == 26
+                and e["replay_work"] == 74 and e["direct_merges"]+e["direct_successors"] == e["direct_work"] == 36,
+                "22 local support")
+        require(failed["reason"] == "output-conflict" and failed["fallback_exact"] and not failed["equivalent"]
+                and w["word"] == ([1,0,1,0],[1,1])[i] and w["separated_labels"] == ([3,0],[1,3])[i]
+                and w["stale_labels"] == ([3,3],[0,0])[i], "22 adverse examples")
+        g = p["physical"]
+        require(not g["qualified"] and g["worlds"] == g["reset_equal_worlds"] == 32 and g["pairs"] == 192
+                and g["changed_cycle"] == (122,162)[i] and g["changed_activity"] == (99,137)[i]
+                and g["verified_future_probes"] == 1344 and g["raw_output_checks"] == 1120
+                and g["resolved_orbits"] == 1024, "22 geometry denominator")
+        for phase,means in (("late",((.343,-2.377,.648),(-.199,-.417,-.322))),
+                            ("recurrent",((.365,-2.363,.677),(-.184,-.399,-.298)))):
+            for k,v in zip(("crossed_minus_matched_pp","shuffled_minus_matched_pp","geometry_residual_pp"),means[i],strict=True):
+                c = g[phase][k]
+                require(c["mean"] == v and c["interval95"][0] < min(v,0) and c["interval95"][1] > max(v,0),
+                        "22 activity comparisons")
+        same = g["full_output_cpu_ms"]
+        require(min(same,key=same.get) == "packed-memo" and same["packed-memo"] == (336.780,348.020)[i]
+                and all(abs(x-g["median_before_rounding_ms"][k]) <= .00050001 for k,x in same.items()),
+                "22 complete output cost")
+    item = panels[1]["physical"]["recorded_geometry"]
+    require((item["side"],item["attempts"],item["switches"],item["sites_changed"]) == (6,144,37,16)
+            and item["activity_before"] == 1 and item["activity_after"] == .5 and item["joint_period"] == 3,
+            "22 geometry example")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -333,6 +399,44 @@ def explain21():
     print("These extracts support arithmetic checks. Full outside reproduction remains open.")
 
 
+def explain22():
+    """Read selected Cycle 22 results and check their arithmetic without running the original studies."""
+    panels = read("catalog/cycle22.json")["metrics"]
+    print("Cycle 22 · recorded comparisons · arithmetic only")
+    print("Savings equal reference CPU minus candidate CPU. A negative value means extra cost.")
+    for p in panels:
+        cpu = p["cpu_ms"]
+        print(f'{p["panel"]} · {p["requests"]:,} requests × {len(cpu)} methods × (3 timed + 1 audit + 1 memory)'
+              f' = {p["repeated_answer_checks"]:,} repeated answer checks')
+        print(f'  Positive templates verified {p["template"]["cross_version_positive"]} cross-version requests.'
+              f' The guided solver verified {p["guided"]["cross_version_negative"]} cross-version counterexamples.')
+        print("  Shape counts sum within-history distinct counts. Several requests can share a proof.")
+        for key,method,ref in (
+            ("guided_vs_direct","certificate-guided","direct"),
+            ("guided_vs_unguided","certificate-guided","certificate-unguided"),
+            ("always_vs_disabled","certificate-always","certificate-disabled"),
+            ("template-only_vs_direct","template-only","direct"),
+        ):
+            c = p["comparisons"][key]
+            lo,hi = c["interval95_ms"]
+            print(f"  {method} vs {ref} · {cpu[method]:.3f} vs {cpu[ref]:.3f} ms · saving {c['saving_pct']:+g}%")
+            print(f'    Mean per pair {c["mean_pair_saving_ms"]:+.4f} ms · recorded 95% interval [{lo:+.4f}, {hi:+.4f}]')
+        e = p["recorded_example"]
+        print(f'  Local proof · {e["expanded_rows"]} expanded rows + {e["frontier"]} endpoints out of {e["states"]}.'
+              f' Direct verification also skipped the other {e["omitted"]} states.')
+        g = p["physical"]
+        print(f'  Separate simulation · activity changed in {g["changed_activity"]}/{g["pairs"]} comparisons'
+              f' sharing {g["worlds"]} worlds. Packed memoization used {g["full_output_cpu_ms"]["packed-memo"]:.3f} ms.')
+        for window in ("late","recurrent"):
+            for key,c in g[window].items():
+                lo,hi = c["interval95"]
+                print(f'    {window} · {key} · {c["mean"]:+.3f} pp · recorded 95% interval [{lo:+.3f}, {hi:+.3f}]')
+    print("Direct verification used the least CPU. The guided solver missed the registered 5% threshold.")
+    print("Repeating the same deterministic drive after 16 blocks follows the original orbit at a later phase.")
+    print("The eventual mean equals reset. Matched history failed the registered benefit tests.")
+    print("Full reproduction requires unpublished records. No physical energy was measured.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -361,6 +465,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-19", action="store_true", help="show Cycle 19 arithmetic and interpreted checks")
     parser.add_argument("--explain-20", action="store_true", help="show Cycle 20 arithmetic and interpreted checks")
     parser.add_argument("--explain-21", action="store_true", help="show Cycle 21 arithmetic and interpreted checks")
+    parser.add_argument("--explain-22", action="store_true", help="show Cycle 22 arithmetic and interpreted checks")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -369,5 +474,7 @@ if __name__ == "__main__":
         explain20()
     if args.explain_21:
         explain21()
+    if args.explain_22:
+        explain22()
     if args.regrade:
         regrade()

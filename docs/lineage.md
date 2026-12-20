@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 21** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 22** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -76,3 +76,11 @@ Recorded local studies. Separate internal graders checked frozen answers and pro
 Reusing the earlier description cut total CPU by 11.23% and 9.94% when both methods had to classify the full process. For the questions actually asked, direct verification was fastest. Even selective reuse used 14.75% and 12.39% more CPU than direct verification.
 
 Separate internal graders checked frozen answers, partitions and accepted maps. These aggregates support arithmetic checks. Full reproduction requires unpublished inputs, programs and receipts. No outside replication has been reported. [Selected measurements and fingerprints](../catalog/cycle21.json).
+
+## A proof for a single question
+
+[Cycle 22](../cycle-22.html) follows the whole-system comparison in Cycle 21. A smaller certificate can establish that two selected states agree, or one input sequence can show where their outputs differ. People supplied the finite graphs, actions, output rules, proof language, storage limits, selection procedures and exact checks. Experience supplied the particular relations, separating sequences and feedback on their reuse. A positive proof must match current outputs and account for every successor. A negative proof needs one action sequence that ends with different outputs. All methods still read and validated the input.
+
+A solver restricted to positive templates verified 57 requests across versions in each cohort. The guided solver reused only counterexamples. It used 25.65% and 21.08% more CPU than direct verification, the fastest method in both cohorts.
+
+An independent internal grader compared sealed responses with separately prepared answers and checked proof provenance, rejection and fallback. These extracts support arithmetic checks. Full reproduction requires unpublished inputs, programs and receipts. No outside replication has been reported. [Selected measurements and fingerprints](../catalog/cycle22.json).
