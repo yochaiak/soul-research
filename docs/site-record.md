@@ -1,6 +1,6 @@
-# Website edition · record-22.1
+# Website edition · record-23.1
 
-The [research timeline](../updates.html) runs through Cycle 22. This is an editorial edition, separate from the Engine API and the signed software releases. The current pages contain summaries and recorded replays. Website changes do not update your software.
+The [research timeline](../updates.html) runs through Cycle 23. This is an editorial edition, separate from the Engine API and the signed software releases. The current pages contain summaries and recorded replays. Website changes do not update your software.
 
 [Cycle 19](../cycle-19.html) adds a recorded removal and restoration comparison, [selected evidence](../catalog/cycle19.json) and revised documentation. The separate [record-18.1 website](https://github.com/yochaiak/soul-research/tree/653a60c78d0f0cb9089313abfbbbd503c2a78d7b) and [its Research sources](https://github.com/yochaiak/soul-research/tree/4adab8c85341734a183c3eddc9fc1895b4947d14) remain available. Verify the [previous inventory](https://yochaiak.github.io/soul-research/record-18.1.sha256) against that previous website checkout only.
 
@@ -10,20 +10,22 @@ The [research timeline](../updates.html) runs through Cycle 22. This is an edito
 
 [Cycle 22](../cycle-22.html) examines proof reuse across versions. The [recorded comparison](../catalog/cycle22.json) includes all eight methods and the faster direct result. The separate record-21.1 inventory remains in the website history.
 
+[Cycle 23](../cycle-23.html) compares exact integer calculations across versions. The [recorded comparison](../catalog/cycle23.json) includes all twelve methods and the faster direct result. The record-22.1 inventory remains in the website history.
+
 ## Original signed snapshot · 20 December 2026
 
 [Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) and [Engine v0.1.0](https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0) preserve the original tags and all 35 files. Follow the [release procedure](../RELEASE.md) with trusted roots and authorization digests. Only that edition is covered by the signed SITE-FILES.json. Its [site ZIP](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) has SHA-256 `3f00e417a022a64e3735493d0cdcd4a9b8c36537fdf7b26b73275e962c1606eb`. The original gh-pages commit is `1b666c545ebedd85e9772370f11a34ab04d6875d`. It contains 406 files and presents selected studies through Cycle 14.
 
 ## Verify the editorial edition
 
-The site branch has a separate [inventory](https://yochaiak.github.io/soul-research/record-22.1.sha256) covering every tracked file except the inventory itself. An inventory obtained from the same host detects mismatches but cannot authenticate that host. Confirm the revision independently. From an existing clone, fetch the site branch, compare the displayed revision with the trusted one and verify that checkout. Use the saved revision if the branch has advanced.
+The site branch has a separate [inventory](https://yochaiak.github.io/soul-research/record-23.1.sha256) covering every tracked file except the inventory itself. An inventory obtained from the same host detects mismatches but cannot authenticate that host. Confirm the revision independently. From an existing clone, fetch the site branch, compare the displayed revision with the trusted one and verify that checkout. Use the saved revision if the branch has advanced.
 
 ~~~sh
 git fetch origin gh-pages
 git rev-parse FETCH_HEAD
 git worktree add --detach ../soul-pages-review FETCH_HEAD
 cd ../soul-pages-review
-shasum -a 256 -c record-22.1.sha256
+shasum -a 256 -c record-23.1.sha256
 ~~~
 
 To check a live page, compare its downloaded bytes with its row in that same inventory. The site revision has its own Git history and carries no v0.1.0 signature. Retain the original ZIP and matching signed inventory together.

@@ -1,0 +1,273 @@
+{
+  "id": 23,
+  "date": "2026-12-21",
+  "question": "Can fewer multiplications cost more time?",
+  "status": "Recorded study · exact reuse, higher total CPU cost",
+  "scope": "Integer matrix calculations across versions, with a separate study of activity and movement.",
+  "finding": "A checked shortcut answered 112 more requests after four rows changed. Across the full workloads, the adaptive method used 51.15% and 50.09% more CPU time than direct calculation, the fastest method in both cohorts.",
+  "example": "In a 512 by 384 matrix, the solver checked an earlier rank-eight factorization against the current entries. Four rows needed a separate calculation. This reduced multiplication terms per answer from 196,608 to 8,704. On the next version the earlier pivots failed at row 81. The solver rejected them and returned to exact calculation.",
+  "method": "People supplied each integer matrix, the sequence of requests one at a time, established finite-field algebra, bounds, the complete verifier, memory policy and fallback. The solver acquired particular pivot relations, coefficients, projections and counterexamples. It received no target rank, hidden correspondence or future workload length.",
+  "limitation": "The adaptive method lost all 12 paired comparisons against direct calculation in each cohort. Even excluding the recorded acquisition and observation phases in a diagnostic calculation left 18.39% and 20.48% more CPU time. The experiment found no replicated economic advantage or new algebraic law.",
+  "next": "Can a faster way to apply the verified factors reduce the cost of the whole workload?",
+  "reproduction": "An independent internal checker graded sealed predictions against separately prepared answers. It reconstructed proofs from reported pivots without an independent copy of the coefficient bytes. Selected measurements support arithmetic checks. Full inputs and graders remain private. External replication is open.",
+  "denominator": "Each cohort had 12 independent pairs, 24 histories, 96 version positions, 72 distinct versions and 5,670 requests including 100 wide answers. Twelve methods ran three timing rotations and one audit. All 544,320 repeated answer checks passed across both cohorts.",
+  "comparators": "An equally informed conventional adaptive solver matched the 76 verified factors, 3,552 factored answers and 448 cross-version applications per cohort. These counts describe events. Total CPU covers acquisition, checking, rejected attempts, fallback and output. Multiplication terms measure only part of the work.",
+  "metrics": [
+    {
+      "independent_pairs": 12,
+      "histories": 24,
+      "positions": 96,
+      "distinct_ids": 72,
+      "requests": 5670,
+      "wide_answers": 100,
+      "repeated_answer_checks": 272160,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "direct": 117.239,
+        "memo": 121.442,
+        "eager": 180.051,
+        "warm": 177.272,
+        "delayed": 174.551,
+        "observe": 183.772,
+        "fixed": 175.961,
+        "conventional-adaptive": 168.709,
+        "conventional-hybrid": 176.286,
+        "adaptive": 177.211,
+        "adaptive-hybrid": 180.258,
+        "disabled": 154.522
+      },
+      "overhead_pct": 51.15,
+      "mean_saving_ms": -4.781,
+      "interval95_ms": [
+        -6.254,
+        -3.411
+      ],
+      "pairs_lost": 12,
+      "factor_events": 76,
+      "factored_answers": 3552,
+      "overlay_answers": 448,
+      "ordinary_overlay_answers": 448,
+      "ordinary_factored_answers": 3552,
+      "modular_checks": 181,
+      "without_setup_overhead_pct": 18.39,
+      "direct_execution_ms": 20.947,
+      "factor_execution_ms": 30.468,
+      "fallback_ms": 9.492,
+      "acquisition_ms": 35.113,
+      "observation_ms": 0.911,
+      "fixed_vs_disabled_overhead_pct": 13.87,
+      "normal_rotations": [
+        {
+          "total_ms": 179.376,
+          "direct_ms": 124.43,
+          "acquisition_ms": 35.324,
+          "observation_ms": 0.912
+        },
+        {
+          "total_ms": 172.917,
+          "direct_ms": 117.239,
+          "acquisition_ms": 33.247,
+          "observation_ms": 0.874
+        },
+        {
+          "total_ms": 177.211,
+          "direct_ms": 115.714,
+          "acquisition_ms": 35.113,
+          "observation_ms": 0.911
+        }
+      ],
+      "movement": {
+        "worlds": 24,
+        "pulse_checks": 211968,
+        "packed_cpu_ms": 1250.798,
+        "crossed_pp": 0.409,
+        "crossed_deficits": 24,
+        "crossed_protected_pp": -0.366,
+        "crossed_interval95_pp": [
+          -0.656,
+          -0.132
+        ],
+        "shuffled_pp": 0.155,
+        "shuffled_deficits": 23,
+        "shuffled_protected_pp": -0.427,
+        "shuffled_interval95_pp": [
+          -0.683,
+          -0.215
+        ]
+      },
+      "changed_rows": [
+        178,
+        209,
+        229,
+        477
+      ],
+      "worked_example": {
+        "rows": 512,
+        "columns": 384,
+        "rank": 8,
+        "check_request": 17,
+        "remaining_answers": 112,
+        "rejection_row": 81,
+        "direct_terms": 196608,
+        "factor_terms": 7168,
+        "correction_terms": 1536
+      }
+    },
+    {
+      "independent_pairs": 12,
+      "histories": 24,
+      "positions": 96,
+      "distinct_ids": 72,
+      "requests": 5670,
+      "wide_answers": 100,
+      "repeated_answer_checks": 272160,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "observe": 187.533,
+        "fixed": 172.645,
+        "conventional-adaptive": 176.003,
+        "conventional-hybrid": 178.603,
+        "adaptive": 176.225,
+        "adaptive-hybrid": 181.029,
+        "disabled": 155.144,
+        "direct": 117.409,
+        "memo": 123.257,
+        "eager": 179.989,
+        "warm": 174.412,
+        "delayed": 174.828
+      },
+      "overhead_pct": 50.09,
+      "mean_saving_ms": -4.768,
+      "interval95_ms": [
+        -6.222,
+        -3.449
+      ],
+      "pairs_lost": 12,
+      "factor_events": 76,
+      "factored_answers": 3552,
+      "overlay_answers": 448,
+      "ordinary_overlay_answers": 448,
+      "ordinary_factored_answers": 3552,
+      "modular_checks": 178,
+      "without_setup_overhead_pct": 20.48,
+      "direct_execution_ms": 21.298,
+      "factor_execution_ms": 30.484,
+      "fallback_ms": 9.303,
+      "acquisition_ms": 34.041,
+      "observation_ms": 0.856,
+      "fixed_vs_disabled_overhead_pct": 11.28,
+      "normal_rotations": [
+        {
+          "total_ms": 176.666,
+          "direct_ms": 117.409,
+          "acquisition_ms": 34.376,
+          "observation_ms": 0.841
+        },
+        {
+          "total_ms": 176.225,
+          "direct_ms": 114.637,
+          "acquisition_ms": 34.041,
+          "observation_ms": 0.856
+        },
+        {
+          "total_ms": 171.583,
+          "direct_ms": 120.766,
+          "acquisition_ms": 33.406,
+          "observation_ms": 0.882
+        }
+      ],
+      "movement": {
+        "worlds": 24,
+        "pulse_checks": 211968,
+        "packed_cpu_ms": 1240.851,
+        "crossed_pp": -0.006,
+        "crossed_deficits": 22,
+        "crossed_protected_pp": -0.544,
+        "crossed_interval95_pp": [
+          -0.866,
+          -0.282
+        ],
+        "shuffled_pp": 0.466,
+        "shuffled_deficits": 23,
+        "shuffled_protected_pp": -0.415,
+        "shuffled_interval95_pp": [
+          -0.61,
+          -0.228
+        ],
+        "worked_example": {
+          "world": 0,
+          "width": 4,
+          "pulses": 128,
+          "denominator": 10240,
+          "matched_activity": 2559,
+          "shuffled_activity": 3674,
+          "matched_moves": 143,
+          "shuffled_moves": 213,
+          "protected_positive_credit": 0
+        }
+      },
+      "changed_rows": [
+        13,
+        25,
+        147,
+        464
+      ]
+    }
+  ],
+  "application": "A separate local test covered 18,432 comparison slots, including observed, inactive and withheld cases. All four supplied model families could agree on wrong answers. After 63 observations, seven held-out answers were unanimously wrong for an unfamiliar target. The next observation eliminated all four families and the system withheld the remaining answers. The published Engine interface is unchanged.",
+  "physical": "A separate simulation used two groups of 24 worlds. In one recorded comparison, an apparent 10.889 percentage point saving came with 70 fewer movements despite matching final output. It earned zero positive credit. Neither cohort met the movement requirement. Modeled activity does not measure energy.",
+  "evidence": [
+    {
+      "source": "Operator report",
+      "sha256": "a36bc315d50a2a53e064d67d9a9c578da066bdba4e42d75a00e4c9a68f5b503e"
+    },
+    {
+      "source": "First prediction seal",
+      "sha256": "4fcdc6447b5a30b4ceda5a3f6061c73bf8f2026918cb739b45db2e52eebf40c6"
+    },
+    {
+      "source": "Repeat prediction seal",
+      "sha256": "17568d9a3d1a3005da6e168125612765fc216b340ce79e473cfc56f60997b639"
+    },
+    {
+      "source": "Independent operator checks",
+      "sha256": "21572d4e9b865e47663e409d003aaebf9c8ff3b34de99d4930b2d80c9ec9781f"
+    },
+    {
+      "source": "First operator grade",
+      "sha256": "e8e8a1dc9b88f5027dfcccbc2b8fb2d0d9b2dd2aa72fac7edc5f95985fbb7d93"
+    },
+    {
+      "source": "Repeat operator grade",
+      "sha256": "9b847690b77065b1888511de89f00cf95a8c41ac61259f003b0bb234d9ea640f"
+    },
+    {
+      "source": "Movement study report",
+      "sha256": "8ce9adb0a4bfb9d449f6030876cf6e778612743d7065976d6bfa69867fc5237c"
+    },
+    {
+      "source": "Movement input commitments",
+      "sha256": "bd193df5a63d73d82f2bf5fa0e0b5a32b70cfa3df0109bf078f1ae00b602c2db"
+    },
+    {
+      "source": "First movement grade",
+      "sha256": "62ead4f46ff69059250a2c1ceac8e18903f4a817ec398717f556336fb3a7ceb0"
+    },
+    {
+      "source": "Repeat movement grade",
+      "sha256": "b6675fc8e7d92d326b239675a66444a599b43d312c59dc18dd606479413c56bf"
+    },
+    {
+      "source": "Separate portable study report",
+      "sha256": "80a86dd0b8e681940e7fd30e9a8e456d9a5a738a45c563cecf6368999d0afe4e"
+    },
+    {
+      "source": "Portable study measurements",
+      "sha256": "fe74c090f1d9a820944f69b32e7066932c100dfde5818b5fc8f928537b8c6b0d"
+    },
+    {
+      "source": "Research summary",
+      "sha256": "cea993be58f6bedef89c21fa6bb7b808ad076b5d6f4dfa707950a7f1d3ac3482"
+    }
+  ]
+}

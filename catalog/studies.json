@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 22,
+  "latest_cycle": 23,
   "record": [
     {
       "cycle": 11,
@@ -374,6 +374,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "77be5dbb0c6c1f91fba1041dbf85f53c019cbbabcaea05534d65b0f5dc47cb12"
+    },
+    {
+      "cycle": 23,
+      "source": "catalog/cycle23.json",
+      "page": "cycle-23.html",
+      "question": "Can fewer multiplications cost more time?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "d11bf2f2120fe56d723a19960cb35ca4e0dc9c8e1aeea9ee0ee0998206d80ab7"
     }
   ]
 }

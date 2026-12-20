@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="50355aed41668feb2c59e31b5f4b52742c2d3fac24f156a27c92686a17185335", "extended study record")
+    require(digest(CATALOG)=="b5261db68971e13f3660d6ce22580736eccb5a49faddf986fcc9543cdc2b3a15", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -308,6 +308,43 @@ def study_record():
     require((item["side"],item["attempts"],item["switches"],item["sites_changed"]) == (6,144,37,16)
             and item["activity_before"] == 1 and item["activity_after"] == .5 and item["joint_period"] == 3,
             "22 geometry example")
+    from statistics import median
+    panels = read("catalog/cycle23.json")["metrics"]
+    require(len(panels)==2 and sum(p["repeated_answer_checks"] for p in panels)==544320,
+            "23 repeated checks")
+    for i, p in enumerate(panels):
+        cpu=p["cpu_ms"]
+        require(p["independent_pairs"]*2 == p["histories"] == 24 and
+                [p[n] for n in ("positions","distinct_ids","requests","wide_answers")] == [96,72,5670,100] and
+                p["requests"]*len(cpu)*(3+1)==p["repeated_answer_checks"]==272160,"23 denominators")
+        require(len(cpu)==12 and min(cpu,key=cpu.get)==p["best_conventional"]=="direct" and
+                p["factor_events"]==76 and p["factored_answers"]==p["ordinary_factored_answers"]==3552 and
+                p["overlay_answers"]==p["ordinary_overlay_answers"]==448,"23 method and matched reuse")
+        require(round(100*(cpu["adaptive"]/cpu["direct"]-1),2)==p["overhead_pct"]==[51.15,50.09][i]
+                and round(100*(cpu["fixed"]/cpu["disabled"]-1),2)==p["fixed_vs_disabled_overhead_pct"]
+                and p["interval95_ms"][0]<p["mean_saving_ms"]<p["interval95_ms"][1]<0
+                and p["pairs_lost"]==12, "23 complete CPU and reported pair intervals")
+        runs=p["normal_rotations"]
+        require(len(runs)==3 and median(x["total_ms"] for x in runs)==cpu["adaptive"]
+                and median(x["direct_ms"] for x in runs)==cpu["direct"]
+                and round(median((x["total_ms"]-x["acquisition_ms"]-x["observation_ms"])/x["direct_ms"]*100-100
+                                 for x in runs),2)==p["without_setup_overhead_pct"]==[18.39,20.48][i],
+                "23 diagnostic ratios within timing rotations")
+        m=p["movement"]
+        require(m["worlds"]==24 and m["pulse_checks"]==211968 and
+                all(0<m[key+"_deficits"]<=48 and
+                    m[key+"_interval95_pp"][0]<m[key+"_protected_pp"]<m[key+"_interval95_pp"][1]<0
+                    for key in ("crossed","shuffled")), "23 movement conditions")
+    e=panels[0]["worked_example"]
+    require(e["rows"]*e["columns"]==e["direct_terms"]==196608 and
+            e["rank"]*(e["rows"]+e["columns"])==e["factor_terms"]==7168 and
+            len(panels[0]["changed_rows"])*e["columns"]==e["correction_terms"]==1536 and
+            e["factor_terms"]+e["correction_terms"]==8704 and e["remaining_answers"]==112 and
+            e["rejection_row"]==81,"23 sparse correction")
+    m=panels[1]["movement"]["worked_example"]
+    require(round(100*(m["shuffled_activity"]-m["matched_activity"])/m["denominator"],3)==10.889
+            and m["shuffled_moves"]-m["matched_moves"]==70 and m["protected_positive_credit"]==0,
+            "23 apparent activity gain loses movement")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -437,6 +474,30 @@ def explain22():
     print("Full reproduction requires unpublished records. No physical energy was measured.")
 
 
+def explain23():
+    """Inspect recorded arithmetic. The original experiment and independent grades remain private."""
+    print("Cycle 23 · one recorded change")
+    data=read("catalog/cycle23.json")["metrics"]
+    e=data[0]["worked_example"]
+    print(f'{e["rows"]} × {e["columns"]} = {e["direct_terms"]:,} dense multiplication terms per answer.')
+    print(f'{e["rank"]} × ({e["rows"]} + {e["columns"]}) + 4 × {e["columns"]} = '
+          f'{e["factor_terms"]+e["correction_terms"]:,} terms. The next version failed at row {e["rejection_row"]}.')
+    for n,p in enumerate(data,1):
+        c=p["cpu_ms"]
+        print(f'Cohort {n} · {p["requests"]:,} requests × 12 methods × (3 timed + 1 audit) = '
+              f'{p["repeated_answer_checks"]:,} repeated checks.')
+        print(f'Complete CPU in ms · direct {c["direct"]:.3f}, conventional adaptive '
+              f'{c["conventional-adaptive"]:.3f}, SOUL adaptive {c["adaptive"]:.3f} '
+              f'({p["overhead_pct"]:.2f}% more than direct). All 12 pairs lost.')
+        print(f'The two adaptive methods each used earlier factors for {p["overlay_answers"]} answers across versions.')
+        print(f'Omitting recorded acquisition and observation within rotations leaves '
+              f'{p["without_setup_overhead_pct"]:.2f}% extra CPU. This is a diagnostic calculation.')
+    w=data[1]["movement"]["worked_example"]
+    print(f'Separate world · {w["matched_moves"]} vs {w["shuffled_moves"]} movements. '
+          '70 missing movements remove all positive credit for the apparent 10.889 percentage point gain.')
+    print('The catalog verifies selected arithmetic. It cannot reproduce the private grades or their intervals.')
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -466,6 +527,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-20", action="store_true", help="show Cycle 20 arithmetic and interpreted checks")
     parser.add_argument("--explain-21", action="store_true", help="show Cycle 21 arithmetic and interpreted checks")
     parser.add_argument("--explain-22", action="store_true", help="show Cycle 22 arithmetic and interpreted checks")
+    parser.add_argument("--explain-23", action="store_true", help="show Cycle 23 arithmetic and interpreted checks")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -476,5 +538,7 @@ if __name__ == "__main__":
         explain21()
     if args.explain_22:
         explain22()
+    if args.explain_23:
+        explain23()
     if args.regrade:
         regrade()
