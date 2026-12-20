@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Compatibility and integration · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Compatibility and integration · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../site/mark.svg"><link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../../reading.css"><script defer src="../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../index.html#experiment">Experiment</a><a href="../../science.html">Research</a><a href="../../build.html">Developers</a><a href="../../index.html#story">Story</a><a href="../../updates.html">Updates</a><a class="mobile-source" href="../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · COMPATIBILITY.md</span><a href="../../projects.html">All repositories</a><a href="../../support.html">Support</a></div><h1 id="compatibility-and-integration">Compatibility and integration</h1>
+<p>This source release groups the Rust library, command and WebAssembly adapter in a single workspace at <strong>0.1.0</strong>. The packages have <code>publish = false</code>. Use the source manifest and exact artifact digests to identify a build. A package version by itself can identify multiple development revisions.</p>
+<table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Compatibility in this kit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rust <code>soul-runtime</code></td>
+<td>Existing public numerical modules plus the new <code>transfer</code> module. Compile against the delivered source. Rust layout and raw memory are outside the interchange contract.</td>
+</tr>
+<tr>
+<td>Native <code>soul</code></td>
+<td>Preserves <code>affine</code>, <code>discover</code> and <code>relate</code> from the historical <code>soul-core</code>. Update executable paths in old scripts. There is no second executable alias. A legacy usage diagnostic for an unrecognized verb still names <code>soul-core</code>.</td>
+</tr>
+<tr>
+<td>Native learner</td>
+<td><a href="docs/API.md.html#persistent-command-mode">Line protocol</a> on standard streams, without arguments. A process owns one history. A refused command returns <code>error</code>.</td>
+</tr>
+<tr>
+<td>Wasm interface 1</td>
+<td><a href="contracts/wasm-1.md.html">Scalar calls</a>. No pointer protocol. Successful training returns the individual lesson mask in Wasm and the cumulative mask and count on the CLI.</td>
+</tr>
+<tr>
+<td><code>interaction-profile/1</code></td>
+<td>Experimental four-byte interchange. A big-endian scalar carries the packet to Wasm. Use canonical lowercase hexadecimal text for JSON. The CLI parser also accepts uppercase hexadecimal on input. Hosts must validate the <a href="contracts/interaction-profile-1.schema.json">canonical representation</a>.</td>
+</tr>
+<tr>
+<td><code>transfer-receipt/1</code></td>
+<td>Research owns the native study receipt and independent verification. Never pass a receipt, generator seed or expected result into the learner.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Upgrade safely.</strong> Keep the former build and immutable inputs. Before switching, check an isolated candidate against <a href="PORTABILITY.md.html">numerical and transfer fixtures</a>. A new profile version must reject unsupported bytes without changing the selected family. If a comparison fails, retain both results and return to the previous build. Avoid implicit profile conversion or state dumps.</p>
+<p><strong>SOULDEX boundary.</strong> Desktop and Workbench 0.70.0 used a matching five-file numerical snapshot before the transfer module was added. The application owns user authorization, brokers, factual review and full-source verification. Its internal <code>crates/engine</code> package is separate. Nothing here installs Desktop, Workbench, Enterprise or a data runtime. This release has no qualified drop-in product integration. A consumer must pin a specific kit and repeat its own grant, revocation, correctness and refusal checks.</p>
+<p><strong>Research boundary.</strong> The optional <a href="docs/COMPANION.md.html">companion protocol</a> identifies the observation and decision rules for the formal native study. The companion <a href="docs/COMPANION.md.html">offline demo</a> uses the Wasm adapter. Keep artifact, protocol and verifier versions together when quoting a result. Engine's tests run independently of both.</p>
+<h2 id="application-boundary-in-cycle-12">Application boundary in Cycle 12</h2>
+<p>Desktop 0.72.0 at 0ea6560 uses deterministic literal document lookup and the existing conventional current-query verifier. It consumes a pinned numerical core. The credit-based certificate learner, binary operator transfer studies and reversible interaction law at research revision add965c remain research records outside the portable runtime.</p>
+<h2 id="cycle-13-boundary">Cycle 13 boundary</h2>
+<p>The separately evaluated SOULDEX 0.73.0 build at <code>6ce6769641e46647255e6fd6f2731605968dfbd6</code> adds deterministic Word arithmetic. Research revision <code>9e0d960c39fd770993ac5064deff63655bada7b7</code> archives generated inquiry strategies. Neither changes the four-byte format, the numerical runtime or its verification boundary. The accompanying Research lab fixes a direction label on reveal. Old receipts replay unchanged.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../index.html#experiment">Transfer a lesson</a><a href="../../questions.html">Ask better questions</a><a href="../../payback.html">The cost of learning</a><a href="../../retrieval.html">SOULDEX in practice</a><a href="../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../science.html">Research guide</a><a href="../../studies/learning/explore.html">Learning audit</a><a href="../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../projects.html">Source &amp; repositories</a><a href="../../index.html#participate">Contribute</a><a href="../../updates.html#roadmap">Roadmap</a><a href="../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

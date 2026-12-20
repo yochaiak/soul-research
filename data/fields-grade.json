@@ -1,0 +1,127 @@
+{
+  "predictionSHA256": "11ec08745749aeb14a56c9cc163686479772c1e553337f12ccea01e922c763c5",
+  "summary": {
+    "baseline": {
+      "requiredComponents": 5,
+      "correctRequiredComponents": 5,
+      "explicitSourceSupportedComponents": 5,
+      "exactLineLocators": 0,
+      "literalQuoteCitations": 5,
+      "exactCurrentSourceSpans": 6,
+      "additionalIrrelevantReference": 1,
+      "unboundCitationMarkers": 1,
+      "modelCalls": 8,
+      "inputTokens": 4760,
+      "outputTokens": 191,
+      "provisionalAuditClaims": 6,
+      "sourceAuditClaims": 6,
+      "materialUnsupportedExtras": 0,
+      "definiteErrors": 0,
+      "totalWallMs": 82877.007041,
+      "medianWallMs": 20623.930646,
+      "medianFirstVisibleMs": 20623.064833000004
+    },
+    "candidate": {
+      "requiredComponents": 5,
+      "correctRequiredComponents": 5,
+      "explicitSourceSupportedComponents": 5,
+      "exactLineLocators": 5,
+      "literalQuoteCitations": 5,
+      "exactCurrentSourceSpans": 5,
+      "additionalIrrelevantReference": 0,
+      "unboundCitationMarkers": 0,
+      "modelCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "provisionalAuditClaims": 0,
+      "sourceAuditClaims": 5,
+      "materialUnsupportedExtras": 0,
+      "definiteErrors": 0,
+      "totalWallMs": 76.33983299999454,
+      "medianWallMs": 19.423374999998487,
+      "medianFirstVisibleMs": null
+    }
+  },
+  "turns": {
+    "r01": {
+      "baseline": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 0,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      },
+      "candidate": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 1,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      }
+    },
+    "h01": {
+      "baseline": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 0,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Hebrew baseline [1] marker does not match the supplied [S1] citation system, although its exact quoted passage is correctly labeled [S1]. The [S2] title is authentic but irrelevant to the requested value."
+      },
+      "candidate": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 1,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      }
+    },
+    "m01": {
+      "baseline": {
+        "correctLiteralComponents": 2,
+        "explicitSourceSupport": 2,
+        "exactLineLocators": 0,
+        "literalQuoteCitations": 2,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      },
+      "candidate": {
+        "correctLiteralComponents": 2,
+        "explicitSourceSupport": 2,
+        "exactLineLocators": 2,
+        "literalQuoteCitations": 2,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      }
+    },
+    "n01": {
+      "baseline": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 0,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      },
+      "candidate": {
+        "correctLiteralComponents": 1,
+        "explicitSourceSupport": 1,
+        "exactLineLocators": 1,
+        "literalQuoteCitations": 1,
+        "allCurrentSourceSpansExact": true,
+        "materialUnsupportedExtras": 0,
+        "comment": "Literal answer and supporting excerpts are accurate."
+      }
+    }
+  }
+}

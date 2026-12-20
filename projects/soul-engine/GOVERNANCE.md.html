@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>How SOUL Engine is maintained · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="How SOUL Engine is maintained · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../site/mark.svg"><link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../../reading.css"><script defer src="../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../index.html#experiment">Experiment</a><a href="../../science.html">Research</a><a href="../../build.html">Developers</a><a href="../../index.html#story">Story</a><a href="../../updates.html">Updates</a><a class="mobile-source" href="../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · GOVERNANCE.md</span><a href="../../projects.html">All repositories</a><a href="../../support.html">Support</a></div><h1 id="how-soul-engine-is-maintained">How SOUL Engine is maintained</h1>
+<p>The independent founder is the final reviewer for this repository and the only person who authorizes official releases. <a href="MAINTAINERS.md.html">Maintainers and scope</a> · <a href="CONTRIBUTING.md.html">Contribute</a> · <a href="CODE_OF_CONDUCT.md.html">Conduct</a> · <a href="SECURITY.md.html">Security</a></p>
+<h2 id="decisions-are-reviewable">Decisions are reviewable</h2>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Small fix or explanation</td>
+<td>A patch, a minimal example, a local check and a reason for the disposition</td>
+</tr>
+<tr>
+<td>Interface, dependency, platform or support change</td>
+<td>A design issue first. Record alternatives, maintenance cost, offline impact, migration, failure recovery and rollback beside the affected contract.</td>
+</tr>
+<tr>
+<td>Disputed claim or incorrect verification</td>
+<td>Link the exact revision and original inputs. Preserve dissent and the strongest alternative. Mark the claim under review and pause its promotion.</td>
+</tr>
+<tr>
+<td>Correction, release or withdrawal</td>
+<td>Retain the original record. Identify the changed statement or affected version, date, impact, remedy and evidence. Require founder authorization of the exact release artifacts.</td>
+</tr>
+</tbody>
+</table>
+<p>Anyone can offer evidence. Distinguish replay of a recorded case from independent implementation, new observations and external reproduction. Report failures, omissions, denominators and costs. Never infer outside replication from an in-project checker. Substantive changes to a claim require a separate evidence record. Keep older records available unless privacy or safety requires restricted access.</p>
+<h2 id="a-small-public-queue">A small, public queue</h2>
+<p>Both public repositories share one maintainer calendar. Unreviewed reports carry no delivery promise. The founder labels an item <strong>Needs evidence</strong> with one missing detail, <strong>Confirmed</strong> with a reproducer, <strong>Selected</strong> with a next action, or <strong>Resolved</strong> with a version, correction or reason. Keep at most two substantive items selected across the projects.</p>
+<p>Private safety reports interrupt normal review. Prioritize incorrect verified answers, lost work and contested evidence before routine installation trouble and feature ideas. Close incomplete ordinary reports after two review rounds with a reason to reopen. Never close security reports, data loss or scientific objections automatically because of age.</p>
+<p>If a queue grows twice in succession or a report waits over two weeks, pause new feature intake. A surge can limit intake to reproducible regressions and corrections. Preserve private reporting. Resume gradually after four stable weeks with no urgent issue and enough capacity. Questions and reviews are handled in batches, without guaranteed response times.</p>
+<h2 id="independence-and-continuity">Independence and continuity</h2>
+<p>Sponsors and clients receive the same technical review as everyone else. Disclose material interests where relevant and seek permission before naming people. Decline conditions that would conceal negative evidence, limit publication, give priority or transfer control. Preserve authorship. Credit reviewers, replicators and corrections separately with consent.</p>
+<p>The founder can appoint a named reviewer to advise on a defined component for one release. Record the scope and expiry. Review access at expiry. A review role confers no access to signing material, private reports, sponsor records or user data.</p>
+<p>During an absence, pause releases and new service commitments. Keep verified sources and recovery instructions available. If the primary host fails, use the retained signed release records with a previously trusted key. If trust cannot be checked, wait before installing. A continuation may use its own identity under the applicable licenses. The official line stays frozen until the founder authorizes a successor and a new trust arrangement.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../index.html#experiment">Transfer a lesson</a><a href="../../questions.html">Ask better questions</a><a href="../../payback.html">The cost of learning</a><a href="../../retrieval.html">SOULDEX in practice</a><a href="../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../science.html">Research guide</a><a href="../../studies/learning/explore.html">Learning audit</a><a href="../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../projects.html">Source &amp; repositories</a><a href="../../index.html#participate">Contribute</a><a href="../../updates.html#roadmap">Roadmap</a><a href="../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

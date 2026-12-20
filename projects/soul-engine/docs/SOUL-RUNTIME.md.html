@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Numerical source history and exact bounds · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Numerical source history and exact bounds · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../site/mark.svg"><link rel="stylesheet" href="../../../common.css"><link rel="stylesheet" href="../../../reading.css"><script defer src="../../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../../index.html#experiment">Experiment</a><a href="../../../science.html">Research</a><a href="../../../build.html">Developers</a><a href="../../../index.html#story">Story</a><a href="../../../updates.html">Updates</a><a class="mobile-source" href="../../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · SOUL-RUNTIME.md</span><a href="../../../projects.html">All repositories</a><a href="../../../support.html">Support</a></div><h1 id="numerical-source-history-and-exact-bounds">Numerical source history and exact bounds</h1>
+<h2 id="origin-of-this-source-kit">Origin of this source kit</h2>
+<p>The numerical code comes from the completed Cycle 10 record in the original combined SOUL Engine repository at <code>c387d534f4f0a83b62f300e61a58a102a7e85a09</code>. The five Rust sources also matched SOULDEX 0.70.0 at <code>3a73edaf71a27ade8c4c88463117272cc347bbb1</code>, under <code>crates/soul-runtime/src/</code>. These are historical source identifiers. Neither checkout is required to use the extracted package.</p>
+<table>
+<thead>
+<tr>
+<th>Original path</th>
+<th>Disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>core/src/{affine,affine_keys,polynomial,relations}.rs</code></td>
+<td>Unchanged under the same relative paths. The affine identifier filter includes Cycle 10's optional second moment.</td>
+</tr>
+<tr>
+<td><code>core/src/lib.rs</code></td>
+<td>Numerical implementation preserved. The new file additionally declares <code>pub mod transfer</code>.</td>
+</tr>
+<tr>
+<td><code>core/src/bin/soul-core.rs</code></td>
+<td>Moved to <a href="../cli/src/numeric.rs">cli/src/numeric.rs</a>. Its main function became public inside the CLI package for dispatch. The existing arithmetic and key logic is unchanged.</td>
+</tr>
+<tr>
+<td><code>core/{DISCOVERY,RELATIONS,COMPOSITE,TRANSFORMED}.md</code></td>
+<td>Dated scientific designs moved to this directory. The Cycle 5 reference in <code>TRANSFORMED.md</code> is now an archive locator. Their historical application references give context. The <a href="API.md.html">API guide</a> describes current behavior.</td>
+</tr>
+<tr>
+<td><code>core/Cargo.toml</code>, <code>core/Cargo.lock</code></td>
+<td>Replaced the nested workspace with one root workspace and local dependencies. The root lockfile covers the library, command and Wasm adapter. The package documentation was updated for this layout.</td>
+</tr>
+<tr>
+<td>SOULDEX <code>docs/SOUL-RUNTIME.md</code> lines 88–122</td>
+<td>The numerical proof below restates the bounded argument so the library can be understood independently of the application.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../core/src/transfer/mod.rs">Transfer acquisition and prediction</a>, the native line protocol, Wasm interface and new transfer checks are additions in this candidate. The study's <a href="COMPANION.md.html">source and build record</a> identifies the inputs used for its native run. The <a href="../core/tests/transfer_contract.rs">library tests</a> and <a href="../wasm/tests/parity.mjs">parity tests</a> provide separate engineering checks.</p>
+<h2 id="weak-contact-law">WEAK contact law</h2>
+<p>Two equal unit inertias arrive with signed spins <code>a</code> and <code>b</code>. Write <code>u = a − b</code> and <code>s = |u|</code>. Transfer <code>t</code> has the sign of <code>u</code>. The outgoing spins are <code>a − t</code> and <code>b + t</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Slip</th>
+<th>Transfer magnitude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 ≤ s ≤ 4/3</td>
+<td>3s/4</td>
+</tr>
+<tr>
+<td>4/3 &lt; s ≤ 12/7</td>
+<td>2 − 3s/4</td>
+</tr>
+<tr>
+<td>12/7 &lt; s ≤ 2</td>
+<td>s − 1</td>
+</tr>
+<tr>
+<td>s &gt; 2</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>The pieces meet continuously. The magnitude never exceeds the slip or one. Both outputs therefore lie between the inputs, so absolute spins stay at most two for the supported drives. Pair momentum is conserved. The change in rotational energy from incoming to outgoing equals <code>t(u − t) ≥ 0</code>.</p>
+<p>A drive contacts the first resident, then the second, before its remaining energy is discarded. Summing the contact equations from rest gives <code>supplied = (first² + second²)/2 + heat + discarded</code>. This is a mathematical ledger. Physical energy used by a device requires a different measurement.</p>
+<h2 id="why-the-integer-representation-is-exact">Why the integer representation is exact</h2>
+<p>Let <code>d = 8</code> for context drives and <code>d = 3</code> for scope. With input denominators dividing <code>D</code>, both outputs have denominators dividing <code>4D</code>. The threshold <code>12/7</code> is tested by integer comparison, so no factor of seven enters the result.</p>
+<p>Initially both residents are zero. After event <code>k−1</code>, suppose their denominators divide <code>d·4^(k−1)</code> and <code>d·4^k</code> respectively. The next driver has denominator dividing <code>d</code>. The first contact yields spins on the <code>d·4^k</code> grid. The second resident is already on that grid. Its contact therefore yields spins on the <code>d·4^(k+1)</code> grid. Induction covers all sixteen permitted events.</p>
+<p>The internal scale <code>Q = d·4^17</code> suffices. Since <code>Q ≤ 2^37</code>, scaled spins have magnitude at most <code>2Q</code>. At energy scale <code>2Q²</code> the total supply is at most <code>16·(2Q)² = 64Q² ≤ 2^80</code>. Each nonnegative term is bounded by that supply and the intermediate products fit signed 128-bit integers. Changing the drive alphabet, horizon or contact schedule requires checking the bound again.</p>
+<h2 id="second-moment-extension-to-transformed-keys">Second-moment extension to transformed keys</h2>
+<p>For an affine correspondence <code>q y = p x + b</code>, extrema determine the slope up to orientation. Reduce <code>p/q</code> to coprime integers with positive denominator. Center the right domain at its minimum. Center the left at the corresponding endpoint, using its maximum for reversed orientation. Let <code>L</code> and <code>R</code> be sums of squared distances from those respective origins.</p>
+<p>Exact overlap implies <code>p² L = q² R</code>. Coprimality means <code>L</code> must divide evenly by <code>q²</code> and <code>R</code> by <code>p²</code>, with equal quotients. Comparing the quotients avoids a potentially oversized product. Without both second moments the earlier endpoint and sum checks remain available. Equal moments can hide different domains. Always require exact full-domain overlap and uniqueness before accepting a correspondence.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../../index.html#experiment">Transfer a lesson</a><a href="../../../questions.html">Ask better questions</a><a href="../../../payback.html">The cost of learning</a><a href="../../../retrieval.html">SOULDEX in practice</a><a href="../../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../../science.html">Research guide</a><a href="../../../studies/learning/explore.html">Learning audit</a><a href="../../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../../projects.html">Source &amp; repositories</a><a href="../../../index.html#participate">Contribute</a><a href="../../../updates.html#roadmap">Roadmap</a><a href="../../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

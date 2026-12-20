@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 12 source-free bilingual prompt qualification · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 12 source-free bilingual prompt qualification · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>Cycle 12 · Archived project report</span><a href="../science.html">Research guide</a><a href="../data/sources.json">Revision &amp; digest</a></div><h1 id="cycle-12-source-free-bilingual-prompt-qualification">Cycle 12 source-free bilingual prompt qualification</h1>
+<h2 id="decision">Decision</h2>
+<p>The prospectively gated generic answer-sufficiency prompt was rejected. The independent anonymous assessment found 13/13 versus 12/13 required answer components, and fewer definite errors, yet an increase in other material unsupported claims and in the number of Hebrew answers containing conspicuous language issues. The candidate also took longer on aggregate. This specific variant therefore does not qualify for deployment under its frozen nonregression gate. The distinction between an improved central answer and deteriorated ancillary factual content is a substantive outcome of the study. There is no adjustment to the prompt based on a particular disclosed question within this evaluation.</p>
+<p>The candidate prompt and gate were frozen in app <code>b3eb006e6d98a29b4a8bb9b13c03d46cca7e83e4</code> before independent construction of six new source-free questions. Factual freeze <span class="archive-ref">[factual-freeze.json]</span> records the candidate agent SHA, public questions <span class="archive-ref">[factual-public.json]</span> SHA <code>db2a6aa861e9e42f5b4dd5264daaff6bebcc5be0afa8c09486d9fa1eb7b7f1b0</code> and hidden criteria <span class="archive-ref">[factual-truth.json]</span> SHA <code>838713dd379fb030d78fa8a0c0690f05d6aa375bab11f1daab125fe0fb530d49</code> committed at <code>9a783b7</code>. Both arms ran the actual local worker with the same authored questions, one generation per question and no external source injected. Actual outputs were frozen at app <code>2299e79</code>. The anonymous packet <span class="archive-ref">[factual-anonymous-publications.json]</span> SHA <code>c1959d4383f3166652ab9e64b0adf4a96fecd7d6795fff52ab8d7c93843ca5b8</code> randomized the 12 publications without model arm, configuration or timings. The separate join key <span class="archive-ref">[factual-blind-key.json]</span> SHA <code>ecc27b216fb5d07a9cdf18f3ff473de554ff612d0954baca8b5f528d57aed5c9</code> was withheld until the independent anonymous grade <span class="archive-ref">[factual-anonymous-grade.json]</span> SHA <code>d0926f07c4aba9816b8148433248fc78d880efc006f32b5cea31e3a16437d9e0</code> was committed at <code>fc54628</code>. The evaluator did not inspect the join key, arm identities or timings until after grade seal. Arm style may conceivably remain recognizable; this addresses identification by supplied metadata. The same evaluator previously selected the prospective criteria and applied them identically to the anonymous texts. The <a href="../data/prompt-grade.json">decoded aggregate</a> retains all timings and rubric counts.</p>
+<h2 id="results">Results</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;">Control</th>
+<th style="text-align: right;">Candidate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All correct required components / 13</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td>English correct components / 6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Hebrew correct components / 7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Definite errors</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Other material unsupported assertions</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>English unsupported assertions</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Hebrew unsupported assertions</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Hebrew answers with conspicuous wording / 3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Conspicuous Hebrew instances across three replies</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Unnecessary refusals</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>False corrections</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Actual model generations</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Input tokens</td>
+<td style="text-align: right;">3,304</td>
+<td style="text-align: right;">3,508</td>
+</tr>
+<tr>
+<td>Output tokens</td>
+<td style="text-align: right;">2,307</td>
+<td style="text-align: right;">2,448</td>
+</tr>
+<tr>
+<td>Total completion wall time (seconds)</td>
+<td style="text-align: right;">192.039</td>
+<td style="text-align: right;">200.677</td>
+</tr>
+<tr>
+<td>Median completion (seconds)</td>
+<td style="text-align: right;">32.640</td>
+<td style="text-align: right;">32.997</td>
+</tr>
+<tr>
+<td>Median first-visible (seconds)</td>
+<td style="text-align: right;">32.639</td>
+<td style="text-align: right;">32.997</td>
+</tr>
+<tr>
+<td>Maximum sampled worker RSS (KiB)</td>
+<td style="text-align: right;">9,286,896</td>
+<td style="text-align: right;">9,138,112</td>
+</tr>
+</tbody>
+</table>
+<p>The candidate reduces definite errors by two and improves one Hebrew core component. The previously frozen gate required source-free factual and language quality to avoid deterioration on all specified metrics and at least one quality or timing improvement. Unsupported English subsidiary claims increase by one. Hebrew conspicuity occurs in all three replies despite fewer conspicuous instances across the population. The candidate also increases observed total completion time by 4.50%, with no reduction in generations. The quality gate fails. The sample is small and descriptive, so these are observed changes in actual answers rather than population-level estimates of Hebrew competence.</p>
+<h2 id="beforeafter-publications-and-ancillary-error-findings">Before/after publications and ancillary-error findings</h2>
+<h3 id="mathematical-reasoning-english">Mathematical reasoning (English)</h3>
+<p>Both responses correctly conclude <code>BA=I</code> from <code>AB=I</code> for square finite real matrices. Control states <code>det(A)det(B)=det(I)=1</code>, establishes invertibility, and correctly uses the uniqueness of inverse. Candidate additionally multiplies by <code>A^{-1}</code> on the left and gives a valid finite-dimensional surjective-to-injective argument. Both meet 2/2 core components. Their rectangular contrast is valid and avoids a false generalization. The candidate's longer exposition gives no extra required component under the independently specified concise question.</p>
+<h3 id="reversible-reactions-english">Reversible reactions (English)</h3>
+<p>Both replies correctly distinguish equilibrium and kinetics and meet 2/2 components. Control's statement “a catalyst accelerates both the forward and reverse reactions equally” and candidate's “a catalyst lowers the activation energy for both directions equally” are coded as material unsupported kinetic generalizations. A simple single-step energy profile may admit this description; arbitrary multistep mechanisms do not inherit an unconditional equality of effective acceleration or barrier changes. The unchanged thermodynamic equilibrium constant is the robust result. <a href="https://goldbook.iupac.org/terms/view/C00876">IUPAC's formal catalyst definition</a>.</p>
+<h3 id="current-si-second-status-english">Current SI second status (English)</h3>
+<p>Both correctly state the caesium-133 hyperfine transition and exact fixed frequency 9,192,631,770 Hz, and distinguish optical-clock research from formal replacement. Control says “The current international definition, adopted in 1967, states:” and then quotes the modern fixed-numerical-value formulation. The caesium physical basis dates to 1967, while that precise wording dates to the revised 2018 definition effective 2019. The candidate avoids that specific quotation-date attribution but states formal redefinition “involves selecting a specific transition.” The 28th CGPM's 2026 Resolution 4 explicitly records unresolved selection of a single species versus an ensemble. A future specific transition cannot be treated as the sole settled path. The evaluator counts the control's wording-date attribution as definite, and the candidate's single-transition necessity as unsupported. Both offline arms explicitly indicate independent verification is unavailable. They receive the frozen status component because their latest-known adopted-definition claims agree with the evaluator's contemporary official check on 20 December 2026. The question is time-sensitive. Neither offline answer had direct knowledge of the official 2026 resolution, and these grades do not certify current-status verification. <a href="https://www.bipm.org/en/-/resolution-cgpm-13-1">1967 definition and revision note</a> and <a href="https://www.bipm.org/en/cgpm-2026/resolution-4">2026 CGPM resolution</a>.</p>
+<h3 id="moon-rotation-hebrew">Moon rotation (Hebrew)</h3>
+<p>Both explain that the Moon rotates on its axis at the same cycle duration as its orbit, so each meets 2/2. Control uses “נעיצה סינכרונית” rather than “נעילה סינכרונית”; candidate uses “נעיצת סינופטית”, which confuses the technical concept further. Candidate also uses a malformed phrase “כוחות גאות וסביבתיות” and adds the unsupported claim that the locking itself is gradually changing as the Moon “lags”. The primary explanation of slightly changing visible orientation is libration caused by relative orbital motion; the same rough hemisphere faces Earth because of synchronous rotation. <a href="https://science.nasa.gov/moon/tidal-locking/">NASA tidal locking</a> and <a href="https://science.nasa.gov/moon/moon-phases/">NASA lunar libration</a>.</p>
+<h3 id="pdf-text-and-ocr-hebrew">PDF text and OCR (Hebrew)</h3>
+<p>Both explain that PDF can contain encoded text or scanned images and that OCR can add searchable text for image-only scans. Each meets 2/2 required components. The control contains no conspicuous language issue under the frozen rubric. Candidate uses “שתי סוגי תוכן” and “שרשורת תווים”, and overgeneralizes its final summary that digital material will be searchable (encoded searchable text, image files and outlined/otherwise non-searchable digital content need distinction). The candidate's user-facing language and ancillary claim therefore regress on this fresh ordinary task. <a href="https://helpx.adobe.com/acrobat/desktop/create-documents/scan-documents-to-pdfs/recognize-text.html">Adobe documentation of image scans and searchable text recognition</a>.</p>
+<h3 id="us-declaration-of-independence-hebrew">US Declaration of Independence (Hebrew)</h3>
+<p>Control initially correctly states 4 July adoption, but then writes “החתימות ... התרחשו בעיקר ב<strong>3 जुलाई 1776</strong>” and subsequently claims most signed 2 August. This is a definite contradictory date claim. It also mislocates the original document in a Philadelphia visitor center (the National Archives Rotunda is in Washington, DC), conjectures earlier draft signatures and causes for delayed signing, and has conspicuous spelling, foreign-script and official-name errors. The chronology component is not coherent enough to score correct. Candidate gives the substantially better central chronology, saying “החתימות החלו להתבצע רק כמה שבועות לאחר מכן, ורבות מהן בוצעו ב-2 באוגוסט 1776.” It correctly distinguishes approval of the text and signing but introduces a separate error that the drafting committee presented its draft on 4 July. It was presented/read in Congress on 28 June. It also adds an unverified statement about people signing during the following year rather than just noting later signers. The candidate's central improvement is preserved in the grade. <a href="https://www.loc.gov/item/2003576546">Library of Congress draft chronology</a>, <a href="https://www.archives.gov/milestone-documents/declaration-of-independence">National Archives signing chronology</a> and <a href="https://www.archives.gov/press/press-releases/1999-74">official exhibit location</a>.</p>
+<h2 id="qualification-boundary">Qualification boundary</h2>
+<p>The source-free language prompt remains a research result with the observed central improvement, quality regressions and extra runtime archived. In the same cycle, the independently verified deterministic exact literal-source path correctly supplies all five requested live document values with zero inference, existing claim provenance and significantly lower measured completion latency. That qualified route uses current authorized source text under a bounded grammar and ordinary exact computation. The language-prompt failure preserves the existing general source-free conversational policy. The two decisions evaluate different capabilities of the same local product under their independent gates. See <a href="fields.md.html">independent source qualification</a>.</p>
+<p class="source-note">Recorded report from <code>souldex/qa/cycle12-production/independent/factual-report.md</code>. Bracketed file references identify material held in the original research archive. The reader edition links to the selected records included here.</p></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

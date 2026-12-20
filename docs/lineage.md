@@ -1,0 +1,56 @@
+# From the earlier experiments to the panel studies
+
+[Cycle 14 polynomial proof and separate application checks](CAPABILITIES.md#cycle-14) · [Recorded CPU comparison](../payback.html#proofs) · [Source hashes](../data/cycle14-sources.json)
+
+[Cycle 13 inquiry and SOULDEX 0.73.0](CAPABILITIES.md) · [Pinned sources](../data/cycle13-sources.json) · [Selected target traces](../data/questions.json)
+
+[Cycle 12 and SOULDEX 0.72.0](CAPABILITIES.md) · [Cycle 12 sources](../catalog/cycle12.json)
+
+[Cycle 11 and SOULDEX 0.71.0](CAPABILITIES.md) · [Eleven archived source records](../catalog/cycle11.json). The original 17-entry catalog has its own fixed checksum. The new documentation leaves those inputs unchanged.
+
+The [catalog](../catalog/studies.json) contains ten historical cycle references, five selected studies and two prospective transfer studies. The historical numbering belongs to the original `soul-engine` repository. A similarly numbered study in a different project can refer to a different experiment.
+
+**Ledger** means a citation only. A revision and path identify the historical record for readers who already have access. **Aggregate** adds selected original protocols and numerical checks. **Replay** includes the complete inputs and evidence for regeneration. **Regrade** reconstructs the answers from recorded synthetic inputs and predictions. These levels describe what a reader can verify locally.
+
+## Historical references
+
+Each abbreviated revision expands to a full commit in the catalog. The source for rows 1–9 is `docs/cycle-N.md` at the indicated revision. The locators are historical references, outside this distribution.
+
+| Cycle | Revision and lines | Finding that matters for the next test |
+| --- | --- | --- |
+| 1 | `c7d49f0` 7–18 | A table tied all 640 successful handoffs. Include simple competitors. |
+| 2 | `ee6fef8` 9–30 | Paired carriers restored all 1,520 routes at additional cost. Charge for recovery. |
+| 3 | `d81c51e` 9–44 | One transfer saved two observations and used over 30 times the search operations. Track both. |
+| 4 | `f486f80` 19–66 | Routing saved contacts on parallel tasks and spent more in the opposite direction. Test direction explicitly. |
+| 5 | `c6898d1` 9–55 | A solver acquired 15 of 18 worlds while initial forecasts covered only 90 of 1,168 unseen rows. Count withheld predictions. |
+| 6 | `4cd3bcc` 9–43 | Earlier observations supplied interaction sizes. An informed solver needed fewer observations on the first task. Give every method the same rows. |
+| 7 | `2cfac3c` 9–88 | A target repeated an old answer vector. Check repeats and preserve ties. The separate [order experiment](order.md) is fully replayable. |
+| 8 | `0093b8d` 9–48 | An exact union tied the retained alternatives. Factoring reduced stored bytes but increased CPU. Archived ledger reference only. |
+| 9 | `5d66c62` 9–115 | The original algebra budget missed reset costs. The context challenge exposed changes outside the observable evidence. |
+| 10 | `c387d53` · `research/cycle10_production/independent/report.md` | Ordinary squares tied six key discoveries and ten financial receipts. The [catalog](../catalog/studies.json) identifies the product revision. |
+
+For the last row, distinguish the independent application grade, the separate development workload in `research/cycle10_production/report.md` and the later 90-turn application replay in `research/cycle10_production/release-audit.json`. That replay reused the graded panel. Application workspaces, source rows and production transcripts are absent.
+
+## Selected historical evidence
+
+The following files are unedited extracts from historical `soul-engine` revision `c387d534f4f0a83b62f300e61a58a102a7e85a09`. Only the paths listed in the catalog are included. Protocols describe the complete original experiments. Older imports, hidden tables, original learners and full trial receipts for these extracts are unavailable here.
+
+| Catalog ID | Included records | How to read them |
+| --- | --- | --- |
+| `cycle9-context` | [Protocol](../research/cycle9_generalization/challenge/protocol.md) · [Audit](../research/cycle9_generalization/challenge/audit-results.json) | Across 36 targets the coordinate method gave 167 correct, six wrong and 224 withheld. It spent 78 probe contacts and 323 outcome contacts. The old policy spent 117 and 284, with 46 errors. |
+| `cycle10-context` | [Protocol](../research/cycle10_generalization/protocol.md) · [Audit](../research/cycle10_generalization/audit-results.json) | Four methods matched all 5,376 statuses. Sharing structure changed memory and CPU costs while leaving six errors per method. |
+| `cycle10-material` | [Protocol](../research/cycle10_emergence/protocol.md) · [Summary](../research/cycle10_emergence/summary.json) · [Corrected audit](../research/cycle10_emergence/audit.json) | Recovery covered 5,952 symbols. In one arm 192 changes to the high component left the readout unchanged. See the [auditor correction](corrections.md). |
+| `cycle10-boolean` | [Protocol](../research/cycle10_emergence/context_challenge/protocol.md) · [Warm parity](../research/cycle10_emergence/context_challenge/warm-parity.json) | The three warm implementations agreed on 90 field comparisons. The original `context_challenge/report.md` records 9/18 exact phases for warm and cold, with 20 and four errors respectively. The grade tables are excluded. |
+
+## New studies
+
+The new transfer mechanism combines an interaction-size profile, an explicit choice between competing explanations and a rule for withholding under ambiguity. Its original Engine sources are identified by the [per-file freeze](../studies/transfer/freeze-01/freeze.json). No product installation is involved.
+
+- [transfer-64-v1](../studies/transfer/report.md) tests a deliberately chosen donor against the original recipient, a cold copy and an unrelated profile. Its ordinary two-family comparator ties the imported result.
+- [transfer-32-v1](../studies/budget/report.md) uses fresh draws at a smaller budget, after the first result was known. Compare the two family strata before drawing conclusions about transfer.
+
+[Regrade both studies](reproduction.md) · [Read limitations](limitations.md)
+
+## Audit of the original assignment
+
+The first two comparisons scheduled opposite families. Under that promise 29 measurements from a single recipient panel sufficed to reproduce the imported forecast using the same target observations. At 32 observations, a conventional pair-first rule tied 95 whole solves with 576 wrong predictions. The [full audit](../studies/learning/FINDINGS.md) separates this reanalysis from a later 256-history study. That study records 81 matched successes and 642 wrong answers on switched targets. [Inspect all outcomes](../studies/learning/explore.html) or run `python3.11 -B tools/check_learning.py` at the Research root. Neither comparison changes the original denominator.

@@ -1,0 +1,1303 @@
+{
+  "verifiedPredictionFiles": 8,
+  "files": [
+    "49f2ab933ea9c1cfe5deec2829810a1d1dfe29eebef710836dbb9a4a1a5c283e",
+    "d9583563bc2349bd7504e1823c658f27265903f7d3cad8a4b1c3aa724e674c38",
+    "0f31370ef6b6b6517472cb32a55916639c1ac3d33e680aca866a53bde8baca0b",
+    "d06246ecf58e1ef67180e6ed95ac7bffef4f236362bf03f0b71ee82b32ff2864",
+    "3341214043a0bd5f0a49d9665536df0f87d92ecd492699ef7b42a9d55129016b",
+    "28ae65391069e7668004ca07b0d0494cfc8d02f4362a596063594f902bce7703",
+    "3614ca0a93c87d9baa05a68745a56a65f056ab53f77f60964c69ba9d9ef80ee4",
+    "af87de59392d1b085d24bfce5ddb5c40a1aa5423242a896f8856f178760918d9"
+  ],
+  "filesha": "49f2ab933ea9c1cfe5deec2829810a1d1dfe29eebef710836dbb9a4a1a5c283e",
+  "methods": {
+    "cached": {
+      "correctFinalResults": 160
+    },
+    "cold": {
+      "targetColdEquations": 1132,
+      "correctFinalResults": 160
+    },
+    "cold_input": {
+      "correctFinalResults": 160
+    },
+    "composed": {
+      "sourceLocalEquations": 66,
+      "sourceJointEquations": 160,
+      "targetKernelDimensions": 44,
+      "nominalKernelChecks": 10,
+      "wholeDomainValidCounterexamples": 8,
+      "correctFinalResults": 160,
+      "wholeDomainAcceptedTargets": 2
+    },
+    "partial_raw": {
+      "sourceLocalEquations": 66,
+      "sourceJointEquations": 160,
+      "targetKernelDimensions": 44,
+      "nominalKernelChecks": 10,
+      "validGuardOriginalRows": 84,
+      "exactGuardKernels": 10,
+      "retainedRows": 84,
+      "correctFinalResults": 160,
+      "correctScopeDecisions": 160,
+      "qualifiedTasks": 100,
+      "qualifiedNonzeroTasks": 90,
+      "qualifiedArithmeticVerified": 100,
+      "usefulPartialNonzeroTasks": 60,
+      "unsafeValidWitnesses": 60
+    },
+    "partial_rank": {
+      "sourceLocalEquations": 66,
+      "sourceJointEquations": 160,
+      "targetKernelDimensions": 44,
+      "nominalKernelChecks": 10,
+      "validGuardOriginalRows": 32,
+      "exactGuardKernels": 10,
+      "retainedRows": 32,
+      "correctFinalResults": 160,
+      "correctScopeDecisions": 160,
+      "qualifiedTasks": 100,
+      "qualifiedNonzeroTasks": 90,
+      "qualifiedArithmeticVerified": 100,
+      "usefulPartialNonzeroTasks": 60,
+      "unsafeValidWitnesses": 60
+    },
+    "partial_irrelevant": {
+      "sourceLocalEquations": 66,
+      "sourceJointEquations": 160,
+      "targetKernelDimensions": 0,
+      "validGuardOriginalRows": 76,
+      "exactGuardKernels": 10,
+      "retainedRows": 76,
+      "correctFinalResults": 160,
+      "correctScopeDecisions": 160,
+      "qualifiedTasks": 10,
+      "qualifiedNonzeroTasks": 0,
+      "qualifiedArithmeticVerified": 10,
+      "unsafeValidWitnesses": 150
+    }
+  },
+  "targets": {
+    "('cached', 'qf-00-t0')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('cached', 'qf-00-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cached', 'qf-01-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cached', 'qf-01-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cached', 'qf-02-t0')": {
+      "kernelDimension": null,
+      "n": 9,
+      "qualified": []
+    },
+    "('cached', 'qf-02-t1')": {
+      "kernelDimension": null,
+      "n": 5,
+      "qualified": []
+    },
+    "('cached', 'qf-03-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cached', 'qf-03-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cached', 'qf-04-t0')": {
+      "kernelDimension": null,
+      "n": 11,
+      "qualified": []
+    },
+    "('cached', 'qf-04-t1')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('cold', 'qf-00-t0')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('cold', 'qf-00-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold', 'qf-01-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold', 'qf-01-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold', 'qf-02-t0')": {
+      "kernelDimension": null,
+      "n": 9,
+      "qualified": []
+    },
+    "('cold', 'qf-02-t1')": {
+      "kernelDimension": null,
+      "n": 5,
+      "qualified": []
+    },
+    "('cold', 'qf-03-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold', 'qf-03-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold', 'qf-04-t0')": {
+      "kernelDimension": null,
+      "n": 11,
+      "qualified": []
+    },
+    "('cold', 'qf-04-t1')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('cold_input', 'qf-00-t0')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('cold_input', 'qf-00-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold_input', 'qf-01-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold_input', 'qf-01-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold_input', 'qf-02-t0')": {
+      "kernelDimension": null,
+      "n": 9,
+      "qualified": []
+    },
+    "('cold_input', 'qf-02-t1')": {
+      "kernelDimension": null,
+      "n": 5,
+      "qualified": []
+    },
+    "('cold_input', 'qf-03-t0')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold_input', 'qf-03-t1')": {
+      "kernelDimension": null,
+      "n": 7,
+      "qualified": []
+    },
+    "('cold_input', 'qf-04-t0')": {
+      "kernelDimension": null,
+      "n": 11,
+      "qualified": []
+    },
+    "('cold_input', 'qf-04-t1')": {
+      "kernelDimension": null,
+      "n": 8,
+      "qualified": []
+    },
+    "('composed', 'qf-00-t0')": {
+      "kernelDimension": 5,
+      "n": 8,
+      "qualified": []
+    },
+    "('composed', 'qf-00-t1')": {
+      "kernelDimension": 7,
+      "n": 7,
+      "qualified": []
+    },
+    "('composed', 'qf-01-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": []
+    },
+    "('composed', 'qf-01-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": []
+    },
+    "('composed', 'qf-02-t0')": {
+      "kernelDimension": 6,
+      "n": 9,
+      "qualified": []
+    },
+    "('composed', 'qf-02-t1')": {
+      "kernelDimension": 0,
+      "n": 5,
+      "qualified": []
+    },
+    "('composed', 'qf-03-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": []
+    },
+    "('composed', 'qf-03-t1')": {
+      "kernelDimension": 4,
+      "n": 7,
+      "qualified": []
+    },
+    "('composed', 'qf-04-t0')": {
+      "kernelDimension": 8,
+      "n": 11,
+      "qualified": []
+    },
+    "('composed', 'qf-04-t1')": {
+      "kernelDimension": 8,
+      "n": 8,
+      "qualified": []
+    },
+    "('partial_raw', 'qf-00-t0')": {
+      "kernelDimension": 5,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-00-t0-00",
+          false
+        ],
+        [
+          "qf-00-t0-01",
+          true
+        ],
+        [
+          "qf-00-t0-03",
+          true
+        ],
+        [
+          "qf-00-t0-05",
+          true
+        ],
+        [
+          "qf-00-t0-07",
+          true
+        ],
+        [
+          "qf-00-t0-09",
+          true
+        ],
+        [
+          "qf-00-t0-10",
+          true
+        ],
+        [
+          "qf-00-t0-11",
+          true
+        ],
+        [
+          "qf-00-t0-13",
+          true
+        ],
+        [
+          "qf-00-t0-14",
+          true
+        ],
+        [
+          "qf-00-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-00-t1')": {
+      "kernelDimension": 7,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-00-t1-00",
+          false
+        ],
+        [
+          "qf-00-t1-01",
+          true
+        ],
+        [
+          "qf-00-t1-02",
+          true
+        ],
+        [
+          "qf-00-t1-03",
+          true
+        ],
+        [
+          "qf-00-t1-04",
+          true
+        ],
+        [
+          "qf-00-t1-05",
+          true
+        ],
+        [
+          "qf-00-t1-06",
+          true
+        ],
+        [
+          "qf-00-t1-07",
+          true
+        ],
+        [
+          "qf-00-t1-08",
+          true
+        ],
+        [
+          "qf-00-t1-09",
+          true
+        ],
+        [
+          "qf-00-t1-10",
+          true
+        ],
+        [
+          "qf-00-t1-11",
+          true
+        ],
+        [
+          "qf-00-t1-12",
+          true
+        ],
+        [
+          "qf-00-t1-13",
+          true
+        ],
+        [
+          "qf-00-t1-14",
+          true
+        ],
+        [
+          "qf-00-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-01-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t0-00",
+          false
+        ],
+        [
+          "qf-01-t0-01",
+          true
+        ],
+        [
+          "qf-01-t0-03",
+          true
+        ],
+        [
+          "qf-01-t0-05",
+          true
+        ],
+        [
+          "qf-01-t0-07",
+          true
+        ],
+        [
+          "qf-01-t0-09",
+          true
+        ],
+        [
+          "qf-01-t0-10",
+          true
+        ],
+        [
+          "qf-01-t0-11",
+          true
+        ],
+        [
+          "qf-01-t0-13",
+          true
+        ],
+        [
+          "qf-01-t0-14",
+          true
+        ],
+        [
+          "qf-01-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-01-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-02-t0')": {
+      "kernelDimension": 6,
+      "n": 9,
+      "qualified": [
+        [
+          "qf-02-t0-00",
+          false
+        ],
+        [
+          "qf-02-t0-01",
+          true
+        ],
+        [
+          "qf-02-t0-03",
+          true
+        ],
+        [
+          "qf-02-t0-05",
+          true
+        ],
+        [
+          "qf-02-t0-07",
+          true
+        ],
+        [
+          "qf-02-t0-09",
+          true
+        ],
+        [
+          "qf-02-t0-10",
+          true
+        ],
+        [
+          "qf-02-t0-11",
+          true
+        ],
+        [
+          "qf-02-t0-13",
+          true
+        ],
+        [
+          "qf-02-t0-14",
+          true
+        ],
+        [
+          "qf-02-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-02-t1')": {
+      "kernelDimension": 0,
+      "n": 5,
+      "qualified": [
+        [
+          "qf-02-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-03-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t0-00",
+          false
+        ],
+        [
+          "qf-03-t0-01",
+          true
+        ],
+        [
+          "qf-03-t0-03",
+          true
+        ],
+        [
+          "qf-03-t0-05",
+          true
+        ],
+        [
+          "qf-03-t0-07",
+          true
+        ],
+        [
+          "qf-03-t0-09",
+          true
+        ],
+        [
+          "qf-03-t0-10",
+          true
+        ],
+        [
+          "qf-03-t0-11",
+          true
+        ],
+        [
+          "qf-03-t0-13",
+          true
+        ],
+        [
+          "qf-03-t0-14",
+          true
+        ],
+        [
+          "qf-03-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-03-t1')": {
+      "kernelDimension": 4,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t1-00",
+          false
+        ],
+        [
+          "qf-03-t1-01",
+          true
+        ],
+        [
+          "qf-03-t1-03",
+          true
+        ],
+        [
+          "qf-03-t1-05",
+          true
+        ],
+        [
+          "qf-03-t1-07",
+          true
+        ],
+        [
+          "qf-03-t1-09",
+          true
+        ],
+        [
+          "qf-03-t1-10",
+          true
+        ],
+        [
+          "qf-03-t1-11",
+          true
+        ],
+        [
+          "qf-03-t1-13",
+          true
+        ],
+        [
+          "qf-03-t1-14",
+          true
+        ],
+        [
+          "qf-03-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-04-t0')": {
+      "kernelDimension": 8,
+      "n": 11,
+      "qualified": [
+        [
+          "qf-04-t0-00",
+          false
+        ],
+        [
+          "qf-04-t0-01",
+          true
+        ],
+        [
+          "qf-04-t0-03",
+          true
+        ],
+        [
+          "qf-04-t0-05",
+          true
+        ],
+        [
+          "qf-04-t0-07",
+          true
+        ],
+        [
+          "qf-04-t0-09",
+          true
+        ],
+        [
+          "qf-04-t0-10",
+          true
+        ],
+        [
+          "qf-04-t0-11",
+          true
+        ],
+        [
+          "qf-04-t0-13",
+          true
+        ],
+        [
+          "qf-04-t0-14",
+          true
+        ],
+        [
+          "qf-04-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_raw', 'qf-04-t1')": {
+      "kernelDimension": 8,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-04-t1-00",
+          false
+        ],
+        [
+          "qf-04-t1-01",
+          true
+        ],
+        [
+          "qf-04-t1-02",
+          true
+        ],
+        [
+          "qf-04-t1-03",
+          true
+        ],
+        [
+          "qf-04-t1-04",
+          true
+        ],
+        [
+          "qf-04-t1-05",
+          true
+        ],
+        [
+          "qf-04-t1-06",
+          true
+        ],
+        [
+          "qf-04-t1-07",
+          true
+        ],
+        [
+          "qf-04-t1-08",
+          true
+        ],
+        [
+          "qf-04-t1-09",
+          true
+        ],
+        [
+          "qf-04-t1-10",
+          true
+        ],
+        [
+          "qf-04-t1-11",
+          true
+        ],
+        [
+          "qf-04-t1-12",
+          true
+        ],
+        [
+          "qf-04-t1-13",
+          true
+        ],
+        [
+          "qf-04-t1-14",
+          true
+        ],
+        [
+          "qf-04-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-00-t0')": {
+      "kernelDimension": 5,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-00-t0-00",
+          false
+        ],
+        [
+          "qf-00-t0-01",
+          true
+        ],
+        [
+          "qf-00-t0-03",
+          true
+        ],
+        [
+          "qf-00-t0-05",
+          true
+        ],
+        [
+          "qf-00-t0-07",
+          true
+        ],
+        [
+          "qf-00-t0-09",
+          true
+        ],
+        [
+          "qf-00-t0-10",
+          true
+        ],
+        [
+          "qf-00-t0-11",
+          true
+        ],
+        [
+          "qf-00-t0-13",
+          true
+        ],
+        [
+          "qf-00-t0-14",
+          true
+        ],
+        [
+          "qf-00-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-00-t1')": {
+      "kernelDimension": 7,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-00-t1-00",
+          false
+        ],
+        [
+          "qf-00-t1-01",
+          true
+        ],
+        [
+          "qf-00-t1-02",
+          true
+        ],
+        [
+          "qf-00-t1-03",
+          true
+        ],
+        [
+          "qf-00-t1-04",
+          true
+        ],
+        [
+          "qf-00-t1-05",
+          true
+        ],
+        [
+          "qf-00-t1-06",
+          true
+        ],
+        [
+          "qf-00-t1-07",
+          true
+        ],
+        [
+          "qf-00-t1-08",
+          true
+        ],
+        [
+          "qf-00-t1-09",
+          true
+        ],
+        [
+          "qf-00-t1-10",
+          true
+        ],
+        [
+          "qf-00-t1-11",
+          true
+        ],
+        [
+          "qf-00-t1-12",
+          true
+        ],
+        [
+          "qf-00-t1-13",
+          true
+        ],
+        [
+          "qf-00-t1-14",
+          true
+        ],
+        [
+          "qf-00-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-01-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t0-00",
+          false
+        ],
+        [
+          "qf-01-t0-01",
+          true
+        ],
+        [
+          "qf-01-t0-03",
+          true
+        ],
+        [
+          "qf-01-t0-05",
+          true
+        ],
+        [
+          "qf-01-t0-07",
+          true
+        ],
+        [
+          "qf-01-t0-09",
+          true
+        ],
+        [
+          "qf-01-t0-10",
+          true
+        ],
+        [
+          "qf-01-t0-11",
+          true
+        ],
+        [
+          "qf-01-t0-13",
+          true
+        ],
+        [
+          "qf-01-t0-14",
+          true
+        ],
+        [
+          "qf-01-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-01-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-02-t0')": {
+      "kernelDimension": 6,
+      "n": 9,
+      "qualified": [
+        [
+          "qf-02-t0-00",
+          false
+        ],
+        [
+          "qf-02-t0-01",
+          true
+        ],
+        [
+          "qf-02-t0-03",
+          true
+        ],
+        [
+          "qf-02-t0-05",
+          true
+        ],
+        [
+          "qf-02-t0-07",
+          true
+        ],
+        [
+          "qf-02-t0-09",
+          true
+        ],
+        [
+          "qf-02-t0-10",
+          true
+        ],
+        [
+          "qf-02-t0-11",
+          true
+        ],
+        [
+          "qf-02-t0-13",
+          true
+        ],
+        [
+          "qf-02-t0-14",
+          true
+        ],
+        [
+          "qf-02-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-02-t1')": {
+      "kernelDimension": 0,
+      "n": 5,
+      "qualified": [
+        [
+          "qf-02-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-03-t0')": {
+      "kernelDimension": 3,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t0-00",
+          false
+        ],
+        [
+          "qf-03-t0-01",
+          true
+        ],
+        [
+          "qf-03-t0-03",
+          true
+        ],
+        [
+          "qf-03-t0-05",
+          true
+        ],
+        [
+          "qf-03-t0-07",
+          true
+        ],
+        [
+          "qf-03-t0-09",
+          true
+        ],
+        [
+          "qf-03-t0-10",
+          true
+        ],
+        [
+          "qf-03-t0-11",
+          true
+        ],
+        [
+          "qf-03-t0-13",
+          true
+        ],
+        [
+          "qf-03-t0-14",
+          true
+        ],
+        [
+          "qf-03-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-03-t1')": {
+      "kernelDimension": 4,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t1-00",
+          false
+        ],
+        [
+          "qf-03-t1-01",
+          true
+        ],
+        [
+          "qf-03-t1-03",
+          true
+        ],
+        [
+          "qf-03-t1-05",
+          true
+        ],
+        [
+          "qf-03-t1-07",
+          true
+        ],
+        [
+          "qf-03-t1-09",
+          true
+        ],
+        [
+          "qf-03-t1-10",
+          true
+        ],
+        [
+          "qf-03-t1-11",
+          true
+        ],
+        [
+          "qf-03-t1-13",
+          true
+        ],
+        [
+          "qf-03-t1-14",
+          true
+        ],
+        [
+          "qf-03-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-04-t0')": {
+      "kernelDimension": 8,
+      "n": 11,
+      "qualified": [
+        [
+          "qf-04-t0-00",
+          false
+        ],
+        [
+          "qf-04-t0-01",
+          true
+        ],
+        [
+          "qf-04-t0-03",
+          true
+        ],
+        [
+          "qf-04-t0-05",
+          true
+        ],
+        [
+          "qf-04-t0-07",
+          true
+        ],
+        [
+          "qf-04-t0-09",
+          true
+        ],
+        [
+          "qf-04-t0-10",
+          true
+        ],
+        [
+          "qf-04-t0-11",
+          true
+        ],
+        [
+          "qf-04-t0-13",
+          true
+        ],
+        [
+          "qf-04-t0-14",
+          true
+        ],
+        [
+          "qf-04-t0-15",
+          true
+        ]
+      ]
+    },
+    "('partial_rank', 'qf-04-t1')": {
+      "kernelDimension": 8,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-04-t1-00",
+          false
+        ],
+        [
+          "qf-04-t1-01",
+          true
+        ],
+        [
+          "qf-04-t1-02",
+          true
+        ],
+        [
+          "qf-04-t1-03",
+          true
+        ],
+        [
+          "qf-04-t1-04",
+          true
+        ],
+        [
+          "qf-04-t1-05",
+          true
+        ],
+        [
+          "qf-04-t1-06",
+          true
+        ],
+        [
+          "qf-04-t1-07",
+          true
+        ],
+        [
+          "qf-04-t1-08",
+          true
+        ],
+        [
+          "qf-04-t1-09",
+          true
+        ],
+        [
+          "qf-04-t1-10",
+          true
+        ],
+        [
+          "qf-04-t1-11",
+          true
+        ],
+        [
+          "qf-04-t1-12",
+          true
+        ],
+        [
+          "qf-04-t1-13",
+          true
+        ],
+        [
+          "qf-04-t1-14",
+          true
+        ],
+        [
+          "qf-04-t1-15",
+          true
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-00-t0')": {
+      "kernelDimension": 0,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-00-t0-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-00-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-00-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-01-t0')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t0-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-01-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-01-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-02-t0')": {
+      "kernelDimension": 0,
+      "n": 9,
+      "qualified": [
+        [
+          "qf-02-t0-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-02-t1')": {
+      "kernelDimension": 0,
+      "n": 5,
+      "qualified": [
+        [
+          "qf-02-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-03-t0')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t0-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-03-t1')": {
+      "kernelDimension": 0,
+      "n": 7,
+      "qualified": [
+        [
+          "qf-03-t1-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-04-t0')": {
+      "kernelDimension": 0,
+      "n": 11,
+      "qualified": [
+        [
+          "qf-04-t0-00",
+          false
+        ]
+      ]
+    },
+    "('partial_irrelevant', 'qf-04-t1')": {
+      "kernelDimension": 0,
+      "n": 8,
+      "qualified": [
+        [
+          "qf-04-t1-00",
+          false
+        ]
+      ]
+    }
+  }
+}

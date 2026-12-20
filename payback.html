@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>When does learning pay off? · SOUL</title><meta name="description" content="Compare the cost of learning and reusing proof rules in two groups, then explore the earlier 896-request study."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="When does learning pay off? · SOUL"><meta property="og:description" content="Compare the cost of learning and reusing proof rules in two groups, then explore the earlier 896-request study."><meta property="og:image" content="art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="studies.css"><link rel="stylesheet" href="proofs.css"><script defer src="common.js"></script><script defer src="data/proofs.js"></script><script defer src="proofs.js"></script><script defer src="data/costs.js"></script><script defer src="payback.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="wrap feature03">
+<header class="heading03"><div class="kicker">Recorded experiments &nbsp; / &nbsp; The cost of learning</div>
+<h1>When does learning <em>pay off?</em></h1>
+<p>It takes work to prove a rule. Can a computer reuse it often enough to earn that time back?</p>
+<nav class="jump14" aria-label="Recorded proof studies"><a href="#proofs">Cycle 14 · Compare two groups ↓</a><a href="#cycle12">Cycle 12 · Find the break-even point ↓</a></nav></header>
+<section id="proofs" aria-labelledby="proofTitle">
+<div class="kicker">Cycle 14 &nbsp; / &nbsp; Recorded CPU time · Algebra</div>
+<h2 id="proofTitle">What is a <em>rule</em> worth?</h2>
+<p class="lead14">Across two independent groups of polynomial proof tasks, SOUL’s paired proof method used about 31% less total CPU time than matched direct verification, including the cost of learning and checking the rules. An adaptive alternative won the first group. The paired method won the second.</p>
+<div id="replay14" hidden>
+<div class="controls14">
+<div role="group" aria-label="Recorded comparison"><button id="all14" aria-pressed="true">All histories</button><button id="loss14" aria-pressed="false">Show a loss</button></div>
+<button id="erase14">Erase learned rules</button>
+</div>
+<div class="note14"><span id="scope14"></span><span>Total CPU in ms · Shorter is faster</span></div>
+<div class="results14" id="plots14"></div>
+<p id="reason14" aria-live="polite" aria-atomic="true"></p>
+<details id="time14"><summary>Where did the time go?</summary>
+<p>Start with the earlier problems. For the paired method, this includes finding candidate rules and checking that they hold for all substitutions. Later tasks include rule matching and exact computation when a match fails. The remaining time includes setup, transfer and recording. No separate timer isolates checking alone.</p>
+<div id="parts14" class="results14"></div></details>
+</div>
+<noscript><p>Matched direct verification took 28.355 and 28.362 ms. Paired proof took 19.461 and 19.332 ms. Preset rules with online learning took 18.988 and 20.354 ms. Online learning alone took 19.303 and 19.607 ms. With learned rules erased the totals rose to 26.766 and 26.662 ms. For commutation, paired proof lost in both groups.</p></noscript>
+<details><summary>What did the system learn?</summary>
+<p>Consider a familiar identity that the system recovered from earlier expressions.</p>
+<div class="identity14">(A − B)(A² + AB + B²) = A³ − B³</div>
+<p>A and B stand for whole expressions. The recipient checks that the same expressions fit both sides. A successful match can settle a new equality without expanding it. Only verified rules travel between the two stages. The recipient gets no earlier answers.</p>
+<p>People supplied the language, the matching procedure and the exact verifier. The system extracted known mathematical patterns. It transferred 13 rules per group. The method behind the 31% figure is a conventional two-sided matcher studied in SOUL. A more selective proposal cost 21.162 and 21.477 ms. Neither established a repeatable advantage over the strongest adaptive alternatives.</p>
+</details>
+<details id="counts14"><summary>How were the runs counted?</summary>
+<p>Each group had seven independent histories, 66 earlier tasks and 294 later tasks in total. Direct verification processes the same tasks. We add the median full CPU time for each history across three ordinary runs. A fourth run measured allocations and counts toward correctness only. The differences are in processor time. Energy use and SOULDEX response times are separate questions.</p>
+<p>The two groups account for 48,432 evaluated proof outcomes. A separate test allowing equal-size rules adds 13,360. The <strong>61,792 evaluated proof outcomes</strong> count repeated evaluations across methods and runs. All were exact with no abstentions. The equal-size extension gained 52 proofs, but supplied controls covered all 52 and direct verification still won.</p>
+<a href="docs/CAPABILITIES.md.html#cycle-14">Methods, uncertainty and negative results ↗</a> &nbsp; <a href="data/proofs.json" download>Recorded times ↓</a> &nbsp; <a href="data/cycle14-sources.json">Source hashes ↗</a>
+</details>
+</section>
+<div id="cycle12"><div class="kicker">Cycle 12 &nbsp; / &nbsp; Separate experiment · 896 requests</div><p>Follow a different method through four recorded worlds. Move through the requests to find when reusing a certificate first covers its cost.</p></div>
+<section class="plot03" aria-label="Recorded CPU time by request">
+<div class="plottop"><div><h2>The cost of a proof</h2><p>Each world has 224 requests. Lower lines mean less CPU time.</p></div>
+<label>Recorded world <select id="world" aria-label="Recorded world"><option value="L00">01 · L00</option><option value="L01">02 · L01</option><option value="L02">03 · L02</option><option value="L03">04 · L03</option></select></label></div>
+<div class="plotcols">
+<div class="plotview"><div class="graphhead"><span>Cumulative task CPU · ms</span><button id="zoom">Show all 224</button></div>
+<div class="chartkey"><span>Fixed exact</span><span>SOUL credit</span><span>Adaptive paired</span></div><svg id="curve" role="img" aria-label="Recorded cumulative CPU times with request number on the horizontal axis"></svg>
+<div class="slide"><label for="time">Request <output id="count">8</output> / <span id="upto">24</span></label><input id="time" type="range" min="1" max="224" value="8" step="1"></div>
+<div class="jump"><button id="play" class="play">▶ Play</button><button id="early">First proof</button><button id="reuse">First reuse</button><button id="even">Break-even</button><button id="finish">End</button></div>
+</div>
+<aside class="plotnote"><div class="kicker" id="phase">Acquiring a rule</div><h3 id="delta">Learning takes work.</h3><p id="obs">A new proof costs extra CPU time before it can save anything.</p>
+<div class="tally"><div>Fixed exact <b id="fixed">–</b></div><div>SOUL credit <b id="credit">–</b></div><div>Adaptive paired <b id="paired">–</b></div></div>
+<div class="accum"><div><strong id="made">2</strong> Proofs acquired</div><div><strong id="used">0</strong> Times reused</div></div></aside></div>
+<details class="ledger" open><summary>Inspect this request <span id="ref"></span></summary><div id="invoice"></div></details>
+<noscript><p>Sustained break-even was at requests 16, 49, 14 and 182 respectively. <a href="data/costs.json">Read all measured points</a>.</p></noscript>
+</section>
+<p class="figcaption">The plotted points are median cumulative task CPU from five recorded runs. The pale lines show what happened later. The fixed comparator is the fastest fixed policy for the whole selected world. Full-run totals below include loop and recording overhead.</p>
+<section class="twocol03"><div><div class="kicker">01 &nbsp; / &nbsp; What accumulates</div><h2>Keep the reason a calculation works.</h2></div><div class="copy03">
+<p>Suppose two numbers in an expression happen to be equal. Are they always meant to move together? Across examples, the computer watches which positions still match when the numbers change.</p>
+<p>It proposes a pattern and proves that the polynomial identity holds for <em>every</em> allowed substitution. That verified pattern is a <strong>certificate</strong>. On a new request the program checks the expression shape, the fixed numbers and the equality constraints before reusing it.</p>
+<p>People supplied the syntax, arithmetic, proof checker and rules for when to spend more work. The changing coefficient relationships came from the examples.</p>
+<details><summary>How to read the cost</summary><p>The credit policy spends an internal allowance on candidate proofs. A work unit counts arithmetic or estimated operations on large integers. It cannot be converted directly to measured CPU time. The graph includes unsuccessful searches, acquisition, exact checks and reuse. The order of methods was rotated and other processes were active on the test machine.</p></details></div></section>
+<section class="reports03"><div class="kicker">02 &nbsp; / &nbsp; Two very different outcomes</div><h2>On the longer stream, <em>3.51×</em> faster than fixed computation.</h2>
+<div class="tablesplit"><div class="copy03"><p>The credit policy reused certificates <strong>615 times in 896 requests</strong>. Its measured lifetime CPU fell from 59.115 ms in the first version to 46.044 ms in the second. The fastest conventional adaptive learner still finished ahead.</p>
+<p>On the earlier, mixed 640-task stream, the first version cost <strong>74.25 ms</strong> against <strong>47.74 ms</strong> for direct proof. It never reached a sustained lead in any of the ten worlds. More experience alone is no guarantee.</p><a href="data/long-grade.json">Independent grading record ↗</a></div>
+<div><table class="table03"><caption>896 requests · Median lifetime CPU</caption><thead><tr><th>Method</th><th>CPU</th><th>Reuses</th></tr></thead><tbody>
+<tr><td>Direct sparse proof</td><td>168.650 ms</td><td>0</td></tr>
+<tr><td>Best fixed · whole-result cache</td><td>161.677 ms</td><td>0</td></tr>
+<tr><td>Conventional rent-to-buy</td><td>46.462 ms</td><td>615</td></tr>
+<tr><td>SOUL credit V2</td><td>46.044 ms</td><td>615</td></tr>
+<tr><td>Conventional paired</td><td>43.225 ms</td><td>637</td></tr>
+</tbody></table><p class="quiet">The paired learner can certify a pattern sooner. The small timing difference against rent-to-buy does not justify a speed claim.</p></div></div>
+<div class="storage"><div><h3>96.5% less retained data</h3><p>The peak logical payload for acquired knowledge fell from 130,391 to 4,541 bytes. Peak traced Python allocation fell from 867,571 to 435,330 bytes. Neither figure measures total system memory.</p></div><div><div class="storebar">V1 <strong>130,391 bytes</strong></div><i></i><div class="storebar">V2 <strong>4,541 bytes</strong></div><i></i></div></div></section>
+<section class="twocol03" id="composition"><div><div class="kicker">03 &nbsp; / &nbsp; Combining experience</div><h2>Three partial views. A richer rule.</h2><div class="copy03"><p>A separate experiment studied sequences of actions on binary states. The rank counts independent directions a set of observations can distinguish. The same direction can appear in more than one experience.</p></div></div>
+<div class="ranks"><div class="kicker">Source c12-b4 · Recorded ranks</div>
+<div id="episodes"><button aria-pressed="true">Episode 1</button><button aria-pressed="false">Episode 2</button><button aria-pressed="false">Episode 3</button></div>
+<div id="rankbars"></div><p id="rankread" aria-live="polite">The three episodes have ranks 10, 7 and 6. Combined, they reach 15.</p><p class="quiet">The dots count rank. They do not identify individual basis vectors. A conventional pooled method obtained the same rule.</p></div></section>
+<section class="reports03" id="transfer"><div class="kicker">04 &nbsp; / &nbsp; Where reuse can fail</div>
+<h2>From 30 to 90 valid transfers.</h2><div class="tablesplit"><div class="copy03">
+<p>A new machine can violate the rule in some states and obey it in others. Checking the whole machine threw away useful cases. Checking the actual input recovered 60 more safe transfers.</p>
+<p>These counts cover <strong>150 nonzero inputs</strong> in a separate 160-task study. Ten additional inputs were zero. A conventional check using all the constraints found the same safe inputs.</p>
+<p>On each of 60 unsafe inputs the checker found a concrete disagreement. The program computed the answer directly instead. All outputs remained exact.</p>
+<a href="data/scope-grade.json">Read the scope audit ↗</a></div>
+<div class="boundary"><div class="switch03"><button aria-pressed="false" id="whole">Whole machine</button><button aria-pressed="true" id="partial">Each input</button></div>
+<div id="dots" aria-label="Nonzero input records"></div><div id="legend03"></div><p id="witness"></p>
+<div class="jump"><button id="valid">Show a recovered input</button><button id="reject">Show a rejection</button></div></div></div>
+<details class="ledger"><summary>Why can a rejection be trusted here?</summary><p>The supplied operators are linear over the binary field. For each generator and basis word, the checker compares the observed action with the action implied by the acquired relation. A nonzero difference on this input gives a witness against reuse. If every difference vanishes, the verified relations hold for every subsequent action word from that input. The study used full current observations. It cannot establish a similar guarantee for arbitrary systems.</p><p>The ranked guard took 5.847 ms against 4.908 ms for ordinary current-only algebra. The separate 96-task input-local study achieved 9.647 ms against 14.868 ms for the full guard and 9.553 ms for the conventional input recurrence.</p></details></section>
+<section class="end03"><div><div class="kicker">05 &nbsp; / &nbsp; From research to application</div><h2>When is the cheapest proof a line in a document?</h2><p>SOULDEX asks a related engineering question. If the user wants a literal field, can the program point directly to the line? This uses exact source lookup. The experimental certificate learner stays in Research.</p><div class="actions03"><a class="action" href="retrieval.html">Inspect the four requests <b>→</b></a><a href="science.html" class="plainact">Explore the evidence ↗</a></div></div></section>
+<p class="quiet">Source archive · <a href="data/costs.json">Every plotted step</a> · <a href="data/timings.json">Method totals and rotations</a> · <a href="data/mixed-grade.json">Mixed stream</a> · <a href="data/composition-grade.json">Composition</a> · <a href="data/sources.json">Source revisions</a> · <a href="support.html">Ways to support this research</a></p>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

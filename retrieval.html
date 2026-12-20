@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Four questions, five lines · SOUL</title><meta name="description" content="See exactly what changed when SOULDEX read literal fields directly from four sets of extracted document text."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Four questions, five lines · SOUL"><meta property="og:description" content="See exactly what changed when SOULDEX read literal fields directly from four sets of extracted document text."><meta property="og:image" content="art/souldex.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="retrieval.css"><script defer src="common.js"></script><script defer src="data/fields.js"></script><script defer src="retrieval.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="rr">
+<section class="wrap rr-intro" aria-labelledby="rr-title">
+  <div>
+    <div class="kicker">SOULDEX &nbsp; / &nbsp; Local document test</div>
+    <h1 id="rr-title">Four questions.<br><em>Five exact lines.</em></h1>
+    <p>The answers were already in the files. SOULDEX found all five values in four requests by reading the named fields directly. The previous workflow found the same values using eight local model calls.</p>
+    <div class="actions03"><a class="action" href="#inspect">Inspect sources <b aria-hidden="true">↓</b></a><a class="plainact" href="#film"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10.5"/><path d="M10 7.5 17 12 10 16.5Z" fill="currentColor"/></svg>Watch film</a></div>
+  </div>
+  <figure class="rr-stack">
+    <div class="rr-slip">
+      <div class="rr-colophon"><span>Elapsed time</span><span>4 requests combined</span></div>
+      <div class="rr-numbers">
+        <div><span>0.71.0</span><strong>82.877<span> s</span></strong><b>8 model calls</b></div>
+        <svg role="img" aria-label="to" width="44" height="24" viewBox="0 0 44 24"><path d="M1 12H42M31 1L42 12 31 23" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <div><span>0.72.0</span><strong>0.076<span> s</span></strong><b>0 model calls</b></div>
+      </div>
+      <div class="rr-proof"><span aria-hidden="true">“</span><p><mark>Retest interval: 37 ticks</mark><small>aurora-register.docx</small></p></div>
+    </div>
+    <figcaption>One local test with synthetic Word files. Both workflows received the same questions and already extracted text.</figcaption>
+  </figure>
+</section>
+<section class="wrap rr-compare" id="inspect" aria-labelledby="rr-compare">
+  <div class="rr-head">
+    <div><div class="kicker">01 &nbsp; / &nbsp; Recorded answers</div><h2 id="rr-compare">What did it <em>cite?</em></h2></div>
+    <p>Choose a question, then switch between the two workflows. See which part of the document each one cited.</p>
+  </div>
+  <div id="rr-reader" hidden>
+    <div class="rr-tabs" role="group" aria-label="Recorded question">
+      <button data-case="r01" aria-pressed="true"><span>01</span>Retest interval</button>
+      <button data-case="h01" aria-pressed="false"><span>02</span><bdi dir="rtl" lang="he">קוד אימות</bdi></button>
+      <button data-case="m01" aria-pressed="false"><span>03</span>Two documents</button>
+      <button data-case="n01" aria-pressed="false"><span>04</span>Maintenance crest</button>
+    </div>
+    <div class="rr-reader-body">
+      <div class="rr-choose">
+        <div class="rr-tag" id="rr-request-label">Recorded question</div>
+        <blockquote id="rr-request" dir="auto"></blockquote>
+        <div class="rr-tag" id="rr-modes-label">Citations for this request</div>
+        <div role="group" aria-labelledby="rr-modes-label" class="rr-modes">
+          <button data-mode="old" aria-pressed="false" aria-controls="rr-documents">
+            <span><b>Local model</b><small>0.71.0</small></span><span><b id="rr-old-time"></b><small id="rr-old-calls"></small></span>
+          </button>
+          <button data-mode="current" aria-pressed="true" aria-controls="rr-documents">
+            <span><b>Exact lookup</b><small>0.72.0</small></span><span><b id="rr-current-time"></b><small id="rr-current-calls"></small></span>
+          </button>
+        </div>
+        <p class="quiet" id="rr-remark"></p>
+      </div>
+      <div class="rr-evidence" id="rr-documents">
+        <div class="rr-evidence-title"><span class="rr-tag">Current source text</span><span id="rr-legend"></span></div>
+        <div id="rr-pages"></div>
+        <details class="rr-offsets">
+          <summary>Check the citation offsets</summary>
+          <ol id="rr-spans"></ol>
+          <p>Section and offset counts start at zero. Each range uses UTF-16 positions within its section, including the start and excluding the end. An emoji can occupy multiple positions.</p>
+        </details>
+      </div>
+    </div>
+    <p id="rr-announcement" role="status" aria-atomic="true"></p>
+  </div>
+  <p id="rr-fallback">Read the four saved examples in the <a href="data/fields.json">source and timing record</a>. Enable JavaScript to compare their highlights here.</p>
+  <div class="rr-compare-foot"><span>Recorded test · Synthetic files only · No live inference.</span><a href="data/fields.json">Inspect all four records ↗</a></div>
+</section>
+<section class="rr-screen" id="film" aria-labelledby="rr-watch">
+  <div class="wrap rr-split">
+    <div>
+      <div class="kicker">02 &nbsp; / &nbsp; SOULDEX film</div>
+      <h2 id="rr-watch">The line<br><em>that matters.</em></h2>
+      <p>Watch the path from a question to the words in the file. Both workflows found five correct values. Only the direct route gave five exact line references.</p>
+      <div class="actions03"><a href="films/souldex.md.html">Descriptive transcript</a><a href="films/souldex.mp4" download>Save the film ↓</a></div>
+    </div>
+    <figure>
+      <video width="1920" height="1080" controls playsinline preload="none" poster="films/souldex.jpg" aria-label="SOULDEX, The line that matters. A 27-second silent film with captions.">
+        <source src="films/souldex.mp4" type="video/mp4">
+        <track kind="captions" srclang="en" label="English" src="films/souldex.vtt">
+        <a href="films/souldex.mp4">Watch the recorded film</a>
+      </video>
+      <figcaption>00:27 &nbsp; / &nbsp; Silent · English captions</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap rr-limits" aria-labelledby="rr-scope">
+  <div class="kicker">03 &nbsp; / &nbsp; What changed</div>
+  <h2 id="rr-scope">When can the model <em>step aside?</em></h2>
+  <div class="rr-notes">
+    <div><h3>A field has a name.</h3><p>For a supported request, SOULDEX checks the current authorized Word text for a standalone <code>label: value</code> line. It quotes the source and flags empty, missing or conflicting entries. An accurate quotation tells you what the document says. It cannot establish whether the statement is true.</p></div>
+    <div><h3>A question needs context.</h3><p>Interpretation and unsupported files follow the ordinary workflow, which can call a model. The previous route used local Gemma 4 12B for document ranking and answer generation. The four timings here exclude text extraction and say little about open-ended questions.</p></div>
+    <div><h3>A separate check.</h3><p>The release replay covered 56 synthetic requests. SOULDEX handled 51 directly and left five to the ordinary workflow. All 62 source references matched the current files. Across 113 additional queries, the final lookup results matched the earlier records.</p></div>
+  </div>
+  <nav class="rr-links" aria-label="Document evidence"><a href="data/fields-grade.json">Four-request grades ↗</a><a href="data/fields-replay.json">Release replay ↗</a><a href="docs/CAPABILITIES.md.html">Project capabilities ↗</a></nav>
+</section>
+<section class="wrap rr-method rr-split" aria-labelledby="rr-index">
+  <div>
+    <div class="kicker">04 &nbsp; / &nbsp; A different comparison</div>
+    <h2 id="rr-index">Is it worth building <em>an index?</em></h2>
+    <p>Once the model is out of the loop, the comparison changes. In a separate test of 113 queries, an ordinary index built up front was fastest overall. All four strategies returned the same records.</p>
+    <p>The adaptive method kept just one label during a repeated lookup. The full index kept 180. When many different labels were requested, building the index early saved work.</p>
+    <a class="plainact" href="payback.html">Explore a separate study of learning costs <b aria-hidden="true">→</b></a>
+  </div>
+  <figure class="rr-bars">
+    <div class="rr-tag">Lookup time &nbsp; / &nbsp; 113 queries</div>
+    <div><span>Scan every time</span><b>15.474 ms</b><i style="--bar:100%"></i></div>
+    <div><span>Remember each lookup</span><b>10.680 ms</b><i style="--bar:69.02%"></i></div>
+    <div><span>Build an index up front</span><b>5.184 ms</b><i style="--bar:33.50%"></i></div>
+    <div><span>Index as needed</span><b>5.406 ms</b><i style="--bar:34.94%"></i></div>
+    <figcaption>Sum of median elapsed times across six query streams, measured in milliseconds. This test compares lookup strategies only. The separate learning study measures CPU time on mathematical tasks.</figcaption>
+  </figure>
+</section>
+</article>
+<div class="wrap actions03"><a href="word.html">Next · SOULDEX 0.73.0 handles exact Word calculations in a separate study →</a></div></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

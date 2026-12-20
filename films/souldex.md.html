@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>SOULDEX · The line that matters · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="SOULDEX · The line that matters · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Transcript</div><h1 id="souldex--the-line-that-matters">SOULDEX · The line that matters</h1>
+<p><a href="souldex.mp4">Watch the 27-second film</a> · <a href="souldex.vtt">Captions</a> · <a href="../retrieval.html">Inspect the four requests</a> · <a href="../data/fields-grade.json">Read the timing and accuracy record</a></p>
+<p>A silent, captioned illustration of a recorded local test. The document is synthetic. Typography and motion illustrate the result. The measured workflow starts with authorized, already extracted Word text. Animation speed has no relationship to the reported wall times.</p>
+<h2 id="descriptive-transcript">Descriptive transcript</h2>
+<p><strong>00:00 to 00:04.5</strong><br />
+SOULDEX can quote a named field from an attached Word file.</p>
+<p>A stack of pages opens at an excerpt from the synthetic file <code>aurora-register.docx</code>. A line lights up. The film asks how much work it should take to find an answer already on the page.</p>
+<p><strong>00:04.5 to 00:09</strong><br />
+It finds the literal value in the current text and cites its line.</p>
+<p>The first recorded question appears. “What is the "Retest interval" in the attached document?” The highlighted line reads “Retest interval: 37 ticks”. The value is quoted directly from that document. This establishes what the file says. It cannot verify the real-world truth of that statement.</p>
+<p><strong>00:09 to 00:13.5</strong><br />
+The model-backed workflow took 82.877 seconds in total.</p>
+<p>Eight numbered dots stand for the eight local model calls across four previously unseen requests. SOULDEX 0.71.0 used its local Gemma 4 12B worker for document ranking and answer generation. It returned all five required values correctly.</p>
+<p><strong>00:13.5 to 00:18.5</strong><br />
+Exact lookup took 0.076 seconds in total, with zero model calls.</p>
+<p>The exact field route introduced in SOULDEX 0.72.0 returned all five values correctly. The two totals are the measured elapsed time across the same four requests, rounded to the nearest millisecond. They include the model-backed workflow on one side and direct field processing in the renderer on the other. These timings do not include acquiring or extracting the documents.</p>
+<table>
+<thead>
+<tr>
+<th>Four-request test</th>
+<th style="text-align: right;">0.71.0 model-backed route</th>
+<th style="text-align: right;">0.72.0 exact route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total wall time</td>
+<td style="text-align: right;">82,877.007 ms</td>
+<td style="text-align: right;">76.340 ms</td>
+</tr>
+<tr>
+<td>Model calls</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Correct required values</td>
+<td style="text-align: right;">5 of 5</td>
+<td style="text-align: right;">5 of 5</td>
+</tr>
+<tr>
+<td>Exact line-sized locators</td>
+<td style="text-align: right;">0 of 5</td>
+<td style="text-align: right;">5 of 5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>00:18.5 to 00:23</strong><br />
+A separate check traced every citation back to the current source.</p>
+<p>The release replay covered 56 authored requests. A row of marks separates the 51 handled directly from the five that correctly fell through to the normal workflow. All 62 source references matched. The check also covered conflicting, empty and absent values and response limits. The 56 count covers a validation replay. Only the four selected requests contributed to the timing comparison.</p>
+<p><strong>00:23 to 00:27</strong><br />
+These timings apply only to the four tested field requests.</p>
+<p>The film closes with “Find the value. Check the line.” The previous workflow cited wider sections. The direct route identified each exact line. Open-ended questions still use the usual document workflow and may require a model. A conventional exact lookup can provide this benefit. The comparison establishes no general speed advantage for other tasks.</p>
+<p><a href="../data/fields.json">Review the synthetic inputs and quoted spans</a> · <a href="../data/fields-replay.json">Inspect the release replay</a></p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

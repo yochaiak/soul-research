@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="what-can-you-run-and-what-has-only-been-reported">What can you run, and what has only been reported?</h1>
+<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX has a separate application release. The additional Cycle 11, 12, 13 and 14 findings below summarize completed work from the research archive. None of those findings changes the scores of the switch-panel demonstration.</p>
+<p><a href="../soul-demo.html">Open the lab</a> · <a href="../studies/learning/explore.html">Explore the learning audit</a> · <a href="reproduction.md.html">Check local evidence</a> · <a href="lineage.md.html">Earlier studies</a> · <a href="../catalog/cycle11.json">Cycle 11 report catalog</a></p>
+<h2 id="capability-matrix">Capability matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Portable Engine</th>
+<th>Research package</th>
+<th>SOULDEX</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learn interaction sizes, transfer a profile, restore the earlier profile</td>
+<td>Rust library, native command and WebAssembly</td>
+<td>Local lab, independent checks, original evidence and the <a href="../studies/learning/FINDINGS.md.html">learning audit</a></td>
+<td>The teaching lab runs independently of the application.</td>
+</tr>
+<tr>
+<td>Exact bounded numerical inference and candidate checks</td>
+<td>Library and selected command-line operations. WebAssembly exposes the transfer interface.</td>
+<td><a href="lineage.md.html">Historical evidence guide</a></td>
+<td>Application logic controls evidence, access and final publication.</td>
+</tr>
+<tr>
+<td>Study the effect of order</td>
+<td>Outside the transfer interface</td>
+<td><a href="order.md.html">Order demonstration and replay</a></td>
+<td>No application prerequisite</td>
+</tr>
+<tr>
+<td>Reversible history, observation and conditional erasure</td>
+<td>No new Cycle 11 runtime interface</td>
+<td>Archived findings below</td>
+<td>No qualified product feature from this track</td>
+</tr>
+<tr>
+<td>Adaptive inquiry, partial representations and parametric templates</td>
+<td>No new Cycle 11 runtime interface</td>
+<td>Archived findings below</td>
+<td>Experimental acquisition remains outside the automatic policy.</td>
+</tr>
+<tr>
+<td>Verify a bounded authored polynomial identity in English or Hebrew</td>
+<td>Distinct from the numerical inference API</td>
+<td><a href="#product">Versioned application evidence</a></td>
+<td>Conventional current-input verification remains the 0.72.0 default.</td>
+</tr>
+<tr>
+<td>Transfer paired polynomial proof rules</td>
+<td>No new portable interface</td>
+<td><a href="#cycle-14">Recorded Cycle 14 comparison and limits</a></td>
+<td>Separate application workload</td>
+</tr>
+<tr>
+<td>Check inquiry continuations, recipient trust and physical memory</td>
+<td>Outside the portable API</td>
+<td><a href="#separate-experiments-and-limits">Cycle 14 negative results</a></td>
+<td>No change to the production policy</td>
+</tr>
+<tr>
+<td>Amortize exact polynomial proofs</td>
+<td>Outside the runtime</td>
+<td><a href="../payback.html#cycle12">Cycle 12 recorded economics</a> and negative cases</td>
+<td>No experimental certificate learner in automatic mode</td>
+</tr>
+<tr>
+<td>Combine binary action laws and verify input scope</td>
+<td>Outside the runtime</td>
+<td><a href="../payback.html#composition">Composition and scope</a></td>
+<td>Research only</td>
+</tr>
+<tr>
+<td>Uniform reversible three-coordinate law</td>
+<td>Outside the runtime</td>
+<td>Cycle 12 interaction results below</td>
+<td>Research only</td>
+</tr>
+<tr>
+<td>Choose addresses using composed procedures</td>
+<td>Outside the portable API</td>
+<td><a href="../questions.html">Replay 160 targets</a></td>
+<td>No production use</td>
+</tr>
+<tr>
+<td>Verify bounded polynomial rewrites and compare inquiry costs</td>
+<td>No new runtime</td>
+<td>Recorded research only</td>
+<td>Conventional verification remains qualified</td>
+</tr>
+<tr>
+<td>Exact bilingual Word calculations</td>
+<td>Outside the numerical API</td>
+<td><a href="../word.html">69 synthetic cases</a></td>
+<td>Deterministic 0.73.0 application code</td>
+</tr>
+<tr>
+<td>Quote eligible literal Word records</td>
+<td>Application code</td>
+<td><a href="../retrieval.html">Four selected requests</a></td>
+<td>Qualified deterministic lookup in 0.72.0</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>replay</strong> lets a reader run supplied inputs locally. A <strong>report</strong> summarizes observations from a separate archive. The <a href="../catalog/cycle11.json">report catalog</a> names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.</p>
+<h2 id="cycle-14">Cycle 14</h2>
+<p><a href="../payback.html#proofs">Compare the recorded groups</a> · <a href="../data/proofs.json">CPU records for every method</a> · <a href="../data/cycle14-sources.json">Source revisions and SHA-256</a> · <a href="../word.html#word14">Word follow-up</a></p>
+<h3 id="what-does-an-acquired-proof-save">What does an acquired proof save?</h3>
+<p>Across two independent groups of polynomial proof tasks, SOUL’s paired proof method used about 31% less total CPU time than matched direct verification, including the cost of learning and checking the rules. An adaptive alternative won the first group. The paired method won the second.</p>
+<p>Each cohort contains seven independently authored histories with 66 earlier and 294 later tasks in total. Direct verification receives the same work. The paired method acquires rules only from the earlier tasks. It checks a shared substitution across both sides of an identity and uses exact computation whenever that fails. The recipient receives verified rule structures without task answers. The supplied polynomial semantics, abstraction and matching operations, universal checker and fallback are conventional. The acquired patterns include known identities such as the difference of cubes.</p>
+<table>
+<thead>
+<tr>
+<th>Full process CPU, in milliseconds</th>
+<th style="text-align: right;">First cohort</th>
+<th style="text-align: right;">Independent replication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Matched direct verification</td>
+<td style="text-align: right;">28.355</td>
+<td style="text-align: right;">28.362</td>
+</tr>
+<tr>
+<td>Paired proof from earlier tasks</td>
+<td style="text-align: right;">19.461</td>
+<td style="text-align: right;">19.332</td>
+</tr>
+<tr>
+<td>Same acquisition, then erase rules</td>
+<td style="text-align: right;">26.766</td>
+<td style="text-align: right;">26.662</td>
+</tr>
+<tr>
+<td>Preset rules plus online learning</td>
+<td style="text-align: right;"><strong>18.988</strong></td>
+<td style="text-align: right;">20.354</td>
+</tr>
+<tr>
+<td>Online learning alone</td>
+<td style="text-align: right;">19.303</td>
+<td style="text-align: right;">19.607</td>
+</tr>
+<tr>
+<td>More selective paired proposal</td>
+<td style="text-align: right;">21.162</td>
+<td style="text-align: right;">21.477</td>
+</tr>
+<tr>
+<td>Direct without earlier tasks, a different budget</td>
+<td style="text-align: right;">24.271</td>
+<td style="text-align: right;">23.478</td>
+</tr>
+</tbody>
+</table>
+<p>The 31.37% and 31.84% reductions belong to the conventional eager paired matcher in the SOUL study. It beat matched direct in six of seven histories in each cohort. The 95% bootstrap intervals for CPU saved against direct were 3.255–14.908 ms and 2.932–15.228 ms, resampling the seven matched histories within each cohort. Each cohort transferred 13 rules. They solved 160 and 155 later tasks respectively. Erasing rules removed all those matches, increasing cost by 7.305 and 7.330 ms. Erasure retains acquisition costs and is a different comparison from direct verification.</p>
+<p>Preset rules plus online acquisition were faster by 0.473 ms in the first cohort. The paired method led that comparator by 1.022 ms in the replication, where the strongest other adaptive method was online acquisition alone. The proposed more selective policy lost to preset plus online in both groups. Superiority over the strongest adaptive alternatives remains open.</p>
+<p><strong>A loss in both groups.</strong> Reordering terms preserves expression size. The initial admission rule required a smaller expression. There were zero hits, and paired proof took 1.106 vs 0.836 ms for direct verification and 1.448 vs 0.869 ms in replication. A separate extension allowing equal-size relations gained 52 proofs. Conventional supplied controls covered every one. Acquired proof used 10.163 ms and matched direct won at 9.759 ms.</p>
+<h3 id="how-to-check-the-denominator">How to check the denominator</h3>
+<p>The <strong>61,792 evaluated proof outcomes</strong> include methods and repeats. There were no errors or abstentions. The two main groups alone account for 48,432 outcomes. The separate extension used six histories with 42 earlier and 136 later tasks. Each panel included one cold method that skipped earlier tasks.</p>
+<table>
+<thead>
+<tr>
+<th>Panel</th>
+<th>Evaluated outcomes, including repetitions</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First cohort</td>
+<td>4 × (16 × 66 + 17 × 294)</td>
+<td style="text-align: right;">24,216</td>
+</tr>
+<tr>
+<td>Replication</td>
+<td>4 × (16 × 66 + 17 × 294)</td>
+<td style="text-align: right;">24,216</td>
+</tr>
+<tr>
+<td>Equal-size extension</td>
+<td>4 × (18 × 42 + 19 × 136)</td>
+<td style="text-align: right;">13,360</td>
+</tr>
+</tbody>
+</table>
+<p>Three ordinary runs supplied CPU timings. A fourth run tracked allocations and contributed only to correctness counts. For each method, add the median full CPU time of each history. In the downloaded records each ordinary run lists total, earlier tasks, later tasks and remaining overhead in nanoseconds. Use the same middle run for all four columns. Task times include checks. Setup, transfer and bookkeeping contribute to the remainder. This study measures CPU time under a bounded workload. It supplies no energy estimate or application benchmark.</p>
+<h3 id="separate-experiments-and-limits">Separate experiments and limits</h3>
+<ul>
+<li><strong>Inquiry.</strong> One acquired continuation reduced target contacts from 3,619 to 3,296 against disabling the new code, an 8.9% reduction. Replication found no new continuation and both conditions used 3,171 contacts. Direct computation without training used less total CPU in both cohorts. The <a href="../questions.html">Cycle 13 study</a> used different tasks.</li>
+<li><strong>Recipient trust.</strong> On 52 fresh targets, the new check cut recipient execution by about 61% relative to the previous trust mechanism using the same bank, from 14.217 to 5.544 ms. Contacts increased from 3,180 to 3,721. Complete CPU moved from 282.864 to 275.693 ms. Cold direct took 2.461 ms.</li>
+<li><strong>Physical memory.</strong> With identical starting material and identical future inputs, changing only the order of matched past inputs changed later raw outputs in 62 of 64 and 54 of 64 worlds. This demonstrates memory under the supplied interaction law. A conventional transition table ran faster. Spontaneous learning remains open.</li>
+<li><strong>SOULDEX 0.73.0.</strong> On a later timed run of the same six Word requests, installed 0.73.0 met all six criteria with five calculations, one abstention, 14 exact line references and zero model calls. Aggregate elapsed time was 0.130373 s against 119.137600 s for 0.72.0. On two separate changing-document workloads, conventional exact part caching with least-recently-used eviction won CPU time in both. No paired proof savings apply to the application.</li>
+</ul>
+<h2 id="cycle-13--choosing-questions">Cycle 13 · Choosing questions</h2>
+<p><a href="../questions.html">Recorded view</a> · <a href="../data/procedure-protocol.md.html">First protocol</a> · <a href="../data/procedure-economical-protocol.md.html">Economic protocol</a> · <a href="../data/questions.json">Target records</a> · <a href="../data/cycle13-sources.json">Source hashes</a></p>
+<p>The experimental setup supplies binary parity observations, the dimension, the visible context, masked arithmetic and bit operations, a 13-node tree limit, 1,500 proposals per acquisition stage and a rank-based score. The acquired component is an executable expression choosing addresses. The receiver has no previous solutions or tables. Supplied elimination checks independent rows on the new task. It stops at full rank or exhausts the available addresses, with deterministic fallback. Repeated addresses count once. This supports bounded acquisition and transfer. Spontaneous learning, scientific novelty and general computational superiority remain open.</p>
+<ul>
+<li><strong>First panel.</strong> Of 1,111 observations saved against erasure, 1,051 came from a transformation equivalent to one already supplied. Changing visible metadata could erase the advantage.</li>
+<li><strong>Second panel.</strong> Five acquired programs differed from every complete supplied menu program in syntax, address sequence and address set on the observed contexts. Of 160 targets, 141 had unique answers and 19 were underdetermined. All six displayed methods correctly reported the same coverage. Acquired procedures used 7,474 observations against erasure at 8,020, a 6.8% reduction. The later conventional menu used 7,878, pooled synthesis 7,549 and exchanged donors 8,205. Lifetime CPU was 490.386 ms for acquired programs, 12.469 ms for the menu and 5.891 ms for direct computation.</li>
+<li><strong>Economic limits.</strong> The 47.3× reduction in total CPU between V1 and V2 on panel two (490.386 to 10.361 ms) came with zero acquired proposals admitted by V2 and 8,020 observations. On the third panel the rank-based approach admitted none under its credit limit. Its 2,319 observations and 2.939 ms still cost more CPU than direct at 2.147 ms.</li>
+<li><strong>Arithmetic inquiry.</strong> A generated gated method took 87.669 ms on 368 tasks versus 90.530 ms direct. Erasing its gate took 87.340 ms. The fixed pair took 73.903 ms and the conventional bandit 73.347 ms. A separate rewrite study recovered three known identities and applied them on 45 of 54 new tasks. The 78.5% saving measures target proof operations only. Lifetime CPU rose to 4.533 ms from 3.735 ms for direct proof.</li>
+<li><strong>Physical interaction.</strong> In a separate reversible system, 14,727 of 15,360 tags were retained. Yet 952 of 960 color readouts had rank one. A researcher-designed phase extension improved discrimination with a known phase. At uniformly random hidden phase the extra information disappeared. The compiled conventional method was faster. Storage alone did not establish functional retrieval.</li>
+</ul>
+<h3 id="souldex-0730--conventional-deterministic-engineering">SOULDEX 0.73.0 · Conventional deterministic engineering</h3>
+<p><a href="../word.html">Inspect the final bilingual cases</a> or <a href="../data/word.json">read the projected records</a>. The initial 43-case panel passed 41 checks. Repairs and two fresh panels of 14 and 12 cases led to 69 final correct routes. Of these, 63 were handled directly without model inference (35 calculations, three text comparisons and 25 safe refusals to calculate). Six fell through. All 136 source references and 18 explicit conversion products checked out.</p>
+<p>The six-request comparison of 144.609 s versus 0.110 s measures the initial candidate, with four calculations and two abstentions. The Cycle 13 replay delivered five calculations and one abstention. The <a href="../word.html#word14">later Cycle 14 comparison</a> timed the installed final build. Neither that result nor the earlier literal lookup used acquired procedures. The conventional mathematical verifier remains the strongest qualified production strategy. Experimental ranking stays in research.</p>
+<p>Research is pinned at <code>9e0d960c39fd770993ac5064deff63655bada7b7</code> and SOULDEX at <code>6ce6769641e46647255e6fd6f2731605968dfbd6</code>. The selected evidence is a reader edition. Full private runs and development histories remain with their original projects.</p>
+<h2 id="cycle-12--when-is-learning-worth-the-work">Cycle 12 · When is learning worth the work?</h2>
+<p>The <a href="../payback.html#cycle12">cost explorer</a> uses recorded runs. Each point is the median of five cumulative CPU measurements up to the same request. Per-task traces and complete process intervals have different boundaries. The latter include loop and recording overhead. See <a href="../data/timings.json">the full timing table</a> and <a href="../catalog/cycle12.json">input digests</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Independent challenge</th>
+<th>Outcomes</th>
+<th>Comparison and scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>640 mixed polynomial tasks</td>
+<td>34,560 exact results across methods and replays. V1 credit-value took 74.25 ms against 47.74 ms direct.</td>
+<td>No sustained win for this method in any world. <a href="../data/mixed-grade.json">Mixed grade</a></td>
+</tr>
+<tr>
+<td>896 recurring tasks</td>
+<td>615 verified applications in a V2 credit run. 91,392 exact results across generations and replays, 2,160 certificates checked and 32,106 reuse bindings reconstructed.</td>
+<td>46.044 ms against 161.677 ms for fixed whole-result LRU, a 3.51× speedup. Conventional paired induction took 43.225 ms with 637 applications. Rent-to-buy took 46.462 ms. <a href="../data/long-grade.json">Long grade</a></td>
+</tr>
+<tr>
+<td>V1 and V2 credit on the same 896 requests</td>
+<td>Peak retained logical payload 130,391 → 4,541 bytes, down 96.5%. Peak traced Python allocation 867,571 → 435,330 bytes.</td>
+<td>CPU fell 22.1% from 59.115 ms. Storage figures measure different things. No hardware energy result.</td>
+</tr>
+<tr>
+<td>Four long worlds, 224 tasks each</td>
+<td>Against each world’s best fixed method, a lead sustained to the end started at requests 16, 49, 14 and 182.</td>
+<td>L00 contributed much of the gain. L03 ended close. No policy can guarantee a benefit before an arbitrary workload ends.</td>
+</tr>
+<tr>
+<td>300 binary operator tasks</td>
+<td>In source c12-b4, episode ranks 10, 7, 6 combined to ranks 10, 10, 15. Two of 15 target contexts passed. 21,600 exact results across runs.</td>
+<td>Same decisions under ordinary pooled closure. Composed CPU 14.673 ms, cached direct 10.811 ms. <a href="../data/composition-grade.json">Operator grade</a></td>
+</tr>
+<tr>
+<td>160 inputs in ten new target systems</td>
+<td>Valid nonzero transfers rose from 30 to 90. Including zero, 32 → 100. Each of the 60 excluded inputs had a concrete disagreement. All 8,960 outcomes were exact.</td>
+<td>Rank guard 5.847 ms against ordinary current-only algebra at 4.908 ms. Conventional raw checking achieved identical scope. <a href="../data/scope-grade.json">Partial grade</a></td>
+</tr>
+<tr>
+<td>96 long and repeated words</td>
+<td>Full and input-local guards admitted 55, including 49 nonzero. All 41 exclusions had witnesses. 3,360 exact outcomes.</td>
+<td>Lifetime CPU 14.868 → 9.647 ms. Ordinary input recurrence took 9.553 ms with overlapping ranges. <a href="../data/input-grade.json">Local grade</a></td>
+</tr>
+</tbody>
+</table>
+<p>The learner observes which coefficient positions in earlier exact expressions change together. A universal proof is required before a template can be reused. The proof language, verifier and admission policy are supplied. The separate operator experiments assume linear binary actions. They check the observed action on every required relation before admitting transfer. Under this contract any nonzero defect on a current input provides a witness against reuse. Failed checks fall back to direct computation. The three composition panels together account for 33,920 graded outcomes.</p>
+<h3 id="reversible-dynamics">Reversible dynamics</h3>
+<p>For a row of width w, the supplied uniform three-coordinate law produced full agreement under common subsequent input within 3w pulses across all 128 world pairs. Under constant first-coordinate drive the bound was 2w. Conditional on the original material, the last w input triples were recoverable. The project checked 5,760 historical symbols for each law. The new readout detected 123 of 123 eligible adjacent order changes and 4,608 of 6,272 second-coordinate perturbations. Third-coordinate changes remained invisible. Alternate schedules disagreed in 122 of 128 comparisons.</p>
+<p>Repeated blocks reduced active transfers by 71.62% with the same 522,240 acquisition contacts. An ordinary cached queue took 34.399 ms on blocks versus 155.246 ms in the simulated medium. With the stated uniform prior and discarded emission, conditional loss fell from 6.47185 to 4.80024 bits. The secondary enumeration covered 150 field and exponent families. This is information loss in an engineered environment. Spontaneous task discovery remains open. <a href="../data/memory-grade.json">Interaction audit</a>.</p>
+<h2 id="souldex-0720--where-exact-evidence-is-enough">SOULDEX 0.72.0 · Where exact evidence is enough</h2>
+<p>The <a href="../retrieval.html">four-request comparison</a> covers eligible literal fields in current extracted Word text. Both routes recovered every requested component and its quoted support. The 0.71.0 model-backed route took 82.877 seconds in total and made eight model calls. The deterministic candidate took 0.076 seconds and made zero model calls. Five of five new locators were exact lines. The previous route attached wider sections. These elapsed times concern the four selected requests. They do not time general document understanding. <a href="../data/fields-grade.json">Current-source grade</a>.</p>
+<ul>
+<li>The first 44-turn panel agreed with the conservative route expectation on 35 cases. Seven unexpected direct answers were grounded qualifications. Conflict and blank entries needed clearer explanations. A follow-up exposed a mixed blank/filled issue and four fresh checks verified the correction.</li>
+<li>The final 0.72.0 replay retained the 56 authored routes, 51 direct and five falling through, with 62 of 62 exact references. An additional audit verified 1,560 cached-versus-direct comparisons. The final renderer protects literal quotations and checks visibility, revisions and offsets. <a href="../data/fields-replay.json">Release replay</a>.</li>
+<li>On 113 separate lookup requests, the sums of median elapsed times across six streams were 15.474 ms direct, 10.680 ms memoized, 5.184 ms eagerly indexed and 5.406 ms adaptive. Repeated queries on one label required only one retained label instead of 180 with the eager index. Ordinary indexing was fastest overall.</li>
+<li>The default exact identity verifier retained all 30 earlier graded results. The conventional strategy remains in production. Neither experimental ranking nor the new certificate research runs in that automatic path.</li>
+<li>Six bilingual source-free questions yielded 13/13 required components versus 12/13 with the earlier prompt. Errors fell from three to one, additional unsupported claims increased from four to five and conspicuous Hebrew issues appeared in three replies versus two. The variant took 200.677 seconds versus 192.039. It failed the prospective gate and was rejected. <a href="../data/prompt-grade.json">Blinded assessment totals</a>.</li>
+</ul>
+<p>The Cycle 12 production baseline was SOULDEX 0.72.0 at <code>0ea6560313bb0df450c6fc55af316ae58c37a270</code>. Research is pinned to <code>add965c7a10c3eef2e6c8e4392c985fdca3575dd</code>. Application tests recorded at those commits belong to the private production build. The application has a separate release process. Research and Engine are the first distribution pair.</p>
+<p><a href="../catalog/cycle12.json">Cycle 12 report and data registry</a> · <a href="../science.html">Archive guide</a> · <a href="corrections.md.html">Corrections</a></p>
+<h2 id="controlled-transfer-in-this-package">Controlled transfer in this package</h2>
+<p>A visitor picks the donor. The program learns which interaction sizes appeared, sends four bytes and fits the new observations. A conventional method given the same restriction ties the program. In the original design the opposite-family rule and the recipient’s own history also reveal that restriction. Keep the <a href="../studies/transfer/report.md.html">64-observation study</a>, <a href="../studies/budget/report.md.html">32-observation study</a> and <a href="../studies/learning/FINDINGS.md.html">subsequent audit</a> separate.</p>
+<p>In the later audit, histories were assigned independently. On matched targets, the receiver solved 81 of 256 panels with 11,135 correct hidden answers, no wrong answers and 13,441 withheld. An ordinary learner exploiting the known degree bound reproduced every decision with half the source readings. A target-only likelihood method solved 87 panels with 531 errors. On switched targets the receiver solved none and made 642 errors. That comparison applies to this supplied task family.</p>
+<h2 id="cycle-11--what-survives-a-read">Cycle 11 · What survives a read?</h2>
+<p>Two supplied reversible interaction laws, quadratic and quartic, each passed all 192 forward schedule checks, all 1,728 alternate restorations and reconstruction of all 3,968 acquired scalar history symbols. This is finite retention given the tested initial conditions and observation geometry.</p>
+<ul>
+<li><strong>Readout.</strong> At sufficient width the two complete observation maps distinguish 125 and 3,125 outputs respectively. The quartic map detected 82 of 82 eligible changes preserving the first two moments while changing the histogram. The quadratic map detected none. Both missed all 192 histogram-preserving shuffles. For a tested single-coordinate change, visibility at an individual probe phase fell from 4/5 to 2/5.</li>
+<li><strong>Erasure.</strong> Keeping the outgoing carrier permits exact reversal. Discarding it can merge different predecessors. With a fixed new input and a uniform prior over old states, the reported conditional information losses are 0.8 and 1.6 bits respectively. This is an information measure. No device energy was measured.</li>
+<li><strong>Later disagreement.</strong> No full states spontaneously merged in either 192-pair cohort. Complete readouts that temporarily matched later separated in 49 of 50 quadratic cases and all six quartic cases. Erasure under a designed intervention does not establish autonomous forgetting.</li>
+<li><strong>Cost.</strong> A separate supplied observer recovered all 3,968 resident scalar coordinates per arm. Forward and return contacts fell from 54,528 to 48,812 and from 109,056 to 76,132. The same-information conventional procedure can achieve those counts. In the primary timing, ordinary compact readout took 5.013 and 5.398 ms against 8.262 and 8.343 ms for full protected readout.</li>
+</ul>
+<p>The archive also reports an exact extension checked across 17 even powers over five prime fields. It keeps finite storage, accessible information and loss at an open boundary distinct. See the catalog records <code>retention</code> and <code>product</code>.</p>
+<h2 id="cycle-11--which-earlier-observations-help">Cycle 11 · Which earlier observations help?</h2>
+<p>Across 23 phases, an independent project audit checked all 230 normal records. The methods selected observations under bounded action and reset budgets. The methods could see different data as a consequence of their selections.</p>
+<table>
+<thead>
+<tr>
+<th>Forecast policy</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cycle 10 cold algebra</td>
+<td style="text-align: right;">499</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">192</td>
+</tr>
+<tr>
+<td>Shared cold</td>
+<td style="text-align: right;">530</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">136</td>
+</tr>
+<tr>
+<td>Prior admitted on current evidence</td>
+<td style="text-align: right;">524</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">166</td>
+</tr>
+<tr>
+<td>Eager prior</td>
+<td style="text-align: right;">498</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">169</td>
+</tr>
+<tr>
+<td>Unrelated prior</td>
+<td style="text-align: right;">569</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">140</td>
+</tr>
+</tbody>
+</table>
+<p>The unrelated prior performed best here. Source similarity was insufficient to select useful inquiries. A packed conventional control matched the shared decisions and forecasts, with 445.225 ms against 468.519 ms for the gated path. Shared cold reduced peak traced allocation by 8.24% relative to packed cold. A software allocation trace is distinct from whole-process memory.</p>
+<p>A separate 12-phase test compared proposals on the same current evidence. Fresh ordinary queries gained independent constraints in five of five related comparisons and two of two unrelated comparisons. Historical queries gained none. All five policies returned 320 correct, 11 wrong and 53 withheld. Rejecting unproductive history cost 282 combined contacts across the paired comparisons. Related pilot CPU rose 6.46% relative to the cold policy. The record supports a rejection mechanism with a measured cost and no positive forecast gain in that follow-up. See <code>adaptive</code> and <code>targeted</code>.</p>
+<h2 id="cycle-11--representation-and-coverage">Cycle 11 · Representation and coverage</h2>
+<p>A distinguishing test exposes two histories that looked alike in the current representation but behaved differently under a later observation. The 24-phase evaluation verified <strong>72 direct separating witnesses</strong> and <strong>2,476 fitted rows grounded in measured observations</strong>. Correctly recording a row cannot guarantee that the features capture every difference that matters.</p>
+<table>
+<thead>
+<tr>
+<th>Forecasts on 672 trajectories</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earlier primal method</td>
+<td style="text-align: right;">486</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">128</td>
+</tr>
+<tr>
+<td>Partial symbolic evaluation</td>
+<td style="text-align: right;">465</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr>
+<td>Later conservative diagnostic on the same observations</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">339</td>
+</tr>
+</tbody>
+</table>
+<p>Compared with equivalent exhaustive completion, symbolic partial evaluation saved 13.5% CPU and 13.7% traced peak allocation. Incremental updates saved 16.0% CPU versus rebuilding. Full lifetime CPU still cost about eleven times that of the earlier primal method. The <strong>post-hoc</strong> diagnostic reduced wrong cell predictions from 2,029 to 45, while withholding many more trajectories. An ordinary scalar table tied the joint table. Different hidden states can still agree on every observed coordinate. See <code>representation</code> and <code>adaptive</code>.</p>
+<h2 id="cycle-11--reusable-mathematical-templates">Cycle 11 · Reusable mathematical templates</h2>
+<p>The researcher supplied integer-polynomial syntax, a search procedure and exact verification. The learner proposed which occurrences of constants could play a shared role. It established <strong>24 verified parameterized templates</strong> and applied them in <strong>nine later target episodes</strong>. The independent project grader validated 134 certificates across the induction methods. All ten methods classified all 50 examples correctly, giving 500 classifications with no errors or refusals.</p>
+<p>Conventional single-source induction learned the same templates and had the same nine applications. Removing the related history or using unrelated history yielded eight hits each. Complete expansions fell from 774 to 65 and product terms from 212,154 to 17,154, but substitution added 378,584 literal factors. Measured lifetime CPU was 165.331 ms for the proposed approach, 73.876 ms for memoized conventional induction and 6.235 ms for direct sparse normalization. Even the nine reuse cases together took 1.526 ms against 1.388 ms for direct proof. These are bounded proof reuses with no demonstrated lifetime advantage. See <code>templates</code> and <code>template_grade</code>.</p>
+<p><a id="product"></a></p>
+<h2 id="souldex-0710--the-automatic-verification-policy">SOULDEX 0.71.0 · The automatic verification policy</h2>
+<p>The separate application checks supported polynomial identities written in English or Hebrew. It uses current evidence to return an exact coefficient proof or a concrete counterexample with operand values. This path works without model inference. Ambiguous function application, fixed mathematical constants, restrictions on variables, project or attachment contexts and cases outside the grammar or work limits are outside this automatic contract.</p>
+<p><strong>The default is conventional current-query verification.</strong> In the final versioned replay the default matched the independently graded cold reference on <strong>30 of 30</strong> cases across two existing panels, including proof content, selected points, witness values and operation counts. Automatic mode made zero native ranking contacts. These are replays of the graded cases.</p>
+<table>
+<thead>
+<tr>
+<th>Recorded panel</th>
+<th style="text-align: right;">Exact results</th>
+<th style="text-align: right;">False equations with verified witnesses</th>
+<th style="text-align: right;">Coefficient operations using current probes</th>
+<th style="text-align: right;">Direct proof comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original</td>
+<td style="text-align: right;">18/18</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">318,345</td>
+<td style="text-align: right;">493,771</td>
+</tr>
+<tr>
+<td>Variant</td>
+<td style="text-align: right;">12/12</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">15,132</td>
+<td style="text-align: right;">39,311</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Acquired point ranking remains evaluation-only and unqualified for the automatic path.</strong> The ordinary and acquired methods used equal coefficient work on these panels. On the variant the cold current-query path took 2.585 ms against 3.558 ms with native ranking in the reported comparison. Earlier witnesses were rechecked on current expressions. An identity still requires proof. The parametric-template study above is a separate research track.</p>
+<p>The local language evaluation had a different purpose. In the initial factual grading, the experimental ranking arm and the previous renderer each covered 21 of 22 required components. Definite errors fell from two to zero under that rubric, while three unsupported claims remained. The blinded review counted one definite error for the experimental arm and four for the previous renderer. The removed-history control covered all 22 components. Source-free factual answers remained provisional. An attempted Hebrew prompt change increased unsupported fresh claims from one to four and was reverted. No general factual reliability or learned-ranking advantage follows from these comparisons.</p>
+<p>The application archive and its installed-build checks do not establish public installer availability, operator recovery or independent packaging qualification. See <code>product</code> for the final version, <code>identity_cost</code> and <code>identity_variant</code> for the operation comparisons, <code>identity_pre_release</code> for earlier default parity, and <code>hebrew_variant</code> for the rejection record.</p>
+<p><a href="../README.md.html">Return to Research</a> · <a href="corrections.md.html">Corrections</a> · <a href="../CONTRIBUTING.md.html">Report a discrepancy</a></p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

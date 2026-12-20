@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>What crosses between learners · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What crosses between learners · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../site/mark.svg"><link rel="stylesheet" href="../../../common.css"><link rel="stylesheet" href="../../../reading.css"><script defer src="../../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../../index.html#experiment">Experiment</a><a href="../../../science.html">Research</a><a href="../../../build.html">Developers</a><a href="../../../index.html#story">Story</a><a href="../../../updates.html">Updates</a><a class="mobile-source" href="../../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · TRANSFER.md</span><a href="../../../projects.html">All repositories</a><a href="../../../support.html">Support</a></div><h1 id="what-crosses-between-learners">What crosses between learners</h1>
+<p>Imagine a light that flips when one switch is on, and flips again when two other switches are both on. Two flips cancel. Knowing that pairs matter leaves many possible ways to wire the switches. Which observations would let a second learner identify the wiring?</p>
+<h2 id="a-small-example-you-can-change">A small example you can change</h2>
+<p>Run <code>python3 -B examples/transfer.py target/release/soul</code> from the root after the <a href="../README.md.html">native build</a>. The script is short enough to read alongside the result. Every learner runs the same native executable. A host supplies synthetic examples and checks answers.</p>
+<ol type="1">
+<li>Give the donor nine complete examples with individual and pair effects. Its four-byte profile is <code>01 07 09 06</code>. Another learner receives nine examples of individual and triple effects and exports <code>01 07 09 0a</code>.</li>
+<li>Test a different wiring on all 29 settings with at most two switches on. These include the all-off setting, seven single-switch settings and 21 pairs. Keep the 99 remaining settings hidden.</li>
+<li>The original recipient cannot explain these observations with its own family. After importing the donor profile and seeing precisely the same observations it predicts all 99 hidden settings correctly. Remove the import, replay the observations and all 99 are withheld again.</li>
+</ol>
+<p>The selected observations deliberately allow a transparent calculation. The all-off output fixes the constant. Toggling one switch reveals its individual contribution. For each pair, cancel those known contributions from the pair's output. The remaining bit is its interaction. These 29 bits determine every output <strong>if this family applies</strong>. As an exercise, add a three-way effect to the target in a disposable copy of the example. It is invisible on the 29 settings and changes answers outside them. The script should report the mismatch.</p>
+<h2 id="how-the-learner-works">How the learner works</h2>
+<p>The learner is given seven coordinates, the Boolean polynomial language and exact arithmetic over two elements. A complete lesson has 128 truth values. A subset transform recovers the coefficient of each switch product. Applying the transform again must reconstruct the input. Training keeps the count of valid lessons and a bit mask of product sizes that occurred. The constant is always free. No variable positions, coefficient lists, individual answers or per-lesson masks are present in the exported profile.</p>
+<p>After nine complete lessons the learner selects its own profile. <code>import</code> replaces the active family while preserving the original history. <code>union</code> keeps a second family with a separate set of equations. A cold learner allows every order. Each distinct observation adds a linear constraint inside every possible family. The learner reports a value only if all fits in every surviving family agree. If none survive, every output is withheld. A wrong family can also remain consistent and confidently predict an incorrect value.</p>
+<p>Use <code>reset</code> to clear target evidence while retaining the selection. Use <code>restore</code> before the next observation to return to the original profile. Restoration requires replaying the observations to reconstruct earlier predictions. Discard the instance to remove its training history.</p>
+<p>The <a href="../contracts/interaction-profile-1.schema.json">profile schema</a> has exactly 63 admissible values. A single effect of any supported order and a lesson containing every effect of that order can produce identical masks. <a href="../core/tests/transfer_contract.rs">The Rust tests</a> construct two disjoint nine-lesson histories for every mask. This demonstrates collisions. It provides no confidentiality guarantee. The mask deliberately communicates the hypothesis family and a recipient can exploit that information.</p>
+<h2 id="what-was-measured-separately">What was measured separately</h2>
+<p>The companion <a href="COMPANION.md.html">protocol</a> selected a matched donor before generating fresh wiring and sampled <strong>64 random, distinct settings</strong>. The learner saw those settings and their labels. The evaluator held the other 64, checked every prediction and counted a panel as solved only when every hidden answer was correct. It recorded errors and missing predictions separately.</p>
+<table>
+<thead>
+<tr>
+<th>Primary method</th>
+<th style="text-align: right;">Complete panels out of 256</th>
+<th style="text-align: right;">Correct hidden bits</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imported recipient, donor or clean recipient, each</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">16,368</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Original, unrelated or cold, each</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">16,384</td>
+</tr>
+<tr>
+<td>Conventional method given both candidate families</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">16,368</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Minimum consistent degree from target alone</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">12,950</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3,434</td>
+</tr>
+</tbody>
+</table>
+<p><a href="COMPANION.md.html">Recorded results</a> cover two batches in both directions. The original and restored predictions matched. Conventional interpolation with the same profile and conventional fitting from the donor's tables matched the imported result. The evidence supports a benefit of an externally selected, relevant restriction. It establishes neither autonomous choice of the prior nor a unique computational advantage.</p>
+<p><strong>When transfer fails.</strong> In eight reversed-family challenges the original solved eight and the imported learner solved zero. In eight further challenges one hidden light was changed without changing any observed light. The imported learner produced eight wrong bits and solved zero complete panels. These adverse cases stay outside the primary 256.</p>
+<p><strong>With less evidence.</strong> A <a href="COMPANION.md.html">follow-up study</a> was designed after the 64-observation result and registered before its own draw. Given 32 observations and 96 hidden settings, import solved 95/256 panels against 32/256 for the ordinary solver given both possible families. All 63 gains came from pair-effect panels. Neither method solved a triple-effect panel at that budget. The ordinary solver supplied with the same matched profile solved 95/256. Keep these 256 panels separate from the original study.</p>
+<p>The <a href="COMPANION.md.html">research verifier</a> owns checks on the study's <code>transfer-receipt/1</code> evidence. The <a href="COMPANION.md.html">offline demo</a> is an optional companion. The native teaching script, the browser experience and the prospective study have separate purposes. Running the examples again adds no independent trials.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../../index.html#experiment">Transfer a lesson</a><a href="../../../questions.html">Ask better questions</a><a href="../../../payback.html">The cost of learning</a><a href="../../../retrieval.html">SOULDEX in practice</a><a href="../../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../../science.html">Research guide</a><a href="../../../studies/learning/explore.html">Learning audit</a><a href="../../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../../projects.html">Source &amp; repositories</a><a href="../../../index.html#participate">Contribute</a><a href="../../../updates.html#roadmap">Roadmap</a><a href="../../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

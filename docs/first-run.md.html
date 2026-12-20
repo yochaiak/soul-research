@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Your first SOUL experiment · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Your first SOUL experiment · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="your-first-soul-experiment">Your first SOUL experiment</h1>
+<p><strong>Can a four-byte lesson help another copy of the same program predict a light?</strong> Start with <a href="../soul-demo.html">the local lab</a>. A first run has six steps. There is no account, remote inference or model download.</p>
+<p>Open the extracted <code>soul-demo.html</code> in a browser with JavaScript, WebAssembly and local workers. The file contains the Engine, the generator and a separate checker. Keep the rest of the Research folder nearby for the reports and audit replay. A repository file viewer may show the HTML source. Open your local copy to run it.</p>
+<h2 id="one-panel-six-steps">One panel, six steps</h2>
+<ol type="1">
+<li><strong>Learn.</strong> Try the seven switches below the opening question. The highlighted point and light show an actual reading from A’s first training panel. Choose <strong>Begin experiment</strong>. A and B each receive nine panels of 128 readings. A third source learns separately for C. The control sees no history.</li>
+<li><strong>Choose.</strong> Select <strong>Inspect all nine lessons</strong>. A finds singles and pairs. B finds singles and triples. Close the dialog, then keep <strong>A → B</strong>, <strong>64</strong> and <strong>Matched family</strong>. You control which lesson will fit the target.</li>
+<li><strong>Transfer.</strong> Choose <strong>Transfer lesson</strong>. Read <code>01 07 09 06</code> as format 1, seven inputs, nine panels and the sizes of the groups A detected. <a href="TEACHING.md.html">Decode the packet</a>. B still needs to discover which switches matter on the new panel. The target does not exist yet.</li>
+<li><strong>Predict.</strong> Choose <strong>Generate &amp; predict</strong>. A separate worker draws fresh wiring. Every method sees the same 64 settings in the same order. Choose <strong>Review observations</strong> to inspect them. A prediction requires agreement among every surviving explanation under the selected assumptions.</li>
+<li><strong>Reveal.</strong> Choose <strong>Reveal results</strong>. A panel is solved only if every hidden answer is correct. The comparison shows how many more or fewer correct, wrong and withheld answers B produced with the transfer. Check what the conventional learner achieved with the same examples.</li>
+<li><strong>Compare.</strong> Choose <strong>Remove lesson</strong>, then <strong>Restore lesson</strong>. The original comparison stays fixed. The cards below it show the replay on the exact same observations. Open <strong>Inspect a prediction</strong> to read the calculation for an individual light. The first error is selected if there is one, followed in priority by a refusal, then the first hidden setting.</li>
+</ol>
+<p>The four visible roles use independent WebAssembly memories. Two additional copies train C’s source and preserve the original recipient comparison. A single full example already exposes every interaction size in this version. Knowing that the two trained copies always receive opposite families would also reveal the donor’s family. These choices limit what the experiment can establish.</p>
+<h2 id="read-a-result">Read a result</h2>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Solved</strong></td>
+<td>All 64 hidden lights were correct, or all 96 with the smaller observation budget.</td>
+</tr>
+<tr>
+<td><strong>Wrong</strong></td>
+<td>The remaining rules agreed on an answer that failed when checked. A misleading lesson can do this.</td>
+</tr>
+<tr>
+<td><strong>Withheld</strong></td>
+<td>Multiple outcomes remain possible or no explanation in that family fits.</td>
+</tr>
+<tr>
+<td><strong>No answers</strong></td>
+<td>The method withheld every hidden light. Its error rate has no denominator.</td>
+</tr>
+<tr>
+<td><strong>Rank</strong></td>
+<td>The number of independent constraints in a surviving family. A dash means none survived.</td>
+</tr>
+<tr>
+<td><strong>Replay verified</strong></td>
+<td>The repeated decisions agreed with the saved control. A correctly repeated failure still counts as a failure.</td>
+</tr>
+</tbody>
+</table>
+<p>Try <strong>Reversed family</strong> with <strong>Keep both</strong> to see the role of competing explanations. Try <strong>Hidden change</strong> to see how a change invisible to every observation can affect a forecast. At 32 observations the 43-parameter triple family cannot be fully determined.</p>
+<p>For a separate recorded study with independently chosen histories, visit <a href="../studies/learning/explore.html">the learning audit</a>. Its conventional learner matched the receiver’s decisions using half the source readings. The switched environment produced 642 wrong transfer predictions. <a href="../studies/learning/FINDINGS.md.html">Read all outcomes and limits</a>. The <a href="order.md.html">order study</a> is a separate historical experiment.</p>
+<h2 id="reproduce-a-result">Reproduce a result</h2>
+<p>Choose <strong>Save receipt</strong> or open <strong>Runs</strong> and save the whole session. Keep the original JSON. <strong>Replay receipt</strong> on the opening page runs the Engine on those saved inputs. Use the <a href="browser-verifier.md.html">independent Python check</a> to regrade the result. A receipt includes browser and timing information. Inspect it before sharing. Reloading or closing the tab clears the in-memory history.</p>
+<h2 id="if-a-browser-blocks-the-file">If a browser blocks the file</h2>
+<p>Run the following from the extracted Research folder, then open the loopback address it prints.</p>
+<pre class="sh"><code>python3 -B tools/preview.py</code></pre>
+<p>The preview listens only on your computer. Stop it with Control-C. If <strong>Run stopped</strong> appears, the lab did not accept a result. Keep the message and retry with the matching kit in a browser supporting WebAssembly and workers. Leave browser security settings intact.</p>
+<p>Use Tab to move between actions, Space to flip a switch, Escape to close a dialog and arrow keys to navigate hidden settings. The lab follows the system’s reduced-motion preference. Tables can scroll horizontally. The five-minute goal includes acquisition, verification, setup and the first checked removal. The full study replay is separate.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

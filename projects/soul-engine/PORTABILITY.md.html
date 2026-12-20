@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Building and checking SOUL Engine offline · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Building and checking SOUL Engine offline · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../site/mark.svg"><link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../../reading.css"><script defer src="../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../index.html#experiment">Experiment</a><a href="../../science.html">Research</a><a href="../../build.html">Developers</a><a href="../../index.html#story">Story</a><a href="../../updates.html">Updates</a><a class="mobile-source" href="../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · PORTABILITY.md</span><a href="../../projects.html">All repositories</a><a href="../../support.html">Support</a></div><h1 id="building-and-checking-soul-engine-offline">Building and checking SOUL Engine offline</h1>
+<p>The source kit has three Rust 2021 packages and one lockfile. All declared Cargo dependencies resolve inside this directory. Bring a local Rust toolchain, Cargo and a working host linker before disconnecting. They are external prerequisites. No account, model, application checkout or package registry is needed to run an example.</p>
+<h2 id="one-local-build">One local build</h2>
+<p>Run from the Engine root. These examples use a POSIX shell.</p>
+<pre class="sh"><code>cargo build --offline --locked --release -p soul-cli
+target/release/soul discover 1 -2 &lt; examples/quadratic.txt
+target/release/soul relate &lt; examples/keys.tsv
+cargo test --offline --locked -p soul-runtime</code></pre>
+<p>For a separate command installation, choose an empty destination.</p>
+<pre class="sh"><code>cargo install --offline --locked --path cli --root ./target/local
+./target/local/bin/soul affine -2 8 &lt; examples/affine.txt</code></pre>
+<p>The executable reads standard input. No-argument mode waits for a line, so an empty terminal is expected until the first command. Type <code>size</code>, then send EOF to close it.</p>
+<h2 id="recheck-an-exported-source-kit">Recheck an exported source kit</h2>
+<p>Use Python 3.11+ with its standard library. <a href="tools/check.py">The local checker</a> starts with a temporary Cargo home, target and install directory. It checks for nonlocal dependencies, tests the workspace, installs the CLI, checks all three numerical commands and five failure cases, then drives a transfer and restoration through separate native processes. It removes its scratch files on exit.</p>
+<pre class="sh"><code>python3 -B tools/check.py</code></pre>
+<p>For native and WebAssembly parity, have Node and the <code>wasm32-unknown-unknown</code> Rust target available locally. The checker will fail if either prerequisite is missing when requested.</p>
+<pre class="sh"><code>python3 -B tools/check.py --wasm</code></pre>
+<p>To keep the module for a host application, build into the normal Cargo output directory.</p>
+<pre class="sh"><code>cargo build --offline --locked --release -p soul-cli
+cargo build --offline --locked --release -p soul-wasm --target wasm32-unknown-unknown
+node wasm/tests/parity.mjs</code></pre>
+<p>The module is <code>target/wasm32-unknown-unknown/release/soul_wasm.wasm</code>. Configure <code>CARGO_TARGET_DIR</code> consistently for Cargo and Node when using a custom build directory. <a href="contracts/wasm-1.md.html">The ABI contract</a> describes every call. The checked build has no imported symbols. Give each learner its own unshared memory.</p>
+<h2 id="what-has-run">What has run</h2>
+<p>The candidate checks used Rust and Cargo 1.97.1, Python 3.14.6 and Node 22.19.0 on a single Apple Silicon Mac. These are recorded versions, without a claim about the minimum Rust or Node version.</p>
+<table>
+<thead>
+<tr>
+<th>Target</th>
+<th>Evidence for this release</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>aarch64-apple-darwin</code></td>
+<td>Native library tests, CLI source installation, numerical examples, transfer, removal and replay.</td>
+</tr>
+<tr>
+<td><code>wasm32-unknown-unknown</code></td>
+<td>Library and adapter built. Transfer executed in Node on the same Mac.</td>
+</tr>
+<tr>
+<td><code>x86_64-unknown-linux-gnu</code>, <code>x86_64-unknown-linux-musl</code>, <code>aarch64-unknown-linux-musl</code></td>
+<td>Library cross-compiled only.</td>
+</tr>
+<tr>
+<td><code>x86_64-pc-windows-msvc</code></td>
+<td>Library cross-compiled only.</td>
+</tr>
+<tr>
+<td><code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>, <code>aarch64-apple-ios-sim</code></td>
+<td>Library cross-compiled only.</td>
+</tr>
+</tbody>
+</table>
+<p>For a preinstalled Rust target, repeat a library build with <code>cargo build --offline --locked --release -p soul-runtime --target TARGET</code>. Library compilation cannot verify host linking, package installation, browser behavior or application integration on a different machine. A new supported target needs actual execution and refusal checks.</p>
+<p>The recorded run passed 22 numerical and six transfer tests. The parity suite used eight deterministic seeds in both directions, 65 native sessions and 65 Wasm instances. It checked 9,939 native commands and compared 419 full prediction vectors and surviving ranks with an independent calculation. These are engineering tests. Keep the separate <a href="docs/TRANSFER.md.html">prospective result</a> and any browser qualification distinct.</p>
+<p>The Rust <code>Engine</code> occupied 4,224 bytes on both checked execution targets. The handoff is four bytes. Neither number measures total process memory, Wasm memory reservation or browser resources. Tests compare observable behavior. They make no binary reproducibility, hardware efficiency or physical energy claim.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../index.html#experiment">Transfer a lesson</a><a href="../../questions.html">Ask better questions</a><a href="../../payback.html">The cost of learning</a><a href="../../retrieval.html">SOULDEX in practice</a><a href="../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../science.html">Research guide</a><a href="../../studies/learning/explore.html">Learning audit</a><a href="../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../projects.html">Source &amp; repositories</a><a href="../../index.html#participate">Contribute</a><a href="../../updates.html#roadmap">Roadmap</a><a href="../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

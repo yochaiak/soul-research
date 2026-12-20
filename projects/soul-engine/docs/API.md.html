@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Rust and command interfaces · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Rust and command interfaces · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../site/mark.svg"><link rel="stylesheet" href="../../../common.css"><link rel="stylesheet" href="../../../reading.css"><script defer src="../../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../../index.html#experiment">Experiment</a><a href="../../../science.html">Research</a><a href="../../../build.html">Developers</a><a href="../../../index.html#story">Story</a><a href="../../../updates.html">Updates</a><a class="mobile-source" href="../../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · API.md</span><a href="../../../projects.html">All repositories</a><a href="../../../support.html">Support</a></div><h1 id="rust-and-command-interfaces">Rust and command interfaces</h1>
+<p>Use the <a href="../Cargo.toml">source workspace</a> to build the <code>soul-runtime</code> library and the <code>soul-cli</code> binary together. The optional <a href="../contracts/wasm-1.md.html">WebAssembly interface</a> exposes only controlled transfer. All examples use synthetic inputs. The host owns data provenance, authorization, complete-source checks and publication.</p>
+<h2 id="embed-the-library">Embed the library</h2>
+<p>With the complete Engine source placed under your application's <code>vendor/soul-engine/</code>, add the path to the consuming Cargo manifest. Keep the exact release source with the application.</p>
+<pre class="toml"><code>[dependencies]
+soul-runtime = { path = &quot;vendor/soul-engine/core&quot; }</code></pre>
+<p>The library name in Rust is <code>soul_runtime</code>. A conditional numerical result can be inspected directly.</p>
+<pre class="rust"><code>use soul_runtime::polynomial::Learner;
+
+fn main() {
+    let mut observations = Learner::default();
+    for (x, y) in [(-3, 2), (0, 1), (3, 2), (6, 5)] {
+        observations.push(x, y).unwrap();
+    }
+    let law = observations.infer().unwrap();
+    assert_eq!(law.coefficients(), [1, 0, 9, 9]);
+    assert_eq!(law.evaluate(-2).unwrap(), (13, 9));
+}</code></pre>
+<p>The example uses known valid inputs. In a real consumer handle every error and stop a population-wide claim if any required observation was refused. A successful calculation on an accepted prefix cannot certify the remaining rows.</p>
+<table>
+<thead>
+<tr>
+<th>Public Rust surface</th>
+<th>Evidence and result</th>
+<th>Failure to handle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Context</code>, <code>Scope</code>, <code>Readout</code></td>
+<td>At most 16 ordered pushes per channel. Context accepts nonzero signed eighths from −16 to 16. Scope accepts a boolean for ±4/3. Divide spin and energy numerators by the corresponding channel scales.</td>
+<td><code>InvalidPulse</code>, <code>Full</code> or <code>Invariant</code>. A rejected step leaves the channel unchanged. <a href="SOUL-RUNTIME.md.html">Bound and derivation</a>.</td>
+</tr>
+<tr>
+<td><code>affine::Moments</code>, <code>affine::Law</code></td>
+<td>Supply complete integer pairs via <code>push</code>, or independently established statistics via <code>from_sums</code>. At least three observations and nonzero input variation are needed. <code>infer</code> yields an exact line and <code>evaluate</code> returns a reduced rational.</td>
+<td><code>Insufficient</code>, <code>Underdetermined</code>, <code>Inconsistent</code> or <code>Overflow</code>. The input statistics cannot authenticate their own source.</td>
+</tr>
+<tr>
+<td><code>polynomial::Learner</code></td>
+<td>Four distinct integer inputs must support an equation of degree at most two. Further observations must agree. Repeated matching input adds no independent witness.</td>
+<td>Uses the affine error type. Contradictions or intermediate overflow require refusal. <a href="DISCOVERY.md.html">Study design</a>.</td>
+</tr>
+<tr>
+<td><code>relations::Discovery</code></td>
+<td>Up to eight columns per side. Complete unique profiles and matching signatures nominate candidates. Measure complete overlap for each. <code>infer</code> returns two zero-based positions.</td>
+<td><code>Invalid</code>, <code>Incomplete</code>, <code>NoMatch</code> or <code>Ambiguous</code>. <a href="RELATIONS.md.html">Scalar relations</a>.</td>
+</tr>
+<tr>
+<td><code>relations::CompositeDiscovery</code></td>
+<td>For a two-component search supply exact tuple counts and all required intersection proofs. Validate absence of a smaller key when claiming minimality.</td>
+<td>Same relation errors. Matching domains do not determine business meaning. <a href="COMPOSITE.md.html">Composite relations</a>.</td>
+</tr>
+<tr>
+<td><code>affine_keys::Discovery</code></td>
+<td><code>new</code> uses complete integer profiles. <code>new_with_squares</code> can add sums of squares to exclude impossible identifier maps. Bounds are 10¹² for absolute key values and 10⁸ rows.</td>
+<td>Same relation errors. Matching moments still require complete overlap checks. <a href="TRANSFORMED.md.html">Original protocol</a> and <a href="SOUL-RUNTIME.md.html">second-moment extension</a>.</td>
+</tr>
+<tr>
+<td><code>transfer::Engine</code>, <code>Experience</code>, <code>Profile</code></td>
+<td><a href="TRANSFER.md.html">Seven-switch experiment</a> with per-instance history, profile selection and at most 64 distinct target observations.</td>
+<td>See the refusal table below. Predictions can be withheld even after valid observations.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="three-one-shot-commands">Three one-shot commands</h2>
+<p>Build from the root with <code>cargo build --locked --offline --release -p soul-cli</code>. The commands read standard input to EOF. Success returns status 0. A refusal writes a diagnostic to standard error, emits no successful law and exits with status 1.</p>
+<pre class="sh"><code>target/release/soul affine -2 8 &lt; examples/affine.txt
+target/release/soul discover 1 -2 &lt; examples/quadratic.txt
+target/release/soul relate &lt; examples/keys.tsv</code></pre>
+<ul>
+<li><code>affine</code> and <code>discover</code> read one pair per line, separated by whitespace. Integers use canonical signed decimal within <code>i128</code>, without a leading plus, extra zeroes or negative zero. Supply at most eight evaluation inputs on the command line. The examples give <code>1/1</code> and <code>13/3</code>, then <code>10/9</code> and <code>13/9</code>.</li>
+<li><code>relate</code> reads two rectangular, headerless UTF-8 TSV tables separated by a line containing only <code>---</code>. Up to eight fields per row. Whitespace-only fields count as absent. Other values use exact string equality. The adapter checks an aggregate 32 MiB limit after reading lines and retains sets in memory. The sample matches column 1 to column 2 on three rows after checking two candidates. Displayed indices begin at 1.</li>
+</ul>
+<h2 id="persistent-command-mode">Persistent command mode</h2>
+<p>Run <code>target/release/soul</code> <strong>without arguments</strong>. Send one ASCII command per line. Read one response before the next command. EOF closes this learner. A refused command returns <code>error</code> on stdout and leaves the process available. Check each response even if exit status is 0. Use canonical decimal indices and bits. Build an independent process per participant.</p>
+<table>
+<thead>
+<tr>
+<th>Request</th>
+<th>Response on success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>learn TABLE</code></td>
+<td><code>ok COUNT MASK</code> in decimal. TABLE has exactly 128 zeroes or ones, setting 0 first. MASK is cumulative, excluding the constant.</td>
+</tr>
+<tr>
+<td><code>export</code></td>
+<td>Own completed four-byte history in eight lowercase hex digits.</td>
+</tr>
+<tr>
+<td><code>import HEX</code> or <code>union HEX</code></td>
+<td><code>ok</code>. Select the profile or add a distinct alternative. Validate canonical <a href="../contracts/interaction-profile-1.schema.json">profile spelling</a> at the host.</td>
+</tr>
+<tr>
+<td><code>observe X Y</code></td>
+<td><code>ok</code>. X is 0–127 and Y is 0 or 1.</td>
+</tr>
+<tr>
+<td><code>predict</code></td>
+<td>Comma-separated surviving ranks, or <code>-</code> if none, one space, then 128 characters in setting order. <code>?</code> means withheld.</td>
+</tr>
+<tr>
+<td><code>reset</code>, <code>restore</code></td>
+<td><code>ok</code>. Reset clears target observations. Restore selects the original history or cold state. Send reset first after any observation.</td>
+</tr>
+<tr>
+<td><code>size</code></td>
+<td>Decimal byte size of the native <code>Engine</code> type.</td>
+</tr>
+</tbody>
+</table>
+<p>Use <a href="../examples/transfer.py">the native example</a> as a complete request sequence. The learner takes no seed or target generator. The separate evaluator collects evidence. This command does not expose a <code>transfer --seed</code> subcommand.</p>
+<table>
+<thead>
+<tr>
+<th>Rust refusal</th>
+<th>Typical cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Incomplete</code></td>
+<td>Premature export, import during partial training, restore during partial training, or no primary profile for an alternative.</td>
+</tr>
+<tr>
+<td><code>Invalid</code></td>
+<td>Malformed bytes, unsupported lesson, invalid setting or label.</td>
+</tr>
+<tr>
+<td><code>Full</code></td>
+<td>Budget exhausted, a third alternative, or a tenth lesson in a standalone <code>Experience</code>.</td>
+</tr>
+<tr>
+<td><code>Duplicate</code></td>
+<td>Repeated target setting within the budget.</td>
+</tr>
+<tr>
+<td><code>Locked</code></td>
+<td>Attempting selection after observation, or further training with an active profile or target evidence.</td>
+</tr>
+<tr>
+<td><code>Redundant</code></td>
+<td>Adding the same profile as its own alternative.</td>
+</tr>
+</tbody>
+</table>
+<p>Rust <code>predict</code> returns <code>UNKNOWN</code> for settings outside the seven-switch domain. Validate indices before calling it. The Wasm adapter returns −1 for an out-of-range setting. Contradictory target observations at <strong>different</strong> settings can eliminate a hypothesis. That is a legitimate result, separate from a refused observation.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../../index.html#experiment">Transfer a lesson</a><a href="../../../questions.html">Ask better questions</a><a href="../../../payback.html">The cost of learning</a><a href="../../../retrieval.html">SOULDEX in practice</a><a href="../../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../../science.html">Research guide</a><a href="../../../studies/learning/explore.html">Learning audit</a><a href="../../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../../projects.html">Source &amp; repositories</a><a href="../../../index.html#participate">Contribute</a><a href="../../../updates.html#roadmap">Roadmap</a><a href="../../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

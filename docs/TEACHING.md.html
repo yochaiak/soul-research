@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>A four-byte lesson, decoded · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="A four-byte lesson, decoded · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="a-four-byte-lesson-decoded">A four-byte lesson, decoded</h1>
+<p>Open <a href="../soul-demo.html">the lab</a>. Leave A as the donor and use 64 observations. Read the bytes from left to right. Write down what you expect B to lose if the record is removed.</p>
+<table>
+<thead>
+<tr>
+<th>Byte</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>01</td>
+<td>Profile format</td>
+</tr>
+<tr>
+<td>2</td>
+<td>07</td>
+<td>Seven switches, or 128 settings</td>
+</tr>
+<tr>
+<td>3</td>
+<td>09</td>
+<td>Nine complete source panels</td>
+</tr>
+<tr>
+<td>4</td>
+<td>06</td>
+<td>The bits for individual and pair effects are set</td>
+</tr>
+</tbody>
+</table>
+<p>The last byte can be 0a for individual and triple effects. The constant is always allowed. Imagine a switch that toggles a light by itself and a second rule that toggles it when two switches are on together. If both rules fire, the two flips cancel. A keeps the sizes of the groups. B still needs observations to work out which switches are involved.</p>
+<h2 id="ask-a-question-the-receipt-can-answer">Ask a question the receipt can answer</h2>
+<ol type="1">
+<li>Commit the lesson and generate the target. Leave the right answers sealed while you inspect which settings were observed.</li>
+<li>Reveal and compare the learner against its original self and the conventional solver. If they tie, count the number of wrong and withheld answers separately.</li>
+<li>Remove the lesson. The observations stay fixed. Does the verdict change? Save the receipt and check it with <a href="browser-verifier.md.html">the independent reader</a>.</li>
+<li>Open <a href="../studies/learning/explore.html">the recorded follow-up</a>. Select trial 131 and compare three lessons with nine. Pairs first appear in lesson eight. Choose Switched to see 48 correct and 48 wrong answers. Read the <a href="../studies/learning/FINDINGS.md.html">full denominator</a> before interpreting this example.</li>
+</ol>
+<h2 id="read-a-result-without-a-browser">Read a result without a browser</h2>
+<p>From the Research root, use a Python 3.11+ interpreter.</p>
+<pre class="sh"><code>python3.11 -B examples/read_trial.py 131
+python3.11 -B tools/check_learning.py</code></pre>
+<p>The first command displays one recorded case. The second independently rechecks every case. Neither starts a new experiment.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

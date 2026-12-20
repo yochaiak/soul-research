@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>SOUL Research · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="SOUL Research · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../site/mark.svg"><link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../../reading.css"><script defer src="../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../index.html#experiment">Experiment</a><a href="../../science.html">Research</a><a href="../../build.html">Developers</a><a href="../../index.html#story">Story</a><a href="../../updates.html">Updates</a><a class="mobile-source" href="../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-research · README.md</span><a href="../../projects.html">All repositories</a><a href="../../support.html">Support</a></div><p><img src="../../docs/brand/banner.svg" alt="SOUL Research · Trial 131 had 96 correct predictions on a matched panel and 48 wrong on a switched panel" /></p>
+<h1 id="soul-research">SOUL Research</h1>
+<p><a href="https://yochaiak.github.io/soul-research/#experiment">Try the experiment</a> · <a href="https://yochaiak.github.io/soul-research/soul-demo.html">Live lab</a> · <a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">SOUL Research v0.1.0</a> · <a href="https://github.com/yochaiak/soul-engine">SOUL Engine</a></p>
+<p><strong>Can intelligence emerge from mathematics alone?</strong> Yochai Akoka started SOUL as an independent, open-source investigation of that question. Here you can inspect a smaller result in full. One machine learns something about how switches interact. Another receives just four bytes and applies that knowledge to a different problem.</p>
+<p><a href="../../soul-demo.html">Open the lab</a> · <a href="../../studies/learning/explore.html">Browse all 256 histories</a> · <a href="../../studies/learning/FINDINGS.md.html">Read the audit</a> · <a href="../../CONTRIBUTING.md.html">Contribute a check</a> · <a href="../../SUPPORT.md.html">Support the work</a></p>
+<p><strong>Research and SOUL Engine are the first two releases.</strong> Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. SOULDEX follows separately as a local application. No model weights, account or remote service are necessary for this experiment.</p>
+<p><a href="../../index.html#experiment">Open the interactive story</a> · <a href="../../payback.html">The cost of learning</a> · <a href="../../retrieval.html">Four document requests</a></p>
+<h2 id="when-does-learning-pay-off">When does learning pay off?</h2>
+<p><a href="../../payback.html#proofs">Compare two recorded Cycle 14 cohorts</a> and erase the acquired rules. Paired proof saved about 31% of total CPU against matched direct verification in each cohort. A conventional adaptive alternative won the first, and paired proof won the second. Try reordering terms to see a loss in both. The <a href="../../docs/CAPABILITIES.md.html#cycle-14">methods and limitations</a> distinguish these results from application timings.</p>
+<h2 id="what-should-a-machine-ask-next">What should a machine ask next?</h2>
+<p><a href="../../questions.html">Play the recorded inquiry study</a> · <a href="../../data/questions.json">Inspect all 960 method traces</a> · <a href="../../questions.html#limits">Read the study limits</a></p>
+<p>In a separate experiment, five programs acquired from earlier examples chose addresses differently from every supplied complete menu program on the observed contexts. On 160 targets they used 7,474 observations, a 6.8% saving against erasure at 8,020. The later conventional menu used 7,878, pooled synthesis 7,549 and swapped donors 8,205. At equivalent coverage, lifetime CPU was 490.386 ms for acquired procedures, 12.469 ms for the menu and 5.891 ms for direct computation. The language, search budget, verification and stopping rule came from the designers. This bounded result leaves spontaneous learning, scientific novelty and general superiority open.</p>
+<p>The <a href="../../word.html">Word calculation records</a> document a separate conventional route in SOULDEX 0.73.0. No acquired procedure was used for those calculations.</p>
+<h2 id="start-with-recorded-trial-131">Start with recorded trial 131</h2>
+<p>From the extracted <code>soul-research</code> directory, use Python 3.11+ to read the archived result.</p>
+<pre class="sh"><code>python3.11 -B examples/read_trial.py 131</code></pre>
+<table>
+<thead>
+<tr>
+<th>Same four bytes · 32 target observations</th>
+<th style="text-align: right;">Right</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Withheld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The new panel uses the expected interaction sizes</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A new panel uses triples in place of pairs</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>In the <a href="../../studies/learning/explore.html">recorded replay</a>, select <strong>131</strong>. The first seven lessons show only single-switch effects. Lesson eight reveals a pair effect. After nine lessons the message is <code>01 07 09 06</code>. Read it as format 1, seven switches, nine lessons and a mask allowing single switches and pairs. The message says nothing about <strong>which</strong> pair mattered.</p>
+<p>The receiver assumes these sizes apply again. The changed panel shows how costly that assumption can be. We chose this trial because the contrast is clear. The <a href="../../studies/learning/FINDINGS.md.html">complete comparison</a> includes every failure. A conventional learner with the same prior information matches the predictions.</p>
+<h2 id="generate-a-fresh-experiment">Generate a fresh experiment</h2>
+<p>Open <code>soul-demo.html</code> in a modern browser. If your browser blocks local workers, run <code>python3 -B tools/preview.py</code> in the extracted directory and open the address it prints. Stop with Control-C. Keep the page local. GitHub’s file viewer displays the source.</p>
+<ol type="1">
+<li>Choose <strong>Begin experiment</strong>. Inspect the effects in the lesson and the four bytes that can travel.</li>
+<li>Transfer the lesson. Only then generate the target and reveal the results.</li>
+<li>Remove the lesson. Compare the same observations with the conventional solution. Save a receipt and <a href="../../docs/browser-verifier.md.html">check the verdict</a>.</li>
+</ol>
+<p><a href="../../docs/first-run.md.html">Five-minute guide</a> · <a href="../../docs/reproduction.md.html">Run offline checks</a> · <a href="../../docs/limitations.md.html">Where it fails</a> · <a href="../../docs/lineage.md.html">Trace the research</a></p>
+<p><img src="../../media/handoff.png" alt="Recorded SOUL lab with the handoff committed before the target exists" /></p>
+<h2 id="compare-the-studies">Compare the studies</h2>
+<p>These earlier studies used a different design. The experimenter selected a relevant history. The opposite-family rule also let a solver deduce the donor’s class from the receiver’s own history. A complete panel requires all unseen predictions to be correct.</p>
+<table>
+<thead>
+<tr>
+<th>Recorded native study</th>
+<th style="text-align: right;">Imported</th>
+<th style="text-align: right;">Ordinary solver given both possible families, no history</th>
+<th style="text-align: right;">Ordinary solver given the same profile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../studies/transfer/report.md.html">64 settings observed</a></td>
+<td style="text-align: right;">255/256</td>
+<td style="text-align: right;">255/256</td>
+<td style="text-align: right;">255/256</td>
+</tr>
+<tr>
+<td><a href="../../studies/budget/report.md.html">32 settings observed</a></td>
+<td style="text-align: right;">95/256</td>
+<td style="text-align: right;">32/256</td>
+<td style="text-align: right;">95/256</td>
+</tr>
+</tbody>
+</table>
+<p>The second study was designed after the first result. All 63 additional successes at 32 observations came from pair effects. Neither solver completed a triple-effect panel at that budget. Browser trials are fresh illustrations and stay outside both counts.</p>
+<h3 id="when-the-first-lesson-is-incomplete">When the first lesson is incomplete</h3>
+<p><a href="../../studies/learning/FINDINGS.md.html">The full learning audit</a> preserves the original shortcut and a separate follow-up with independently assigned histories. At 32 observations the nine-lesson receiver solved 81 of 256 matched panels. It produced 11,135 correct answers, no errors and 13,441 refusals. The conventional learner recovered identical predictions using half the source readings and a known degree bound. A target-only likelihood method solved 87 panels and made 531 errors. Switching the target family left the imported copy with zero complete solutions and 642 errors. These results measure a specific controlled transfer.</p>
+<p>The <a href="../../tools/check_learning.py">audit reader</a> checks the archived follow-up. A fresh run of the browser lab does not recreate trial 131.</p>
+<h2 id="when-does-learning-pay-for-itself">When does learning pay for itself?</h2>
+<p>Explore <a href="../../payback.html#cycle12">896 recorded requests</a> in Cycle 12. Verified reuse achieved a 3.51× speedup over the best fixed exact method. The conventional adaptive learner was faster still. Peak logical storage fell 96.5% relative to V1. In a separate operator study, checking each input raised valid nonzero transfers from 30 to 90. The <a href="../../docs/CAPABILITIES.md.html">capability matrix</a> includes the shorter negative study and the exact earlier comparisons.</p>
+<h2 id="a-second-experiment-you-can-repeat">A second experiment you can repeat</h2>
+<p>In <strong>Order study</strong>, shuffle symbols within each column. In the first example the second column contains the same five symbols before and after the shuffle.</p>
+<pre class="text"><code>Original     4 → 4 → 5 → 4 → 0     outlet 2
+Shuffled     0 → 4 → 5 → 4 → 4     outlet 1</code></pre>
+<p>Across 256 fresh worlds, 1,536 of 1,536 original outlets matched the target. Shuffling left 603 matches. A commuting rule preserved every answer. Reading can erase the material, and direct computation used half as many group operations. <a href="../../docs/order.md.html">Inspect the rule and the recorded worlds</a>.</p>
+<h2 id="verify-locally">Verify locally</h2>
+<p>Run the complete offline suite with Python 3.11+ and Node 24 using <code>python3.11 -B tools/check.py</code>. It replays the remapped Engine module against 552 native trials, rebuilds the lab, checks saved receipts and repeats the material study.</p>
+<p>From this directory, on a Unix system with Python 3.11 or later, run the following with the standard library. These checks need no Engine checkout or online service.</p>
+<pre class="sh"><code>python3.11 -B tools/check_catalog.py --regrade
+python3.11 -B tools/replay.py cycle7-emergence</code></pre>
+<p>The first command checks the <a href="../../catalog/studies.json">catalog</a> and recomputes both panel grades from the recorded synthetic evidence. The second regenerates the order study and independently audits 3,104 trials. See <a href="../../docs/reproduction.md.html">reproduction</a> for browser receipts, native execution and build requirements.</p>
+<h2 id="find-your-way-through-the-evidence">Find your way through the evidence</h2>
+<p><a href="../../index.html">Project home</a> · <a href="../../docs/CAPABILITIES.md.html">Capability guide</a> · <a href="../../docs/TEACHING.md.html">Notation</a> · <a href="../../media/transfer.mp4">Walkthrough film</a> · <a href="../../media/transcript.md.html">Transcript</a> · <a href="../../docs/ARCHITECTURE.md.html">Architecture</a></p>
+<h2 id="help-check-the-result">Help check the result</h2>
+<p>Try to break the claim with a new controlled comparison. Keep the test separate from its development examples. A reproducible failure is a useful contribution. For those who want to fund open work, the <a href="../../SUPPORT.md.html">support guide</a> explains the proposed recurring program. Payments are closed.</p>
+<p><a href="../../docs/corrections.md.html">Corrections</a> · <a href="../../CONTRIBUTING.md.html">Contributing</a> · <a href="../../SECURITY.md.html">Security</a> · <a href="../../SUPPORT.md.html">Support</a> · <a href="../../LICENSE">License</a> · <a href="../../THIRD_PARTY_NOTICES.md.html">Notices</a></p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../index.html#experiment">Transfer a lesson</a><a href="../../questions.html">Ask better questions</a><a href="../../payback.html">The cost of learning</a><a href="../../retrieval.html">SOULDEX in practice</a><a href="../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../science.html">Research guide</a><a href="../../studies/learning/explore.html">Learning audit</a><a href="../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../projects.html">Source &amp; repositories</a><a href="../../index.html#participate">Contribute</a><a href="../../updates.html#roadmap">Roadmap</a><a href="../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

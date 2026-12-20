@@ -1,0 +1,222 @@
+{
+  "sympy": "1.14.0",
+  "inputs_sha256": "c949642e4ab2be965e764c844f96dfc9d4b46a8fc3bdd1e0e20b613a1c4275dc",
+  "truth_sha256": "c51f70097dc510386f7796023040879cdc420fecf2e36eb99c56b4cdef046e14",
+  "unique_universal_patterns": 76,
+  "total": {
+    "answers": 34560,
+    "correct": 34560,
+    "certificates": 2448,
+    "certificate_hits": 5370
+  },
+  "methods": {
+    "direct": {
+      "answers": 3840,
+      "correct": 3840,
+      "lifetime_cpu_ns": 393819000,
+      "replays": 60
+    },
+    "cache": {
+      "answers": 3840,
+      "correct": 3840,
+      "lifetime_cpu_ns": 696053000,
+      "replays": 60
+    },
+    "gds-cache": {
+      "answers": 3840,
+      "correct": 3840,
+      "lifetime_cpu_ns": 674113000,
+      "replays": 60
+    },
+    "probe-cache": {
+      "answers": 3840,
+      "correct": 3840,
+      "lifetime_cpu_ns": 673910000,
+      "replays": 60
+    },
+    "antiunify": {
+      "certificates": 606,
+      "answers": 3840,
+      "correct": 3840,
+      "certificate_hits": 1302,
+      "lifetime_cpu_ns": 708304000,
+      "replays": 60
+    },
+    "ski": {
+      "certificates": 540,
+      "answers": 3840,
+      "correct": 3840,
+      "certificate_hits": 1182,
+      "lifetime_cpu_ns": 698828000,
+      "replays": 60
+    },
+    "ski-gds": {
+      "certificates": 534,
+      "answers": 3840,
+      "correct": 3840,
+      "certificate_hits": 1134,
+      "lifetime_cpu_ns": 721918000,
+      "replays": 60
+    },
+    "credit-lru": {
+      "certificates": 384,
+      "answers": 3840,
+      "correct": 3840,
+      "certificate_hits": 876,
+      "lifetime_cpu_ns": 799001000,
+      "replays": 60
+    },
+    "credit-value": {
+      "certificates": 384,
+      "answers": 3840,
+      "correct": 3840,
+      "certificate_hits": 876,
+      "lifetime_cpu_ns": 778159000,
+      "replays": 60
+    }
+  },
+  "files": [
+    {
+      "path": "heldout-predictions.json",
+      "sha256": "16bb2b166586abeee98d13633c32cd1e67c24de99da8bd0729ad5fe02cf64647",
+      "traced": false,
+      "methods": {
+        "direct": {
+          "answers": 3200,
+          "correct": 3200,
+          "lifetime_cpu_ns": 239815000,
+          "replays": 50
+        },
+        "cache": {
+          "answers": 3200,
+          "correct": 3200,
+          "lifetime_cpu_ns": 316744000,
+          "replays": 50
+        },
+        "gds-cache": {
+          "answers": 3200,
+          "correct": 3200,
+          "lifetime_cpu_ns": 302547000,
+          "replays": 50
+        },
+        "probe-cache": {
+          "answers": 3200,
+          "correct": 3200,
+          "lifetime_cpu_ns": 305254000,
+          "replays": 50
+        },
+        "antiunify": {
+          "certificates": 505,
+          "answers": 3200,
+          "correct": 3200,
+          "certificate_hits": 1085,
+          "lifetime_cpu_ns": 351595000,
+          "replays": 50
+        },
+        "ski": {
+          "certificates": 450,
+          "answers": 3200,
+          "correct": 3200,
+          "certificate_hits": 985,
+          "lifetime_cpu_ns": 345080000,
+          "replays": 50
+        },
+        "ski-gds": {
+          "certificates": 445,
+          "answers": 3200,
+          "correct": 3200,
+          "certificate_hits": 945,
+          "lifetime_cpu_ns": 355943000,
+          "replays": 50
+        },
+        "credit-lru": {
+          "certificates": 320,
+          "answers": 3200,
+          "correct": 3200,
+          "certificate_hits": 730,
+          "lifetime_cpu_ns": 408435000,
+          "replays": 50
+        },
+        "credit-value": {
+          "certificates": 320,
+          "answers": 3200,
+          "correct": 3200,
+          "certificate_hits": 730,
+          "lifetime_cpu_ns": 391221000,
+          "replays": 50
+        }
+      }
+    },
+    {
+      "path": "heldout-traced.json",
+      "sha256": "2675623ceeb003809a1b1b23bdb43dd177e6afaefbb398ceb5ca745c305f8781",
+      "traced": true,
+      "methods": {
+        "direct": {
+          "answers": 640,
+          "correct": 640,
+          "lifetime_cpu_ns": 154004000,
+          "replays": 10
+        },
+        "cache": {
+          "answers": 640,
+          "correct": 640,
+          "lifetime_cpu_ns": 379309000,
+          "replays": 10
+        },
+        "gds-cache": {
+          "answers": 640,
+          "correct": 640,
+          "lifetime_cpu_ns": 371566000,
+          "replays": 10
+        },
+        "probe-cache": {
+          "answers": 640,
+          "correct": 640,
+          "lifetime_cpu_ns": 368656000,
+          "replays": 10
+        },
+        "antiunify": {
+          "certificates": 101,
+          "answers": 640,
+          "correct": 640,
+          "certificate_hits": 217,
+          "lifetime_cpu_ns": 356709000,
+          "replays": 10
+        },
+        "ski": {
+          "certificates": 90,
+          "answers": 640,
+          "correct": 640,
+          "certificate_hits": 197,
+          "lifetime_cpu_ns": 353748000,
+          "replays": 10
+        },
+        "ski-gds": {
+          "certificates": 89,
+          "answers": 640,
+          "correct": 640,
+          "certificate_hits": 189,
+          "lifetime_cpu_ns": 365975000,
+          "replays": 10
+        },
+        "credit-lru": {
+          "certificates": 64,
+          "answers": 640,
+          "correct": 640,
+          "certificate_hits": 146,
+          "lifetime_cpu_ns": 390566000,
+          "replays": 10
+        },
+        "credit-value": {
+          "certificates": 64,
+          "answers": 640,
+          "correct": 640,
+          "certificate_hits": 146,
+          "lifetime_cpu_ns": 386938000,
+          "replays": 10
+        }
+      }
+    }
+  ]
+}

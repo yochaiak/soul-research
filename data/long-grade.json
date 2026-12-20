@@ -1,0 +1,404 @@
+{
+  "sympy": "1.14.0",
+  "inputs_sha256": "a747e7188410c2e4ba4a2f93470e0215383ddb3921566bd5f134cd351e04ea0b",
+  "truth_sha256": "5a8ffd9b3200c3888fe34c328753e4d1cf367bffe20c7ff1c709d92e2a1a3e9a",
+  "unique_universal_patterns": 47,
+  "total": {
+    "answers": 91392,
+    "correct": 91392,
+    "certificates": 2160,
+    "certificate_hits": 32106
+  },
+  "methods": {
+    "direct": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1502407000,
+      "replays": 24
+    },
+    "cache": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1982973000,
+      "replays": 24
+    },
+    "gds-cache": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 2049889000,
+      "replays": 24
+    },
+    "probe-cache": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 2000345000,
+      "replays": 24
+    },
+    "antiunify": {
+      "certificates": 300,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3822,
+      "lifetime_cpu_ns": 491897000,
+      "replays": 24
+    },
+    "ski": {
+      "certificates": 210,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3384,
+      "lifetime_cpu_ns": 521480000,
+      "replays": 24
+    },
+    "ski-gds": {
+      "certificates": 210,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3384,
+      "lifetime_cpu_ns": 506064000,
+      "replays": 24
+    },
+    "credit-lru": {
+      "certificates": 186,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3312,
+      "lifetime_cpu_ns": 554563000,
+      "replays": 24
+    },
+    "credit-value": {
+      "certificates": 186,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3312,
+      "lifetime_cpu_ns": 554574000,
+      "replays": 24
+    },
+    "sparse": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1520818000,
+      "replays": 24
+    },
+    "hybrid": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1487515000,
+      "replays": 24
+    },
+    "whole-lru": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1522176000,
+      "replays": 24
+    },
+    "hybrid-lru": {
+      "answers": 5376,
+      "correct": 5376,
+      "lifetime_cpu_ns": 1967944000,
+      "replays": 24
+    },
+    "paired": {
+      "certificates": 300,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3822,
+      "lifetime_cpu_ns": 379622000,
+      "replays": 24
+    },
+    "rent-buy": {
+      "certificates": 264,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3690,
+      "lifetime_cpu_ns": 412099000,
+      "replays": 24
+    },
+    "credit": {
+      "certificates": 252,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3690,
+      "lifetime_cpu_ns": 418281000,
+      "replays": 24
+    },
+    "credit-density": {
+      "certificates": 252,
+      "answers": 5376,
+      "correct": 5376,
+      "certificate_hits": 3690,
+      "lifetime_cpu_ns": 416698000,
+      "replays": 24
+    }
+  },
+  "files": [
+    {
+      "path": "v1-long-predictions.json",
+      "sha256": "744610f97b64423c4ccd01a101b0a80f28c057772490629511833fe74e5f0c2c",
+      "traced": false,
+      "methods": {
+        "direct": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 835324000,
+          "replays": 20
+        },
+        "cache": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 1016260000,
+          "replays": 20
+        },
+        "gds-cache": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 1080262000,
+          "replays": 20
+        },
+        "probe-cache": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 1053819000,
+          "replays": 20
+        },
+        "antiunify": {
+          "certificates": 250,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 3185,
+          "lifetime_cpu_ns": 268872000,
+          "replays": 20
+        },
+        "ski": {
+          "certificates": 175,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 2820,
+          "lifetime_cpu_ns": 281990000,
+          "replays": 20
+        },
+        "ski-gds": {
+          "certificates": 175,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 2820,
+          "lifetime_cpu_ns": 282594000,
+          "replays": 20
+        },
+        "credit-lru": {
+          "certificates": 155,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 2760,
+          "lifetime_cpu_ns": 299137000,
+          "replays": 20
+        },
+        "credit-value": {
+          "certificates": 155,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 2760,
+          "lifetime_cpu_ns": 295752000,
+          "replays": 20
+        }
+      }
+    },
+    {
+      "path": "v1-long-traced.json",
+      "sha256": "19cfa021150ea614d576b122e9559b95aca2c3a83181154fd82f8dd74f21c27d",
+      "traced": true,
+      "methods": {
+        "direct": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 667083000,
+          "replays": 4
+        },
+        "cache": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 966713000,
+          "replays": 4
+        },
+        "gds-cache": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 969627000,
+          "replays": 4
+        },
+        "probe-cache": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 946526000,
+          "replays": 4
+        },
+        "antiunify": {
+          "certificates": 50,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 637,
+          "lifetime_cpu_ns": 223025000,
+          "replays": 4
+        },
+        "ski": {
+          "certificates": 35,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 564,
+          "lifetime_cpu_ns": 239490000,
+          "replays": 4
+        },
+        "ski-gds": {
+          "certificates": 35,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 564,
+          "lifetime_cpu_ns": 223470000,
+          "replays": 4
+        },
+        "credit-lru": {
+          "certificates": 31,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 552,
+          "lifetime_cpu_ns": 255426000,
+          "replays": 4
+        },
+        "credit-value": {
+          "certificates": 31,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 552,
+          "lifetime_cpu_ns": 258822000,
+          "replays": 4
+        }
+      }
+    },
+    {
+      "path": "v2-predictions.json",
+      "sha256": "9a1da66d0d1a2d99ff02124512ed6b93b2e37aa7baeceee984408cbee7ee83f6",
+      "traced": false,
+      "methods": {
+        "sparse": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 844417000,
+          "replays": 20
+        },
+        "hybrid": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 864277000,
+          "replays": 20
+        },
+        "whole-lru": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 814455000,
+          "replays": 20
+        },
+        "hybrid-lru": {
+          "answers": 4480,
+          "correct": 4480,
+          "lifetime_cpu_ns": 1007107000,
+          "replays": 20
+        },
+        "paired": {
+          "certificates": 250,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 3185,
+          "lifetime_cpu_ns": 215973000,
+          "replays": 20
+        },
+        "rent-buy": {
+          "certificates": 220,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 3075,
+          "lifetime_cpu_ns": 232319000,
+          "replays": 20
+        },
+        "credit": {
+          "certificates": 210,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 3075,
+          "lifetime_cpu_ns": 231748000,
+          "replays": 20
+        },
+        "credit-density": {
+          "certificates": 210,
+          "answers": 4480,
+          "correct": 4480,
+          "certificate_hits": 3075,
+          "lifetime_cpu_ns": 231288000,
+          "replays": 20
+        }
+      }
+    },
+    {
+      "path": "v2-traced.json",
+      "sha256": "e16c524a0e580f127b6e5df4ee90d758a564ac1156a21bc55bb710f2f273e108",
+      "traced": true,
+      "methods": {
+        "sparse": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 676401000,
+          "replays": 4
+        },
+        "hybrid": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 623238000,
+          "replays": 4
+        },
+        "whole-lru": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 707721000,
+          "replays": 4
+        },
+        "hybrid-lru": {
+          "answers": 896,
+          "correct": 896,
+          "lifetime_cpu_ns": 960837000,
+          "replays": 4
+        },
+        "paired": {
+          "certificates": 50,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 637,
+          "lifetime_cpu_ns": 163649000,
+          "replays": 4
+        },
+        "rent-buy": {
+          "certificates": 44,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 615,
+          "lifetime_cpu_ns": 179780000,
+          "replays": 4
+        },
+        "credit": {
+          "certificates": 42,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 615,
+          "lifetime_cpu_ns": 186533000,
+          "replays": 4
+        },
+        "credit-density": {
+          "certificates": 42,
+          "answers": 896,
+          "correct": 896,
+          "certificate_hits": 615,
+          "lifetime_cpu_ns": 185410000,
+          "replays": 4
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "public_sha256": "5d5bd31b5a9ce4432508a828e71cfd5f0b1cba7ff016e70cbfcaae7cb979b8f9",
+  "truth_sha256": "98cbad493278cd357af2e0345af86993f4a45d0e189d37fe8e4283e1bf176ab5",
+  "grades": [
+    {
+      "prediction_sha256": "6019e1459630529b539fd28437f3929f093cb9ef3cb95b82e38222ba7727b99a",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        }
+      }
+    },
+    {
+      "prediction_sha256": "442637ad4d009b1b94e82700c71fcbcb17e6a853787fc8a516b215b87f419fdd",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        }
+      }
+    },
+    {
+      "prediction_sha256": "66b157e32946779b35eb8cb32a6a508e5f6d5bd8456975a2014435dddd335c5a",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        }
+      }
+    },
+    {
+      "prediction_sha256": "d85933ef49d0eb4cd48b9ed82702ddc4e630030be3dd41f32bbaaccd74061cfd",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        }
+      }
+    },
+    {
+      "prediction_sha256": "cab697d3734910a1b9a60911a425c2bf8925879e94bfa87a822a262bc53cb14d",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        }
+      }
+    },
+    {
+      "prediction_sha256": "3009d320c42a36372f095a03ad68148c4617f69e3c02e64cc6d63ffb7415d838",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        }
+      }
+    },
+    {
+      "prediction_sha256": "a67862742fec1fe9ec625f374e079d0696087a1462d90fda8fad3bf8342cc8f1",
+      "substantive_sha256": "48c514e0e9b872c634045c5e9e0f098cf2042c54fab781b32accf5bf7bdd09bd",
+      "counts": {
+        "cached": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "cold": {
+          "worlds": 3,
+          "targets": 6,
+          "cold_full_certificates": 6,
+          "current_equations": 168,
+          "correct": 96
+        },
+        "cold_input": {
+          "worlds": 3,
+          "targets": 6,
+          "correct": 96
+        },
+        "partial_rank": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "retained_rows": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        },
+        "lazy": {
+          "worlds": 3,
+          "local_certificates": 6,
+          "source_equations": 168,
+          "joint_certificates": 6,
+          "targets": 6,
+          "defect_rows": 3092,
+          "defect_rank": 24,
+          "correct": 96,
+          "scope_accept": 55,
+          "accepted_nonzero": 49,
+          "scope_reject": 41,
+          "verified_witness": 41
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Contribute to SOUL Research · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Contribute to SOUL Research · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="reading.css"><script defer src="common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="contribute-to-soul-research">Contribute to SOUL Research</h1>
+<p><strong>A clear disagreement is a contribution.</strong> Yochai Akoka maintains SOUL independently. You can challenge a claim, clarify a message or test a boundary without funding the project or writing code. SOUL Research and SOUL Engine are available together. SOULDEX follows separately.</p>
+<p><a href="README.md.html">Read the project</a> · <a href="GOVERNANCE.md.html">Review decisions</a> · <a href="SECURITY.md.html">Report privately</a> · <a href="SUPPORT.md.html">Support the work</a></p>
+<h2 id="start-in-five-minutes">Start in five minutes</h2>
+<p><strong>Observe before you explain.</strong> Open the <a href="studies/learning/FINDINGS.md.html">recorded audit</a> and trace trial 131. Write down one fact learned from the lights and one rule supplied by the experimenter. Can another reader tell which is which?</p>
+<p>A useful first report could start like this.</p>
+<blockquote>
+<p>Trial 131, recorded follow-up. At 32 observations, changing the target produced 48 mistakes. I first understood the distinction when…</p>
+</blockquote>
+<p>Copy these fields into a local note. Replace the sample with your own observation. Keep negative results and incomplete attempts.</p>
+<pre class="text"><code>Project, version and platform
+Smallest synthetic input or study ID
+Steps, in order
+What I expected
+What happened, including errors or withheld answers
+One thing I would change
+Checks I could not complete</code></pre>
+<h2 id="choose-a-deeper-task">Choose a deeper task</h2>
+<ul>
+<li><strong>Clarify one instruction.</strong> Walk through the <a href="docs/first-run.md.html">first run</a>. Tell us which control or number first needed explanation and propose a single change a new reader can test.</li>
+<li><strong>Explain a refusal.</strong> Follow batch 1, A to B, index 3 of the <a href="studies/transfer/report.md.html">64-setting study</a>. Trace why 16 answers remained unresolved. Cite the saved trial and the check you used.</li>
+<li><strong>Make a bad receipt fail visibly.</strong> Add a synthetic regression in <a href="tests/test_browser.py">test_browser.py</a> with one changed field, a valid control and the expected rejection. Keep the archived result intact.</li>
+</ul>
+<h2 id="where-to-take-it">Where to take it</h2>
+<table>
+<thead>
+<tr>
+<th>You have</th>
+<th>First step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A reproducible problem</td>
+<td>Use the <a href="https://github.com/yochaiak/soul-research/issues/new?template=problem.yml">problem form</a> in this repository.</td>
+</tr>
+<tr>
+<td>Agreement, disagreement or an incomplete replay</td>
+<td>Use the <a href="https://github.com/yochaiak/soul-research/issues/new?template=reproduction.yml">reproduction form</a>. Give the exact evidence, including failed checks.</td>
+</tr>
+<tr>
+<td>A usage question</td>
+<td>Check existing issues for related questions. Include a short example when asking for help. Identify Research in the subject.</td>
+</tr>
+<tr>
+<td>A design proposal</td>
+<td>Use the <a href="https://github.com/yochaiak/soul-research/issues/new?template=design.yml">design form</a> before implementing a new dependency, target, incompatible contract or support commitment.</td>
+</tr>
+<tr>
+<td>A sensitive finding</td>
+<td>Stop public discussion and use <a href="SECURITY.md.html">private reporting</a>.</td>
+</tr>
+<tr>
+<td>A concern about conduct</td>
+<td>Follow the <a href="CODE_OF_CONDUCT.md.html">conduct policy</a> privately.</td>
+</tr>
+</tbody>
+</table>
+<p>For a public report, choose a template in <a href="https://github.com/yochaiak/soul-research/issues/new/choose">GitHub Issues</a>. If the host is unavailable, keep a local patch and use the independently verified alternate contact in the release record when available. No account is needed to make the change locally.</p>
+<p>Use the study ID, a synthetic fixture or a row number. Never include an entire private browser receipt. Strip personal paths, access details, user data, private receipts, full logs and credentials. Never attach production data. Give the precise revision, platform, prerequisites, ordered steps, expected behavior and what happened instead.</p>
+<h2 id="test-the-change">Test the change</h2>
+<p>You can read <a href="studies/learning/FINDINGS.md.html">the full comparison</a> without installing anything. The complete check needs Python 3.11+ and Node 24. Run these checks from the repository root.</p>
+<pre class="sh"><code>python3.11 -B tools/check.py</code></pre>
+<p>For a fix, supply one failing case before, a passing case after and one adverse control. For prose, walk through the changed steps in a fresh directory. Include limitations, untested configurations and observed costs. State which checks you skipped and why. Keep archived inputs, failed trials and older conclusions intact. Link any correction to its original record and explain exactly what changes.</p>
+<h2 id="send-one-focused-patch">Send one focused patch</h2>
+<ol type="1">
+<li>Start a topic branch in a local checkout of the reviewed version. Preserve credit and notices. State the origin, version, license and build impact of every added input, including media.</li>
+<li>Read the <a href="https://developercertificate.org/">Developer Certificate of Origin 1.1</a>. Sign off each contribution only if you can certify it. <strong>Your name and email in a public commit and sign-off are persistent.</strong> Choose suitable project contact details before committing.</li>
+<li>Run <code>git diff --check</code> before staging selected files. Then run <code>git diff --cached --check</code>, inspect <code>git diff --cached</code>, then use <code>git commit -s</code> yourself. A sign-off is a contribution statement. It grants no authority to publish a release.</li>
+<li>Submit a focused <a href="forms/PULL_REQUEST_TEMPLATE.md.html">pull request</a> or use <code>git format-patch -1 --stdout &gt; ../contribution.patch</code> for a single-commit offline handoff. Inspect metadata and content before sharing. In a full checkout, <code>python3 -B .github/check_dco.py "$(git rev-parse HEAD^)" "$(git rev-parse HEAD)"</code> checks the latest non-merge commit's sign-off after a parent exists.</li>
+</ol>
+<p>Contributors keep their copyright. Submit under the receiving file’s terms. Original code uses <a href="LICENSE">AGPL-3.0-only</a>. Ask before contributing materials with unclear terms. No assignment or separate commercial grant is requested.</p>
+<p>The founder may accept a change, ask for one revision, defer it with a condition for reconsideration or decline with a reason. Include a narrower counterexample to reopen a technical decision. Read <a href="GOVERNANCE.md.html">governance</a> for credits, conflicts and queue limits.</p>
+<h2 id="check-a-recorded-procedure">Check a recorded procedure</h2>
+<p>Choose a target in <a href="questions.html">the inquiry replay</a>. Read its six rows in <a href="data/questions.json">the trace export</a>. Compare the ordered addresses and counts to the interface. Submit the target ID, method, archive digest, browser and first differing position with a minimal test. Treat timing as a measurement of the original run. Keep new observations separate from the frozen records. Report confidential issues through <a href="SECURITY.md.html">security</a>. Contributions and sponsorship are independent.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>SOUL Engine · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="SOUL Engine · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../site/mark.svg"><link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../../reading.css"><script defer src="../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../index.html#experiment">Experiment</a><a href="../../science.html">Research</a><a href="../../build.html">Developers</a><a href="../../index.html#story">Story</a><a href="../../updates.html">Updates</a><a class="mobile-source" href="../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · README.md</span><a href="../../projects.html">All repositories</a><a href="../../support.html">Support</a></div><p><img src="docs/brand/banner.svg" alt="SOUL Engine · Four measured points and a conditional prediction of 13/9" /></p>
+<h1 id="soul-engine">SOUL Engine</h1>
+<p><a href="https://yochaiak.github.io/soul-research/#experiment">Try the experiment</a> · <a href="https://yochaiak.github.io/soul-research/soul-demo.html">Live lab</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0">SOUL Engine v0.1.0</a> · <a href="https://github.com/yochaiak/soul-research">SOUL Research</a></p>
+<p><strong>Build a program that can say “I don’t know.”</strong> Give one Rust learner four observations and it can return an exact fraction. Give another learner one reading from a switch panel and it withholds the next answer. The source shows precisely what each learner is allowed to infer.</p>
+<p><a href="docs/QUICKSTART.md.html">Run a client</a> · <a href="docs/API.md.html">Explore the API</a> · <a href="docs/TRANSFER.md.html">Read the transfer mechanism</a> · <a href="CONTRIBUTING.md.html">Work on a first task</a> · <a href="SUPPORT.md.html">Support independent work</a></p>
+<p>Yochai Akoka created SOUL to investigate whether intelligence can emerge from mathematics alone. This portable library and <strong>SOUL Research</strong> form the first release. The later <strong>SOULDEX</strong> application consumes a pinned copy. Research and Engine welcome independent checks and contributions.</p>
+<p><strong>SOUL Engine · Portable Rust inference by Yochai Akoka.</strong> Use the paired sources and pinned provenance. Similarly named registry packages are unrelated to this release. This Engine runs the four-byte transfer protocol. In the separate Research kit, open <code>questions.html</code> to inspect archived Cycle 13 inquiry procedures. Their observation savings and higher total CPU are research results outside the portable API. Exact bilingual Word arithmetic in the later SOULDEX release is conventional application code.</p>
+<h2 id="a-first-result-without-a-registry">A first result without a registry</h2>
+<p>Use Rust, Cargo and a host linker. From the extracted <code>soul-engine</code> directory, run</p>
+<pre class="sh"><code>cargo run --locked --offline --manifest-path examples/embed/Cargo.toml</code></pre>
+<pre class="text"><code>x = -2 gives 13/9
+Observed 0 = 1. Unseen 1 withheld. Duplicate rejected.</code></pre>
+<p>The <a href="examples/embed/src/main.rs">complete client</a> imports <code>soul_runtime</code> from a <a href="examples/embed/Cargo.toml">local path</a>. Four points fit <strong>y = 1 + x²/9</strong> in the supplied family of polynomials of degree at most two. A different family could give a different value between those points.</p>
+<p>For the second line, two possible explanations of the observed switch setting still disagree about the unseen setting. The client checks for <code>UNKNOWN</code> and handles a duplicate. In your own code, catch rejected inputs before updating application state.</p>
+<h2 id="transfer-four-bytes-between-native-processes">Transfer four bytes between native processes</h2>
+<p>The <a href="docs/TRANSFER.md.html">terminal walkthrough</a> uses Python 3.11+ to coordinate separate copies of the compiled program.</p>
+<pre class="sh"><code>cargo build --locked --offline --release -p soul-cli
+python3 -B examples/transfer.py target/release/soul</code></pre>
+<p>The <a href="examples/transfer.py">small teaching example</a> runs separate native learners. It shows 29 settings chosen for a simple explanation, leaving 99 hidden. You can inspect the exact message each learner receives.</p>
+<pre class="text"><code>Profile 01070906   |   29 observed   |   99 hidden
+Run          Correct   Wrong   Withheld
+Original           0       0         99
+Imported          99       0          0
+Restored           0       0         99
+Donor             99       0          0
+Cold               0       0         99</code></pre>
+<p>The last byte says which group sizes occurred. It leaves the learner to infer which switches are involved. The choice of a relevant donor supplies real information.</p>
+<table>
+<thead>
+<tr>
+<th>Separate native studies</th>
+<th style="text-align: right;">Imported</th>
+<th style="text-align: right;">Ordinary solver given both possible families</th>
+<th style="text-align: right;">Ordinary solver given the same profile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="docs/COMPANION.md.html">64 random observations</a></td>
+<td style="text-align: right;">255/256</td>
+<td style="text-align: right;">255/256</td>
+<td style="text-align: right;">255/256</td>
+</tr>
+<tr>
+<td><a href="docs/COMPANION.md.html">32 random observations</a></td>
+<td style="text-align: right;">95/256</td>
+<td style="text-align: right;">32/256</td>
+<td style="text-align: right;">95/256</td>
+</tr>
+</tbody>
+</table>
+<p>Each score counts panels with every hidden answer correct. The second study was designed after the first. All 63 extra complete solutions at the lower budget involved pairs. On a separate reversal challenge, the original learner solved all eight tasks and the imported learner solved none.</p>
+<h2 id="change-a-point-and-watch-the-command-refuse-it">Change a point and watch the command refuse it</h2>
+<pre class="sh"><code>target/release/soul discover 1 -2 &lt; examples/quadratic.txt</code></pre>
+<p>At the requested inputs the conditional answers are <strong>10/9</strong> and <strong>13/9</strong>. Try <code>target/release/soul discover &lt; examples/refusal.txt</code>. Changing the last observation makes the relationship inconsistent. Expect exit code 1 and <code>observation refused: Inconsistent</code>. A caller should treat this as a failed inference.</p>
+<p>The <a href="core/README.md.html">Rust library</a> also supports exact affine inference, candidate key verification and bounded WEAK replay. The library is <code>no_std</code>, forbids unsafe Rust and keeps fixed-size state. The native command and <a href="contracts/wasm-1.md.html">WebAssembly adapter</a> expose different interfaces. No application state, access rights or scoring code enter the library.</p>
+<p><img src="docs/brand/architecture.svg" alt="The shared Engine supplies Research and SOULDEX as separate consumers" /></p>
+<h2 id="what-the-later-audit-changes">What the later audit changes</h2>
+<p>In the first design a single lesson showed the whole family. Knowing that the recipient always had the opposite family revealed the same information. In a separate test with independent histories, transfer solved 81/256 matched tasks and 0/256 under a family switch, with 642 wrong switched answers. An ordinary learner with the known degree bound reproduced every ninth-lesson prediction using fewer source readings. <a href="docs/COMPANION.md.html">Find the complete audit and errors</a>.</p>
+<h2 id="verify-a-change">Verify a change</h2>
+<pre class="sh"><code>python3 -B tools/check.py</code></pre>
+<p>This uses a temporary Cargo home and installation. Add <code>--wasm</code> to compare the native and WebAssembly learners with an independent calculation. See <a href="PORTABILITY.md.html">platform prerequisites</a>, <a href="COMPATIBILITY.md.html">version boundaries</a> and <a href="docs/SOUL-RUNTIME.md.html">source history</a>.</p>
+<p><strong>First contribution idea.</strong> Try the <a href="examples/index.html">two input files</a> with a colleague. If the difference between withholding a prediction and rejecting an inconsistent input is unclear, <a href="CONTRIBUTING.md.html">propose a message and a test</a>. Independent comparisons and negative results are welcome. <a href="GOVERNANCE.md.html">Read how decisions are made</a>.</p>
+<p>Code is licensed under <a href="LICENSE">AGPL-3.0-only</a>. See <a href="THIRD_PARTY_NOTICES.md.html">notices</a>, <a href="CONTRIBUTING.md.html">contributing</a>, <a href="SECURITY.md.html">security</a> and <a href="SUPPORT.md.html">support</a>. To report a discrepancy, include the smallest synthetic input, what you expected, the exact command and your toolchain version.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../index.html#experiment">Transfer a lesson</a><a href="../../questions.html">Ask better questions</a><a href="../../payback.html">The cost of learning</a><a href="../../retrieval.html">SOULDEX in practice</a><a href="../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../science.html">Research guide</a><a href="../../studies/learning/explore.html">Learning audit</a><a href="../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../projects.html">Source &amp; repositories</a><a href="../../index.html#participate">Contribute</a><a href="../../updates.html#roadmap">Roadmap</a><a href="../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

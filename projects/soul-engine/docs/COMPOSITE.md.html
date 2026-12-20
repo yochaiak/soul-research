@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Exact two-component relationships and reusable verified totals · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Exact two-component relationships and reusable verified totals · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../../../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../site/mark.svg"><link rel="stylesheet" href="../../../common.css"><link rel="stylesheet" href="../../../reading.css"><script defer src="../../../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../../../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../../../index.html#experiment">Experiment</a><a href="../../../science.html">Research</a><a href="../../../build.html">Developers</a><a href="../../../index.html#story">Story</a><a href="../../../updates.html">Updates</a><a class="mobile-source" href="../../../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../../../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../../../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="doc-banner"><span>SOUL / soul-engine · COMPOSITE.md</span><a href="../../../projects.html">All repositories</a><a href="../../../support.html">Support</a></div><h1 id="exact-two-component-relationships-and-reusable-verified-totals">Exact two-component relationships and reusable verified totals</h1>
+<p>A complete scalar key correspondence is the preferred minimal relationship. If a complete scalar search finds no correspondence, a two-component relationship can be sought using the following necessary conditions.</p>
+<p>Suppose the projection onto (a,b) is injective on the N observed rows of each table and the tuple domains are equal under a correspondence between the columns. Their marginal scalar domains necessarily agree in physical equality type, range and distinct cardinality. Each component is complete, and the product of the number of distinct values of a and b is at least N. A constant component would make the other a complete scalar key; a unique component would itself be a scalar bijection. Both can therefore be excluded only after negative complete scalar matching.</p>
+<p>The engine uses these conditions to request distinct tuple cardinalities solely for potentially corresponding column pairs. A pair with N distinct tuples is eligible for an independent overlap check. Equality of exact tuple domains follows if the overlap count equals N and both have N distinct tuples. The learner requires a complete proof of all possible mappings before reporting uniqueness. A canonical left component order avoids double-counting the same mapping; both right component orders remain possible. Multiple true mappings establish ambiguity.</p>
+<p>The public <code>CompositeDiscovery</code> API has no allocation, source labels or raw key values. It accepts the same bounded scalar profiles as <code>Discovery</code>, after the caller has established a negative scalar correspondence. It gives the required tuple masks and accepts distinct tuple measurements, then proposes component mappings and requires independent overlap measurements. The mathematical capacity is eight columns per table. The desktop additionally withholds a unique conclusion when more than 64 possible complete overlap checks remain. No source rows are silently discarded or approximated. The state occupies at most 1,600 bytes and is separate from the existing scalar 32-byte state. The fixed-reference test enumerates complete three-row sets on a two-by-three domain and compares the candidate estimator with independently evaluated exact tuple equality.</p>
+<h2 id="application-proof-and-lifetime-cost">Application proof and lifetime cost</h2>
+<p>SOULDEX applies the algorithm to two complete locally authorized tables. The independent key/core proof remains the structural evidence; authored intent supplies the business meaning and exact currency. For each reconciliation, every joined key and exact integer amount is checked, and the signed/absolute differences and counts are independently reconciled against each source's complete subtotal.</p>
+<p>An independent subtotal is also reusable when the source version and all its measure semantics are identical, and its previously verified live-conversation evidence remains bound to the current grant. SOULDEX retains up to eight subtotal records in memory, requires a live verified prior receipt and checks current grants and versions before and after reuse. It always executes a fresh exact joined calculation. Any new source/amount/currency field combination needs a complete independent subtotal.</p>
+<p>A real native test used two 8,192-row tables, repeated key components, a same-range unique tuple decoy, shuffled rows, two amount fields on each table, and an amount exceeding 2^53. The discovered tuple matched every row and five successive financial requests spanning different measure pairings produced exact independent integer reference results. The fifth request repeated the first to test retained operands through intervening work. Independent conventional SQL controls used their own native observed profiles, exact counts, overlaps and joined totals. The lifetime totals of this qualification were:</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align: right;">Native queries</th>
+<th style="text-align: right;">Result-row bytes</th>
+<th style="text-align: right;">Native query time (ms)</th>
+<th style="text-align: right;">Whole-run time (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SOULDEX</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1,146</td>
+<td style="text-align: right;">2,468</td>
+<td style="text-align: right;">2,763</td>
+</tr>
+<tr>
+<td>Conventional recomputation of source subtotals</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">1,366</td>
+<td style="text-align: right;">2,854</td>
+<td style="text-align: right;">3,878</td>
+</tr>
+<tr>
+<td>Conventional adaptive subtotal retention</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1,146</td>
+<td style="text-align: right;">2,468</td>
+<td style="text-align: right;">3,422</td>
+</tr>
+</tbody>
+</table>
+<p>SOULDEX incurred five core requests and 1,402 bytes of core observation input. A second full measured sequence reproduced the same query and transfer counts; native times were 2,663 ms, 2,894 ms and 2,462 ms respectively. The four retained subtotal records in the application had a reconstructed logical JSON payload of 577 bytes (including names, currency and original verified turn identities); the conventional adaptive control retained 93 bytes of minimal indexed key/value payload. The conventional planner issued separate authored SQL turns. Work and transfer counts establish the bounded repeat-use saving against recomputation; an equivalent conventional adaptive planner ties. The physical memory footprint of the renderer's object representation and overhead is separate from its logical retained record payload. No advantage over strong adaptive algorithms is established, and no LLM is involved in the exact workflow.</p>
+<p>The paired portable core and real desktop tests also verify the handling of incomplete, ambiguous, shifted and stale observations, restored renderer state, edited receipt, and learning opt-out. The mechanism uses supplied hypotheses for minimal keys and a designed cache criterion; learning new mathematical laws or general semantic schema understanding remains an open problem.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../../../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../../../index.html#experiment">Transfer a lesson</a><a href="../../../questions.html">Ask better questions</a><a href="../../../payback.html">The cost of learning</a><a href="../../../retrieval.html">SOULDEX in practice</a><a href="../../../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../../../science.html">Research guide</a><a href="../../../studies/learning/explore.html">Learning audit</a><a href="../../../docs/CAPABILITIES.md.html">Capabilities</a><a href="../../../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../../../projects.html">Source &amp; repositories</a><a href="../../../index.html#participate">Contribute</a><a href="../../../updates.html#roadmap">Roadmap</a><a href="../../../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../../../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

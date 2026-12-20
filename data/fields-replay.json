@@ -1,0 +1,326 @@
+{
+  "replayFileSHA256": {
+    "release-source-predictions.json": "12342f6f0435e82fca1f0b38e576decd1aa6fcabadd34cb7b7600c1994758dee",
+    "release-source-variant-predictions.json": "6e4ad0b76b76c6a0ff763ff3674b08489b839dfc25100e9e766e64d01e53038f",
+    "release-source-blank-predictions.json": "fc875856af6f0d410b2b0c01a60156ef7bfc5495c24e9641d5b613ea253c3ac6"
+  },
+  "counts": {
+    "authoredTurns": 56,
+    "handled": 51,
+    "exactProtectedCitationRefs": 62,
+    "explicitConflictResponses": 4,
+    "explicitBlankResponses": 8,
+    "explicitAbsenceResponses": 7,
+    "explicitLimitResponses": 2,
+    "fellThrough": 5,
+    "costTurnsEqual": 113
+  },
+  "turns": {
+    "r01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "r02": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "r03": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "r04": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "r05": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "r06": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "h01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "h02": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "h03": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "m01": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "m02": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "m03": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "n01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "d01": {
+      "sourceRefs": 3,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "d02": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "x01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "x02": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "x03": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "x06": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "s01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "s02": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "s05": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q01": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q02": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q03": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q04": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q05": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q06": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q07": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q08": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q09": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q10": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q11": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q12": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q13": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q14": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q15": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q16": {
+      "sourceRefs": 0,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "q17": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v01": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v02": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v03": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v04": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v05": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v06": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v07": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "v08": {
+      "sourceRefs": 1,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "b01": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "b02": {
+      "sourceRefs": 3,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "b03": {
+      "sourceRefs": 2,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    },
+    "b04": {
+      "sourceRefs": 3,
+      "literalProtectedCitationParity": true,
+      "allExpectedQualifiers": true,
+      "priorRefParity": true
+    }
+  }
+}

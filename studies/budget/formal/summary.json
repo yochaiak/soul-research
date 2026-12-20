@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "all": {
+      "donor": [
+        95,
+        12254,
+        0,
+        12322
+      ],
+      "imported": [
+        95,
+        12254,
+        0,
+        12322
+      ],
+      "same_profile": [
+        95,
+        12254,
+        0,
+        12322
+      ],
+      "original": [
+        0,
+        994,
+        996,
+        22586
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        24576
+      ],
+      "public": [
+        32,
+        5139,
+        0,
+        19437
+      ]
+    },
+    "pairs": {
+      "donor": [
+        95,
+        11032,
+        0,
+        1256
+      ],
+      "imported": [
+        95,
+        11032,
+        0,
+        1256
+      ],
+      "same_profile": [
+        95,
+        11032,
+        0,
+        1256
+      ],
+      "original": [
+        0,
+        418,
+        420,
+        11450
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        12288
+      ],
+      "public": [
+        32,
+        3978,
+        0,
+        8310
+      ]
+    },
+    "triples": {
+      "donor": [
+        0,
+        1222,
+        0,
+        11066
+      ],
+      "imported": [
+        0,
+        1222,
+        0,
+        11066
+      ],
+      "same_profile": [
+        0,
+        1222,
+        0,
+        11066
+      ],
+      "original": [
+        0,
+        576,
+        576,
+        11136
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        12288
+      ],
+      "public": [
+        0,
+        1161,
+        0,
+        11127
+      ]
+    },
+    "tests": {
+      "1A>B": {
+        "wins": 16,
+        "losses": 0,
+        "ties": 48,
+        "gain": 0.25,
+        "percentile95": [
+          0.15625,
+          0.359375
+        ],
+        "one_sided_exact": 1.52587890625e-05,
+        "passed": true
+      },
+      "1B>A": {
+        "wins": 15,
+        "losses": 0,
+        "ties": 49,
+        "gain": 0.234375,
+        "percentile95": [
+          0.140625,
+          0.34375
+        ],
+        "one_sided_exact": 3.0517578125e-05,
+        "passed": true
+      },
+      "2A>B": {
+        "wins": 21,
+        "losses": 0,
+        "ties": 43,
+        "gain": 0.328125,
+        "percentile95": [
+          0.21875,
+          0.4375
+        ],
+        "one_sided_exact": 4.76837158203125e-07,
+        "passed": true
+      },
+      "2B>A": {
+        "wins": 11,
+        "losses": 0,
+        "ties": 53,
+        "gain": 0.171875,
+        "percentile95": [
+          0.078125,
+          0.265625
+        ],
+        "one_sided_exact": 0.00048828125,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "size": 256,
+  "repeats": [],
+  "manifest": "4770de7f2413b3c4f10e443c25dac4b9119eba263a097cb377ed51cffedf2b8b",
+  "wall_ns": 9936387083,
+  "cpu_ns": 9372557000,
+  "child_cpu_ns": 1209296000,
+  "rss_bytes": 33341440
+}

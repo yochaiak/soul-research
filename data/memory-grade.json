@@ -1,0 +1,235 @@
+{
+  "worlds": 128,
+  "raw_sha256": "45f7a3a6c9ff55aefec8f94f61d4d51b6cf6db342be59f95b8954b8939ff29a8",
+  "local_checked_pair_cases": 235298,
+  "history_symbols": {
+    "0": 5760,
+    "1": 5760
+  },
+  "sync": {
+    "(0, 'general')": {
+      "worlds": 128,
+      "last_merge_pulses": 3799,
+      "latest_merge_in_widths_milli": 2000,
+      "achieved_bound": 94,
+      "prefix_1_merge_pulses": 1897,
+      "prefix_2_merge_pulses": 3799,
+      "prefix_3_merge_pulses": 3799
+    },
+    "(0, 'constant')": {
+      "worlds": 128,
+      "last_merge_pulses": 3794,
+      "latest_merge_in_widths_milli": 2000,
+      "achieved_bound": 91,
+      "prefix_1_merge_pulses": 1897,
+      "prefix_2_merge_pulses": 3794,
+      "prefix_3_merge_pulses": 3794
+    },
+    "(1, 'general')": {
+      "worlds": 128,
+      "last_merge_pulses": 5686,
+      "latest_merge_in_widths_milli": 3000,
+      "achieved_bound": 70,
+      "prefix_1_merge_pulses": 1897,
+      "prefix_2_merge_pulses": 3799,
+      "prefix_3_merge_pulses": 5686
+    },
+    "(1, 'constant')": {
+      "worlds": 128,
+      "last_merge_pulses": 3826,
+      "latest_merge_in_widths_milli": 2000,
+      "achieved_bound": 114,
+      "prefix_1_merge_pulses": 1897,
+      "prefix_2_merge_pulses": 3794,
+      "prefix_3_merge_pulses": 3826
+    }
+  },
+  "sync_by_width": {
+    "(0, 4, 'general')": [
+      3,
+      6,
+      6,
+      4,
+      8,
+      8
+    ],
+    "(0, 4, 'constant')": [
+      3,
+      6,
+      6,
+      4,
+      8,
+      8
+    ],
+    "(1, 4, 'general')": [
+      3,
+      6,
+      10,
+      4,
+      8,
+      12
+    ],
+    "(1, 4, 'constant')": [
+      3,
+      6,
+      7,
+      4,
+      8,
+      8
+    ],
+    "(0, 8, 'general')": [
+      6,
+      14,
+      14,
+      8,
+      16,
+      16
+    ],
+    "(0, 8, 'constant')": [
+      6,
+      14,
+      14,
+      8,
+      16,
+      16
+    ],
+    "(1, 8, 'general')": [
+      6,
+      14,
+      21,
+      8,
+      16,
+      24
+    ],
+    "(1, 8, 'constant')": [
+      6,
+      14,
+      15,
+      8,
+      16,
+      16
+    ],
+    "(0, 16, 'general')": [
+      14,
+      30,
+      30,
+      16,
+      32,
+      32
+    ],
+    "(0, 16, 'constant')": [
+      14,
+      30,
+      30,
+      16,
+      32,
+      32
+    ],
+    "(1, 16, 'general')": [
+      14,
+      30,
+      46,
+      16,
+      32,
+      48
+    ],
+    "(1, 16, 'constant')": [
+      14,
+      30,
+      31,
+      16,
+      32,
+      32
+    ],
+    "(0, 32, 'general')": [
+      31,
+      63,
+      63,
+      32,
+      64,
+      64
+    ],
+    "(0, 32, 'constant')": [
+      31,
+      61,
+      61,
+      32,
+      64,
+      64
+    ],
+    "(1, 32, 'general')": [
+      31,
+      63,
+      94,
+      32,
+      64,
+      96
+    ],
+    "(1, 32, 'constant')": [
+      31,
+      61,
+      63,
+      32,
+      64,
+      64
+    ]
+  },
+  "constant_earlier_than_random": {
+    "0": 19,
+    "1": 128
+  },
+  "diagnostics": {
+    "0": {
+      "worlds": 128,
+      "b_detected_queries": 0,
+      "c_detected_queries": 0,
+      "swap_eligible": 123,
+      "swap_detected_worlds": 0,
+      "swap_detected_queries": 0,
+      "braid_equal_worlds": 128
+    },
+    "1": {
+      "worlds": 128,
+      "b_detected_queries": 4608,
+      "c_detected_queries": 0,
+      "swap_eligible": 123,
+      "swap_detected_worlds": 123,
+      "swap_detected_queries": 3948,
+      "braid_equal_worlds": 6
+    }
+  },
+  "streams": {
+    "block": {
+      "cached_cpu_ns": 34399000,
+      "direct_cpu_ns": 37176000,
+      "physical_cpu_ns": 155246000,
+      "physical_acquisition_contacts": 522240,
+      "physical_query_contacts": 215040,
+      "physical_active_acquisition": 105829,
+      "physical_active_queries": 184320,
+      "ordinary_acquisition_visits": 183791,
+      "ordinary_homogeneous_steps": 15767,
+      "cached_query_visits": 46080,
+      "direct_query_visits": 92160,
+      "cached_query_hits": 3584,
+      "emissions": 23040,
+      "query_outputs": 7168
+    },
+    "shuffled": {
+      "cached_cpu_ns": 84556000,
+      "direct_cpu_ns": 91035000,
+      "physical_cpu_ns": 163669000,
+      "physical_acquisition_contacts": 522240,
+      "physical_query_contacts": 215040,
+      "physical_active_acquisition": 372872,
+      "physical_active_queries": 184320,
+      "ordinary_acquisition_visits": 522020,
+      "ordinary_homogeneous_steps": 60,
+      "cached_query_visits": 53744,
+      "direct_query_visits": 107488,
+      "cached_query_hits": 3584,
+      "emissions": 23040,
+      "query_outputs": 7168
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "all": {
+      "donor": [
+        8,
+        830,
+        0,
+        706
+      ],
+      "imported": [
+        8,
+        830,
+        0,
+        706
+      ],
+      "same_profile": [
+        8,
+        830,
+        0,
+        706
+      ],
+      "original": [
+        0,
+        94,
+        74,
+        1368
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        1536
+      ],
+      "public": [
+        1,
+        199,
+        0,
+        1337
+      ]
+    },
+    "pairs": {
+      "donor": [
+        8,
+        768,
+        0,
+        0
+      ],
+      "imported": [
+        8,
+        768,
+        0,
+        0
+      ],
+      "same_profile": [
+        8,
+        768,
+        0,
+        0
+      ],
+      "original": [
+        0,
+        46,
+        26,
+        696
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "public": [
+        1,
+        142,
+        0,
+        626
+      ]
+    },
+    "triples": {
+      "donor": [
+        0,
+        62,
+        0,
+        706
+      ],
+      "imported": [
+        0,
+        62,
+        0,
+        706
+      ],
+      "same_profile": [
+        0,
+        62,
+        0,
+        706
+      ],
+      "original": [
+        0,
+        48,
+        48,
+        672
+      ],
+      "cold": [
+        0,
+        0,
+        0,
+        768
+      ],
+      "public": [
+        0,
+        57,
+        0,
+        711
+      ]
+    },
+    "tests": {
+      "1A>B": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 3,
+        "gain": 0.25,
+        "percentile95": [
+          0.0,
+          0.75
+        ],
+        "one_sided_exact": 0.5,
+        "passed": false
+      },
+      "1B>A": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 2,
+        "gain": 0.5,
+        "percentile95": [
+          0.0,
+          1.0
+        ],
+        "one_sided_exact": 0.25,
+        "passed": false
+      },
+      "2A>B": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 2,
+        "gain": 0.5,
+        "percentile95": [
+          0.0,
+          1.0
+        ],
+        "one_sided_exact": 0.25,
+        "passed": false
+      },
+      "2B>A": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 2,
+        "gain": 0.5,
+        "percentile95": [
+          0.0,
+          1.0
+        ],
+        "one_sided_exact": 0.25,
+        "passed": false
+      }
+    },
+    "passed": null
+  },
+  "size": 16,
+  "repeats": [],
+  "manifest": null,
+  "wall_ns": 638683708,
+  "cpu_ns": 601086000,
+  "child_cpu_ns": 75949000,
+  "rss_bytes": 28475392
+}

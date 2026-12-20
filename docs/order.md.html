@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Does the order of the symbols matter? · SOUL</title><meta name="description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Does the order of the symbols matter? · SOUL"><meta property="og:description" content="Join Yochai Akoka in exploring how mathematical systems learn. Follow a four-byte lesson, test its limits and inspect the evidence."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Support</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="does-the-order-of-the-symbols-matter">Does the order of the symbols matter?</h1>
+<p>Open <strong>Order study</strong> in the local demo. The first world has seven columns and five rows. Each of the seven original outlets agrees with a calculation made from the row histories. Choose <strong>Shuffle columns</strong>. Only two still agree, even though each column contains exactly the same symbols as before.</p>
+<ol type="1">
+<li>Select column 2. In the original order its outlet is 2. The recorded shuffle gives 1. Check the counts for each symbol and follow the moving carrier down the column.</li>
+<li>Select <strong>C6</strong> and shuffle again. All seven outlets agree. C6 adds modulo six. Changing the order of a sum leaves it unchanged. S3 composes permutations, where exchanging two neighbors can change the result.</li>
+<li>Return to <strong>S3</strong> and <strong>Reset order</strong>. In column 1, use <strong>Probe column</strong> and <strong>Probe again</strong>. The first two emissions are 1 and 0. Five reads leave this column full of zeros. Undo each read with its saved emission to recover the original column.</li>
+<li>Use <strong>Swap</strong> to make a custom arrangement, or select another recorded world. A swap changes the selected pre-probe arrangement and clears reads. <strong>Reset order</strong> restores the acquired field. The counts at the top always compare untouched copies. The board previews the next probe on the current copy.</li>
+<li>Open <strong>Follow the incoming symbols</strong>. Play the path, step through one cell at a time or move the slider. Readers who prefer reduced motion have the manual controls. Each incoming symbol crosses its row from left to right.</li>
+</ol>
+<p>The selected rule and world determine the original field, inputs and shuffle. Switching either starts a fresh interactive copy. Custom trials stay separate from the archive.</p>
+<h2 id="what-the-test-measures">What the test measures</h2>
+<p>At every contact, the cell keeps the incoming symbol and the carrier leaves with the product of the incoming symbol and the old resident. The same contact moves a row input east or a neutral probe south. A read changes any column that contains a nonzero symbol. Saving the outlet lets us run the contacts backward.</p>
+<p>The <a href="../research/cycle7_emergence/oracle.py">scalar calculation</a> starts with an empty prefix for each history. For each new input, start the next prefix with that input. Multiply it by each element of the old prefix in order, appending each running product. After all inputs, multiply the resulting values down each column starting at zero. This gives a target for each original column without access to the initial field or stored answers.</p>
+<p>In the <a href="../demo/order.js">browser implementation</a>, the material uses a product table. The separate calculation composes the three images of a permutation directly or adds modulo six. The browser computes all predictions before opening its recorded answer block. It checks every trial field and shows the live and recorded values separately. The compact data retains the archive order. The browser comparison cannot authenticate a modified page. The Python replay below is the independent check against the pinned study files.</p>
+<table>
+<thead>
+<tr>
+<th>Recorded cohort</th>
+<th>Rule</th>
+<th style="text-align: right;">Unexposed</th>
+<th style="text-align: right;">Original</th>
+<th style="text-align: right;">Shuffled</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both fresh shapes</td>
+<td>S3</td>
+<td style="text-align: right;">275/1,536</td>
+<td style="text-align: right;">1,536/1,536</td>
+<td style="text-align: right;">603/1,536</td>
+</tr>
+<tr>
+<td>Both fresh shapes</td>
+<td>C6</td>
+<td style="text-align: right;">227/1,536</td>
+<td style="text-align: right;">1,536/1,536</td>
+<td style="text-align: right;">1,536/1,536</td>
+</tr>
+<tr>
+<td>Exhaustive 2 × 2</td>
+<td>S3</td>
+<td style="text-align: right;">432/2,592</td>
+<td style="text-align: right;">2,592/2,592</td>
+<td style="text-align: right;">1,296/2,592</td>
+</tr>
+<tr>
+<td>Exhaustive 2 × 2</td>
+<td>C6</td>
+<td style="text-align: right;">432/2,592</td>
+<td style="text-align: right;">2,592/2,592</td>
+<td style="text-align: right;">2,592/2,592</td>
+</tr>
+</tbody>
+</table>
+<p>These are outlet counts. Across the <strong>256 fresh worlds</strong>, 255 lost at least one correct S3 outlet after shuffling. A second read of the selected column changed the S3 outlet in 215 worlds and the C6 outlet in 202. For the fresh S3 inputs and a first probe of every column, the direct calculation used 31,360 group multiplications against 62,720 modeled contacts. The <a href="../research/cycle7_emergence/report.md.html">report</a> separates this workload from verification overhead. These counts establish no speed or energy advantage. The experimenter supplies the algebra, placement, inputs and questions. This is a bounded history experiment, separate from the Engine transfer benchmark.</p>
+<h2 id="replay-from-a-clean-directory">Replay from a clean directory</h2>
+<p>Run from the Research root with Python 3, the standard library and assertions enabled. The command creates the working directory. Leave the archived study in place.</p>
+<pre class="sh"><code>python3 -B tools/replay.py cycle7-emergence</code></pre>
+<p>To inspect the generated files, give an existing parent directory outside the archive. Each invocation creates a new child there. Without this option the temporary directory is discarded.</p>
+<pre class="sh"><code>python3 -B tools/replay.py cycle7-emergence --keep-in .</code></pre>
+<p>The <a href="../tools/replay.py">replay tool</a> pins the SHA-256 of all 13 archived files. It checks the file inventory and copies only <code>law.py</code>, <code>oracle.py</code>, <code>study.py</code>, <code>protocol.md</code>, <code>freeze.json</code>, <code>audit.py</code> and <code>account.py</code> into the fresh directory. It runs three stages with assertions enabled and bytecode writes disabled.</p>
+<ol type="1">
+<li><a href="../research/cycle7_emergence/study.py">Generate</a> all worlds from the recorded seed <code>90559fb45ba5a6f3b86722ed43d09b30</code>. The study checks its original <a href="../research/cycle7_emergence/freeze.json">four-file freeze</a>.</li>
+<li><a href="../research/cycle7_emergence/audit.py">Audit</a> the new records without importing the medium, oracle or study. The <a href="../research/cycle7_emergence/audit.json">expected counters</a> include 368,005 scalar contacts, 128,256 inverse checks during acquisition, 33,024 probe outputs and 8,256 repeat outputs.</li>
+<li><a href="../research/cycle7_emergence/account.py">Count operations</a> by replaying both rules on each generated world. Compare every trial field, including the controls, and require exact byte equality for <code>results.jsonl</code>, <code>summary.json</code>, <code>seed.json</code>, <code>audit.json</code> and <code>account.json</code>.</li>
+</ol>
+<p>A passing run reports <strong>3,104 law/world trials in 1,552 worlds</strong>. Missing or extra files, edited source, changed outputs, disabled assertions and failed child processes stop the replay. The comparison includes line endings and the order of serialized fields. Preserve LF bytes. A runtime that produces different output cannot claim an exact replay. Never replace the pinned results to resolve a disagreement.</p>
+<h2 id="provenance-and-checks">Provenance and checks</h2>
+<p>The full <a href="../research/cycle7_emergence/index.html">Cycle 7 directory</a> was extracted without edits using <code>git archive c387d534f4f0a83b62f300e61a58a102a7e85a09 research/cycle7_emergence</code> from the historical <code>soul-engine</code> repository. The original <a href="../research/cycle7_emergence/protocol.md.html">protocol</a>, <a href="../research/cycle7_emergence/seed.json">seed</a>, <a href="../research/cycle7_emergence/summary.json">summary</a> and <a href="../research/cycle7_emergence/account.json">accounting</a> remain beside the source. The replay tool, browser and tests are later additions outside that directory.</p>
+<p><a href="../research/cycle7_emergence/results.jsonl">results.jsonl</a> contains 1,076,787 bytes. Its SHA-256 is <code>94174b8c9862a146a31084184338c3350b0a03a9887d9a4074a97f2e90fe3bf9</code>. Lines 1–1,296 cover every four-symbol history at 2 × 2 with fixed initial material. Lines 1,297–1,424 hold the fresh 7 × 5 worlds, and lines 1,425–1,552 hold the fresh 5 × 7 worlds. Both laws receive the same world on each line.</p>
+<p>Run the <a href="../tests/test_order.py">checks</a> from the Research root. Node is optional for Python replay and required for the browser calculation test. No package installation is needed.</p>
+<pre class="sh"><code>python3 -B tests/test_order.py</code></pre>
+<p>To rebuild the two embedded data blocks from the pinned evidence after editing the demo source, run <code>python3 -B tests/test_order.py --refresh-demo</code> before rebuilding the combined demo. The input block stores dimensions, initial symbols, ordered histories, updates, probe column and source row indices. The evidence block stores the eleven original trial fields in file order, S3 then C6 for each world.</p>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="../index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">Support the work</a></div></div>
+<div class="colophon"><span>SOUL · v0.1.0</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
