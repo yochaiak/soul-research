@@ -1,10 +1,12 @@
-# Website edition · record-20.1
+# Website edition · record-21.1
 
-The [research timeline](../updates.html) runs through Cycle 20. This is an editorial edition, separate from the Engine API and the signed software releases. The current pages contain summaries and recorded replays. Website changes do not update your software.
+The [research timeline](../updates.html) runs through Cycle 21. This is an editorial edition, separate from the Engine API and the signed software releases. The current pages contain summaries and recorded replays. Website changes do not update your software.
 
 [Cycle 19](../cycle-19.html) adds a recorded removal and restoration comparison, [selected evidence](../catalog/cycle19.json) and revised documentation. The separate [record-18.1 website](https://github.com/yochaiak/soul-research/tree/653a60c78d0f0cb9089313abfbbbd503c2a78d7b) and [its Research sources](https://github.com/yochaiak/soul-research/tree/4adab8c85341734a183c3eddc9fc1895b4947d14) remain available. Verify the [previous inventory](https://yochaiak.github.io/soul-research/record-18.1.sha256) against that previous website checkout only.
 
 [Cycle 20](../cycle-20.html) adds larger independent samples and a [recorded cost comparison](../cycle-20.html#decision). The [local rebuild correction](corrections.md#local-lab-rebuild) applies to renamed source checkouts. The [previous edition](https://github.com/yochaiak/soul-research/tree/2599b31f57fbce116ab1bb7ecc10bc1b29a50488) introduced [GitHub Sponsors](../support.html). Check its [record-18.2 inventory](https://yochaiak.github.io/soul-research/record-18.2.sha256) in that checkout.
+
+[Cycle 21](../cycle-21.html) examines a match to an earlier description. Its [recorded comparison](../catalog/cycle21.json) distinguishes the cost of reuse from that of answering queries directly.
 
 ## Original signed snapshot · 20 December 2026
 
@@ -12,14 +14,14 @@ The [research timeline](../updates.html) runs through Cycle 20. This is an edito
 
 ## Verify the editorial edition
 
-The site branch has a separate [inventory](https://yochaiak.github.io/soul-research/record-20.1.sha256) covering every tracked file except the inventory itself. An inventory obtained from the same host detects mismatches but cannot authenticate that host. Confirm the revision independently. From an existing clone, fetch the site branch, compare the displayed revision with the trusted one and verify that checkout. Use the saved revision if the branch has advanced.
+The site branch has a separate [inventory](https://yochaiak.github.io/soul-research/record-21.1.sha256) covering every tracked file except the inventory itself. An inventory obtained from the same host detects mismatches but cannot authenticate that host. Confirm the revision independently. From an existing clone, fetch the site branch, compare the displayed revision with the trusted one and verify that checkout. Use the saved revision if the branch has advanced.
 
 ~~~sh
 git fetch origin gh-pages
 git rev-parse FETCH_HEAD
 git worktree add --detach ../soul-pages-review FETCH_HEAD
 cd ../soul-pages-review
-shasum -a 256 -c record-20.1.sha256
+shasum -a 256 -c record-21.1.sha256
 ~~~
 
 To check a live page, compare its downloaded bytes with its row in that same inventory. The site revision has its own Git history and carries no v0.1.0 signature. Retain the original ZIP and matching signed inventory together.

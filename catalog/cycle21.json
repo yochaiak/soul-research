@@ -1,0 +1,351 @@
+{
+  "id": 21,
+  "date": "2026-12-21",
+  "question": "Can a machine recognize a familiar process after every state gets a new name?",
+  "status": "Recorded · reuse saved CPU during full classification, direct queries still won",
+  "scope": "A machine learned six ways a process could behave. It checked whether those same behaviors explained 24 newly labeled states. Every output and transition had to agree.",
+  "finding": "Reusing the earlier description cut total CPU by 11.23% and 9.94% when both methods had to classify the full process. For the questions actually asked, direct verification was fastest. Even selective reuse used 14.75% and 12.39% more CPU than direct verification.",
+  "example": "On the first recorded case the solver started from five states and verified all 24 outputs and 72 transitions. With only the current output to guide its starting guesses, it ran into a transition conflict. Restoring the earlier distinguishing tests recovered the map. Starting fresh found the same six groups. A different 192-state process rejected the earlier map and required a fresh calculation.",
+  "method": "People supplied the finite-state model, meaning of each action and output, grouping algorithms, search limits and exact checks. Experience supplied the specific groups of states and short sequences of actions that distinguish them. The solver had to match each current output and show that every action led to the corresponding group. The graph was fully visible.",
+  "limitation": "The map check reads every current edge. Direct queries can inspect a smaller part of the graph. Deferring full classification also helped an ordinary adaptive method. No independent ability to learn when to transfer was established. No alternative donor met the matching rule in any of the four recorded cases.",
+  "next": "Can earlier checks help answer just the question at hand without inspecting every transition?",
+  "reproduction": "Separate internal graders checked frozen answers, partitions and accepted maps. These aggregates support arithmetic checks. Full reproduction requires unpublished inputs, programs and receipts. No outside replication has been reported.",
+  "denominator": "Each cohort had 16 independent pairs of histories. The 32 histories covered 120 version positions representing 88 different versions and 5,832 requests representing 4,392 request IDs. Eight methods ran three timed passes, one audit and one memory pass. All 466,560 repeated answer checks across both cohorts passed.",
+  "comparators": "The first comparison requires both solvers to build a complete description and changes whether the earlier one can be reused. Selective reuse can defer that work. The current-only adaptive method can defer it too. The direct solver checks the requested behavior and caches results. Full CPU includes reading, checking, learning, fallback and delivery.",
+  "metrics": [
+    {
+      "panel": "First",
+      "positions": 120,
+      "distinct_ids": 88,
+      "independent_pairs": 16,
+      "histories": 32,
+      "requests": 5832,
+      "distinct_requests": 4392,
+      "repeated_answer_checks": 233280,
+      "pair_graph_checks": 163,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "direct": 106.974,
+        "moore": 127.195,
+        "hopcroft": 169.187,
+        "adaptive": 121.693,
+        "prior-tree": 200.83,
+        "cover-disabled": 186.183,
+        "cover-always": 165.272,
+        "cover-selective": 122.756
+      },
+      "comparisons": {
+        "selective_vs_direct": {
+          "saving_pct": -14.75,
+          "mean_pair_saving_ms": -0.986,
+          "interval95_ms": [
+            -2.25,
+            -0.19
+          ]
+        },
+        "selective_vs_always": {
+          "saving_pct": 25.72,
+          "mean_pair_saving_ms": 2.657,
+          "interval95_ms": [
+            0.165,
+            5.764
+          ]
+        },
+        "always_vs_disabled": {
+          "saving_pct": 11.23,
+          "mean_pair_saving_ms": 1.307,
+          "interval95_ms": [
+            0.541,
+            2.247
+          ]
+        },
+        "selective_vs_adaptive": {
+          "saving_pct": -0.87,
+          "mean_pair_saving_ms": -0.066,
+          "interval95_ms": [
+            -0.222,
+            0.129
+          ]
+        }
+      },
+      "always": {
+        "attempts": 84,
+        "accepted": 66,
+        "rejected": 18,
+        "accepted_output_checks": 26832,
+        "accepted_transition_checks": 93424,
+        "distinct_sources": 16,
+        "distinct_current": 50
+      },
+      "selective": {
+        "attempts": 5,
+        "accepted": 3,
+        "rejected": 2,
+        "accepted_output_checks": 192,
+        "accepted_transition_checks": 384,
+        "distinct_sources": 1,
+        "distinct_current": 2
+      },
+      "losses_vs_direct": 30,
+      "physical": {
+        "worlds": 36,
+        "qualified": false,
+        "exact_predictor_matches": 36,
+        "crossed_minus_matched_pp": {
+          "mean": -2.588,
+          "interval95": [
+            -6.313,
+            0.956
+          ]
+        },
+        "shuffled_minus_matched_pp": {
+          "mean": -7.225,
+          "interval95": [
+            -10.321,
+            -4.082
+          ]
+        },
+        "verified_future_probes": 1080,
+        "checked_steady_predictions": 11520,
+        "full_output_cpu_ms": {
+          "literal": 555.372,
+          "dense-gauge": 348.98,
+          "packed-gauge": 90.241
+        }
+      },
+      "recorded_example": {
+        "prior_classes": 6,
+        "states": 24,
+        "actions": 3,
+        "cold_classes": 6,
+        "cold_equivalent": true,
+        "donor_available": false,
+        "branches": {
+          "retained": {
+            "verified": true,
+            "seeds": 5,
+            "output_checks": 24,
+            "transition_checks": 72,
+            "reason": "verified"
+          },
+          "output_only": {
+            "verified": false,
+            "seeds": 2,
+            "output_checks": 21,
+            "transition_checks": 62,
+            "reason": "transition-conflict"
+          },
+          "restored": {
+            "verified": true,
+            "seeds": 5,
+            "output_checks": 24,
+            "transition_checks": 72,
+            "reason": "verified"
+          }
+        }
+      },
+      "rejected_example": {
+        "prior_classes": 12,
+        "states": 192,
+        "actions": 4,
+        "reason": "unknown-class",
+        "fallback_exact": true
+      }
+    },
+    {
+      "panel": "Replication",
+      "positions": 120,
+      "distinct_ids": 88,
+      "independent_pairs": 16,
+      "histories": 32,
+      "requests": 5832,
+      "distinct_requests": 4392,
+      "repeated_answer_checks": 233280,
+      "pair_graph_checks": 164,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "direct": 108.891,
+        "moore": 129.845,
+        "hopcroft": 167.57,
+        "adaptive": 116.038,
+        "prior-tree": 202.07,
+        "cover-disabled": 184.49,
+        "cover-always": 166.15,
+        "cover-selective": 122.379
+      },
+      "comparisons": {
+        "selective_vs_direct": {
+          "saving_pct": -12.39,
+          "mean_pair_saving_ms": -0.843,
+          "interval95_ms": [
+            -2.251,
+            0.235
+          ]
+        },
+        "selective_vs_always": {
+          "saving_pct": 26.34,
+          "mean_pair_saving_ms": 2.736,
+          "interval95_ms": [
+            0.063,
+            6.545
+          ]
+        },
+        "always_vs_disabled": {
+          "saving_pct": 9.94,
+          "mean_pair_saving_ms": 1.146,
+          "interval95_ms": [
+            0.397,
+            2.233
+          ]
+        },
+        "selective_vs_adaptive": {
+          "saving_pct": -5.46,
+          "mean_pair_saving_ms": -0.396,
+          "interval95_ms": [
+            -0.568,
+            -0.269
+          ]
+        }
+      },
+      "always": {
+        "attempts": 84,
+        "accepted": 66,
+        "rejected": 18,
+        "accepted_output_checks": 26832,
+        "accepted_transition_checks": 93424,
+        "distinct_sources": 16,
+        "distinct_current": 50
+      },
+      "selective": {
+        "attempts": 5,
+        "accepted": 3,
+        "rejected": 2,
+        "accepted_output_checks": 192,
+        "accepted_transition_checks": 384,
+        "distinct_sources": 1,
+        "distinct_current": 2
+      },
+      "losses_vs_direct": 28,
+      "physical": {
+        "worlds": 36,
+        "qualified": false,
+        "exact_predictor_matches": 36,
+        "crossed_minus_matched_pp": {
+          "mean": -7.637,
+          "interval95": [
+            -13.812,
+            -2.119
+          ]
+        },
+        "shuffled_minus_matched_pp": {
+          "mean": -7.811,
+          "interval95": [
+            -11.604,
+            -3.986
+          ]
+        },
+        "verified_future_probes": 1080,
+        "checked_steady_predictions": 11520,
+        "full_output_cpu_ms": {
+          "literal": 561.748,
+          "dense-gauge": 352.715,
+          "packed-gauge": 89.422
+        }
+      },
+      "recorded_example": {
+        "prior_classes": 6,
+        "states": 24,
+        "actions": 3,
+        "cold_classes": 6,
+        "cold_equivalent": true,
+        "donor_available": false,
+        "branches": {
+          "retained": {
+            "verified": true,
+            "seeds": 6,
+            "output_checks": 24,
+            "transition_checks": 72,
+            "reason": "verified"
+          },
+          "output_only": {
+            "verified": false,
+            "seeds": 1,
+            "output_checks": 2,
+            "transition_checks": 3,
+            "reason": "output-mismatch"
+          },
+          "restored": {
+            "verified": true,
+            "seeds": 6,
+            "output_checks": 24,
+            "transition_checks": 72,
+            "reason": "verified"
+          }
+        }
+      },
+      "rejected_example": {
+        "prior_classes": 12,
+        "states": 192,
+        "actions": 4,
+        "reason": "output-mismatch",
+        "fallback_exact": true
+      }
+    }
+  ],
+  "application": "Separate private tests covered a scoped transfer fixture with matching native and WebAssembly results. A misleading profile still produced an error before a contradiction triggered withdrawal. A Desktop test used an isolated browser and native bridge in English and Hebrew with no model requests. An eight-source synthetic Enterprise workflow checked denial, recovery and revocation. These functional checks changed no public API or release.",
+  "physical": "Across two cohorts of 36 simulated worlds, matching the earlier direction increased average steady activity. Crossed minus matched activity was −2.588 and −7.637 percentage points. Conserved counts in the lanes predicted all 72 steady outcomes. The learning test failed. Physical energy was not measured.",
+  "evidence": [
+    {
+      "source": "Behavioral transfer report",
+      "sha256": "5feb82360325cf7cfc7a399c2af660481bc07dfac09c6b3a7b8207c37d5aeed5"
+    },
+    {
+      "source": "First recorded comparison",
+      "sha256": "10ab67219929039c0f623ae9191952332c1eaf1e8c3f37d28e9c533dd14c9c83"
+    },
+    {
+      "source": "Second recorded comparison",
+      "sha256": "aae47bb8948f9fb5aac33c405d8ea6e39d4062b56b83b5fd906fd76d5f4440ea"
+    },
+    {
+      "source": "Transfer grade · first cohort",
+      "sha256": "735003aed483936f0e20433b242bbeb06a73380f6af93b16b85c9109dee7cc46"
+    },
+    {
+      "source": "Transfer grade · replication",
+      "sha256": "23d7b745ebf24ffca57f9154dee828e05cf9a57c60a80f5842539564aa376452"
+    },
+    {
+      "source": "Steady activity report",
+      "sha256": "78a7db3138535f074e1005f10ae571bd4e00ab7e17b35eac2bd15f0111cfcbb0"
+    },
+    {
+      "source": "Activity grade · first cohort",
+      "sha256": "05da3ea7d1b3ea90ae1bfb5dde4a3168c0b4187faa02d371a3cae1ed576f8c46"
+    },
+    {
+      "source": "Activity grade · replication",
+      "sha256": "cdc4c9786c50ab9a8285fdc0e3d42145264a701807ce23353e46e405a347e33d"
+    },
+    {
+      "source": "Portable execution report",
+      "sha256": "0828af6bdfa81f5284f9bd6897405c4942a5f18cb0705fc7c168b99711233853"
+    },
+    {
+      "source": "Native and WebAssembly comparison",
+      "sha256": "cb28a34e9de90555a7ecc7c0af9d48724d3b6bf5d7479e8e0f82ad12cd2f6a24"
+    },
+    {
+      "source": "Desktop component checks",
+      "sha256": "08ccc6b333f72fcc06202a2831c8d86175a2c77b1f14c3c7df17690dc13d44eb"
+    },
+    {
+      "source": "Synthetic service evaluation",
+      "sha256": "1b04b569e1d376af42236ba7c74fc00af96939cfcf64fa5074db2ae49e758cab"
+    },
+    {
+      "source": "Study summary",
+      "sha256": "55cb6d7f968d69baa417cb4ed5d2dd23d663abbd98b82a3920c2ddf8963fb072"
+    }
+  ]
+}

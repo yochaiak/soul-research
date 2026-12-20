@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 20** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 21** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -39,3 +39,9 @@ The first two comparisons scheduled opposite families. Under that promise 29 mea
 [Cycle 20](../cycle-20.html#rate) measured later-used forms per history and divided the count by total CPU seconds. More forms per second can coexist with greater total cost. Raw search (B) and guided search (C) began with the same inherited state and could both apply earlier rules. B proposed new rules from the original proof steps. C could also inspect rewritten expressions. The conventional composer (D) had the same evidence and ranked proposals by cost. Direct verification built no library. The study charged all four methods for the shared history. The rate test required a positive lower bound in both paired 95% intervals for C minus B.
 
 The main comparison covers one algebra system. Cycle 19 kept its original inconclusive result. Cycle 20 used fresh histories. In a separate experiment, trying discovery selectively cost 38.07% and 43.39% more CPU than the fastest conventional choices. Later use alone cannot establish savings or general self-improvement.
+
+## The price of checking a match
+
+[Cycle 21](../cycle-21.html#cost) separates a complete description from an answer to one question. The first comparison requires both solvers to build a complete description and changes whether the earlier one can be reused. Selective reuse can defer that work. The current-only adaptive method can defer it too. The direct solver checks the requested behavior and caches results. Full CPU includes reading, checking, learning, fallback and delivery.
+
+The map check reads every current edge. Direct queries can inspect a smaller part of the graph. Deferring full classification also helped an ordinary adaptive method. No independent ability to learn when to transfer was established. No alternative donor met the matching rule in any of the four recorded cases.

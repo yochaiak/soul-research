@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 20** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 21** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -68,3 +68,11 @@ The first two comparisons scheduled opposite families. Under that promise 29 mea
 [Cycle 20](../cycle-20.html) kept the earlier search mechanism and increased the number of independent shared starts. The original Cycle 19 uncertainty stays in the record. Guided search found 24.00% and 24.05% more useful rules per CPU second than raw search in two new cohorts. Its total CPU time rose by 4.54% and 6.01%. The advantage in discovery rate over an equally informed conventional composer remained uncertain in the second cohort.
 
 Recorded local studies. Separate internal graders checked frozen answers and proof records. The published extract supports checks of the arithmetic. A full rerun needs unpublished workloads, code and receipts. External replication remains open. No software release changed. [Inspect the selected measurements and source digests](../catalog/cycle20.json).
+
+## Transfer to a relabeled system
+
+[Cycle 21](../cycle-21.html) moves from algebraic shortcuts to finite systems with observable outputs. People supplied the finite-state model, meaning of each action and output, grouping algorithms, search limits and exact checks. Experience supplied the specific groups of states and short sequences of actions that distinguish them. The solver had to match each current output and show that every action led to the corresponding group. The graph was fully visible.
+
+Reusing the earlier description cut total CPU by 11.23% and 9.94% when both methods had to classify the full process. For the questions actually asked, direct verification was fastest. Even selective reuse used 14.75% and 12.39% more CPU than direct verification.
+
+Separate internal graders checked frozen answers, partitions and accepted maps. These aggregates support arithmetic checks. Full reproduction requires unpublished inputs, programs and receipts. No outside replication has been reported. [Selected measurements and fingerprints](../catalog/cycle21.json).
