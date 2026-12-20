@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 21 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 22 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 22 · Can an earlier proof settle just the question a machine faces now? | Outside the portable API | [Recorded comparison](../cycle-22.html) · [Data](../catalog/cycle22.json) | Separate private checks only |
 | Cycle 21 · Can a machine recognize a familiar process after every state gets a new name? | Outside the portable API | [Recorded comparison](../cycle-21.html) · [Data](../catalog/cycle21.json) | Separate private checks only |
 | Cycle 20 · Can a solver find more useful rules and still spend more time? | Outside the portable API | [Recorded comparison](../cycle-20.html) · [Data](../catalog/cycle20.json) | Conventional method fastest. No change shipped. |
 | Cycle 19 · Can a rule learned yesterday help a machine discover a different rule today? | Outside the portable API | [Recorded comparison](../cycle-19.html) · [Data](../catalog/cycle19.json) | Conventional method fastest. No deployment. |
@@ -32,6 +33,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 22
+
+**[Can an earlier proof settle just the question a machine faces now?](../cycle-22.html)** A solver restricted to positive templates verified 57 requests across versions in each cohort. The guided solver reused only counterexamples. It used 25.65% and 21.08% more CPU than direct verification, the fastest method in both cohorts.
+
+In a 135-state process an earlier proof linked 12 pairs. The solver checked 24 current rows, 48 transitions and two shared endpoints. The proof left 109 states outside its support. Direct verification already skipped them too. Another apparently familiar pair failed the output check. A sequence that once separated two states later gave equal outputs and the solver checked the new question from scratch.
+
+The 57 transfers count successful current requests. Counting each shape once per history and summing across histories gives 24 and 25 shapes. An ordinary incremental method verified 42 positive transfers per cohort with stable identifiers. The guided solver lost to direct verification in 31 of 32 histories in both cohorts. Its comparison with the fixed rule crossed zero in both intervals. The registered requirement of at least 5% lower CPU with a positive paired interval in both cohorts failed.
+
+In a separate simulation of 64 worlds, rearranging cells while preserving row and column counts changed the eventual cycle in 284 of 384 comparisons and its mean activity in 236. Several comparisons share each world. All registered tests for a benefit of matched history failed. Repeating the same deterministic pattern after 16 training blocks follows the original trajectory 16 blocks later, so the eventual mean matches a reset. Ordinary packed memoization used the least CPU for identical complete outputs. Simulated activity and CPU do not measure physical energy.
+
+Separate private checks covered a synthetic transfer across five process calls. The host supplied authorization and persisted a revocation record. A renamed Desktop and Workbench pair kept two profiles separate. A synthetic eight-source service workflow matched an existing local route with an administrator-approved runtime. These tests establish no production deployment, wider platform support or change to the public Engine.
 
 ## Cycle 21
 

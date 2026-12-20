@@ -1,0 +1,620 @@
+{
+  "id": 22,
+  "date": "2026-12-21",
+  "question": "Can an earlier proof settle just the question a machine faces now?",
+  "status": "Recorded · partial proofs transferred, direct verification used the least CPU",
+  "scope": "Two starting states may look alike now but disagree after a sequence of actions. The task was to check whether they would always agree, even after the states changed names or connections.",
+  "finding": "A solver restricted to positive templates verified 57 requests across versions in each cohort. The guided solver reused only counterexamples. It used 25.65% and 21.08% more CPU than direct verification, the fastest method in both cohorts.",
+  "example": "In a 135-state process an earlier proof linked 12 pairs. The solver checked 24 current rows, 48 transitions and two shared endpoints. The proof left 109 states outside its support. Direct verification already skipped them too. Another apparently familiar pair failed the output check. A sequence that once separated two states later gave equal outputs and the solver checked the new question from scratch.",
+  "method": "People supplied the finite graphs, actions, output rules, proof language, storage limits, selection procedures and exact checks. Experience supplied the particular relations, separating sequences and feedback on their reuse. A positive proof must match current outputs and account for every successor. A negative proof needs one action sequence that ends with different outputs. All methods still read and validated the input.",
+  "limitation": "The 57 transfers count successful current requests. Counting each shape once per history and summing across histories gives 24 and 25 shapes. An ordinary incremental method verified 42 positive transfers per cohort with stable identifiers. The guided solver lost to direct verification in 31 of 32 histories in both cohorts. Its comparison with the fixed rule crossed zero in both intervals. The registered requirement of at least 5% lower CPU with a positive paired interval in both cohorts failed.",
+  "next": "Can a proof remove expensive repeated work that a strong direct solver still has to do?",
+  "reproduction": "An independent internal grader compared sealed responses with separately prepared answers and checked proof provenance, rejection and fallback. These extracts support arithmetic checks. Full reproduction requires unpublished inputs, programs and receipts. No outside replication has been reported.",
+  "denominator": "Each cohort contained 16 independent pairs of histories with shared beginnings. The 32 histories covered 142 version positions, 110 distinct versions and 2,786 requests with 2,146 distinct query IDs. Eight methods ran three timed passes, one audit and one memory pass. All 222,880 repeated answer checks across both cohorts passed.",
+  "comparators": "Complete CPU includes parsing, validation, acquisition, selection, failed attempts, direct fallback, cache updates and output. Direct verification caches current results. Other conventional methods reuse separating sequences or stable identifiers. The fixed and guided selectors have the same choices. Always trying eligible proofs cost slightly more than recording knowledge with reuse disabled. Neither interval excluded zero for that comparison.",
+  "metrics": [
+    {
+      "panel": "First",
+      "positions": 142,
+      "distinct_ids": 110,
+      "independent_pairs": 16,
+      "histories": 32,
+      "requests": 2786,
+      "distinct_requests": 2146,
+      "repeated_answer_checks": 111440,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "direct": 146.442,
+        "witness-first": 163.462,
+        "incremental": 171.156,
+        "certificate-disabled": 175.41,
+        "template-only": 172.24,
+        "certificate-always": 176.321,
+        "certificate-unguided": 183.139,
+        "certificate-guided": 184.01
+      },
+      "comparisons": {
+        "guided_vs_direct": {
+          "saving_pct": -25.65,
+          "mean_pair_saving_ms": -2.348,
+          "interval95_ms": [
+            -4.0324,
+            -0.8554
+          ]
+        },
+        "guided_vs_unguided": {
+          "saving_pct": -0.476,
+          "mean_pair_saving_ms": -0.0544,
+          "interval95_ms": [
+            -0.2278,
+            0.0953
+          ]
+        },
+        "always_vs_disabled": {
+          "saving_pct": -0.519,
+          "mean_pair_saving_ms": -0.0569,
+          "interval95_ms": [
+            -0.2795,
+            0.1933
+          ]
+        },
+        "template-only_vs_direct": {
+          "saving_pct": -17.62,
+          "mean_pair_saving_ms": -1.6124,
+          "interval95_ms": [
+            -3.2633,
+            -0.0321
+          ]
+        }
+      },
+      "losses_vs_direct": 31,
+      "resources": {
+        "direct": {
+          "wall_ms": 148.174,
+          "first_response_us": 324.0,
+          "peak_rss_bytes": 57901056,
+          "traced_peak_bytes": 28172965
+        },
+        "certificate-guided": {
+          "wall_ms": 186.171,
+          "first_response_us": 377.5,
+          "peak_rss_bytes": 58064896,
+          "traced_peak_bytes": 28172965
+        }
+      },
+      "template": {
+        "attempts": 310,
+        "accepted": 58,
+        "rejected": 252,
+        "cross_version": 57,
+        "cross_version_positive": 57,
+        "cross_version_negative": 0,
+        "retained_positive": 38,
+        "retained_negative": 0,
+        "never_used": 13,
+        "distinct_shapes": 24,
+        "incomplete_rejected": 3,
+        "template_attempts": 310
+      },
+      "guided": {
+        "attempts": 817,
+        "accepted": 55,
+        "rejected": 762,
+        "cross_version": 52,
+        "cross_version_positive": 0,
+        "cross_version_negative": 52,
+        "retained_positive": 96,
+        "retained_negative": 630,
+        "never_used": 700,
+        "distinct_shapes": 20,
+        "incomplete_rejected": 3,
+        "template_attempts": 1
+      },
+      "incremental": {
+        "attempts": 1266,
+        "accepted": 335,
+        "rejected": 931,
+        "cross_version": 292,
+        "cross_version_positive": 42,
+        "cross_version_negative": 250,
+        "retained_positive": 54,
+        "retained_negative": 392,
+        "never_used": 347,
+        "distinct_shapes": 89,
+        "incomplete_rejected": 3,
+        "template_attempts": 0
+      },
+      "witness": {
+        "attempts": 1306,
+        "accepted": 291,
+        "rejected": 1015,
+        "cross_version": 248,
+        "cross_version_positive": 0,
+        "cross_version_negative": 248,
+        "retained_positive": 0,
+        "retained_negative": 394,
+        "never_used": 322,
+        "distinct_shapes": 63,
+        "incomplete_rejected": 0,
+        "template_attempts": 0
+      },
+      "always": {
+        "attempts": 1359,
+        "accepted": 292,
+        "rejected": 1067,
+        "cross_version": 246,
+        "cross_version_positive": 2,
+        "cross_version_negative": 244,
+        "retained_positive": 94,
+        "retained_negative": 395,
+        "never_used": 412,
+        "distinct_shapes": 66,
+        "incomplete_rejected": 3,
+        "template_attempts": 51
+      },
+      "fixed": {
+        "attempts": 926,
+        "accepted": 78,
+        "rejected": 848,
+        "cross_version": 76,
+        "cross_version_positive": 0,
+        "cross_version_negative": 76,
+        "retained_positive": 96,
+        "retained_negative": 607,
+        "never_used": 664,
+        "distinct_shapes": 38,
+        "incomplete_rejected": 3,
+        "template_attempts": 1
+      },
+      "recorded_example": {
+        "old_roots": [
+          0,
+          12
+        ],
+        "current_roots": [
+          27,
+          127
+        ],
+        "states": 135,
+        "expanded_rows": 24,
+        "transitions": 48,
+        "relation_pairs": 12,
+        "frontier": 2,
+        "mapped": 26,
+        "omitted": 109,
+        "direct_merges": 12,
+        "direct_successors": 24,
+        "replay_work": 74,
+        "direct_work": 36,
+        "equivalent": true
+      },
+      "rejected_example": {
+        "reason": "output-conflict",
+        "fallback_exact": true,
+        "equivalent": false
+      },
+      "witness_example": {
+        "word": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "separated_labels": [
+          3,
+          0
+        ],
+        "stale_labels": [
+          3,
+          3
+        ]
+      },
+      "physical": {
+        "worlds": 32,
+        "pairs": 192,
+        "changed_cycle": 122,
+        "changed_activity": 99,
+        "late": {
+          "crossed_minus_matched_pp": {
+            "mean": 0.343,
+            "interval95": [
+              -1.178,
+              1.828
+            ]
+          },
+          "shuffled_minus_matched_pp": {
+            "mean": -2.377,
+            "interval95": [
+              -6.8,
+              1.969
+            ]
+          },
+          "geometry_residual_pp": {
+            "mean": 0.648,
+            "interval95": [
+              -1.923,
+              3.319
+            ]
+          }
+        },
+        "recurrent": {
+          "crossed_minus_matched_pp": {
+            "mean": 0.365,
+            "interval95": [
+              -1.146,
+              1.857
+            ]
+          },
+          "shuffled_minus_matched_pp": {
+            "mean": -2.363,
+            "interval95": [
+              -6.815,
+              1.907
+            ]
+          },
+          "geometry_residual_pp": {
+            "mean": 0.677,
+            "interval95": [
+              -1.87,
+              3.377
+            ]
+          }
+        },
+        "qualified": false,
+        "verified_future_probes": 1344,
+        "raw_output_checks": 1120,
+        "resolved_orbits": 1024,
+        "reset_equal_worlds": 32,
+        "full_output_cpu_ms": {
+          "literal": 2773.83,
+          "dense-gauge": 1905.951,
+          "packed-gauge": 841.222,
+          "packed-memo": 336.78
+        },
+        "median_before_rounding_ms": {
+          "literal": 2773.83,
+          "dense-gauge": 1905.9505,
+          "packed-gauge": 841.2215,
+          "packed-memo": 336.7795
+        }
+      }
+    },
+    {
+      "panel": "Replication",
+      "positions": 142,
+      "distinct_ids": 110,
+      "independent_pairs": 16,
+      "histories": 32,
+      "requests": 2786,
+      "distinct_requests": 2146,
+      "repeated_answer_checks": 111440,
+      "best_conventional": "direct",
+      "cpu_ms": {
+        "direct": 142.474,
+        "witness-first": 159.731,
+        "incremental": 161.956,
+        "certificate-disabled": 171.427,
+        "template-only": 164.819,
+        "certificate-always": 171.953,
+        "certificate-unguided": 172.585,
+        "certificate-guided": 172.51
+      },
+      "comparisons": {
+        "guided_vs_direct": {
+          "saving_pct": -21.08,
+          "mean_pair_saving_ms": -1.8773,
+          "interval95_ms": [
+            -3.4518,
+            -0.4789
+          ]
+        },
+        "guided_vs_unguided": {
+          "saving_pct": 0.043,
+          "mean_pair_saving_ms": 0.0047,
+          "interval95_ms": [
+            -0.143,
+            0.1441
+          ]
+        },
+        "always_vs_disabled": {
+          "saving_pct": -0.307,
+          "mean_pair_saving_ms": -0.0329,
+          "interval95_ms": [
+            -0.2776,
+            0.2276
+          ]
+        },
+        "template-only_vs_direct": {
+          "saving_pct": -15.68,
+          "mean_pair_saving_ms": -1.3966,
+          "interval95_ms": [
+            -3.1649,
+            0.1794
+          ]
+        }
+      },
+      "losses_vs_direct": 31,
+      "resources": {
+        "direct": {
+          "wall_ms": 143.93,
+          "first_response_us": 302.0,
+          "peak_rss_bytes": 57704448,
+          "traced_peak_bytes": 28149731
+        },
+        "certificate-guided": {
+          "wall_ms": 174.17,
+          "first_response_us": 379.0,
+          "peak_rss_bytes": 57901056,
+          "traced_peak_bytes": 28149731
+        }
+      },
+      "template": {
+        "attempts": 292,
+        "accepted": 58,
+        "rejected": 234,
+        "cross_version": 57,
+        "cross_version_positive": 57,
+        "cross_version_negative": 0,
+        "retained_positive": 35,
+        "retained_negative": 0,
+        "never_used": 9,
+        "distinct_shapes": 25,
+        "incomplete_rejected": 1,
+        "template_attempts": 292
+      },
+      "guided": {
+        "attempts": 781,
+        "accepted": 60,
+        "rejected": 721,
+        "cross_version": 52,
+        "cross_version_positive": 0,
+        "cross_version_negative": 52,
+        "retained_positive": 93,
+        "retained_negative": 645,
+        "never_used": 705,
+        "distinct_shapes": 25,
+        "incomplete_rejected": 1,
+        "template_attempts": 0
+      },
+      "incremental": {
+        "attempts": 1274,
+        "accepted": 387,
+        "rejected": 887,
+        "cross_version": 324,
+        "cross_version_positive": 42,
+        "cross_version_negative": 282,
+        "retained_positive": 51,
+        "retained_negative": 366,
+        "never_used": 298,
+        "distinct_shapes": 101,
+        "incomplete_rejected": 1,
+        "template_attempts": 0
+      },
+      "witness": {
+        "attempts": 1317,
+        "accepted": 344,
+        "rejected": 973,
+        "cross_version": 282,
+        "cross_version_positive": 0,
+        "cross_version_negative": 282,
+        "retained_positive": 0,
+        "retained_negative": 367,
+        "never_used": 272,
+        "distinct_shapes": 78,
+        "incomplete_rejected": 0,
+        "template_attempts": 0
+      },
+      "always": {
+        "attempts": 1360,
+        "accepted": 345,
+        "rejected": 1015,
+        "cross_version": 282,
+        "cross_version_positive": 0,
+        "cross_version_negative": 282,
+        "retained_positive": 93,
+        "retained_negative": 366,
+        "never_used": 364,
+        "distinct_shapes": 77,
+        "incomplete_rejected": 1,
+        "template_attempts": 44
+      },
+      "fixed": {
+        "attempts": 877,
+        "accepted": 64,
+        "rejected": 813,
+        "cross_version": 62,
+        "cross_version_positive": 0,
+        "cross_version_negative": 62,
+        "retained_positive": 93,
+        "retained_negative": 641,
+        "never_used": 696,
+        "distinct_shapes": 34,
+        "incomplete_rejected": 1,
+        "template_attempts": 0
+      },
+      "recorded_example": {
+        "old_roots": [
+          0,
+          12
+        ],
+        "current_roots": [
+          114,
+          129
+        ],
+        "states": 135,
+        "expanded_rows": 24,
+        "transitions": 48,
+        "relation_pairs": 12,
+        "frontier": 2,
+        "mapped": 26,
+        "omitted": 109,
+        "direct_merges": 12,
+        "direct_successors": 24,
+        "replay_work": 74,
+        "direct_work": 36,
+        "equivalent": true
+      },
+      "rejected_example": {
+        "reason": "output-conflict",
+        "fallback_exact": true,
+        "equivalent": false
+      },
+      "witness_example": {
+        "word": [
+          1,
+          1
+        ],
+        "separated_labels": [
+          1,
+          3
+        ],
+        "stale_labels": [
+          0,
+          0
+        ]
+      },
+      "physical": {
+        "worlds": 32,
+        "pairs": 192,
+        "changed_cycle": 162,
+        "changed_activity": 137,
+        "late": {
+          "crossed_minus_matched_pp": {
+            "mean": -0.199,
+            "interval95": [
+              -1.413,
+              1.094
+            ]
+          },
+          "shuffled_minus_matched_pp": {
+            "mean": -0.417,
+            "interval95": [
+              -5.86,
+              5.366
+            ]
+          },
+          "geometry_residual_pp": {
+            "mean": -0.322,
+            "interval95": [
+              -3.375,
+              2.522
+            ]
+          }
+        },
+        "recurrent": {
+          "crossed_minus_matched_pp": {
+            "mean": -0.184,
+            "interval95": [
+              -1.41,
+              1.092
+            ]
+          },
+          "shuffled_minus_matched_pp": {
+            "mean": -0.399,
+            "interval95": [
+              -5.814,
+              5.296
+            ]
+          },
+          "geometry_residual_pp": {
+            "mean": -0.298,
+            "interval95": [
+              -3.32,
+              2.581
+            ]
+          }
+        },
+        "qualified": false,
+        "verified_future_probes": 1344,
+        "raw_output_checks": 1120,
+        "resolved_orbits": 1024,
+        "reset_equal_worlds": 32,
+        "full_output_cpu_ms": {
+          "literal": 2779.55,
+          "dense-gauge": 1899.399,
+          "packed-gauge": 844.837,
+          "packed-memo": 348.02
+        },
+        "median_before_rounding_ms": {
+          "literal": 2779.55,
+          "dense-gauge": 1899.399,
+          "packed-gauge": 844.8365,
+          "packed-memo": 348.0205
+        },
+        "recorded_geometry": {
+          "side": 6,
+          "attempts": 144,
+          "switches": 37,
+          "sites_changed": 16,
+          "activity_before": 1,
+          "activity_after": 0.5,
+          "joint_period": 3
+        }
+      }
+    }
+  ],
+  "application": "Separate private checks covered a synthetic transfer across five process calls. The host supplied authorization and persisted a revocation record. A renamed Desktop and Workbench pair kept two profiles separate. A synthetic eight-source service workflow matched an existing local route with an administrator-approved runtime. These tests establish no production deployment, wider platform support or change to the public Engine.",
+  "physical": "In a separate simulation of 64 worlds, rearranging cells while preserving row and column counts changed the eventual cycle in 284 of 384 comparisons and its mean activity in 236. Several comparisons share each world. All registered tests for a benefit of matched history failed. Repeating the same deterministic pattern after 16 training blocks follows the original trajectory 16 blocks later, so the eventual mean matches a reset. Ordinary packed memoization used the least CPU for identical complete outputs. Simulated activity and CPU do not measure physical energy.",
+  "evidence": [
+    {
+      "source": "Query certificate report",
+      "sha256": "ee47a2f6e02db773e4ff17ff26d34776bc7295780e70ef824c43bf08fcdccb18"
+    },
+    {
+      "source": "Recorded examples · first cohort",
+      "sha256": "ec535759f4523e0ea171c9fb0f2eb1cc7828a99f755c4ae4776a15b4c2b38d56"
+    },
+    {
+      "source": "Recorded examples · replication",
+      "sha256": "274971b56862f55a7d17d3441dcce603eb5e59f95fffa6a13b1f3c353f29c2f9"
+    },
+    {
+      "source": "Query grade · first cohort",
+      "sha256": "7d12b4b91e8b3652fbf23081c63c8ab10a85a2cb8e1980c48ae77523ad0e843a"
+    },
+    {
+      "source": "Query grade · replication",
+      "sha256": "3c121d12a291e326af8308f49af3df0721fd3b81ab31f7254e4ba32a1c6fa96b"
+    },
+    {
+      "source": "Mixed-axis recurrence report",
+      "sha256": "6319814f4a36ddea5a5c0e966781940f54c19a25dfd29000970b8241dca8e35b"
+    },
+    {
+      "source": "Recurrence grade · first cohort",
+      "sha256": "6767b71a7bcd1ebd14d47ffca550a21957d9add6243ef5099b175a01dd05bbe0"
+    },
+    {
+      "source": "Recurrence grade · replication",
+      "sha256": "36b4e1027835750ca407fc8dfb6b964fd9a917669d338d87fdebadb287734bd4"
+    },
+    {
+      "source": "Portable transfer report",
+      "sha256": "8a86543a17ee993da5ad4e9171d4a5e6485fc7b5c4034f9b9358a880fe56fd93"
+    },
+    {
+      "source": "Separate process checks",
+      "sha256": "ed2f2d48008c19f9c2281f5245c61ce777eb558a4212148aa424ffd3510df744"
+    },
+    {
+      "source": "Native and WebAssembly comparison",
+      "sha256": "cb28a34e9de90555a7ecc7c0af9d48724d3b6bf5d7479e8e0f82ad12cd2f6a24"
+    },
+    {
+      "source": "Desktop component checks",
+      "sha256": "330625aa29d0ff34b267f496dbb9e7841326495b8c1c0f5592244397925fa8c8"
+    },
+    {
+      "source": "Synthetic service evaluation",
+      "sha256": "58b8aa00a31bcaf37da1eac79d09d6d8c45ae84045addf8c11674f5702e18b79"
+    },
+    {
+      "source": "Study summary",
+      "sha256": "047813a9632dedaf1c87b2dea28c8653fadaf8f2d90aa3e0547515a9c4803f84"
+    },
+    {
+      "source": "Registered CPU comparison",
+      "sha256": "5cabae5d4c9b5934e9f13771e81eec25278bda91cb13ff826688c0fe6a4e94cc"
+    }
+  ]
+}
