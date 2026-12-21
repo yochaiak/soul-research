@@ -1,0 +1,10 @@
+[package]
+name = "weak-passive-contact-identification"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+soul-runtime = { path = "souldex/vendor/soul-runtime" }
+
+[workspace]

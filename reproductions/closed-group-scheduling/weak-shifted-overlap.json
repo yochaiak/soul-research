@@ -1,0 +1,48 @@
+{
+  "source_words": 512,
+  "source_distinct_words": 511,
+  "source_distinct_prefixes": 502,
+  "first_48_canonical_shapes": 2,
+  "panels": {
+    "shifted-open-short": {
+      "count": 4096,
+      "distinct_words": 4078,
+      "distinct_prefixes": 3946,
+      "whole_word_source_hits": 0,
+      "prefix_source_hits": 19,
+      "distinct_prefix_source_hits": 19,
+      "literal_tail_source_hits": 0,
+      "canonical_tail_source_candidates": 4096
+    },
+    "shifted-open-long": {
+      "count": 16384,
+      "distinct_words": 16079,
+      "distinct_prefixes": 14212,
+      "whole_word_source_hits": 0,
+      "prefix_source_hits": 69,
+      "distinct_prefix_source_hits": 60,
+      "literal_tail_source_hits": 0,
+      "canonical_tail_source_candidates": 16384
+    },
+    "shifted-drift": {
+      "count": 4096,
+      "distinct_words": 4095,
+      "distinct_prefixes": 4080,
+      "whole_word_source_hits": 0,
+      "prefix_source_hits": 12,
+      "distinct_prefix_source_hits": 11,
+      "literal_tail_source_hits": 0,
+      "canonical_tail_source_candidates": 877
+    },
+    "unstructured-stale": {
+      "count": 4096,
+      "distinct_words": 4096,
+      "distinct_prefixes": 4088,
+      "whole_word_source_hits": 0,
+      "prefix_source_hits": 2,
+      "distinct_prefix_source_hits": 2,
+      "literal_tail_source_hits": 0,
+      "canonical_tail_source_candidates": 0
+    }
+  }
+}

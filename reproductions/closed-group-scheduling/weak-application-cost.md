@@ -15,3 +15,5 @@ The fixed learner admits traces from the first 24 observations and charges all 5
 The first exploratory executable omitted the strongest previously measured direct path. Restoring the same direct iterator source in the new executable did not reproduce its previous code generation and timing. The exact prior executable provides the stronger comparison in the same timing window. Its unstructured panel uses a different generator and is excluded from matched cross-executable claims.
 
 [First run](weak-application-first.csv) · [Repeat](weak-application-repeat.csv) · [Prior executable rerun](weak-application-prior-direct.csv)
+
+A longer certified tail reuses a common drive shape across shifted and reflected inputs. It improves total time over direct replay on generated workloads with recurring shapes. Ranking canonical shapes by frequency is stronger than trace-based acquisition when both use the same source, symmetry and exact compiler. [Shifted tail comparison](weak-shifted-tail.md)
