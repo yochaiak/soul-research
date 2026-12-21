@@ -210,13 +210,13 @@
         {
           "number": 5,
           "title": "Website \u00b7 GitHub roadmap synchronization",
-          "state": "open",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
               "number": 12,
               "title": "Generate the website roadmap from current public GitHub issues",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "summary": "Keep the website and pinned roadmap synchronized with public GitHub milestones, published releases and the status of milestone-assigned issues."
