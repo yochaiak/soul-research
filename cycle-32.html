@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 32 · Can fewer steps take more time? · SOUL</title><meta name="description" content="Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 32 · Can fewer steps take more time? · SOUL"><meta property="og:description" content="Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk32.css"><script defer src="walk32.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s32">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a aria-current="page" href="cycle-32.html">Cycle 32</a></nav>
+<header class="c32-top">
+<div class="kicker">Cycle 32 · 21 Dec 2026 · Recorded study</div>
+<h1>Can fewer steps take more time?</h1>
+<p class="rec-lead">Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Compare two requests ↓</a><a href="#cost">Count the whole run</a><a href="#controls">Check the controls</a><a href="#evidence">Inspect the evidence</a></nav>
+</header>
+<section id="walkthrough" aria-labelledby="c32-title">
+<div class="c32-cap"><h2 id="c32-title">Which plan finished sooner?</h2><span>Recorded replay · first group</span></div>
+<p class="c32-intro">Both methods start with two calculations and store the steps that worked. One freezes its collection there. The other can save more plans as it answers seven new requests. Each answer uses fresh numbers.</p>
+<p class="c32-intro">Choose a request by the number of steps in its shorter plan. Compare the two methods on the same request. The clock also counts the work of looking up, selecting and saving plans.</p>
+<div class="c32-controls" data-c32-controls role="group" aria-label="Choose a recorded request" hidden><button type="button" data-c32-view="slower" aria-controls="c32-output">506 steps</button><button type="button" data-c32-view="faster" aria-controls="c32-output">1,190 steps</button></div>
+<div class="c32-sr" role="status" aria-atomic="true" id="c32-announcement"></div>
+<div id="c32-output"><section data-c32-result="slower" aria-labelledby="c32-slower">
+<div><div class="c32-tag">One request · first group</div>
+<h3 id="c32-slower" data-c32-summary><strong>0.033 ms</strong> more CPU time</h3>
+<p class="c32-explanation">The plan got shorter. The work of finding and using it still counted toward the time for this request.</p>
+<div class="c32-answer"><span class="c32-tag">Arithmetic saved</span><b>250 steps</b></div></div>
+<div><div class="c32-methods"><div data-c32-method="selective" data-steps="506" data-cpu="0.301">
+<h4>Keep adding selected plans</h4><div class="c32-meter" data-quantity="steps">
+<span>Arithmetic steps</span><strong>506</strong>
+<svg aria-hidden="true" focusable="false" data-unit="steps" viewBox="0 0 2000 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="506" height="10"/></svg></div><div class="c32-meter" data-quantity="cpu">
+<span>CPU time</span><strong>0.301 ms</strong>
+<svg aria-hidden="true" focusable="false" data-unit="cpu" viewBox="0 0 2500 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="301" height="10"/></svg></div></div><div data-c32-method="fixed" data-steps="756" data-cpu="0.268">
+<h4>Freeze the collection after two requests</h4><div class="c32-meter" data-quantity="steps">
+<span>Arithmetic steps</span><strong>756</strong>
+<svg aria-hidden="true" focusable="false" data-unit="steps" viewBox="0 0 2000 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="756" height="10"/></svg></div><div class="c32-meter" data-quantity="cpu">
+<span>CPU time</span><strong>0.268 ms</strong>
+<svg aria-hidden="true" focusable="false" data-unit="cpu" viewBox="0 0 2500 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="268" height="10"/></svg></div></div></div>
+<p class="c32-axis">Scales from zero to 2,000 steps and 2.500 ms · lower is better</p></div>
+</section><section data-c32-result="faster" aria-labelledby="c32-faster">
+<div><div class="c32-tag">One request · first group</div>
+<h3 id="c32-faster" data-c32-summary><strong>0.292 ms</strong> less CPU time</h3>
+<p class="c32-explanation">Here, the shorter plan also finished sooner. This was the only such case among four shorter plans in the first group.</p>
+<div class="c32-answer"><span class="c32-tag">Arithmetic saved</span><b>774 steps</b></div></div>
+<div><div class="c32-methods"><div data-c32-method="selective" data-steps="1190" data-cpu="2.187">
+<h4>Keep adding selected plans</h4><div class="c32-meter" data-quantity="steps">
+<span>Arithmetic steps</span><strong>1,190</strong>
+<svg aria-hidden="true" focusable="false" data-unit="steps" viewBox="0 0 2000 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="1190" height="10"/></svg></div><div class="c32-meter" data-quantity="cpu">
+<span>CPU time</span><strong>2.187 ms</strong>
+<svg aria-hidden="true" focusable="false" data-unit="cpu" viewBox="0 0 2500 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="2187" height="10"/></svg></div></div><div data-c32-method="fixed" data-steps="1964" data-cpu="2.479">
+<h4>Freeze the collection after two requests</h4><div class="c32-meter" data-quantity="steps">
+<span>Arithmetic steps</span><strong>1,964</strong>
+<svg aria-hidden="true" focusable="false" data-unit="steps" viewBox="0 0 2000 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="1964" height="10"/></svg></div><div class="c32-meter" data-quantity="cpu">
+<span>CPU time</span><strong>2.479 ms</strong>
+<svg aria-hidden="true" focusable="false" data-unit="cpu" viewBox="0 0 2500 10" preserveAspectRatio="none">
+<rect class="c32-fill" width="2479" height="10"/></svg></div></div></div>
+<p class="c32-axis">Scales from zero to 2,000 steps and 2.500 ms · lower is better</p></div>
+</section></div>
+<p class="c32-guide">The two examples come from different requests. Times are the median CPU time for that request over three runs, as recorded in the study report. Switching views reads saved measurements.</p>
+</section>
+<section id="cost" class="rec-pair">
+<div><div class="kicker">The full comparison</div><h2>What did the collection cost?</h2>
+<p>The replay compares two ways of storing experience. For the main test, the researchers compared selective reuse with 18 eligible alternatives. They chose the single fastest method across each complete group. They counted the first two requests, the next seven and cleanup.</p>
+<p>The single fastest eligible method across each group planned from the current request alone. It used a supplied mapping of input roles in the first group and kept the original roles in the replication. Both beat selective reuse on total CPU time.</p>
+<p>The method that froze its collection after two requests also gives a mixed result. Selective reuse took less CPU time than freezing in the first group and more in the second.</p></div>
+<div><h3>Both groups missed the target</h3>
+<table><caption>Whole histories · total CPU in milliseconds</caption><thead><tr><th scope="col">Method</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">Selective reuse</th><td>370.645</td><td>374.457</td></tr><tr><th scope="row">Best alternative</th><td>347.120</td><td>346.537</td></tr><tr><th scope="row">Frozen after two</th><td>374.580</td><td>371.823</td></tr><tr><th scope="row">Storage disabled</th><td>364.879</td><td>365.205</td></tr><tr><th scope="row">Eager storage</th><td>420.254</td><td>421.086</td></tr><tr><th scope="row">Same rules</th><td>371.112</td><td>371.646</td></tr></tbody></table>
+<p class="c32-small">Each total adds the median CPU time for each of 16 full histories. The “Same rules” row shows an ordinary implementation given the same information and selection rules. The study scored it separately from the 18 alternatives.</p>
+<details><summary>Where did the time go?</summary>
+<table><caption>First group · CPU in milliseconds</caption><thead><tr><th scope="col">Stage</th><th scope="col">Selective</th><th scope="col">Best alternative</th></tr></thead><tbody><tr class="accent"><th scope="row">First two</th><td>124.680</td><td>110.298</td></tr><tr><th scope="row">Next seven</th><td>244.680</td><td>236.527</td></tr><tr><th scope="row">Cleanup</th><td>1.006</td><td>0.007</td></tr></tbody></table><table><caption>Replication · CPU in milliseconds</caption><thead><tr><th scope="col">Stage</th><th scope="col">Selective</th><th scope="col">Best alternative</th></tr></thead><tbody><tr class="accent"><th scope="row">First two</th><td>125.789</td><td>111.090</td></tr><tr><th scope="row">Next seven</th><td>247.531</td><td>235.422</td></tr><tr><th scope="row">Cleanup</th><td>0.985</td><td>0.011</td></tr></tbody></table>
+<p>Both the initial requests and the later work cost more under selective reuse. The researchers took medians separately for each stage. Adding them can give a different number from the whole-history total.</p></details>
+</div></section>
+<section id="controls" class="rec-pair">
+<div><div class="kicker">Learning and controls</div><h2>What did experience add?</h2>
+<p>The researchers supplied the arithmetic identity, the plan format, the mapping between input roles and the rules for choosing and keeping plans. Experience supplied reusable sequences of steps. The machine computed fresh answers for the new numbers.</p>
+<p>When the collection lacked a requested step, the machine combined work from two initial plans in 38 positions in the first group and 44 in the second. Of those, 36 and 43 used an intermediate step.</p>
+<p>An ordinary program given the same rules and information made the same choices in all 32 histories. The comparison found no special advantage in how SOUL put those steps together.</p>
+<details><summary>Which later steps came back?</summary>
+<p>The team found 24 positions in the first group and 26 in the second that reused work from a request after the initial two. Of those, zero in the first group and two in the replication used an intermediate step from that later calculation.</p>
+<p>These are positions in histories after removing repeated runs. The categories can overlap. They count uses of earlier work, even when reuse cost extra time.</p></details></div>
+<div class="c32-records"><h3>How strong was the result?</h3>
+<p>The team required at least 5% lower total CPU time and a positive lower bound for savings in each group. Both intervals fell entirely below zero.</p>
+<table><caption>Selective reuse against the best eligible method in each group</caption><thead><tr><th scope="col">Result</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">CPU increase</th><td>6.777%</td><td>8.057%</td></tr><tr><th scope="row">95% interval for savings</th><td>−9.971% to −5.675%</td><td>−11.043% to −6.424%</td></tr></tbody></table>
+<p class="c32-small">Each group had eight pairs of histories with the same starting requests within each pair. The 95% intervals used 20,000 bootstrap draws of whole pairs.</p>
+<details><summary>All nine requests with shorter plans</summary>
+<p>These are the cases where reusing a later plan reduced the step count against freezing the collection. Only 1 of 4 in the first group and 2 of 5 in the replication also used less CPU time. The other requests are included in the whole-history comparison above.</p>
+<table><caption>First group · selective / frozen in each pair</caption><thead><tr><th scope="col">Steps</th><th scope="col">CPU in ms</th><th scope="col">Faster?</th></tr></thead><tbody><tr class="accent"><th scope="row">506 / 756</th><td>0.301 / 0.268</td><td>No</td></tr><tr><th scope="row">942 / 1,118</th><td>0.818 / 0.741</td><td>No</td></tr><tr><th scope="row">1,190 / 1,964</th><td>2.187 / 2.479</td><td>Yes</td></tr><tr><th scope="row">371 / 424</th><td>0.178 / 0.126</td><td>No</td></tr></tbody></table><table><caption>Replication · selective / frozen in each pair</caption><thead><tr><th scope="col">Steps</th><th scope="col">CPU in ms</th><th scope="col">Faster?</th></tr></thead><tbody><tr class="accent"><th scope="row">373 / 444</th><td>0.177 / 0.126</td><td>No</td></tr><tr><th scope="row">926 / 1,119</th><td>0.788 / 0.738</td><td>No</td></tr><tr><th scope="row">608 / 741</th><td>0.424 / 0.253</td><td>No</td></tr><tr><th scope="row">1,185 / 1,913</th><td>2.207 / 2.426</td><td>Yes</td></tr><tr><th scope="row">89 / 92</th><td>0.236 / 0.283</td><td>Yes</td></tr></tbody></table></details>
+<details><summary>What if choosing a plan were free?</summary>
+<p>In a retrospective comparison, the team let both methods switch for free and waived costs related to acquisition. The reported savings were 2.01% and 1.97% under those assumptions. Plans that the system rejected were also examined separately. They were never executed or timed.</p></details></div>
+</section>
+<section id="evidence" class="rec-pair">
+<div><div class="kicker">Evidence and scope</div><h2>How to read the counts</h2>
+<p>Each group had 144 request positions covering 104 distinct numerical requests. Twenty methods and three runs per method produced 8,640 request checks per group. The two groups together yielded 136,320 checks of individual numerical results.</p>
+<p>Across both groups, the checker verified 17,280 requests, 13,632 programs and 23,009,079 individual computation steps. These counts include repeated executions.</p>
+<p>The comparison measured CPU time for learning, answering requests and cleaning up. One-time setup and independent checking were separate. The study did not measure electricity use. The independent checking alone took 19.203 and 19.104 CPU seconds.</p>
+</div><div><h3>Check the record</h3>
+<p>The local checker compares the published counts and costs. The nine individual timings come from the study report. The original traces and grading tools remain private. Both groups were checked within the project. External reproduction remains open.</p>
+<nav class="rec-more"><a href="catalog/cycle32.json">Recorded measurements ↗</a><a href="docs/reproduction.md.html">Check locally</a></nav>
+<details open><summary>Internal evidence · SHA-256</summary>
+<p>These fingerprints identify the records used for the internal checks. Verifying those records independently requires the originals.</p><ul class="c32-hashes"><li>Numerical execution report<code>a4ed5f1ab17f923cdf8ca9064be222bcda3c4397ae6a59b78af86c1b2fe75ae5</code></li><li>Registered conditions<code>418122133b7539c1e44525afed8c877280a6f400ad2280a40468d6bb42baaff3</code></li><li>First internal grade<code>a928ce2686aa915377b43ef63ee8c71362b7e576d340eb62f9f0c27725da8316</code></li><li>Second internal grade<code>b90c0cc2d3c2d5df0a02c395a6ce076d56b7ba996c6b769448c40cf5c3c488e1</code></li></ul></details>
+<p class="c32-small">This recorded arithmetic study concerns a research prototype. The released Engine and its interface are unchanged.</p></div></section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Can a system tell which plans are worth keeping before paying to store them?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-31.html#walkthrough">← Cycle 31 · A changing material</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/site-record.md.html">Verify this edition</a><a href="updates.html#cycle-32">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-32.1</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
