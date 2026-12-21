@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 39,
+  "latest_cycle": 40,
   "record": [
     {
       "cycle": 11,
@@ -527,6 +527,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "4b8c1205521247d8cfd4ea2ac5eea6ecc24d2f0db7a5c9c1e8a362cb41f7e82d"
+    },
+    {
+      "cycle": 40,
+      "source": "catalog/cycle40.json",
+      "page": "cycle-40.html",
+      "question": "Can two different rules give the same answer every time?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "dbf933057e88ac67b940a6a81ad539fc0e844be91dd42bbac083c0bdb824163f"
     }
   ]
 }

@@ -1,0 +1,176 @@
+{
+  "id": 40,
+  "date": "2026-12-21",
+  "question": "Can two different rules give the same answer every time?",
+  "status": "Recorded · exact polynomial identity",
+  "scope": "Two known polynomial programs in a designed exercise with exact fractions. The proof concerns their mathematical values. Each implementation still checks every intermediate step.",
+  "finding": "After 12 observations, SOUL had nine distinct inputs. That was enough to prove that two different programs give the same mathematical answer for every rational input. A later observation ruled both out as explanations of the target.",
+  "example": "Start with 2. One program goes through 5 and 26 to reach 677. The other goes through 11 and 26 to reach 677. Their saved proof still holds after both fail to explain the answer at 9.",
+  "method": "Eight rules were acquired from four exact observations each. The researchers supplied the allowed program structure, the arithmetic, a conservative input counter and the polynomial root theorem. A common step before or after both programs preserves a proved identity.",
+  "limitation": "An identity cannot show which rule a target follows. Equal formulas can also behave differently when an intermediate value exceeds the machine’s range. No timing or cost advantage was established.",
+  "next": "When would reusing a proof save more work than an ordinary solver can avoid from the start?",
+  "reproduction": "The public check covers selected data and arithmetic. The project compared native and WebAssembly results with a separately written exact checker on one computer. The original execution records remain internal. External replication remains open.",
+  "denominator": "Each target matched 658 records containing 16,555 unsigned 32-bit words. These include 577 snapshots and 12 arithmetic or normalization refusals. The 25 certificate records include repeated checks, reversed order and derived proofs.",
+  "comparators": "An ordinary solver with the same information can count distinct agreements or compose the formulas symbolically. Direct substitution proves this example without waiting for observations. The study did not time the alternatives.",
+  "metrics": {
+    "baseDegree": 8,
+    "derivedDegree": 32,
+    "first": {
+      "accepted": 12,
+      "distinct": 9,
+      "lower": 9,
+      "tag": 133
+    },
+    "story": [
+      [
+        112,
+        1,
+        1
+      ],
+      [
+        115,
+        2,
+        1
+      ],
+      [
+        116,
+        3,
+        2
+      ],
+      [
+        117,
+        4,
+        2
+      ],
+      [
+        118,
+        5,
+        2
+      ],
+      [
+        120,
+        6,
+        3
+      ],
+      [
+        122,
+        7,
+        4
+      ],
+      [
+        124,
+        8,
+        5
+      ],
+      [
+        126,
+        9,
+        6
+      ],
+      [
+        128,
+        10,
+        7
+      ],
+      [
+        130,
+        11,
+        8
+      ],
+      [
+        132,
+        12,
+        9
+      ]
+    ],
+    "conflict": {
+      "x": 9,
+      "survivors": 0
+    },
+    "saved": {
+      "x": 2,
+      "left": 677,
+      "right": 677
+    },
+    "collision": {
+      "inputs": [
+        29,
+        50,
+        0
+      ],
+      "buckets": [
+        137,
+        137,
+        364
+      ]
+    },
+    "saturation": {
+      "distinct": 513,
+      "lower": 512,
+      "accepted": 513
+    },
+    "records": 658,
+    "words": 16555,
+    "snapshots": 577,
+    "refused": 12,
+    "receipts": 25,
+    "nativeTests": 44,
+    "nativeSizes": [
+      48,
+      120,
+      1136,
+      528,
+      6960
+    ],
+    "wasmSizes": [
+      40,
+      112,
+      1104,
+      528,
+      6952
+    ],
+    "scope": {
+      "timed": false,
+      "installed": false,
+      "serialized": false,
+      "externalReplication": false,
+      "physicalRun": false
+    }
+  },
+  "application": "The optional research check preserves both program positions and the existing prediction and refusal rules. Public software remains at version 0.1.0.",
+  "physical": "A separate analysis of passive motion found that ordinary dynamics could explain the history effects. No device or simulation ran. No energy advantage was established.",
+  "evidence": [
+    {
+      "source": "Proof reuse and conventional comparisons",
+      "sha256": "4a5c80e4bda1276a3e5abb443c0cad356a4b2ea4ddd34833f377c4bdb2acd8fc"
+    },
+    {
+      "source": "Conditions for a polynomial identity",
+      "sha256": "fef972a3de7178e7191a94b8fcc060cbad0ba12106dc27c8a4c3d2cf96a6265d"
+    },
+    {
+      "source": "Separate passive motion analysis",
+      "sha256": "cee5a3884d8e468dd5a2b65a70c1aee61226e27001be57405db412397927e2aa"
+    },
+    {
+      "source": "Native tests",
+      "sha256": "3bde7abda1a0259bd3b8dceb186756c92bf06ef7fab1510c26b9f5b19593de9c"
+    },
+    {
+      "source": "Executed build fingerprints",
+      "sha256": "517fc36020262331c35446fe9bacad51cc60d601f2c8228b406c1a8a58b99f7f"
+    },
+    {
+      "source": "Independent exact arithmetic check",
+      "sha256": "016cdfcb7bec6f6bcbf29d317a5e7c8d3a99e806affa754ce57ef397a01e695a"
+    },
+    {
+      "source": "Native output and layout sizes",
+      "sha256": "bf3a4e1766d86f09fc8389a330f45916b63591eff2e8e1f9ed876c92e48285ef"
+    },
+    {
+      "source": "Mathematical equivalence report",
+      "sha256": "c43e0b591bf444739e32421944b4770d9673da42e087f0e4516e6d8718b4ecc5"
+    }
+  ]
+}
