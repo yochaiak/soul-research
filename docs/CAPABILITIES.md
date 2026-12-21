@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 36 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 37 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 37 · Can one query check 128 possible links? | Outside the portable API | [Recorded comparison](../cycle-37.html) · [Data](../catalog/cycle37.json) | No product claim |
 | Cycle 36 · Can one count replace many searches? | Outside the portable API | [Recorded comparison](../cycle-36.html) · [Data](../catalog/cycle36.json) | No product claim |
 | Cycle 35 · Can two answers share one calculation? | Outside the portable API | [Recorded comparison](../cycle-35.html) · [Data](../catalog/cycle35.json) | No product claim |
 | Cycle 34 · Can two old plans make a better one? | Outside the portable API | [Recorded comparison](../cycle-34.html) · [Data](../catalog/cycle34.json) | No product claim |
@@ -47,6 +48,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 37
+
+**[Can one query check 128 possible links?](../cycle-37.html)** One query replaced nine checks on groups of columns. Two source checks still ran. The median wait fell from 1.56 seconds to 0.63 and 0.64 seconds on two small inputs. Peak worker memory also fell.
+
+Reversing the second row in one file put the first column’s match at the other end. The program found all eight matching pairs, or 16 directions. When the columns were identical, all 128 directions matched.
+
+Only two small text inputs were timed, with three pairs per input. The calculation establishes value coverage in the current files. It cannot establish what the columns mean or predict performance on larger tables.
+
+Peak worker memory fell by 9.715% and 8.948%. The timing excludes startup, initial access, saving and independent checks. Renderer CPU excludes the worker. Total CPU and energy were not measured.
+
+A separate report found 15 paid and 15 expected. One invoice was over by five and another was short by five. Separate work on composing learned rules and on material memory played no part in the timing. The public Engine is unchanged.
 
 ## Cycle 36
 
