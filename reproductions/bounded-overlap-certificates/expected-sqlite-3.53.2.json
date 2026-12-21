@@ -1,0 +1,311 @@
+{
+  "sqlite": "3.53.2",
+  "cases": [
+    {
+      "target_rows": 64,
+      "target_plan": "SEARCH ledger USING COVERING INDEX by_row (r=? AND c=?)",
+      "vm_acquisition": {
+        "cut_receipt": 1359,
+        "counter": 232
+      },
+      "acquisition_source_row_visits": {
+        "cut_receipt": 256,
+        "counter": 64
+      },
+      "vm_warm": {
+        "index": 224,
+        "certificate": 32,
+        "conventional_cut": 39,
+        "counter": 26
+      },
+      "warm_source_rows": {
+        "index": 64,
+        "certificate": 0,
+        "conventional_cut": 0,
+        "counter": 0
+      },
+      "warm_records": {
+        "index": 1,
+        "certificate": 2,
+        "conventional_cut": 2,
+        "counter": 2
+      },
+      "first_query_count_strictly_below_index_in_vm_work": {
+        "certificate": 8,
+        "conventional_cut": 8,
+        "counter": 2
+      },
+      "vm_exact_ax_insert": {
+        "shared_begin_source_revision_commit": 50,
+        "incremental_cut_receipt": 30,
+        "incremental_counter": 24
+      },
+      "controls": [
+        {
+          "case": "loosened_bounds",
+          "result": [
+            "index",
+            65
+          ],
+          "vm_work": {
+            "index": 224,
+            "certificate": 239,
+            "conventional_cut": 243
+          }
+        },
+        {
+          "case": "evidence_permission_revoked",
+          "result": [
+            "index",
+            65
+          ],
+          "vm_work": {
+            "index": 224,
+            "certificate": 224,
+            "conventional_cut": 224
+          }
+        },
+        {
+          "case": "stale_revision",
+          "result": [
+            "index",
+            65
+          ],
+          "vm_work": {
+            "index": 224,
+            "certificate": 232,
+            "conventional_cut": 232
+          }
+        },
+        {
+          "case": "changed_support",
+          "result": [
+            "index",
+            65
+          ],
+          "vm_work": {
+            "index": 224,
+            "certificate": 234,
+            "conventional_cut": 234
+          }
+        },
+        {
+          "case": "target_permission_revoked",
+          "result": [
+            "denied",
+            null
+          ],
+          "vm_work": {
+            "index": 17,
+            "certificate": 17,
+            "conventional_cut": 17
+          }
+        }
+      ]
+    },
+    {
+      "target_rows": 4096,
+      "target_plan": "SEARCH ledger USING COVERING INDEX by_row (r=? AND c=?)",
+      "vm_acquisition": {
+        "cut_receipt": 59172,
+        "counter": 12328
+      },
+      "acquisition_source_row_visits": {
+        "cut_receipt": 12625,
+        "counter": 4096
+      },
+      "vm_warm": {
+        "index": 12320,
+        "certificate": 32,
+        "conventional_cut": 39,
+        "counter": 26
+      },
+      "warm_source_rows": {
+        "index": 4096,
+        "certificate": 0,
+        "conventional_cut": 0,
+        "counter": 0
+      },
+      "warm_records": {
+        "index": 1,
+        "certificate": 2,
+        "conventional_cut": 2,
+        "counter": 2
+      },
+      "first_query_count_strictly_below_index_in_vm_work": {
+        "certificate": 5,
+        "conventional_cut": 5,
+        "counter": 2
+      },
+      "vm_exact_ax_insert": {
+        "shared_begin_source_revision_commit": 50,
+        "incremental_cut_receipt": 30,
+        "incremental_counter": 24
+      },
+      "controls": [
+        {
+          "case": "loosened_bounds",
+          "result": [
+            "index",
+            4097
+          ],
+          "vm_work": {
+            "index": 12320,
+            "certificate": 12335,
+            "conventional_cut": 12339
+          }
+        },
+        {
+          "case": "evidence_permission_revoked",
+          "result": [
+            "index",
+            4097
+          ],
+          "vm_work": {
+            "index": 12320,
+            "certificate": 12320,
+            "conventional_cut": 12320
+          }
+        },
+        {
+          "case": "stale_revision",
+          "result": [
+            "index",
+            4097
+          ],
+          "vm_work": {
+            "index": 12320,
+            "certificate": 12328,
+            "conventional_cut": 12328
+          }
+        },
+        {
+          "case": "changed_support",
+          "result": [
+            "index",
+            4097
+          ],
+          "vm_work": {
+            "index": 12320,
+            "certificate": 12330,
+            "conventional_cut": 12330
+          }
+        },
+        {
+          "case": "target_permission_revoked",
+          "result": [
+            "denied",
+            null
+          ],
+          "vm_work": {
+            "index": 17,
+            "certificate": 17,
+            "conventional_cut": 17
+          }
+        }
+      ]
+    },
+    {
+      "target_rows": 16384,
+      "target_plan": "SEARCH ledger USING COVERING INDEX by_row (r=? AND c=?)",
+      "vm_acquisition": {
+        "cut_receipt": 230964,
+        "counter": 49192
+      },
+      "acquisition_source_row_visits": {
+        "cut_receipt": 49441,
+        "counter": 16384
+      },
+      "vm_warm": {
+        "index": 49184,
+        "certificate": 32,
+        "conventional_cut": 39,
+        "counter": 26
+      },
+      "warm_source_rows": {
+        "index": 16384,
+        "certificate": 0,
+        "conventional_cut": 0,
+        "counter": 0
+      },
+      "warm_records": {
+        "index": 1,
+        "certificate": 2,
+        "conventional_cut": 2,
+        "counter": 2
+      },
+      "first_query_count_strictly_below_index_in_vm_work": {
+        "certificate": 5,
+        "conventional_cut": 5,
+        "counter": 2
+      },
+      "vm_exact_ax_insert": {
+        "shared_begin_source_revision_commit": 50,
+        "incremental_cut_receipt": 30,
+        "incremental_counter": 24
+      },
+      "controls": [
+        {
+          "case": "loosened_bounds",
+          "result": [
+            "index",
+            16385
+          ],
+          "vm_work": {
+            "index": 49184,
+            "certificate": 49199,
+            "conventional_cut": 49203
+          }
+        },
+        {
+          "case": "evidence_permission_revoked",
+          "result": [
+            "index",
+            16385
+          ],
+          "vm_work": {
+            "index": 49184,
+            "certificate": 49184,
+            "conventional_cut": 49184
+          }
+        },
+        {
+          "case": "stale_revision",
+          "result": [
+            "index",
+            16385
+          ],
+          "vm_work": {
+            "index": 49184,
+            "certificate": 49192,
+            "conventional_cut": 49192
+          }
+        },
+        {
+          "case": "changed_support",
+          "result": [
+            "index",
+            16385
+          ],
+          "vm_work": {
+            "index": 49184,
+            "certificate": 49194,
+            "conventional_cut": 49194
+          }
+        },
+        {
+          "case": "target_permission_revoked",
+          "result": [
+            "denied",
+            null
+          ],
+          "vm_work": {
+            "index": 17,
+            "certificate": 17,
+            "conventional_cut": 17
+          }
+        }
+      ]
+    }
+  ]
+}
