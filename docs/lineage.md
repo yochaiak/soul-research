@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 31** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 32** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -156,3 +156,11 @@ The catalog checker verifies selected counts and compares the two recorded examp
 In the eight-grain model, a matching past led to more correct predictions than a mismatched past in both groups. Blocking exchanges between reservoirs worked about as well. The test did not establish that the changing connections improved prediction.
 
 The catalog checks the recorded counts and comparisons. The team sealed both groups before internal grading. The public extract supports a check of these totals. An external rerun would require the original generators and records. [Selected measurements and fingerprints](../catalog/cycle31.json).
+
+## Running the selected plan
+
+[Cycle 32](../cycle-32.html) follows [Cycle 31](../cycle-31.html#walkthrough) by executing new numerical requests and charging for the whole procedure. The researchers supplied the arithmetic identity, the plan format, the mapping between input roles and the rules for choosing and keeping plans. Experience supplied reusable sequences of steps. The machine computed fresh answers for the new numbers.
+
+Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups.
+
+The local checker compares the published counts and costs. The nine individual timings come from the study report. The original traces and grading tools remain private. Both groups were checked within the project. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle32.json).

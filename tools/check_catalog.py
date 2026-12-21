@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="2f637fec0167fbb1f9bdf181e5bddb9bed96550439ae30ff2ec41af5dbbabc6d", "extended study record")
+    require(digest(CATALOG)=="c26009915f6f09a2f05c1b5feb34dd7343ede72754191db9792a1cfbc041cb7f", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -97,6 +97,9 @@ def study_record():
             continue
         if r["cycle"] == 31:
             require(sorted(v["metrics"]) == ['cohorts', 'counts', 'examples', 'information', 'intrinsic'], "31 evidence groups")
+            continue
+        if r["cycle"] == 32:
+            require(sorted(v["metrics"]) == ['cohorts', 'counts', 'report_only'], "32 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -721,6 +724,52 @@ def study_record():
             q31["absolute_ms"]==1.557 and q31["incremental_ms"]==0.339 and
             q31["native_ms"]["source-bucket-count-once"]==1.302 and
             q31["native_ms"]["source-bucket-double-build"]==2.183, "31 separate planning cost")
+    study32 = read("catalog/cycle32.json")
+    require(len(study32["evidence"]) == 4, "32 evidence identities")
+    m32 = study32["metrics"]
+    count32 = m32["counts"]
+    require(count32 == dict(actual_requests=17280, exact_scalar_outputs=136320,
+                            exact_structural_programs=13632, exact_structural_nodes=23009079,
+                            verified_mode_histories=640, exact_paired_source_prefix_semantics=960,
+                            identical_mechanism_histories=32), "32 repeated totals")
+    groups32 = [m32["cohorts"][g] for g in ("primary", "replication")]
+    require(all(count32[k] == sum(g["checks"][k] for g in groups32) for k in count32),
+            "32 checks across both groups")
+    report32 = m32["report_only"]
+    require(report32["also_faster"] == [1,2] and report32["free_oracle_pct"] == [2.01,1.97] and
+            report32["hypothetical_matches"] == [134,124] and report32["hypothetical_smaller"] == [6,4] and
+            report32["hypothetical_ops_removed"] == [4116,4440], "32 report diagnostics")
+    examples32 = report32["smaller_than_fixed_examples"]
+    require(examples32[0][0] == [506,756,0.301,0.268] and examples32[0][2] == [1190,1964,2.187,2.479],
+            "32 two worked requests")
+    for i, group in enumerate(groups32):
+        checks = group["checks"]
+        require(group["unique_numeric_requests"] == 104 and checks["actual_requests"] == 16*9*20*3 and
+                checks["exact_scalar_outputs"] == 68160 and checks["verified_mode_histories"] == 16*20 and
+                checks["exact_paired_source_prefix_semantics"] == 8*20*3 and
+                checks["identical_mechanism_histories"] == 16, "32 denominators")
+        cases32 = examples32[i]
+        require(len(cases32) == group["smaller_request_positions"] == [4,5][i] and
+                all(0 < a < b and x > 0 and y > 0 for a,b,x,y in cases32) and
+                sum(x < y for a,b,x,y in cases32) == report32["also_faster"][i],
+                "32 fewer steps versus less CPU")
+        rows32 = group["distinct_row_positions"]
+        require([rows32[k] for k in ("selected_novel_cross_source_pair_rows",
+                "selected_cross_source_nonterminal_pair_rows","selected_later_novel_pair_rows",
+                "selected_later_target_origin_rows","selected_later_nonterminal_target_origin_rows")] ==
+                [[38,36,24,24,0],[44,43,25,26,2]][i], "32 reuse positions")
+        times32 = group["complete_cpu_ms"]
+        eligible32 = set(times32) - {"source-selective","conventional-same"}
+        best32 = group["best"]
+        require(len(eligible32) == 18 and min(eligible32,key=times32.get) == best32 ==
+                ["native-current-basis-role","native-current-basis"][i], "32 best fixed method")
+        require([times32[k] for k in ("source-selective",best32,"source-fixed","source-eager",
+                "source-disabled","conventional-same")] == [[370.645,347.120,374.580,420.254,364.879,371.112],
+                [374.457,346.537,371.823,421.086,365.205,371.646]][i], "32 complete CPU")
+        require(round((times32["source-selective"]/times32[best32]-1)*100,3) ==
+                group["cost_increase_pct"] == [6.777,8.057][i] and
+                group["paired_saving_interval_pct"] == [[-9.971,-5.675],[-11.043,-6.424]][i] and
+                group["gate"] is False, "32 negative paired intervals and decision")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1041,6 +1090,24 @@ def explain31():
     print("These checks reuse recorded counts. No new physical or numerical experiment ran.")
 
 
+def explain32():
+    """Read the recorded comparisons without running or timing any study."""
+    m = read("catalog/cycle32.json")["metrics"]
+    print("Cycle 32 · can fewer steps take more time?")
+    print("Selective reuse versus freezing after the first two requests · report medians")
+    for i, group in enumerate(("primary", "replication")):
+        g = m["cohorts"][group]
+        for steps, fixed, time, baseline in m["report_only"]["smaller_than_fixed_examples"][i]:
+            print(f"{group} · {steps:,} vs {fixed:,} steps · CPU {time:.3f} vs {baseline:.3f} ms")
+        print(f'{m["report_only"]["also_faster"][i]} of {g["smaller_request_positions"]} shorter requests also used less CPU')
+        times = g["complete_cpu_ms"]
+        best = g["best"]
+        lo, hi = g["paired_saving_interval_pct"]
+        print(f'Whole histories · selective {times["source-selective"]:.3f} ms · {best} {times[best]:.3f} ms')
+        print(f'Higher cost {g["cost_increase_pct"]:.3f}% · paired 95% savings interval [{lo:.3f}%, {hi:.3f}%] · passed {g["gate"]}')
+    print("Equivalent conventional choices in all 32 histories. No new timings or external reproduction.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1079,6 +1146,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-29", action="store_true", help="compare operation counts, measured CPU time and the separate composition study for Cycle 29")
     parser.add_argument("--explain-30", action="store_true", help="compare two recorded change rates with direct and adaptive methods for Cycle 30")
     parser.add_argument("--explain-31", action="store_true", help="inspect physical controls and separate planning times for Cycle 31")
+    parser.add_argument("--explain-32", action="store_true", help="compare two recorded plans and their measured execution costs for Cycle 32")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1107,5 +1175,7 @@ if __name__ == "__main__":
         explain30()
     if args.explain_31:
         explain31()
+    if args.explain_32:
+        explain32()
     if args.regrade:
         regrade()

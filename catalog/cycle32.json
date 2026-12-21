@@ -1,0 +1,258 @@
+{
+  "id": 32,
+  "date": "2026-12-21",
+  "question": "Can fewer steps take more time?",
+  "status": "Recorded · shorter plans in some requests, higher overall CPU cost",
+  "scope": "Two internal groups of eight paired histories each. Every history started with two requests and continued with seven more on fresh numerical inputs.",
+  "finding": "Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups.",
+  "example": "On one request, updating the stored plans reduced the operation count from 756 to 506. CPU time rose from 0.268 to 0.301 ms. On another, the count fell from 1,964 to 1,190 and CPU time fell from 2.479 to 2.187 ms. Both comparisons used a method that stopped storing plans after the first two requests.",
+  "method": "The researchers supplied the arithmetic identity, the plan format, the mapping between input roles and the rules for choosing and keeping plans. Experience supplied reusable sequences of steps. The machine computed fresh answers for the new numbers.",
+  "limitation": "An ordinary program given the same information and rules made the same choices in every history. Neither group met the required savings threshold. The test provides no evidence of an exclusive learning advantage.",
+  "next": "Can a system tell which plans are worth keeping before paying to store them?",
+  "reproduction": "The local checker compares the published counts and costs. The nine individual timings come from the study report. The original traces and grading tools remain private. Both groups were checked within the project. External reproduction remains open.",
+  "denominator": "Each group had 144 request positions covering 104 distinct numerical requests. Twenty methods and three runs per method produced 8,640 request checks per group. The two groups together yielded 136,320 checks of individual numerical results.",
+  "comparators": "The single fastest eligible method across each group planned from the current request alone. It used a supplied mapping of input roles in the first group and kept the original roles in the replication. Both beat selective reuse on total CPU time.",
+  "metrics": {
+    "cohorts": {
+      "primary": {
+        "checks": {
+          "actual_requests": 8640,
+          "exact_scalar_outputs": 68160,
+          "exact_structural_programs": 6816,
+          "exact_structural_nodes": 11520990,
+          "verified_mode_histories": 320,
+          "exact_paired_source_prefix_semantics": 480,
+          "identical_mechanism_histories": 16
+        },
+        "distinct_row_positions": {
+          "selected_novel_cross_source_pair_rows": 38,
+          "selected_cross_source_nonterminal_pair_rows": 36,
+          "selected_later_novel_pair_rows": 24,
+          "selected_later_target_origin_rows": 24,
+          "selected_later_nonterminal_target_origin_rows": 0,
+          "later_target_origin_matches": 40
+        },
+        "smaller_request_positions": 4,
+        "unique_numeric_requests": 104,
+        "unique_validated_plans": 718,
+        "complete_cpu_ms": {
+          "GMP": 1081.683,
+          "GMP-cache": 1078.488,
+          "OpenSSL": 1724.203,
+          "OpenSSL-cache": 1719.231,
+          "conventional-same": 371.112,
+          "native-binary": 356.363,
+          "native-binary-role": 356.837,
+          "native-bucket2": 385.553,
+          "native-bucket3": 494.895,
+          "native-current-basis": 347.924,
+          "native-current-basis-role": 347.12,
+          "native-ordinary-count": 352.321,
+          "native-ordinary-count-role": 351.918,
+          "native-sliding4": 1034.002,
+          "native-window2": 410.249,
+          "native-window4": 412.631,
+          "source-disabled": 364.879,
+          "source-eager": 420.254,
+          "source-fixed": 374.58,
+          "source-selective": 370.645
+        },
+        "best": "native-current-basis-role",
+        "phase_cpu_ms": {
+          "source-selective": [
+            124.68,
+            244.68,
+            1.006
+          ],
+          "native-current-basis-role": [
+            110.298,
+            236.527,
+            0.007
+          ]
+        },
+        "cost_increase_pct": 6.777,
+        "paired_saving_interval_pct": [
+          -9.971,
+          -5.675
+        ],
+        "gate": false,
+        "independent_grading_cpu_s": 19.203
+      },
+      "replication": {
+        "checks": {
+          "actual_requests": 8640,
+          "exact_scalar_outputs": 68160,
+          "exact_structural_programs": 6816,
+          "exact_structural_nodes": 11488089,
+          "verified_mode_histories": 320,
+          "exact_paired_source_prefix_semantics": 480,
+          "identical_mechanism_histories": 16
+        },
+        "distinct_row_positions": {
+          "selected_novel_cross_source_pair_rows": 44,
+          "selected_cross_source_nonterminal_pair_rows": 43,
+          "selected_later_novel_pair_rows": 25,
+          "selected_later_target_origin_rows": 26,
+          "selected_later_nonterminal_target_origin_rows": 2,
+          "later_target_origin_matches": 41
+        },
+        "smaller_request_positions": 5,
+        "unique_numeric_requests": 104,
+        "unique_validated_plans": 721,
+        "complete_cpu_ms": {
+          "GMP": 1083.202,
+          "GMP-cache": 1082.833,
+          "OpenSSL": 1728.634,
+          "OpenSSL-cache": 1726.316,
+          "conventional-same": 371.646,
+          "native-binary": 358.3,
+          "native-binary-role": 359.426,
+          "native-bucket2": 383.363,
+          "native-bucket3": 498.769,
+          "native-current-basis": 346.537,
+          "native-current-basis-role": 346.9,
+          "native-ordinary-count": 351.985,
+          "native-ordinary-count-role": 350.613,
+          "native-sliding4": 1027.993,
+          "native-window2": 407.979,
+          "native-window4": 409.349,
+          "source-disabled": 365.205,
+          "source-eager": 421.086,
+          "source-fixed": 371.823,
+          "source-selective": 374.457
+        },
+        "best": "native-current-basis",
+        "phase_cpu_ms": {
+          "source-selective": [
+            125.789,
+            247.531,
+            0.985
+          ],
+          "native-current-basis": [
+            111.09,
+            235.422,
+            0.011
+          ]
+        },
+        "cost_increase_pct": 8.057,
+        "paired_saving_interval_pct": [
+          -11.043,
+          -6.424
+        ],
+        "gate": false,
+        "independent_grading_cpu_s": 19.104
+      }
+    },
+    "counts": {
+      "actual_requests": 17280,
+      "exact_scalar_outputs": 136320,
+      "exact_structural_programs": 13632,
+      "exact_structural_nodes": 23009079,
+      "verified_mode_histories": 640,
+      "exact_paired_source_prefix_semantics": 960,
+      "identical_mechanism_histories": 32
+    },
+    "report_only": {
+      "smaller_than_fixed_examples": [
+        [
+          [
+            506,
+            756,
+            0.301,
+            0.268
+          ],
+          [
+            942,
+            1118,
+            0.818,
+            0.741
+          ],
+          [
+            1190,
+            1964,
+            2.187,
+            2.479
+          ],
+          [
+            371,
+            424,
+            0.178,
+            0.126
+          ]
+        ],
+        [
+          [
+            373,
+            444,
+            0.177,
+            0.126
+          ],
+          [
+            926,
+            1119,
+            0.788,
+            0.738
+          ],
+          [
+            608,
+            741,
+            0.424,
+            0.253
+          ],
+          [
+            1185,
+            1913,
+            2.207,
+            2.426
+          ],
+          [
+            89,
+            92,
+            0.236,
+            0.283
+          ]
+        ]
+      ],
+      "also_faster": [
+        1,
+        2
+      ],
+      "free_oracle_pct": [
+        2.01,
+        1.97
+      ],
+      "hypothetical_matches": [
+        134,
+        124
+      ],
+      "hypothetical_smaller": [
+        6,
+        4
+      ],
+      "hypothetical_ops_removed": [
+        4116,
+        4440
+      ]
+    }
+  },
+  "application": "This recorded arithmetic study concerns a research prototype. The released Engine and its interface are unchanged.",
+  "physical": "The comparison measured CPU time for learning, answering requests and cleaning up. One-time setup and independent checking were separate. The study did not measure electricity use.",
+  "evidence": [
+    {
+      "source": "Numerical execution report",
+      "sha256": "a4ed5f1ab17f923cdf8ca9064be222bcda3c4397ae6a59b78af86c1b2fe75ae5"
+    },
+    {
+      "source": "Registered conditions",
+      "sha256": "418122133b7539c1e44525afed8c877280a6f400ad2280a40468d6bb42baaff3"
+    },
+    {
+      "source": "First internal grade",
+      "sha256": "a928ce2686aa915377b43ef63ee8c71362b7e576d340eb62f9f0c27725da8316"
+    },
+    {
+      "source": "Second internal grade",
+      "sha256": "b90c0cc2d3c2d5df0a02c395a6ce076d56b7ba996c6b769448c40cf5c3c488e1"
+    }
+  ]
+}

@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 31,
+  "latest_cycle": 32,
   "record": [
     {
       "cycle": 11,
@@ -455,6 +455,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "fa107a9df3de3e952c400bb61a8733e28e9df0dee5470b361c187a50cbd5e51b"
+    },
+    {
+      "cycle": 32,
+      "source": "catalog/cycle32.json",
+      "page": "cycle-32.html",
+      "question": "Can fewer steps take more time?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "74b0a9b59e63fcf60d07232779e946a441d12ff225594a06807af7b4d7edbbde"
     }
   ]
 }

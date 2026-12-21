@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 31** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 32** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -105,3 +105,9 @@ A matching history reduced early work in stable worlds. Later, matching, swapped
 [Cycle 31](../cycle-31.html#controls) compares simulated materials with different rules for exchanging grains. The arithmetic planning measurements concern a separate workload. Ordinary transition counts reached 45% expected accuracy late in the run. The materials reached about 38–41%. Their expected correct answers per unit of modeled work were between 47.51% and 54.35% of what separate reservoirs achieved.
 
 Every configuration missed some of its eleven tests. Changing only the connections did not establish a causal benefit. In the four-grain model, a new contact overwrote the opening’s previous state before that state could affect the tested action.
+
+## Count time as well as steps
+
+[Cycle 32](../cycle-32.html#controls) records per-request times and the cost of the entire run. The two comparisons answer different questions. The single fastest eligible method across each group planned from the current request alone. It used a supplied mapping of input roles in the first group and kept the original roles in the replication. Both beat selective reuse on total CPU time.
+
+An ordinary program given the same information and rules made the same choices in every history. Neither group met the required savings threshold. The test provides no evidence of an exclusive learning advantage.

@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 31 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 32 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 32 · Can fewer steps take more time? | Outside the portable API | [Recorded comparison](../cycle-32.html) · [Data](../catalog/cycle32.json) | No product claim |
 | Cycle 31 · Can a changing material predict what comes next? | Outside the portable API | [Recorded comparison](../cycle-31.html) · [Data](../catalog/cycle31.json) | No product claim |
 | Cycle 30 · When is a shortcut worth keeping? | Outside the portable API | [Recorded comparison](../cycle-30.html) · [Data](../catalog/cycle30.json) | No product claim |
 | Cycle 29 · When does a shorter calculation take longer? | Outside the portable API | [Recorded comparison](../cycle-29.html) · [Data](../catalog/cycle29.json) | No product claim |
@@ -42,6 +43,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 32
+
+**[Can fewer steps take more time?](../cycle-32.html)** Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups.
+
+On one request, updating the stored plans reduced the operation count from 756 to 506. CPU time rose from 0.268 to 0.301 ms. On another, the count fell from 1,964 to 1,190 and CPU time fell from 2.479 to 2.187 ms. Both comparisons used a method that stopped storing plans after the first two requests.
+
+An ordinary program given the same information and rules made the same choices in every history. Neither group met the required savings threshold. The test provides no evidence of an exclusive learning advantage.
+
+The comparison measured CPU time for learning, answering requests and cleaning up. One-time setup and independent checking were separate. The study did not measure electricity use.
+
+This recorded arithmetic study concerns a research prototype. The released Engine and its interface are unchanged.
 
 ## Cycle 31
 
