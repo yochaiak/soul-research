@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 41 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 42 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 42 · Can a faster reaction change more bonds? | Outside the portable API | [Recorded comparison](../cycle-42.html) · [Data](../catalog/cycle42.json) | No product claim |
 | Cycle 41 · Can yesterday’s setting save energy today? | Outside the portable API | [Recorded comparison](../cycle-41.html) · [Data](../catalog/cycle41.json) | No product claim |
 | Cycle 40 · Can two different rules give the same answer every time? | Outside the portable API | [Recorded comparison](../cycle-40.html) · [Data](../catalog/cycle40.json) | No product claim |
 | Cycle 39 · When does it pay to do a shared step only once? | Outside the portable API | [Recorded comparison](../cycle-39.html) · [Data](../catalog/cycle39.json) | No product claim |
@@ -52,6 +53,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 42
+
+**[Can a faster reaction change more bonds?](../cycle-42.html)** In the model, a faster route shortened the wait in all 135 comparisons where its rate increased. It also caused more bond changes in 73 of them. Whether the finished product could be collected quickly made the difference.
+
+At a slow capture rate, the modeled wait falls from 6 to 14/3 seconds while expected bond changes rise from 12 to 56/3. Faster capture can reverse that tradeoff.
+
+Bond counts cannot establish energy use. A separate hypothetical case requiring release before collection loses on both time and bond changes. The physical costs of forming, retaining and using the structure remain unknown.
+
+The model specifies reversible changes and a capture rule. No material, energy saving or autonomous learning advantage was demonstrated.
+
+These results describe a mathematical model. Public software remains at version 0.1.0.
 
 ## Cycle 41
 

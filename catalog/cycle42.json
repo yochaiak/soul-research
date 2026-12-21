@@ -1,0 +1,95 @@
+{
+  "id": 42,
+  "date": "2026-12-21",
+  "question": "Can a faster reaction change more bonds?",
+  "status": "Analytical result · exact model comparison",
+  "scope": "A reversible model with two required bonds and a final capture step. The times and bond changes are mathematical expectations. No physical experiment or random simulation was run.",
+  "finding": "In the model, a faster route shortened the wait in all 135 comparisons where its rate increased. It also caused more bond changes in 73 of them. Whether the finished product could be collected quickly made the difference.",
+  "example": "At a slow capture rate, the modeled wait falls from 6 to 14/3 seconds while expected bond changes rise from 12 to 56/3. Faster capture can reverse that tradeoff.",
+  "method": "The calculation compares the same required output with and without a compatible structure already in place. It counts every change to either required bond, including reversals, until the product is captured.",
+  "limitation": "Bond counts cannot establish energy use. A separate hypothetical case requiring release before collection loses on both time and bond changes. The physical costs of forming, retaining and using the structure remain unknown.",
+  "next": "Would a faster route still help after paying to keep it available and release the product?",
+  "reproduction": "The public check covers selected fractions and counts. A separate checker within the project verified the model equations using exact arithmetic. The full internal calculation has not been externally replicated.",
+  "denominator": "The 1,836 analytical rows include 180 paired rate comparisons, 1,170 history and retention checks, 480 lifetime comparisons and six hypothetical binding cases. Only 135 pairs increased the route rate.",
+  "comparators": "An ordinary preparation with the same available structure and the same rules gives identical conditional results. The calculations establish no overall cost advantage.",
+  "metrics": {
+    "rows": [
+      180,
+      1170,
+      480,
+      6
+    ],
+    "work": [
+      59,
+      3,
+      73
+    ],
+    "unchanged": 45,
+    "generators": 360,
+    "columns": [
+      "captureRate",
+      "ordinaryTime",
+      "readyTime",
+      "ordinaryBonds",
+      "readyBonds"
+    ],
+    "fixed": [
+      [
+        1,
+        "6",
+        "14/3",
+        "12",
+        "56/3"
+      ],
+      [
+        6,
+        "8/3",
+        "4/3",
+        "16/3",
+        "16/3"
+      ],
+      [
+        12,
+        "7/3",
+        "1",
+        "14/3",
+        "4"
+      ]
+    ],
+    "unbound": [
+      "173/72",
+      "223/36"
+    ],
+    "matched": 16,
+    "retained": [
+      "16/3",
+      "8/3"
+    ],
+    "fading": [
+      "21845/65536",
+      "21845/131072"
+    ],
+    "scope": {
+      "measuredEnergy": false,
+      "device": false,
+      "stochastic": false,
+      "economicAdvantage": false
+    }
+  },
+  "application": "These results describe a mathematical model. Public software remains at version 0.1.0.",
+  "physical": "The model specifies reversible changes and a capture rule. No material, energy saving or autonomous learning advantage was demonstrated.",
+  "evidence": [
+    {
+      "source": "Exact model comparison and adverse boundary",
+      "sha256": "9f063e776f259b88412303e5a25305c661d799d1b140dc9b5480242b09001d4b"
+    },
+    {
+      "source": "History, capture and retention summary",
+      "sha256": "2f3dd8fadef465c153570f76a1f821d135dc43ef53a3e9fbb673ac6c7c1f380b"
+    },
+    {
+      "source": "Evidence brief and limits",
+      "sha256": "96d1aecd2a96aac1bb0d7b2d314e7fd3d23c031b93c469d267237ccecf9bdc53"
+    }
+  ]
+}
