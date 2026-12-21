@@ -1,0 +1,830 @@
+{
+  "H4-1": [
+    {
+      "shortest": {
+        "word": "0000",
+        "reference": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "held": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "1000",
+        "reference": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "1100",
+        "reference": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "held": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H4-2": [
+    {
+      "shortest": {
+        "word": "0000",
+        "reference": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "1010",
+        "reference": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "1011",
+        "reference": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H4-3": [
+    {
+      "shortest": {
+        "word": "1001",
+        "reference": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "0110",
+        "reference": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "0000",
+        "reference": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H5-1": [
+    {
+      "shortest": {
+        "word": "01001",
+        "reference": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "held": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "10010",
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "00000",
+        "reference": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "held": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    }
+  ],
+  "H5-2": [
+    {
+      "shortest": {
+        "word": "01101",
+        "reference": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "held": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "00000",
+        "reference": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "held": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "10110",
+        "reference": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H5-3": [
+    {
+      "shortest": {
+        "word": "00000",
+        "reference": [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "10000",
+        "reference": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "11000",
+        "reference": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    }
+  ],
+  "H6-1": [
+    {
+      "shortest": {
+        "word": "111101",
+        "reference": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "held": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "101101",
+        "reference": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "held": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "000000",
+        "reference": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    }
+  ],
+  "H6-2": [
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "111110",
+        "reference": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "held": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "000000",
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "010001",
+        "reference": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H6-3": [
+    {
+      "shortest": {
+        "word": "111100",
+        "reference": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "held": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "000000",
+        "reference": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "111001",
+        "reference": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "held": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H7-1": [
+    {
+      "shortest": {
+        "word": "1111010",
+        "reference": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "held": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "1011001",
+        "reference": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "0000000",
+        "reference": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "held": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    }
+  ],
+  "H7-2": [
+    {
+      "shortest": {
+        "word": "1100001",
+        "reference": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "0011101",
+        "reference": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "0000000",
+        "reference": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "different_words": 1
+    }
+  ],
+  "H7-3": [
+    {
+      "shortest": null,
+      "different_words": 0
+    },
+    {
+      "shortest": {
+        "word": "1000111",
+        "reference": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "1100010",
+        "reference": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "different_words": 1
+    },
+    {
+      "shortest": {
+        "word": "0000000",
+        "reference": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "held": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "different_words": 1
+    }
+  ]
+}

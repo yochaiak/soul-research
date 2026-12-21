@@ -1,0 +1,26 @@
+budget method pairs equivalent refute refuse probes resets commands history_lookups
+one cold 48 0 12 36 48 96 528 0
+one transfer 48 0 12 36 48 96 528 48
+one warm 48 0 12 36 48 96 528 48
+half cold 48 0 17 31 1035 2070 12936 0
+half transfer 48 0 29 19 704 1408 8742 48
+half warm 48 0 29 19 704 1408 8742 48
+full cold 48 12 36 0 1722 3444 21596 0
+full transfer 48 12 36 0 1170 2340 14558 48
+full warm 48 12 36 0 1170 2340 14558 48
+full budget probes per scenario
+aligned-edit cold 585
+aligned-edit transfer 12
+aligned-edit warm 12
+different-edit cold 405
+different-edit transfer 414
+different-edit warm 414
+misleading-donor cold 12
+misleading-donor transfer 24
+misleading-donor warm 24
+renamed-equivalent cold 720
+renamed-equivalent transfer 720
+renamed-equivalent warm 720
+donor acquisition 12 585 1170 7402
+retained donor words 12
+blind one-prior-probe false accepts 24 {'different-edit': 12, 'misleading-donor': 12}
