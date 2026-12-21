@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 24** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 25** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -100,3 +100,11 @@ An independent internal checker graded sealed predictions against separately pre
 After both methods paid to learn and check the same shortcuts, using them saved 3.649% and 5.013% of total operating CPU time. The adaptive system used 39.42% and 40.19% more CPU time than the fastest conventional method.
 
 An internal checker compared sealed outputs with independently calculated exact answers and verified proofs and routing decisions. This is internal verification. External replication remains open. The public calculator checks arithmetic on published aggregates. Raw histories and the native study are private. [Selected measurements and fingerprints](../catalog/cycle24.json).
+
+## When two histories converge
+
+[Cycle 25](../cycle-25.html) tests how long earlier deliveries influence later routes. A separate matrix study follows [Cycle 24](../cycle-24.html#cost). The experiment supplied the network, rotating exits, source, destination and payload. Only the pointer positions depended on earlier deliveries. The researchers froze the two sets of traces before separate internal grading.
+
+Two copies of a network took 284 and 355 hops to carry the same first 17 packets. By then every routing pointer agreed. The final 48 packets took 1,606 hops in each copy.
+
+The public check recomputes arithmetic from selected measurements. Full paths, private graders and test environments are unavailable. The independent groups belong to one project. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle25.json).

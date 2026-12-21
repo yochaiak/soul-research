@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 24,
+  "latest_cycle": 25,
   "record": [
     {
       "cycle": 11,
@@ -392,6 +392,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "53e75305f8404d130ce19c98b0fe2a9ec684553e680b42e098fef70250449166"
+    },
+    {
+      "cycle": 25,
+      "source": "catalog/cycle25.json",
+      "page": "cycle-25.html",
+      "question": "Can two different pasts lead to exactly the same future?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "8eaa06efad718c51ba9a799dc10a3c4ced9f76de2aa942b18e21294f7922c4b2"
     }
   ]
 }
