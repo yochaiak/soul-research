@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 27** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 28** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -81,3 +81,9 @@ No qualification test passed in either group. Reversible memory alone did not pr
 [Cycle 27](../cycle-27.html#controls) found no consistent advantage from the earlier arrangement of records. A separate assignment study used three disclosed histories. The 96-pair target took 0.205 ms of CPU with both histories and 0.078 ms with a conventional solver. With the mapping supplied for free, one history took 0.084 ms.
 
 All three full histories cost more than the strongest conventional alternatives. The one large saving with a supplied mapping came on a target where an old answer remained optimal. The assignment study stopped before fresh trials.
+
+## The limits of reusing signs
+
+[Cycle 28](../cycle-28.html#controls) compared two output requirements in a separate arithmetic study. A saving in local operations depends on what must be returned. The polynomial study used two disclosed histories. Including the original work, the grouped proof took 1.800 and 4.919 ms of CPU. Starting over took 3.271 and 15.354 ms. Conventional reuse took 1.407 and 4.311 ms.
+
+The two batches were designed to complement each other. The same proof algorithm was available to a conventional solver. The cost test failed at both degrees and the study stopped before fresh trials.

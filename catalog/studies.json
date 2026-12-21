@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 27,
+  "latest_cycle": 28,
   "record": [
     {
       "cycle": 11,
@@ -419,6 +419,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "d575f545f90ee9b52331ea291d54f1d0bd6ff329ac6d863a014a4a86b1378623"
+    },
+    {
+      "cycle": 28,
+      "source": "catalog/cycle28.json",
+      "page": "cycle-28.html",
+      "question": "Can an old proof survive a change in the equation?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "e0bf2348be87b4db385367fed74d3accc8507b2f756c4711d24e0302bb35ea68"
     }
   ]
 }

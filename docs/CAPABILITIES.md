@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 27 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 28 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 28 · Can an old proof survive a change in the equation? | Outside the portable API | [Recorded comparison](../cycle-28.html) · [Data](../catalog/cycle28.json) | No product claim |
 | Cycle 27 · Can an old assignment help solve a new one? | Outside the portable API | [Recorded comparison](../cycle-27.html) · [Data](../catalog/cycle27.json) | No product claim |
 | Cycle 26 · If a machine remembers, does it work less? | Outside the portable API | [Recorded comparison](../cycle-26.html) · [Data](../catalog/cycle26.json) | No product claim |
 | Cycle 25 · Can two different pasts lead to exactly the same future? | Outside the portable API | [Recorded comparison](../cycle-25.html) · [Data](../catalog/cycle25.json) | No product claim |
@@ -38,6 +39,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 28
+
+**[Can an old proof survive a change in the equation?](../cycle-28.html)** In the 12-root example, none of the old answers still worked. Two earlier batches of measurements helped SOUL prove where the new roots lay. A conventional solver with the same information finished faster.
+
+After a second edit, the sign at 1/64 flipped from negative to positive. The interval containing one root moved from (0, 1/64) to (1/64, 1/4). A larger edit left no real roots.
+
+The two batches were designed to complement each other. The same proof algorithm was available to a conventional solver. The cost test failed at both degrees and the study stopped before fresh trials.
+
+A separate arithmetic study found about 84% fewer modeled operations than binary carry propagation on a restricted workload with occasional reads. Reading every result reversed the advantage. Earlier experience produced no reliable lasting benefit.
+
+Direct integer arithmetic used less CPU than either signed-digit implementation on the tasks spanning all four widths. The model counts operations. It gives no measurement of hardware energy.
 
 ## Cycle 27
 
