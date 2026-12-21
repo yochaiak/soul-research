@@ -1,0 +1,1074 @@
+{
+  "controls": 1162,
+  "documents": 17948,
+  "panels": {
+    "overlap_4:ordinary": {
+      "requests": 4,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 177.8136245,
+        "candidate": 168.8296455
+      },
+      "pairedWallSavings": 0.05358299509894476,
+      "candidateWins": 12,
+      "pairs": [
+        {
+          "baseline": {
+            "wallNs": 249910000
+          },
+          "candidate": {
+            "wallNs": 165188125
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 170386208
+          },
+          "baseline": {
+            "wallNs": 174129625
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 177413916
+          },
+          "candidate": {
+            "wallNs": 168987125
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 169442584
+          },
+          "baseline": {
+            "wallNs": 181329625
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 175858000
+          },
+          "candidate": {
+            "wallNs": 170596958
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 169255291
+          },
+          "baseline": {
+            "wallNs": 178213333
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 175608000
+          },
+          "candidate": {
+            "wallNs": 169939167
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 168672166
+          },
+          "baseline": {
+            "wallNs": 179774500
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 177087250
+          },
+          "candidate": {
+            "wallNs": 167010958
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 165278250
+          },
+          "baseline": {
+            "wallNs": 179670708
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 178305792
+          },
+          "candidate": {
+            "wallNs": 167119959
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 164809583
+          },
+          "baseline": {
+            "wallNs": 169661709
+          }
+        }
+      ]
+    },
+    "reordered_set_8:ordinary": {
+      "requests": 8,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 433.488,
+        "candidate": 411.568146
+      },
+      "pairedWallSavings": 0.059188719349333285,
+      "candidateWins": 12,
+      "pairs": [
+        {
+          "baseline": {
+            "wallNs": 435762000
+          },
+          "candidate": {
+            "wallNs": 398987417
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 406180500
+          },
+          "baseline": {
+            "wallNs": 432224166
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 439848042
+          },
+          "candidate": {
+            "wallNs": 414283000
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 412872792
+          },
+          "baseline": {
+            "wallNs": 466051792
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 480418875
+          },
+          "candidate": {
+            "wallNs": 407035542
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 405797375
+          },
+          "baseline": {
+            "wallNs": 433084917
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 431110250
+          },
+          "candidate": {
+            "wallNs": 410637417
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 408615042
+          },
+          "baseline": {
+            "wallNs": 427020750
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 433891083
+          },
+          "candidate": {
+            "wallNs": 414391750
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 414411625
+          },
+          "baseline": {
+            "wallNs": 431477333
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 532378208
+          },
+          "candidate": {
+            "wallNs": 436279875
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 412498875
+          },
+          "baseline": {
+            "wallNs": 428075416
+          }
+        }
+      ]
+    },
+    "overlap_8:ordinary": {
+      "requests": 8,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 356.3392085,
+        "candidate": 340.82825
+      },
+      "pairedWallSavings": 0.04109091787192032,
+      "candidateWins": 12,
+      "pairs": [
+        {
+          "baseline": {
+            "wallNs": 381477750
+          },
+          "candidate": {
+            "wallNs": 336369375
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 338544375
+          },
+          "baseline": {
+            "wallNs": 357070917
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 353123292
+          },
+          "candidate": {
+            "wallNs": 340620041
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 342888750
+          },
+          "baseline": {
+            "wallNs": 352804125
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 356945209
+          },
+          "candidate": {
+            "wallNs": 344113208
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 340009167
+          },
+          "baseline": {
+            "wallNs": 364720667
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 354160542
+          },
+          "candidate": {
+            "wallNs": 341100541
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 340708167
+          },
+          "baseline": {
+            "wallNs": 355133750
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 352907583
+          },
+          "candidate": {
+            "wallNs": 338906834
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 348694250
+          },
+          "baseline": {
+            "wallNs": 453989583
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 366236000
+          },
+          "candidate": {
+            "wallNs": 342232208
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 340948333
+          },
+          "baseline": {
+            "wallNs": 355733208
+          }
+        }
+      ]
+    },
+    "low_reuse_8:ordinary": {
+      "requests": 8,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 166.174563,
+        "candidate": 156.5658755
+      },
+      "pairedWallSavings": 0.05660764425740289,
+      "candidateWins": 12,
+      "pairs": [
+        {
+          "baseline": {
+            "wallNs": 166391709
+          },
+          "candidate": {
+            "wallNs": 156722334
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 159399875
+          },
+          "baseline": {
+            "wallNs": 164108083
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 163878958
+          },
+          "candidate": {
+            "wallNs": 158876000
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 156401125
+          },
+          "baseline": {
+            "wallNs": 166833375
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 165542292
+          },
+          "candidate": {
+            "wallNs": 159830333
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 157998667
+          },
+          "baseline": {
+            "wallNs": 165957417
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 165700083
+          },
+          "candidate": {
+            "wallNs": 154784750
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 156306250
+          },
+          "baseline": {
+            "wallNs": 167654500
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 167239084
+          },
+          "candidate": {
+            "wallNs": 156409417
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 153727125
+          },
+          "baseline": {
+            "wallNs": 167253750
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 165006500
+          },
+          "candidate": {
+            "wallNs": 156372500
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 158695541
+          },
+          "baseline": {
+            "wallNs": 167950125
+          }
+        }
+      ]
+    },
+    "mixed_held_8:ordinary": {
+      "requests": 8,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 129.3928745,
+        "candidate": 121.1596245
+      },
+      "pairedWallSavings": 0.08777477739831008,
+      "candidateWins": 10,
+      "pairs": [
+        {
+          "baseline": {
+            "wallNs": 180422584
+          },
+          "candidate": {
+            "wallNs": 194881042
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 111411750
+          },
+          "baseline": {
+            "wallNs": 122977042
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 128087916
+          },
+          "candidate": {
+            "wallNs": 113757041
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 114797417
+          },
+          "baseline": {
+            "wallNs": 120141916
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 118421042
+          },
+          "candidate": {
+            "wallNs": 120642250
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 122156875
+          },
+          "baseline": {
+            "wallNs": 134852292
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 130697833
+          },
+          "candidate": {
+            "wallNs": 122334875
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 121307666
+          },
+          "baseline": {
+            "wallNs": 146325333
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 144243667
+          },
+          "candidate": {
+            "wallNs": 122338375
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 113451708
+          },
+          "baseline": {
+            "wallNs": 123519167
+          }
+        },
+        {
+          "baseline": {
+            "wallNs": 126929083
+          },
+          "candidate": {
+            "wallNs": 121011583
+          }
+        },
+        {
+          "candidate": {
+            "wallNs": 128316667
+          },
+          "baseline": {
+            "wallNs": 144685833
+          }
+        }
+      ]
+    },
+    "overlap_8:rust_document_transform": {
+      "requests": 8,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 197.847583,
+        "candidate": 181.901
+      },
+      "pairedWallSavings": 0.0756026926098548,
+      "candidateWins": 12,
+      "pairs": [
+        {
+          "baseline": {
+            "completeAcquisitionNs": 62664333,
+            "rustKernelNs": 832916,
+            "rustBoundaryNs": 15630875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 114065708,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 49844917,
+            "wallNs": 248149167
+          },
+          "candidate": {
+            "completeAcquisitionNs": 28153417,
+            "rustKernelNs": 693333,
+            "rustBoundaryNs": 6551750,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108820083,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31000791,
+            "wallNs": 182500375
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 27601917,
+            "rustKernelNs": 822500,
+            "rustBoundaryNs": 6785625,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 111844750,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 32960541,
+            "wallNs": 185091542
+          },
+          "baseline": {
+            "completeAcquisitionNs": 28990041,
+            "rustKernelNs": 662916,
+            "rustBoundaryNs": 7274417,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 121913500,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 49584875,
+            "wallNs": 213739792
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 28963334,
+            "rustKernelNs": 714417,
+            "rustBoundaryNs": 7225500,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 110565083,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 47465583,
+            "wallNs": 199978875
+          },
+          "candidate": {
+            "completeAcquisitionNs": 27756125,
+            "rustKernelNs": 638792,
+            "rustBoundaryNs": 9166208,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 109331333,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 33584917,
+            "wallNs": 185670208
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 27260292,
+            "rustKernelNs": 751125,
+            "rustBoundaryNs": 6496208,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 127520291,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 33657625,
+            "wallNs": 200813542
+          },
+          "baseline": {
+            "completeAcquisitionNs": 28037208,
+            "rustKernelNs": 617375,
+            "rustBoundaryNs": 6738875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 111054959,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 48097541,
+            "wallNs": 204103792
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 26936125,
+            "rustKernelNs": 713083,
+            "rustBoundaryNs": 6839875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 120572833,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 49263875,
+            "wallNs": 209768958
+          },
+          "candidate": {
+            "completeAcquisitionNs": 28647542,
+            "rustKernelNs": 685417,
+            "rustBoundaryNs": 7175834,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108990875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 29939750,
+            "wallNs": 181089709
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 28232916,
+            "rustKernelNs": 701291,
+            "rustBoundaryNs": 6576167,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107946542,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 29926000,
+            "wallNs": 178870875
+          },
+          "baseline": {
+            "completeAcquisitionNs": 27363042,
+            "rustKernelNs": 724042,
+            "rustBoundaryNs": 6384208,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 106559125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 47951500,
+            "wallNs": 194351875
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 26736375,
+            "rustKernelNs": 693167,
+            "rustBoundaryNs": 6696834,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 110995875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 89672625,
+            "wallNs": 245523416
+          },
+          "candidate": {
+            "completeAcquisitionNs": 29730791,
+            "rustKernelNs": 593292,
+            "rustBoundaryNs": 7507000,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 110700667,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 30589125,
+            "wallNs": 184459458
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 27298375,
+            "rustKernelNs": 729000,
+            "rustBoundaryNs": 6632292,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 114970375,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 32799750,
+            "wallNs": 187468584
+          },
+          "baseline": {
+            "completeAcquisitionNs": 26301709,
+            "rustKernelNs": 683708,
+            "rustBoundaryNs": 6569292,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108597875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 48471250,
+            "wallNs": 195716291
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 27509167,
+            "rustKernelNs": 690792,
+            "rustBoundaryNs": 6408334,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108482666,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 46887000,
+            "wallNs": 195233083
+          },
+          "candidate": {
+            "completeAcquisitionNs": 29632917,
+            "rustKernelNs": 672250,
+            "rustBoundaryNs": 6634250,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107283750,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31089375,
+            "wallNs": 181301625
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 27743584,
+            "rustKernelNs": 682500,
+            "rustBoundaryNs": 6701041,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107765625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31665375,
+            "wallNs": 179888417
+          },
+          "baseline": {
+            "completeAcquisitionNs": 27891166,
+            "rustKernelNs": 848292,
+            "rustBoundaryNs": 6804875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107176084,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 45254042,
+            "wallNs": 193358750
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 27165333,
+            "rustKernelNs": 677542,
+            "rustBoundaryNs": 6517875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 106857583,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 45596791,
+            "wallNs": 192010167
+          },
+          "candidate": {
+            "completeAcquisitionNs": 28497125,
+            "rustKernelNs": 828583,
+            "rustBoundaryNs": 6625916,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108848917,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 30822334,
+            "wallNs": 180761208
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 26695166,
+            "rustKernelNs": 811458,
+            "rustBoundaryNs": 6320625,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107631417,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 29558250,
+            "wallNs": 176056834
+          },
+          "baseline": {
+            "completeAcquisitionNs": 26889709,
+            "rustKernelNs": 833334,
+            "rustBoundaryNs": 6326917,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108932500,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 44699458,
+            "wallNs": 192483458
+          }
+        }
+      ]
+    },
+    "fixed_snapshot_32:rust_transform": {
+      "requests": 32,
+      "exactPairs": 12,
+      "wallMs": {
+        "baseline": 365.9089795,
+        "candidate": 286.865
+      },
+      "pairedWallSavings": 0.21469818578527744,
+      "candidateWins": 11,
+      "pairs": [
+        {
+          "baseline": {
+            "completeAcquisitionNs": 125681125,
+            "rustKernelNs": 798583,
+            "rustBoundaryNs": 18996291,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 209412542,
+            "wallNs": 360021625
+          },
+          "candidate": {
+            "completeAcquisitionNs": 128594500,
+            "rustKernelNs": 822250,
+            "rustBoundaryNs": 18983750,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 133238917,
+            "wallNs": 287351750
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 126591417,
+            "rustKernelNs": 787083,
+            "rustBoundaryNs": 17999166,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 127598125,
+            "wallNs": 278109167
+          },
+          "baseline": {
+            "completeAcquisitionNs": 124448750,
+            "rustKernelNs": 791250,
+            "rustBoundaryNs": 18629792,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 215612167,
+            "wallNs": 364674958
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 127127667,
+            "rustKernelNs": 788459,
+            "rustBoundaryNs": 18814958,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 214485292,
+            "wallNs": 366576917
+          },
+          "candidate": {
+            "completeAcquisitionNs": 128104042,
+            "rustKernelNs": 801375,
+            "rustBoundaryNs": 20257875,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 134329583,
+            "wallNs": 288853000
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 127066000,
+            "rustKernelNs": 788625,
+            "rustBoundaryNs": 18610125,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 132149083,
+            "wallNs": 284102208
+          },
+          "baseline": {
+            "completeAcquisitionNs": 129098208,
+            "rustKernelNs": 777250,
+            "rustBoundaryNs": 19200500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 209938125,
+            "wallNs": 364185583
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 129956084,
+            "rustKernelNs": 804625,
+            "rustBoundaryNs": 18575667,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 216144958,
+            "wallNs": 370821667
+          },
+          "candidate": {
+            "completeAcquisitionNs": 126515125,
+            "rustKernelNs": 725167,
+            "rustBoundaryNs": 18985917,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 134263875,
+            "wallNs": 285725583
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 127394583,
+            "rustKernelNs": 801875,
+            "rustBoundaryNs": 18547875,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 130959333,
+            "wallNs": 283109583
+          },
+          "baseline": {
+            "completeAcquisitionNs": 130122875,
+            "rustKernelNs": 824333,
+            "rustBoundaryNs": 18598792,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 211933250,
+            "wallNs": 368820333
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 128376167,
+            "rustKernelNs": 862917,
+            "rustBoundaryNs": 20327709,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 211069083,
+            "wallNs": 365917875
+          },
+          "candidate": {
+            "completeAcquisitionNs": 126190500,
+            "rustKernelNs": 808917,
+            "rustBoundaryNs": 19665500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 134514625,
+            "wallNs": 286378250
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 124140125,
+            "rustKernelNs": 784708,
+            "rustBoundaryNs": 18592042,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 129846709,
+            "wallNs": 278454666
+          },
+          "baseline": {
+            "completeAcquisitionNs": 127784750,
+            "rustKernelNs": 823875,
+            "rustBoundaryNs": 19062083,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 209018542,
+            "wallNs": 362251208
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 127574959,
+            "rustKernelNs": 793750,
+            "rustBoundaryNs": 17877291,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 212124458,
+            "wallNs": 363573042
+          },
+          "candidate": {
+            "completeAcquisitionNs": 136272875,
+            "rustKernelNs": 789833,
+            "rustBoundaryNs": 19862917,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 139259375,
+            "wallNs": 301667959
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 128748208,
+            "rustKernelNs": 798542,
+            "rustBoundaryNs": 19675084,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 140183834,
+            "wallNs": 295073167
+          },
+          "baseline": {
+            "completeAcquisitionNs": 130742375,
+            "rustKernelNs": 821625,
+            "rustBoundaryNs": 18788750,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 210147750,
+            "wallNs": 365900084
+          }
+        },
+        {
+          "baseline": {
+            "completeAcquisitionNs": 139120333,
+            "rustKernelNs": 775292,
+            "rustBoundaryNs": 19232416,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 222268458,
+            "wallNs": 387240792
+          },
+          "candidate": {
+            "completeAcquisitionNs": 134306750,
+            "rustKernelNs": 818042,
+            "rustBoundaryNs": 19785375,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 174640750,
+            "wallNs": 335868792
+          }
+        },
+        {
+          "candidate": {
+            "completeAcquisitionNs": 155457334,
+            "rustKernelNs": 1110667,
+            "rustBoundaryNs": 33675666,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 209608917,
+            "wallNs": 404916709
+          },
+          "baseline": {
+            "completeAcquisitionNs": 133702375,
+            "rustKernelNs": 799125,
+            "rustBoundaryNs": 20173500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 219667750,
+            "wallNs": 379291583
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "weak-epoch-audit"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dev-dependencies]
+soul-runtime = { path = "souldex/vendor/soul-runtime" }
+
+[workspace]
