@@ -1,0 +1,4 @@
+Verified 10000 exact stationary updates, including all deterministic maps for 16 environments.
+Verified 96 exact attaining policies and greedy selector agreements.
+C76 asymmetric confidence requirement 1/5 exceeds stationary supremum 64/323.
+At threshold 3/16 the fixed map enters on plus at rate 1/16; p=5357/89629, v=1024/89629, net=313/89629.

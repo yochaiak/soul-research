@@ -1,0 +1,10 @@
+fieldset select { width: 100%; min-height: 2.75rem; margin: .25rem 0 .85rem; padding: .35rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.metrics { margin: .85rem 0 0; }
+.metrics div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .42rem; border-bottom: 1px solid var(--line); }
+.metrics dt { color: var(--muted); }
+.metrics dd { margin: 0; color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 650; text-align: end; }
+.decision { font-weight: 650; min-height: 3rem; }
+figure { margin: .55rem 0; }
+canvas { display: block; width: 100%; height: 246px; }
+figcaption { margin-top: .3rem; color: var(--muted); font-size: .86rem; }
+.notes code { overflow-wrap: anywhere; }

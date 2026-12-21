@@ -1,0 +1,2 @@
+3120 exact nondegenerate policy/parameter evaluations respect the frontier
+At rho=1/8 and hazard=1/8, confidence ceiling 64/323 is below 1/5.

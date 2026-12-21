@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>How much confidence fits in one bit? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-77">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 77</p>
+    <h1 id="title">How much confidence fits in one bit?</h1>
+    <p class="intro-copy">A one-bit controller can wait for a rarer, stronger signal. In this model, waiting raises confidence up to an exact limit. A timed decision with a known endpoint can cross that limit.</p>
+  </section>
+  <section class="workbench" aria-label="One-bit decision experiment">
+    <section class="source" aria-labelledby="controls-title">
+      <h2 id="controls-title">Choose when to act</h2>
+      <fieldset id="controls" disabled>
+        <label for="hazard">Source reversal probability per contact</label>
+        <select id="hazard">
+          <option value="1/32">1 in 32</option>
+          <option value="1/8" selected>1 in 8</option>
+          <option value="1/4">1 in 4</option>
+          <option value="1/2">1 in 2</option>
+        </select>
+        <label for="payoff">Gain on a correct action and loss on a wrong one</label>
+        <select id="payoff">
+          <option value="2,3">Gain 2, lose 3</option>
+          <option value="13,19">Gain 13, lose 19</option>
+        </select>
+        <label for="entry">Activation chance on a positive read <output id="entry-value" for="entry">6.25%</output></label>
+        <input id="entry" type="range" min="0" max="64" value="4" step="1">
+      </fieldset>
+      <p class="hint">A negative read clears the bit. A positive read preserves an active bit and activates an inactive bit with the chance you set. Each offered read has a 56.25% chance of matching the current state.</p>
+      <dl class="metrics" aria-label="Selected controller result">
+        <div><dt>Bit active</dt><dd id="active">5.98%</dd></div>
+        <div><dt>Correct when active</dt><dd id="reliable">59.56%</dd></div>
+        <div><dt>Act only when active</dt><dd id="value">−0.00132 per contact</dd></div>
+      </dl>
+    </section>
+    <section class="work" aria-labelledby="frontier-title">
+      <h2 id="frontier-title">The confidence limit</h2>
+      <p id="policy-summary" class="decision" role="status">Abstain at this setting. Even the stationary limit is below the required 60.00%.</p>
+      <figure>
+        <canvas id="chart" width="500" height="256" role="img" aria-label="Optimal probability of being correct against the stationary chance the bit is active. The dashed line marks the probability needed to break even."></canvas>
+        <figcaption>The solid curve gives the best possible stationary accuracy when acting at each frequency. The dashed line is the break-even probability.</figcaption>
+      </figure>
+      <dl class="metrics boundaries">
+        <div><dt>Stationary limit as activity approaches zero</dt><dd id="ceiling">59.91%</dd></div>
+        <div><dt>Required to break even</dt><dd id="required">60.00%</dd></div>
+      </dl>
+      <noscript><p>The controls require JavaScript. At the default reversal rate and payoff, every stationary one-bit rule has zero optimal value. Abstention attains it.</p></noscript>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="mechanism-title">
+    <h2 id="mechanism-title">What the bit can preserve</h2>
+    <p>The source is a stationary, unbiased binary Markov process. Each update receives the current noisy sign and the previous bit. The rule is fixed over time and can use an independent coin. The decision uses only the updated bit.</p>
+    <p>An exact comparison covers every deterministic and stochastic rule in this class. At a given activation frequency, the best stationary rule clears the bit on negative reads and admits a tuned fraction of positive reads when the bit is inactive. The same conventional rule traces the whole curve as the admission probability changes.</p>
+    <details><summary>Read the frontier equation</summary><p>Let <code>p</code> be the probability the bit is active, <code>v</code> its expected correlation with the positive hidden sign, <code>k = 1 − 2h</code> the source persistence, and <code>ρ</code> the read correlation. For <code>0 ≤ p ≤ 1/2</code>, the upper boundary is the unique root <code>[2 − k + kρ² − 2(1 − k)p]v − 2ρkv² = 2ρp(1 − p)</code> in <code>[0,p]</code>. When active, the probability of a correct positive decision is <code>(1 + v/p)/2</code>.</p><p><a href="proof.md" download>Download the full derivation and assumptions</a>.</p></details>
+  </section>
+  <section class="notes" aria-labelledby="timing-title">
+    <h2 id="timing-title">Timing changes the decision</h2>
+    <p>With reversal probability 1/8 and read correlation 1/8, the stationary bias limit is <b>64/323</b>. This falls short of the 1/5 bias needed to gain 2 on a correct action and lose 3 on a wrong one. The two-contact selector from Cycle 76 earns <b>21/2048</b> modeled units at its scheduled endpoint. That endpoint supplies timing information absent from the stationary rules.</p>
+    <p>Choose the gain of 13 and loss of 19 to see a profitable stationary example. At activation chance 1/16, the fixed rule earns exactly <b>313/89629</b> units per contact. A policy acting on the latest sign alone abstains at that threshold.</p>
+    <p>The study measures decision value in a binary source model. It does not measure the cost of sensors, randomness, training or software execution. <a href="../passive-clock/index.html">Explore the passive memory model from Cycle 76</a>.</p>
+  </section>
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact checks</h2>
+    <p>Download <a href="verify.py" download>verify.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS verify.py | diff -u check.txt -</code> to check 10,000 stationary rules and 96 attaining examples.</p>
+    <p>Download <a href="independent.py" download>independent.py</a> and <a href="independent.txt" download>independent.txt</a>. Run <code>python3 -IBS independent.py | diff -u independent.txt -</code> for the separate 3,120-case exact check.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>
