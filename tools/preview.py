@@ -50,6 +50,7 @@ FILES=[
   "catalog/cycle35.json",
   "catalog/cycle36.json",
   "catalog/cycle37.json",
+  "catalog/cycle38.json",
   "catalog/studies.json",
   "common.css",
   "common.js",
@@ -76,6 +77,7 @@ FILES=[
   "cycle-35.html",
   "cycle-36.html",
   "cycle-37.html",
+  "cycle-38.html",
   "data/composition-grade.json",
   "data/costs.js",
   "data/costs.json",
@@ -343,6 +345,8 @@ FILES=[
   "walk36.js",
   "walk37.css",
   "walk37.js",
+  "walk38.css",
+  "walk38.js",
   "word.html",
   "word.js"
 ]

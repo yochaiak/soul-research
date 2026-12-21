@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="c928e3d753a2869f3deae2a6315a913592770ad8b1f38cbf5f0792042f331860", "extended study record")
+    require(digest(CATALOG)=="c74383780a72ce3abd64efb5c44ccda12a104dd9e00fabed90d8469dcf84ee69", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -115,6 +115,9 @@ def study_record():
             continue
         if r["cycle"] == 37:
             require(sorted(v["metrics"]) == ['batches', 'candidates', 'compatibility', 'composition', 'followUp', 'historical', 'inputRows', 'medians', 'profiles', 'queries', 'scope', 'transport'], "37 evidence groups")
+            continue
+        if r["cycle"] == 38:
+            require(sorted(v["metrics"]) == ['baseLaws', 'conflict', 'degrees', 'duplicate', 'guardedSteps', 'held', 'heldResults', 'material', 'nativeTests', 'observations', 'perLaw', 'records', 'scope', 'second', 'steps', 'third', 'words', 'workflowMs'], "38 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1143,6 +1146,76 @@ def study_record():
     for row37 in transport37["rows"]:
         elem37,prior37,reset37,aware37,best37=map(Q37,row37["switched"])
         require(min(prior37,reset37)>elem37>aware37>=best37 and Q37(row37["stable"][2])<Q37(row37["stable"][0]),"37 stronger comparisons")
+    # Recalculate only the published examples. No engine, timing or device run.
+    from fractions import Fraction as Q38
+    study38 = read("catalog/cycle38.json")
+    m38 = study38["metrics"]
+    require(study38["id"] == 38 and len(study38["evidence"]) == 9 and
+            all(m38["scope"][k] is False for k in
+                ("speedClaim", "physicalRun", "installed", "externalReplication", "inquiryRun")), "38 scope")
+    require((m38["baseLaws"], m38["perLaw"], m38["observations"]) == (8, 4, [4, 4, 3]) and
+            (m38["records"], m38["words"], m38["nativeTests"]) == (124, 7145, 26+12+6) and
+            (m38["guardedSteps"], m38["workflowMs"]) == (16, 11730), "38 recorded denominators")
+    steps38 = m38["steps"]
+    require(steps38 == ["AB", "ABH", "ABHAB"] and
+            [2**len(s) for s in steps38] == m38["degrees"] == [4, 8, 32], "38 selected programs")
+
+    # Ordinary exact arithmetic on the expanded quartic is a separate control.
+    def p38(x):
+        return (2*x**4 + 8*x**3 + 11*x*x + 6*x - 9) / 9
+    def r38(x):
+        return 1 + (p38(x)-1)**2 / 2
+    def t38(x):
+        return p38(r38(x))
+    def chain38(steps, x):
+        for op in steps:
+            if op == "A":
+                x = (x*x + 2*x) / 3
+            elif op == "B":
+                x = 2*x*x + x - 1
+            elif op == "H":
+                x = (x*x - 2*x + 3) / 2
+            else:
+                require(op == "K", "38 constant entry")
+                x = Q38(3)
+        return x
+
+    # Retain caller positions even if multiple entries give the same value.
+    def counts38(entries, evidence):
+        candidates = list(entries) + [inner+outer for inner in entries for outer in entries]
+        counts = [len(candidates)]
+        for x, y in evidence:
+            candidates = [s for s in candidates if chain38(s, Q38(x)) == y]
+            counts.append(len(candidates))
+        return counts
+    require(counts38(["AB", "H", "K"], [(0, 3), (1, Q38(3, 2))]) == m38["second"] == [12, 6, 1] and
+            counts38(["ABH", "AB"], [(0, 54)]) == m38["third"] == [6, 1], "38 observed candidate positions")
+    require(m38["held"] == [48, 5] and set(m38["heldResults"]) == {"R", "T"}, "38 held sets")
+    for key38, inputs38, oracle38, seq38 in (
+            ("R", [Q38(n,d) for n in range(-8,9) if n for d in (11,-13,17)], r38, steps38[1]),
+            ("T", [Q38(1,3), Q38(-1,3), Q38(1,2), Q38(-2,5), Q38(2,3)], t38, steps38[2])):
+        pairs38 = [[str(x), str(oracle38(x))] for x in inputs38]
+        require(sorted(pairs38) == sorted(m38["heldResults"][key38]) and
+                all(chain38(seq38, x) == oracle38(x) for x in inputs38), "38 exact held pairs " + key38)
+    conflict38 = m38["conflict"]
+    require(conflict38["input"] == 2 and conflict38["remaining"] == 0 and
+            chain38(steps38[1], Q38(2)) == r38(Q38(2)) == Q38(conflict38["copy"]) == Q38(9059,81) and
+            Q38(conflict38["later"]) == Q38(9140,81) != r38(Q38(2)) and
+            m38["duplicate"] == 4, "38 immutable copy and separate duplicate positions")
+
+    # Ideal two-mode formulas in normalized time, with zero gating overhead.
+    mat38 = m38["material"]
+    u38, b38, w38, threshold38, gate38 = (Q38(mat38[k]) for k in
+        ("uniform", "matched", "swapped", "threshold", "gated"))
+    require(u38 == 2 and b38 == gate38 == 1 + Q38(1,4) and w38 == 5 and
+            threshold38 == (w38-u38)/(w38-b38) == Q38(4,5), "38 ideal time crossover")
+    eps38 = Q38(1,2)
+    uniform38 = (1-eps38**2)/2 + (1-eps38**8)/8
+    balanced38 = (1-eps38**2) * Q38(5,8)
+    den38 = mat38["denominator"]
+    require(den38 == 2048 and uniform38*den38 == mat38["uniformLoss"] == 1023 and
+            balanced38*den38 == mat38["matchedLoss"] == 960 and
+            (uniform38-balanced38)*den38 == 63, "38 calculated overshoot at a shared stop")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1566,6 +1639,26 @@ def explain37():
     print("Separate transport model · supplied change boundary wins all four switched comparisons")
 
 
+def explain38():
+    m = read("catalog/cycle38.json")["metrics"]
+    print("Cycle 38 · can a learned rule become a tool for another task?")
+    print("Eight laws inferred from four observations each. The host supplied the allowed combinations.")
+    for task, steps, degree, observed in zip("PRT", m["steps"], m["degrees"], m["observations"]):
+        print(f"{task} · {' → '.join(steps)} · degree {degree} · {observed} observations")
+    for task, total in zip("RT", m["held"]):
+        print(f"{task} · {len(m['heldResults'][task])}/{total} held query positions match ordinary exact composition")
+    print("The first T observation already separated six candidates. Four duplicate positions agreed without a unique selection.")
+    c = m["conflict"]
+    print(f"At input {c['input']} the copy returns {c['copy']}. The later observation {c['later']} leaves {c['remaining']} candidates.")
+    print("The copy still runs. Its applicability needs review.")
+    print(f"Native and WebAssembly · {m['records']} records and {m['words']} words each · internal comparison")
+    print(f"{m['nativeTests']} native tests · {m['workflowMs']} ms across {m['guardedSteps']} steps including builds. No speed advantage established.")
+    a = m["material"]
+    print(f"Separate ideal model · uniform {a['uniform']}, matched {a['matched']}, swapped {a['swapped']} in normalized time.")
+    print(f"Matching must exceed {a['threshold']} probability before adaptation costs. Ideal gating also reaches {a['gated']}.")
+    print(f"Shared stop · loss difference {a['uniformLoss']-a['matchedLoss']}/{a['denominator']} from overshoot. No device measurement.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1610,6 +1703,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-35", action="store_true", help="inspect three paired follow-ups on one synthetic request for Cycle 35")
     parser.add_argument("--explain-36", action="store_true", help="inspect execution times and peak memory on two synthetic inputs for Cycle 36")
     parser.add_argument("--explain-37", action="store_true", help="inspect recorded grouped and streamed queries for Cycle 37")
+    parser.add_argument("--explain-38", action="store_true", help="follow three recorded selections and inspect a contradiction for Cycle 38")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1650,5 +1744,7 @@ if __name__ == "__main__":
         explain36()
     if args.explain_37:
         explain37()
+    if args.explain_38:
+        explain38()
     if args.regrade:
         regrade()

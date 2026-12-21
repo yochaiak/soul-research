@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 37 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 38 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 38 · Can a learned rule become a tool for another task? | Outside the portable API | [Recorded comparison](../cycle-38.html) · [Data](../catalog/cycle38.json) | No product claim |
 | Cycle 37 · Can one query check 128 possible links? | Outside the portable API | [Recorded comparison](../cycle-37.html) · [Data](../catalog/cycle37.json) | No product claim |
 | Cycle 36 · Can one count replace many searches? | Outside the portable API | [Recorded comparison](../cycle-36.html) · [Data](../catalog/cycle36.json) | No product claim |
 | Cycle 35 · Can two answers share one calculation? | Outside the portable API | [Recorded comparison](../cycle-35.html) · [Data](../catalog/cycle35.json) | No product claim |
@@ -48,6 +49,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 38
+
+**[Can a learned rule become a tool for another task?](../cycle-38.html)** The machine selected a rule of degree four, used it to select one of degree eight and combined both to reach degree 32. It answered all 48 held queries on the second task and all five on the third exactly.
+
+At input 2 a stored rule gives 9059/81. A new observation says 9140/81. The search withdraws its answer, but an earlier copy still gives the old value. Anyone reusing it must check what has changed.
+
+The host decides which rules to offer. Several positions can compute the same function. A unique position in this list cannot establish that the rule is true outside the task. Some fractions exceed the arithmetic range.
+
+A separate model of two relaxing components favors a matching history. With immediate sensing and redistribution, ordinary control matches the ideal time. Physical costs remain unmeasured.
+
+When new evidence invalidates a rule, a stored copy may still run. A host that reuses it needs a way to review dependent decisions. The public software remains at version 0.1.0.
 
 ## Cycle 37
 

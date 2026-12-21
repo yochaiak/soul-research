@@ -1,0 +1,334 @@
+{
+  "id": 38,
+  "date": "2026-12-21",
+  "question": "Can a learned rule become a tool for another task?",
+  "status": "Recorded · exact reuse within a supplied search",
+  "scope": "One synthetic sequence of three tasks. Eight starting rules each came from four integer observations. The researchers supplied the allowed forms, the order of tasks and the choices available at each step.",
+  "finding": "The machine selected a rule of degree four, used it to select one of degree eight and combined both to reach degree 32. It answered all 48 held queries on the second task and all five on the third exactly.",
+  "example": "At input 2 a stored rule gives 9059/81. A new observation says 9140/81. The search withdraws its answer, but an earlier copy still gives the old value. Anyone reusing it must check what has changed.",
+  "method": "Each search tests the offered entries and allowed ordered pairs against exact fractions. When only one position remains, the program at that position can enter a later search.",
+  "limitation": "The host decides which rules to offer. Several positions can compute the same function. A unique position in this list cannot establish that the rule is true outside the task. Some fractions exceed the arithmetic range.",
+  "next": "Which observation would separate the remaining possibilities without exceeding the available arithmetic range?",
+  "reproduction": "The public check evaluates the recorded fractions independently. The project compared native and WebAssembly output with a separate reference implementation internally. The original programs and raw logs remain outside this extract. External replication remains open.",
+  "denominator": "The second task had 48 held query positions and the third had five. Both implementations processed the same 124 records, each producing 7,145 integer words. Those words encode results and state.",
+  "comparators": "An ordinary exact search can test the same choices. Sharing common first steps can reduce repeated work. The comparison gives no measured speed advantage.",
+  "metrics": {
+    "baseLaws": 8,
+    "perLaw": 4,
+    "degrees": [
+      4,
+      8,
+      32
+    ],
+    "steps": [
+      "AB",
+      "ABH",
+      "ABHAB"
+    ],
+    "observations": [
+      4,
+      4,
+      3
+    ],
+    "second": [
+      12,
+      6,
+      1
+    ],
+    "third": [
+      6,
+      1
+    ],
+    "held": [
+      48,
+      5
+    ],
+    "conflict": {
+      "input": 2,
+      "copy": "9059/81",
+      "later": "9140/81",
+      "remaining": 0
+    },
+    "duplicate": 4,
+    "records": 124,
+    "words": 7145,
+    "nativeTests": 44,
+    "workflowMs": 11730,
+    "guardedSteps": 16,
+    "heldResults": {
+      "R": [
+        [
+          "-8/11",
+          "56313148979/17363069361"
+        ],
+        [
+          "8/13",
+          "92117741939/66074188401"
+        ],
+        [
+          "-8/17",
+          "1840537912019/565036352721"
+        ],
+        [
+          "-7/11",
+          "1393876251/428717762"
+        ],
+        [
+          "7/13",
+          "2671588443/1631461442"
+        ],
+        [
+          "-7/17",
+          "45390705603/13951514882"
+        ],
+        [
+          "-6/11",
+          "698150499/214358881"
+        ],
+        [
+          "6/13",
+          "1542069219/815730721"
+        ],
+        [
+          "-6/17",
+          "22632116499/6975757441"
+        ],
+        [
+          "-5/11",
+          "113094221971/34726138722"
+        ],
+        [
+          "5/13",
+          "282275953171/132148376802"
+        ],
+        [
+          "-5/17",
+          "3648778189291/1130072705442"
+        ],
+        [
+          "-4/11",
+          "695913459/214358881"
+        ],
+        [
+          "4/13",
+          "1927857843/815730721"
+        ],
+        [
+          "-4/17",
+          "22358688243/6975757441"
+        ],
+        [
+          "-3/11",
+          "1380995643/428717762"
+        ],
+        [
+          "3/13",
+          "4185651963/1631461442"
+        ],
+        [
+          "-3/17",
+          "44255013123/13951514882"
+        ],
+        [
+          "-2/11",
+          "55136529443/17363069361"
+        ],
+        [
+          "2/13",
+          "181002668579/66074188401"
+        ],
+        [
+          "-2/17",
+          "1767331279859/565036352721"
+        ],
+        [
+          "-1/11",
+          "1330578723/428717762"
+        ],
+        [
+          "1/13",
+          "4704944163/1631461442"
+        ],
+        [
+          "-1/17",
+          "42844375323/13951514882"
+        ],
+        [
+          "1/11",
+          "99308703883/34726138722"
+        ],
+        [
+          "-1/13",
+          "408322800331/132148376802"
+        ],
+        [
+          "1/17",
+          "3292687065331/1130072705442"
+        ],
+        [
+          "2/11",
+          "574390659/214358881"
+        ],
+        [
+          "-2/13",
+          "2574806019/815730721"
+        ],
+        [
+          "2/17",
+          "19608944499/6975757441"
+        ],
+        [
+          "3/11",
+          "1054067811/428717762"
+        ],
+        [
+          "-3/13",
+          "5225583843/1631461442"
+        ],
+        [
+          "3/17",
+          "37547854203/13951514882"
+        ],
+        [
+          "4/11",
+          "38202497219/17363069361"
+        ],
+        [
+          "-4/13",
+          "213621431939/66074188401"
+        ],
+        [
+          "4/17",
+          "1443360377219/565036352721"
+        ],
+        [
+          "5/11",
+          "820243131/428717762"
+        ],
+        [
+          "-5/13",
+          "5302246011/1631461442"
+        ],
+        [
+          "5/17",
+          "33497512131/13951514882"
+        ],
+        [
+          "6/11",
+          "346130259/214358881"
+        ],
+        [
+          "-6/13",
+          "2656883283/815730721"
+        ],
+        [
+          "6/17",
+          "15572246883/6975757441"
+        ],
+        [
+          "7/11",
+          "46267558483/34726138722"
+        ],
+        [
+          "-7/13",
+          "430429291603/132148376802"
+        ],
+        [
+          "7/17",
+          "2317760721163/1130072705442"
+        ],
+        [
+          "8/11",
+          "237492483/214358881"
+        ],
+        [
+          "-8/13",
+          "2653486659/815730721"
+        ],
+        [
+          "8/17",
+          "12980303139/6975757441"
+        ]
+      ],
+      "T": [
+        [
+          "1/3",
+          "136260514534535154693467695/5743183901534820710161992"
+        ],
+        [
+          "-1/3",
+          "394624902024051082294470703/5743183901534820710161992"
+        ],
+        [
+          "1/2",
+          "572493058598135233/51998697814228992"
+        ],
+        [
+          "-2/5",
+          "627133287468667845375568777045862/9020336181856691837310791015625"
+        ],
+        [
+          "2/3",
+          "2877270400141310373893990/717897987691852588770249"
+        ]
+      ]
+    },
+    "material": {
+      "uniform": "2",
+      "matched": "5/4",
+      "swapped": "5",
+      "threshold": "4/5",
+      "uniformLoss": 1023,
+      "matchedLoss": 960,
+      "denominator": 2048,
+      "gated": "5/4"
+    },
+    "scope": {
+      "speedClaim": false,
+      "physicalRun": false,
+      "installed": false,
+      "externalReplication": false,
+      "inquiryRun": false
+    }
+  },
+  "application": "When new evidence invalidates a rule, a stored copy may still run. A host that reuses it needs a way to review dependent decisions. The public software remains at version 0.1.0.",
+  "physical": "A separate model of two relaxing components favors a matching history. With immediate sensing and redistribution, ordinary control matches the ideal time. Physical costs remain unmeasured.",
+  "evidence": [
+    {
+      "source": "Native test results",
+      "sha256": "38e47c5a10cc72b184a0c471b91f6bde6b4571e446ce373ef6c0c6562a9007da"
+    },
+    {
+      "source": "Historical build fingerprints",
+      "sha256": "53f4f51e892ae627cfd7153fd0326f599e361b8be6facc6c581dc2f91584e778"
+    },
+    {
+      "source": "Independent reference and both implementations",
+      "sha256": "5ae54e38319f9f4e91c671fb53aa541eacc64987f5545180b35873ab7588aacd"
+    },
+    {
+      "source": "Native output words",
+      "sha256": "736123facde37f76ef27aa9e5d4378ebd3639201649bad1b530da745621c7e6a"
+    },
+    {
+      "source": "Three successive tasks and controls",
+      "sha256": "0bd4f9e21c961b90c58a975557e7fda2cd69a6a62d72bb5926c56739132da2cd"
+    },
+    {
+      "source": "Proposed inquiry controls",
+      "sha256": "c5b9766ae9b66cf1b2f627ffa8c4c3c76551ffaaf8ea345a6e26d8b176a11cb6"
+    },
+    {
+      "source": "Permitted questions and arithmetic limits",
+      "sha256": "1b29f6ba48184e8d36f5f3c74ed76dc410298579e714f6519b0618c1a70b6939"
+    },
+    {
+      "source": "Two components and the gated control",
+      "sha256": "ff450ea3622cd4e9fa32988c902189377ffe538ef5bce1fdb86370f666a9cec0"
+    },
+    {
+      "source": "Which observations separated the choices",
+      "sha256": "8686a2c8152c73319426e5d626836a8791b1e8c7bae45c3639954a9836a1f74e"
+    }
+  ]
+}
