@@ -1,0 +1,108 @@
+{
+  "id": 43,
+  "date": "2026-12-21",
+  "question": "When does a shortcut change the answer?",
+  "status": "Recorded checks · exact values and refusals",
+  "scope": "Two related studies tested how a machine fits a rule from exact pairs and how it combines such rules while preserving the limits of each step.",
+  "finding": "Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal.",
+  "example": "Two programs simplified to the same formula, y = x. One excluded zero. The other returned zero at zero but excluded 1/2 and 1/3.",
+  "method": "The compiler kept the inputs excluded by earlier divisions. It also kept a bound for safe arithmetic. Outside that bound, the original steps determined the result.",
+  "limitation": "Only 48 of 118 program queries used the certified shortcut. Some inputs required the original steps, some failed before evaluation and 27 had no compiled plan. The study did not measure speed.",
+  "next": "How much work would the shortcut save after paying to fit the rules, check the plan and handle exceptions?",
+  "reproduction": "The public check covers selected cases and counts. Separate checks within the project compared the mathematics and the limits of the machine arithmetic. No external replication is claimed.",
+  "denominator": "Single rules had 91 observation attempts and 74 evaluation attempts. Separately, 12 of 17 programs had a plan. For 91 of 118 program queries a plan was available and its result agreed with the original steps, including errors.",
+  "comparators": "Conventional interpolation and compilation with the same information matched the respective results. Native and WebAssembly runs repeated the same cases.",
+  "metrics": {
+    "primitive": [
+      13,
+      91,
+      74,
+      178,
+      5376
+    ],
+    "evaluation": [
+      44,
+      2,
+      9,
+      0,
+      3,
+      16
+    ],
+    "program": [
+      16,
+      64,
+      17,
+      12,
+      5,
+      118,
+      169,
+      6640
+    ],
+    "sequential": [
+      63,
+      3,
+      0,
+      0,
+      16,
+      36
+    ],
+    "available": [
+      48,
+      3,
+      0,
+      0,
+      15,
+      25
+    ],
+    "unavailable": [
+      15,
+      1,
+      11
+    ],
+    "routes": [
+      48,
+      38,
+      5,
+      27
+    ],
+    "refusals": [
+      34,
+      2
+    ],
+    "holes": [
+      [
+        "0"
+      ],
+      [
+        "1/2",
+        "1/3"
+      ]
+    ],
+    "minimum": "-170141183460469231731687303715884105728",
+    "scope": {
+      "measuredSpeed": false,
+      "newPublicAPI": false,
+      "conventionalParity": true
+    }
+  },
+  "application": "This research record leaves public software at version 0.1.0.",
+  "physical": "Overflow records a limit of the arithmetic used. It can occur even when the final mathematical value fits. The study did not measure energy or learning costs.",
+  "evidence": [
+    {
+      "source": "Fitting single rules and checking their limits",
+      "sha256": "c6e292ebd2c7b379a5a931dbeb4088e71514e3948afce7626d8064cdd20ac666"
+    },
+    {
+      "source": "Single rules · internal exact and portability checks",
+      "sha256": "f2c440dc0ae1acd2a8d587d33d4c92ae8fd5aedc5953db2da83398b8c28a6429"
+    },
+    {
+      "source": "Combining rules and preserving exclusions",
+      "sha256": "4da68c4127944ef0681d291cf0ac0009c5c292b3c7bbd3936c4b4e1c0cf4d23f"
+    },
+    {
+      "source": "Programs · internal exact and portability checks",
+      "sha256": "1c0afea91e4da309576ee0518343fe9ceeac663ba6af12b2ca0342ee65cf701b"
+    }
+  ]
+}

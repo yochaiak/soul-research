@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 42,
+  "latest_cycle": 43,
   "record": [
     {
       "cycle": 11,
@@ -554,6 +554,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "771d9ca0166589aca8f566ecef9e55d55dbdb8ee1a9ef0173da7885eaa5becc6"
+    },
+    {
+      "cycle": 43,
+      "source": "catalog/cycle43.json",
+      "page": "cycle-43.html",
+      "question": "When does a shortcut change the answer?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "e90e0b0792ecd68a61afaa263eaff40ccc073299fb83e287e890747ed6f487dc"
     }
   ]
 }

@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="c144211ae6ea46d3002e0ecd720ad4e96c945c57acac1117adea30424b644712", "extended study record")
+    require(digest(CATALOG)=="3a370ccc94addd9bfc261fa2d4d22e114fb623259e630576bfd5ffa63b9fc276", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -130,6 +130,9 @@ def study_record():
             continue
         if r["cycle"] == 42:
             require(sorted(v["metrics"]) == ['columns', 'fading', 'fixed', 'generators', 'matched', 'retained', 'rows', 'scope', 'unbound', 'unchanged', 'work'], "42 evidence groups")
+            continue
+        if r["cycle"] == 43:
+            require(sorted(v["metrics"]) == ['available', 'evaluation', 'holes', 'minimum', 'primitive', 'program', 'refusals', 'routes', 'scope', 'sequential', 'unavailable'], "43 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1348,6 +1351,34 @@ def study_record():
             m42["fading"]==["21845/65536","21845/131072"], "42 history budgets")
     require(all(m42["scope"][k] is False for k in ("measuredEnergy","device","stochastic","economicAdvantage")),
             "42 interpretation")
+    # Single-rule observations and available program queries have different denominators.
+    from fractions import Fraction as F43
+    r43=read("catalog/cycle43.json")
+    m43=r43["metrics"]
+    require(r43["id"]==43 and len(r43["evidence"])==4, "43 sources")
+    require(m43["primitive"]==[13,91,74,178,5376] and sum(m43["primitive"][:3])==m43["primitive"][3]
+            and m43["evaluation"]==[44,2,9,0,3,16] and sum(m43["evaluation"])==m43["primitive"][2],
+            "43 single rules")
+    require(m43["program"]==[16,64,17,12,5,118,169,6640] and sum(m43["program"][3:5])==m43["program"][2],
+            "43 programs and plans")
+    require(m43["routes"]==[48,38,5,27] and sum(m43["routes"])==m43["program"][5]
+            and sum(m43["routes"][:3])==91 and m43["refusals"]==[34,2],"43 query routes")
+    a43=m43["available"]
+    u43=m43["unavailable"]
+    require(a43==[48,3,0,0,15,25] and sum(a43)==91 and u43==[15,1,11] and sum(u43)==m43["routes"][3]
+            and m43["sequential"]==[63,3,0,0,16,36] and sum(m43["sequential"])==118
+            and [a43[0]+u43[0],*a43[1:4],a43[4]+u43[1],a43[5]+u43[2]]==m43["sequential"],
+            "43 original outcomes for queries without a plan")
+    require(m43["routes"][:3]==[36+12,12+3+23,3+2] and a43==[36+12,3,0,0,12+3,23+2],
+            "43 shortcut, fallback and input refusals")
+    x43=F43(-1,2)
+    require(x43==F43(2,-4) and 1/x43==-2 and 1/(1/x43)==x43
+            and m43["holes"]==[["0"],["1/2","1/3"]] and F43(2,4)==F43(m43["holes"][1][0]),
+            "43 reciprocal and excluded inputs")
+    require(m43["minimum"]==str(-(2**127)) and F43(1,int(m43["minimum"])).denominator>2**127-1,
+            "43 reciprocal denominator exceeds signed range")
+    require(m43["scope"]["measuredSpeed"] is False and m43["scope"]["newPublicAPI"] is False
+            and m43["scope"]["conventionalParity"] is True,"43 interpretation")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1858,6 +1889,18 @@ def explain42():
     print(f"Separate hypothetical release before capture at 12 · {m['unbound'][0]} seconds and {m['unbound'][1]} changes. Both exceed 7/3 seconds and 14/3 changes.")
     print(f"{m['matched']} matching tasks · gross time saving {m['retained'][0]} seconds with full retention or {m['fading'][0]} seconds with half survival per interval.")
     print("Bond counts do not measure energy. An ordinary preparation in the same state matches this model. No net advantage established.")
+def explain43():
+    m = read("catalog/cycle43.json")["metrics"]
+    print("Cycle 43 · when does a shortcut change the answer?")
+    print("Take the reciprocal twice. At −1/2 the intermediate value is −2. The final value is −1/2.")
+    print("At zero the first step is undefined. At −2¹²⁷ the reciprocal would need denominator 2¹²⁷, outside the signed range.")
+    print("The same final formula can have different excluded inputs. Check 1/2 and 1/3 in the second identity.")
+    print(f"Single rules · {m['primitive'][1]} observation attempts, {m['primitive'][2]} evaluation attempts, {m['evaluation'][0]} values.")
+    print(f"Programs · {m['program'][3]} plans for {m['program'][2]} programs. {m['program'][5]} queries in all.")
+    shortcut, fallback, invalid, unavailable = m["routes"]
+    print(f"{shortcut} certified, {fallback} fallback, {invalid} rejected on input. All {sum(m['available'])} matched the original steps, including errors.")
+    print(f"{unavailable} had no plan. The original steps gave 15 values, one pole and 11 overflows.")
+    print("Conventional methods given the same information matched. No speed measurement. No change to the public API.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1907,6 +1950,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-40", action="store_true", help="follow two programs from repeated inputs to a proof and then a failed prediction for Cycle 40")
     parser.add_argument("--explain-41", action="store_true", help="compare the cost of two settings when the load stays the same or changes for Cycle 41")
     parser.add_argument("--explain-42", action="store_true", help="compare the time to capture a product and the work required in an exact model for Cycle 42")
+    parser.add_argument("--explain-43", action="store_true", help="check when two reciprocals can safely be replaced by the original input for Cycle 43")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1957,5 +2001,7 @@ if __name__ == "__main__":
         explain41()
     if args.explain_42:
         explain42()
+    if args.explain_43:
+        explain43()
     if args.regrade:
         regrade()

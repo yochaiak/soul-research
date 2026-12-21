@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 42 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 43 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 43 · When does a shortcut change the answer? | Outside the portable API | [Recorded comparison](../cycle-43.html) · [Data](../catalog/cycle43.json) | No product claim |
 | Cycle 42 · Can a faster reaction change more bonds? | Outside the portable API | [Recorded comparison](../cycle-42.html) · [Data](../catalog/cycle42.json) | No product claim |
 | Cycle 41 · Can yesterday’s setting save energy today? | Outside the portable API | [Recorded comparison](../cycle-41.html) · [Data](../catalog/cycle41.json) | No product claim |
 | Cycle 40 · Can two different rules give the same answer every time? | Outside the portable API | [Recorded comparison](../cycle-40.html) · [Data](../catalog/cycle40.json) | No product claim |
@@ -53,6 +54,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 43
+
+**[When does a shortcut change the answer?](../cycle-43.html)** Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal.
+
+Two programs simplified to the same formula, y = x. One excluded zero. The other returned zero at zero but excluded 1/2 and 1/3.
+
+Only 48 of 118 program queries used the certified shortcut. Some inputs required the original steps, some failed before evaluation and 27 had no compiled plan. The study did not measure speed.
+
+Overflow records a limit of the arithmetic used. It can occur even when the final mathematical value fits. The study did not measure energy or learning costs.
+
+This research record leaves public software at version 0.1.0.
 
 ## Cycle 42
 
