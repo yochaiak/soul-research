@@ -1,0 +1,57 @@
+{
+  "bilingual": [
+    {
+      "locale": "en",
+      "values": [
+        "11",
+        "28",
+        "45"
+      ],
+      "journalRevision": 2
+    },
+    {
+      "locale": "he",
+      "values": [
+        "11",
+        "28",
+        "45"
+      ],
+      "journalRevision": 2
+    }
+  ],
+  "conflict": {
+    "committedPrefix": 1,
+    "nativeMembers": 2,
+    "published": false
+  },
+  "restart": {
+    "offset": 1,
+    "suffixQueries": 2
+  },
+  "activeStop": {
+    "members": 1,
+    "committed": 1,
+    "terminal": "data_cancelled"
+  },
+  "activeRevocation": {
+    "members": 1,
+    "committed": 1,
+    "published": false,
+    "terminal": "data_cancelled"
+  },
+  "simulatedMemoryExit": {
+    "retainedPrefix": 1,
+    "ordinarySuffixQueries": 2,
+    "completed": true
+  },
+  "expiredParkedCredit": {
+    "retainedPrefix": 1,
+    "publishedComplete": false,
+    "nextAcknowledgementSent": false
+  },
+  "earlyAbort": {
+    "committed": 0,
+    "published": false,
+    "terminal": "data_cancelled"
+  }
+}

@@ -28,6 +28,8 @@ Sharing ordered postings inside that native group reduced its broker-inclusive t
 
 The next worksheet prototype shares one native worker and releases each individually verified receipt before admitting the next. For eight ready worksheet counts, the headless renderer with disposable checkpoint storage takes 410 ms versus 1,280 ms through serial native calls. [Receipt-by-receipt prototype and timing pairs](worksheet-prefix.md)
 
+The active-job candidate connects those credits to ordinary native cancellation and the real SQLite conversation journal. The eight-sheet result remains about three times faster at the headless turn boundary. A separate native frequency test measures packed document projection against exact canonical passage-count reuse. [Active-job and journal qualification](worksheet-active-jobs.md) · [Native packed frequency comparison](native-packed-frequency.md) · [Anonymous native timing pairs](native-packed-frequency-pairs.json)
+
 ## Replay
 
 Use macOS, Python 3.11 and the currently installed worker dependencies. The runner generates a new fixture under your chosen private work directory. It uses the passed Desktop source, runs each child with network access denied and publishes only aggregate timings.

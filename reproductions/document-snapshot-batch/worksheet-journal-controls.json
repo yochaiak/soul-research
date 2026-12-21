@@ -1,0 +1,20 @@
+{
+  "reopen": {
+    "persistedBeforeRestart": 1,
+    "persistedAfterResume": 2,
+    "resumedOffset": 1,
+    "remainingQueries": 2
+  },
+  "conflict": {
+    "nativeError": "studio_conflict",
+    "latestRevision": 2,
+    "persistedMembers": 1,
+    "thirdQueryExecuted": false
+  },
+  "revocation": {
+    "currentGrantRefused": true,
+    "newQueries": 0,
+    "newCommits": 0,
+    "published": false
+  }
+}
