@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 43 · When does a shortcut change the answer? · SOUL</title><meta name="description" content="Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 43 · When does a shortcut change the answer? · SOUL"><meta property="og:description" content="Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk43.css"><script defer src="walk43.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s43">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a href="cycle-32.html">Cycle 32</a><a href="cycle-33.html">Cycle 33</a><a href="cycle-34.html">Cycle 34</a><a href="cycle-35.html">Cycle 35</a><a href="cycle-36.html">Cycle 36</a><a href="cycle-37.html">Cycle 37</a><a href="cycle-38.html">Cycle 38</a><a href="cycle-39.html">Cycle 39</a><a href="cycle-40.html">Cycle 40</a><a href="cycle-41.html">Cycle 41</a><a href="cycle-42.html">Cycle 42</a><a aria-current="page" href="cycle-43.html">Cycle 43</a></nav>
+<header class="c43-top"><div class="kicker">Cycle 43 · 21 Dec 2026 · Recorded arithmetic checks</div>
+<h1>When does a shortcut change the answer?</h1><p class="rec-lead">Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Try the shortcut ↓</a><a href="#controls">What was learned?</a><a href="#cost43">Count the shortcuts</a><a href="#limits43">Limits</a><a href="#evidence">Evidence</a></nav></header>
+<section id="walkthrough" aria-labelledby="c43-title">
+<div class="c43-cap"><h2 id="c43-title">Can we just return the input?</h2><span>Recorded examples · no live run</span></div>
+<p class="c43-intro">Taking a <strong>reciprocal</strong> means dividing 1 by a number. Do that twice and the formula simplifies to <strong>1/(1/x) = x</strong> wherever both divisions work.</p>
+<p class="c43-intro">A compiler can replace a sequence with a shorter calculation. Its <strong>plan</strong> needs to preserve every answer and every reason to stop. Follow the first three inputs through the same two steps. Then switch to a longer program.</p>
+<div class="c43-controls" data-c43-controls role="group" aria-label="Recorded program cases" hidden><button type="button" data-c43-view="fraction" aria-controls="c43-output">Start at −1/2</button><button type="button" data-c43-view="zero" aria-controls="c43-output">Try zero</button><button type="button" data-c43-view="minimum" aria-controls="c43-output">Machine limit</button><button type="button" data-c43-view="holes" aria-controls="c43-output">Two holes</button></div>
+<div class="c43-sr" role="status" aria-atomic="true" id="c43-announcement"></div>
+<div id="c43-output"><section data-c43-result="fraction" aria-labelledby="c43-fraction">
+<div><div class="c43-tag">Start at −1/2</div><h3 id="c43-fraction" data-c43-summary>The fraction comes back</h3>
+<div class="c43-spec">Two steps · x = −1/2</div><p class="c43-start">Flip the fraction. The reciprocal of −1/2 is −2. Take the reciprocal again and the two steps cancel.</p></div>
+<div><div class="c43-trace"><p class="c43-path">By hand · −1/2 → −2 → −1/2</p><p class="c43-path">Recorded plan · −1/2 → −1/2</p></div>
+<p class="c43-description">The shortcut works here. The study also tried 2 divided by −4. Reducing the fraction first gives the same input and the same answer.</p></div>
+</section><section data-c43-result="zero" aria-labelledby="c43-zero">
+<div><div class="c43-tag">Try zero</div><h3 id="c43-zero" data-c43-summary>Zero has no reciprocal</h3>
+<div class="c43-spec">Two steps · x = 0</div><p class="c43-start">If the first step worked, some number multiplied by zero would give 1. No finite number does. Mathematicians call this a pole.</p></div>
+<div><div class="c43-trace"><p class="c43-path">Formula alone · 0 → 0</p><p class="c43-path">Recorded plan · 0 → pole</p></div>
+<p class="c43-description">The plan remembered the division in the first step. It withheld the number even though the simplified formula would return zero.</p></div>
+</section><section data-c43-result="minimum" aria-labelledby="c43-minimum">
+<div><div class="c43-tag">Machine limit</div><h3 id="c43-minimum" data-c43-summary>The answer fits, but a step fails</h3>
+<div class="c43-spec">Two steps · x = −2¹²⁷</div><p class="c43-start">This is the smallest signed 128-bit integer. Its reciprocal needs a positive denominator of 2¹²⁷. The largest positive integer in this format is one less.</p></div>
+<div><div class="c43-trace"><p class="c43-path">Formula alone · −2¹²⁷ → −2¹²⁷</p><p class="c43-path">Recorded plan · original steps → overflow</p></div>
+<p class="c43-description">Outside the certified range, the plan used the original steps. The first reciprocal exists mathematically, but the machine cannot store it in the required form.</p></div>
+</section><section data-c43-result="holes" aria-labelledby="c43-holes">
+<div><div class="c43-tag">Two holes</div><h3 id="c43-holes" data-c43-summary>Same formula, different gaps</h3>
+<div class="c43-spec">Eight steps · a different program</div><p class="c43-start">This longer sequence also simplifies to “return x”. This time zero works. Earlier divisions rule out two other inputs.</p></div>
+<div><div class="c43-trace"><p class="c43-path">Recorded plan · 0 → 0</p><p class="c43-path">Recorded plan · 1/2 → pole · 1/3 → pole</p></div>
+<p class="c43-description">The program also refused 2/4. That is another way to write 1/2, so it adds no new hole. The missing inputs belong to the sequence of steps.</p></div>
+</section></div>
+<p class="c43-guide">“Formula alone” shows what would happen if we simply returned the input. “Recorded plan” shows the checked result in the study. A pole marks division by zero. Overflow means a calculation exceeded the available number range.</p>
+</section>
+<section id="controls" class="rec-pair"><div id="primitive43"><div class="kicker">Study 1 · Single rules</div>
+<h2>What did the machine fit?</h2>
+<p>It received exact pairs of numbers and a family of possible rules, <strong>y = (ax + b)/(cx + d)</strong>. It fitted the four coefficients. In one case the rule was <strong>12/x</strong>. Check it by hand. At 5 the answer is 12/5. At zero the denominator vanishes.</p>
+<p>Of 91 observation attempts, 69 were accepted. The rest included 12 inconsistencies, three invalid inputs and seven overflows. Repeated observations can count more than once.</p>
+<details><summary>Why only 44 values in 74 evaluation attempts?</summary>
+<p>Two inputs were invalid, nine requests lacked evidence, three hit poles and 16 overflowed. Four overflows occurred even though the final answer could fit. These cases deliberately tested refusals. The fraction of returned values cannot measure prediction accuracy.</p></details></div>
+<div id="program43"><div class="kicker">Study 2 · Programs</div>
+<h3>What did the compiler keep?</h3>
+<p>In a separate check, 64 observations supplied the evidence for 16 fitted rule instances. The study combined rules into 17 programs. The compiler produced a plan for 12 and kept only the original steps for the remaining 5.</p>
+<p>Each plan retained a formula, the inputs excluded by intermediate divisions and a bound for safe arithmetic. Outside that bound, the original steps decided the result.</p>
+<details><summary>Can a visible denominator hide other holes?</summary>
+<p>A seven-step program reduced to (2x + 1)/(x + 2). Its final denominator rules out −2. Earlier steps also ruled out −1 and 0. The study recorded poles at all three inputs.</p></details></div></section>
+<section id="cost43"><h2 id="cost">How often could the machine skip the steps?</h2>
+<p>Only <strong>48 of 118 program queries</strong> used the shortcut within its certified range. Across the 91 queries with a plan, every result agreed with the original steps, including refusals. That total includes calls that went back to the original steps and inputs rejected before evaluation.</p>
+<details id="c43-count-detail"><summary>Account for all 118 queries</summary>
+<ol class="c43-counts">
+<li data-c43-route="certified"><strong>48 within the certified range</strong> · 36 values and 12 poles.</li>
+<li data-c43-route="fallback"><strong>38 returned to the original steps</strong> · 12 values, three poles and 23 overflows.</li>
+<li data-c43-route="rejected"><strong>5 rejected during input normalization</strong> · three invalid coordinates and two overflows.</li>
+<li data-c43-route="unavailable"><strong>27 without a plan</strong> · the original steps gave 15 values, one pole and 11 overflows.</li>
+</ol>
+<p>The first three rows give 48 + 38 + 5 = 91 plan comparisons. The 27 unavailable cases contribute no comparison. The 91 attempts to supply observations in the first study are a separate count.</p></details></section>
+<section class="rec-pair" id="limits43"><div><div class="kicker">Same information</div>
+<h2>Could a conventional method do this?</h2>
+<p><strong>Yes.</strong> Ordinary interpolation given the same observations and family matched the rule fitting. An ordinary compiler given the same information matched the program results. The family, compiler and checked arithmetic were supplied.</p>
+<p>A rule that fits the observed pairs can still give the wrong answer for a new source.</p></div>
+<div><h3>Is a shortcut faster?</h3>
+<p>These checks compared results. They did not measure the cost of acquiring the rules, preparing a plan or executing it. The query counts alone cannot establish a saving in time or energy.</p>
+<p>This research record leaves public software at version 0.1.0.</p></div></section>
+<section class="rec-pair" id="evidence"><div><div class="kicker">Evidence and scope</div>
+<h2>What was checked?</h2>
+<p>Native and WebAssembly runs agreed on the same cases. The 13 single-rule cases produced 178 records in 5,376 words of output. The program study produced 169 records in 6,640 words. Running the cases twice does not double the sample.</p>
+<p class="c43-note">The public check covers selected cases and counts. Separate checks within the project compared the mathematics and the limits of the machine arithmetic. No external replication is claimed.</p></div>
+<div><h3>Inspect the evidence</h3><nav class="rec-more" aria-label="Evidence"><a href="catalog/cycle43.json">Selected data ↗</a><a href="docs/reproduction.md.html">Check locally</a></nav>
+<details open><summary>Internal evidence · SHA-256</summary><p>These four fingerprints identify the underlying files. Comparing them with the originals requires access to those files.</p><ul class="c43-hashes"><li>Fitting single rules and checking their limits<code>c6e292ebd2c7b379a5a931dbeb4088e71514e3948afce7626d8064cdd20ac666</code></li><li>Single rules · internal exact and portability checks<code>f2c440dc0ae1acd2a8d587d33d4c92ae8fd5aedc5953db2da83398b8c28a6429</code></li><li>Combining rules and preserving exclusions<code>4da68c4127944ef0681d291cf0ac0009c5c292b3c7bbd3936c4b4e1c0cf4d23f</code></li><li>Programs · internal exact and portability checks<code>1c0afea91e4da309576ee0518343fe9ceeac663ba6af12b2ca0342ee65cf701b</code></li></ul></details></div></section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>How much work would the shortcut save after paying to fit the rules, check the plan and handle exceptions?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-42.html#walkthrough">← Cycle 42 · Capture and bond changes</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/site-record.md.html">Verify this edition</a><a href="updates.html#cycle-43">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-43.1</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

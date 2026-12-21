@@ -2,15 +2,15 @@
 
 # SOUL Research
 
-## New in the research record · Cycle 42
+## New in the research record · Cycle 43
 
-**[Can a faster reaction change more bonds?](https://yochaiak.github.io/soul-research/cycle-42.html)** In the model, a faster route shortened the wait in all 135 comparisons where its rate increased. It also caused more bond changes in 73 of them. Whether the finished product could be collected quickly made the difference.
+**[When does a shortcut change the answer?](https://yochaiak.github.io/soul-research/cycle-43.html)** Turn −1/2 upside down twice and you get −1/2 back. Skip those two steps at zero and you would give an answer where none exists. The checked shortcut kept that refusal.
 
-[Explore the results](https://yochaiak.github.io/soul-research/cycle-42.html#walkthrough) · [Selected measurements](catalog/cycle42.json) · [Cycle 41 energy](cycle-41.html#walkthrough) · [Cycle 40 identity](cycle-40.html#walkthrough) · [Cycle 39 sharing](cycle-39.html#walkthrough) · [Cycle 38 reuse](cycle-38.html#walkthrough) · [Cycle 37 queries](cycle-37.html#walkthrough) · [Cycle 36 groups](cycle-36.html#walkthrough) · [Cycle 35 queries](cycle-35.html#walkthrough) · [Cycle 34 plans](cycle-34.html#walkthrough) · [Cycle 33 storage](cycle-33.html#walkthrough) · [Cycle 32 execution](cycle-32.html#walkthrough) · [Cycle 31 prediction](cycle-31.html#walkthrough) · [Cycle 30 shortcuts](cycle-30.html#walkthrough) · [Cycle 29 steps](cycle-29.html#walkthrough) · [Cycle 28 signs](cycle-28.html#walkthrough) · [Cycle 27 assignment](cycle-27.html#walkthrough) · [Cycle 26 memory](cycle-26.html#walkthrough) · [Cycle 25 routes](cycle-25.html#walkthrough) · [Cycle 24 costs](cycle-24.html#cost) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
+[Explore the results](https://yochaiak.github.io/soul-research/cycle-43.html#walkthrough) · [Selected cases](catalog/cycle43.json) · [Cycle 42 capture](cycle-42.html#walkthrough) · [Cycle 41 energy](cycle-41.html#walkthrough) · [Cycle 40 identity](cycle-40.html#walkthrough) · [Cycle 39 sharing](cycle-39.html#walkthrough) · [Cycle 38 reuse](cycle-38.html#walkthrough) · [Cycle 37 queries](cycle-37.html#walkthrough) · [Cycle 36 groups](cycle-36.html#walkthrough) · [Cycle 35 queries](cycle-35.html#walkthrough) · [Cycle 34 plans](cycle-34.html#walkthrough) · [Cycle 33 storage](cycle-33.html#walkthrough) · [Cycle 32 execution](cycle-32.html#walkthrough) · [Cycle 31 prediction](cycle-31.html#walkthrough) · [Cycle 30 shortcuts](cycle-30.html#walkthrough) · [Cycle 29 steps](cycle-29.html#walkthrough) · [Cycle 28 signs](cycle-28.html#walkthrough) · [Cycle 27 assignment](cycle-27.html#walkthrough) · [Cycle 26 memory](cycle-26.html#walkthrough) · [Cycle 25 routes](cycle-25.html#walkthrough) · [Cycle 24 costs](cycle-24.html#cost) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
 
-[Research edition · record-42.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research edition · record-43.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 42. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 43. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
@@ -97,7 +97,7 @@ Across 256 fresh worlds, 1,536 of 1,536 original outlets matched the target. Shu
 
 ## Verify locally
 
-[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–42. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
+[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–43. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
 
 Run the complete offline suite with Python 3.11+ and Node 24 using `python3.11 -B tools/check.py`. It replays the remapped Engine module against 552 native trials, rebuilds the lab, checks saved receipts and repeats the material study.
 

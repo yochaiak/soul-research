@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 42** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Cycle 41](../cycle-41.html) · [Cycle 42](../cycle-42.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 43** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Cycle 41](../cycle-41.html) · [Cycle 42](../cycle-42.html) · [Cycle 43](../cycle-43.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -171,3 +171,9 @@ The future comparison excludes earlier costs. Moving the switch, sensing, waitin
 [Cycle 42](../cycle-42.html#controls) compares modeled completion times and weighted bond changes. A separate model requires release before capture and can make both measures worse. An ordinary preparation with the same available structure and the same rules gives identical conditional results. The calculations establish no overall cost advantage.
 
 Bond counts cannot establish energy use. A separate hypothetical case requiring release before collection loses on both time and bond changes. The physical costs of forming, retaining and using the structure remain unknown.
+
+## When can we leave out a step?
+
+[Cycle 43](../cycle-43.html#controls) checks whether a shorter program preserves the answers and refusals of the original steps. Only 48 of 118 requests took the certified shortcut. Conventional interpolation and compilation with the same information matched the respective results. Native and WebAssembly runs repeated the same cases.
+
+Only 48 of 118 program queries used the certified shortcut. Some inputs required the original steps, some failed before evaluation and 27 had no compiled plan. The study did not measure speed.
