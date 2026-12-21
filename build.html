@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
 <title>Develop with SOUL · SOUL</title><meta name="description" content="Run a local Rust client, inspect its predictions and make your first contribution to SOUL."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Develop with SOUL · SOUL"><meta property="og:description" content="Run a local Rust client, inspect its predictions and make your first contribution to SOUL."><meta property="og:image" content="art/soul-engine.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="build.css"><script defer src="common.js"></script><script defer src="build.js"></script></head><body>
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="build.css"><script defer src="common.js"></script><script defer src="build.js"></script><link rel="stylesheet" href="record-latest.css"></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html" aria-current="page">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main"><div class="dv-root">
@@ -43,6 +43,12 @@
     </div>
     <figcaption id="dv-explain">A mathematical illustration of the Rust example. Its rule assumes a polynomial of degree at most two.</figcaption>
   </figure>
+</section>
+<section class="wrap new-record" id="release-candidate" aria-labelledby="candidate-title">
+<p class="kicker">Engine pre-release</p><h2 id="candidate-title">Run exact projective examples.</h2>
+<p>SOUL Engine 0.2.0-rc.1 adds exact projective acquisition, bounded ordered execution and conditional inquiry in the Rust library. Stable Engine 0.1.0 remains available above.</p>
+<div class="actions03"><a class="action" href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.1">Download and verify 0.2.0-rc.1 ↗</a><a class="plainact" href="lab/calibrated.html">Run calibrated inquiry in your browser ↗</a></div>
+<p>The published source builds offline with Rust 1.97.1. The legacy WebAssembly interface binary is unchanged. The new examples use their own WebAssembly modules.</p>
 </section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">
   <div class="dv-introduction">

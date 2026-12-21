@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Calibrated inquiry · SOUL Engine</title>
+<link rel="stylesheet" href="calibrated.css">
+<script defer src="calibrated.js"></script>
+</head>
+<body>
+<main>
+<nav><a href="../build.html#release-candidate">Engine</a> <a href="../updates.html#study-49">Cycle 49</a></nav>
+<h1>Can the same question work in new coordinates?</h1>
+<p>Run the exact WebAssembly fixture published with SOUL Engine 0.2.0-rc.1. It learns four donor laws and independently checks two target calibrations.</p>
+<section aria-labelledby="run-title">
+<h2 id="run-title">Compare the two calibrations</h2>
+<button type="button" id="run">Run the WebAssembly fixture</button>
+<p id="status" role="status">Ready.</p>
+<div id="controls" hidden>
+<label for="calibration">Target coordinates</label>
+<select id="calibration"><option value="0">First calibration</option><option value="1">Second calibration</option></select>
+<dl id="coordinates"></dl>
+<div class="scroll"><table><caption>Actual conditional matches at the transported query</caption><thead><tr><th scope="col">Target operation</th><th scope="col">Finite response</th></tr></thead><tbody id="outputs"></tbody></table></div>
+<p id="control"></p>
+</div>
+</section>
+<p>The fixture supplies a finite closed vocabulary and exact input pairs. A matching response guides inquiry. It cannot establish a new operation's full rule or its authorization.</p>
+<noscript><p>The published source includes a native reproduction in <code>examples/calibrated-roster</code>.</p></noscript>
+</main>
+</body>
+</html>
