@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 28,
+  "latest_cycle": 29,
   "record": [
     {
       "cycle": 11,
@@ -428,6 +428,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "e0bf2348be87b4db385367fed74d3accc8507b2f756c4711d24e0302bb35ea68"
+    },
+    {
+      "cycle": 29,
+      "source": "catalog/cycle29.json",
+      "page": "cycle-29.html",
+      "question": "When does a shorter calculation take longer?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "4002ee0dd37de07ca94448e97bf2c75d825fe504a3db5528189c789862c7a081"
     }
   ]
 }

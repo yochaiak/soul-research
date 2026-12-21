@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 29 · When does a shorter calculation take longer? · SOUL</title><meta name="description" content="Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 29 · When does a shorter calculation take longer? · SOUL"><meta property="og:description" content="Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk29.css"><script defer src="walk29.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="docs/ARCHITECTURE.md">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="README.md">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="README.md" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s29">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a aria-current="page" href="cycle-29.html">Cycle 29</a></nav>
+<header class="c29-top">
+<div class="kicker">Cycle 29 · 21 Dec 2026 · Recorded study</div>
+<h1>When does a shorter calculation take longer?</h1>
+<p class="rec-lead">Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Compare the costs ↓</a><a href="#cost">Count the operations</a><a href="#controls">Check all 48 worlds</a><a href="#evidence">Inspect the evidence</a></nav>
+</header>
+<section id="walkthrough" aria-labelledby="c29-title">
+<div class="c29-cap"><h2 id="c29-title">Does the right history help?</h2><span>Recorded replay · two groups</span></div>
+<p class="c29-intro">Each request asks the machine to apply 19 transformations in order to a list of numbers. It can apply them one by one or combine neighbors and remember useful combinations. Here, six earlier requests built a catalog. The researchers then gave each version the same eight new requests.</p>
+<p class="c29-intro">Compare the last four. A swap gives the machine a history meant for a different sequence. Switch groups to see whether the apparent saving held up in a fresh world.</p>
+<div class="c29-controls" data-c29-controls role="group" aria-label="Choose a recorded group" hidden><button type="button" data-c29-view="primary" aria-controls="c29-output">First group</button><button type="button" data-c29-view="replication" aria-controls="c29-output">Replication</button></div>
+<div class="c29-sr" role="status" aria-atomic="true" id="c29-announcement"></div>
+<div id="c29-output"><section data-c29-result="primary" aria-labelledby="c29-primary">
+<div class="c29-readout">
+<div class="c29-tag">First group · Compared with a swap</div>
+<h3 data-c29-summary id="c29-primary">Matching saved 322 units.</h3>
+<p>For the last four requests, a matching history cost less than either a swapped or a shuffled history. Keeping the catalog fixed cost less than all three.</p>
+<div class="c29-whole"><div class="c29-tag">All 14 requests · work units</div>
+<div><span>Matching</span><b>63,327</b></div>
+<div><span>Direct</span><b>7,000</b></div></div>
+</div>
+<div class="c29-plot">
+<div class="c29-tag">Last four requests · lower is better</div>
+<ul aria-label="Modeled work units for each method"><li data-c29-method="matched" data-units="18907">
+<span>Matching history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="18907" height="10"/></svg>
+<strong>18,907</strong></li><li data-c29-method="crossed" data-units="19229">
+<span>Swapped history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="19229" height="10"/></svg>
+<strong>19,229</strong></li><li data-c29-method="shuffled" data-units="19197">
+<span>Shuffled history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="19197" height="10"/></svg>
+<strong>19,197</strong></li><li data-c29-method="equal" data-units="20079">
+<span>Equal priority</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="20079" height="10"/></svg>
+<strong>20,079</strong></li><li data-c29-method="frozen" data-units="17664">
+<span>Frozen catalog</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="17664" height="10"/></svg>
+<strong>17,664</strong></li><li data-c29-method="direct" data-units="2000">
+<span>Direct calculation</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="2000" height="10"/></svg>
+<strong>2,000</strong></li></ul>
+<div class="c29-axis">Linear scale · 0 to 21,000 work units</div>
+</div></section><section data-c29-result="replication" aria-labelledby="c29-replication">
+<div class="c29-readout">
+<div class="c29-tag">Replication · Compared with a swap</div>
+<h3 data-c29-summary id="c29-replication">Matching cost 113 more units.</h3>
+<p>For the last four requests, a matching history cost more than either a swapped or a shuffled history. Keeping the catalog fixed cost less than all three.</p>
+<div class="c29-whole"><div class="c29-tag">All 14 requests · work units</div>
+<div><span>Matching</span><b>64,397</b></div>
+<div><span>Direct</span><b>7,000</b></div></div>
+</div>
+<div class="c29-plot">
+<div class="c29-tag">Last four requests · lower is better</div>
+<ul aria-label="Modeled work units for each method"><li data-c29-method="matched" data-units="18715">
+<span>Matching history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="18715" height="10"/></svg>
+<strong>18,715</strong></li><li data-c29-method="crossed" data-units="18602">
+<span>Swapped history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="18602" height="10"/></svg>
+<strong>18,602</strong></li><li data-c29-method="shuffled" data-units="18418">
+<span>Shuffled history</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="18418" height="10"/></svg>
+<strong>18,418</strong></li><li data-c29-method="equal" data-units="19456">
+<span>Equal priority</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="19456" height="10"/></svg>
+<strong>19,456</strong></li><li data-c29-method="frozen" data-units="17174">
+<span>Frozen catalog</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="17174" height="10"/></svg>
+<strong>17,174</strong></li><li data-c29-method="direct" data-units="2000">
+<span>Direct calculation</span>
+<svg viewBox="0 0 21000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c29-fill" width="2000" height="10"/></svg>
+<strong>2,000</strong></li></ul>
+<div class="c29-axis">Linear scale · 0 to 21,000 work units</div>
+</div></section></div>
+<p class="c29-guide">Each panel shows world 1 from its own higher-order group, with two numbers per vector and request sequence A. The bars count modeled work, including moving and checking data. Switching views reads recorded results. It does not run a new trial.</p>
+<details class="c29-guide"><summary>What do equal priority and a frozen catalog test?</summary>
+<p>Both start with the same catalog as the matching run. With equal priority, a stored match loses its head start over other combinations. Changing that priority changed the grouping of 4 of the last four requests in the first example and 3 of four in the replication. A frozen catalog keeps all its original entries without replacing them. The direct method skips the catalog entirely.</p></details>
+</section>
+
+<section id="cost" class="rec-pair">
+<div><div class="kicker">Separate study · arithmetic</div><h2>Fewer operations, more CPU time</h2>
+<p>Can a machine reuse a sequence of arithmetic steps on new numbers? The researchers supplied the identity, a way to match input roles, the planning algorithms and a rule for choosing among them. The machine saved recipes from its earlier work. It calculated every new numerical value afresh.</p>
+<p>In one batch, only part of each problem overlapped earlier work. Combining pieces of earlier recipes reduced the operation count against the joint binary method.</p>
+<table><caption>Partial batch · arithmetic operations</caption><thead><tr><th scope="col">Method</th><th scope="col">Four inputs</th><th scope="col">Six inputs</th></tr></thead><tbody><tr class="accent"><th scope="row">Earlier recipes</th><td>633</td><td>1,572</td></tr><tr><th scope="row">Joint binary method</th><td>751</td><td>2,587</td></tr></tbody></table>
+<details><summary>Which pieces came from experience?</summary>
+<p>In the partial batch, 4 of 6 outputs in the smaller design and 7 of 10 in the larger used intermediate steps from two distinct earlier computations. In the full batch the corresponding counts were 4 of 6 and 8 of 10.</p>
+<p>For the full batch a conventional planner using only the current request matched both totals of 508 and 1,320 steps. The unrelated and short batches showed no reduction against the joint binary method. A conventional planner with the same history could use the same stored recipes.</p></details></div>
+<div><h3>What did finding a recipe cost?</h3>
+<p>The whole run includes the earlier work and four later batches. The machine had to search for reusable steps, assemble them and pay for searches that failed. Both designs took longer than their best fixed conventional method.</p>
+<table><caption>All requests · median CPU time in milliseconds</caption><thead><tr><th scope="col">Method</th><th scope="col">Four inputs</th><th scope="col">Six inputs</th></tr></thead><tbody><tr class="accent"><th scope="row">Earlier recipes</th><td>14.779</td><td>71.114</td></tr><tr><th scope="row">Fastest conventional</th><td>1.366</td><td>28.936</td></tr><tr><th scope="row">Reuse disabled</th><td>4.835</td><td>34.105</td></tr><tr><th scope="row">Free selection¹</th><td>2.295</td><td>18.240</td></tr></tbody></table>
+<p class="c29-small">The fastest conventional method cached current terms with OpenSSL for four inputs. For six, it built shared steps from the current request alone. The timing comparison used 15 methods and three rotations per method on two fixed, disclosed designs.</p>
+<p class="c29-small">¹ Free selection charges for the earlier work but leaves out the current search and assembly. Only the larger design would beat its conventional comparison under that assumption. The measured method paid both costs.</p>
+<aside>These designs did not progress to a fresh numerical cohort. The operation counts and CPU times answer different questions and use different baselines.</aside></div>
+</section>
+
+<section id="controls" class="rec-pair">
+<div><div class="kicker">Back to the replay · all 48 worlds</div><h2>Different histories left different traces</h2>
+<p>Two internal groups each had 12 worlds in the pair panel and 12 in the higher-order panel. The researchers compared matching, swapped and shuffled histories. The pair panel showed an early benefit in both groups over the first two requests.</p>
+<p>The test required at least 5% average savings on the last four requests against both controls, with both lower confidence limits above zero. All four panels missed that target. The second higher-order panel had positive lower limits, yet both average savings were below 1%.</p>
+<table><caption>Last four requests · average work saved and 95% interval, in percent</caption><thead><tr><th scope="col">Panel</th><th scope="col">Vs swapped</th><th scope="col">Vs shuffled</th></tr></thead><tbody><tr class="accent"><th scope="row">Pairs · first group</th><td>+0.758% [−0.334, 1.597]</td><td>+0.280% [−0.740, 1.256]</td></tr><tr><th scope="row">Pairs · replication</th><td>−0.073% [−1.119, 1.032]</td><td>−0.998% [−1.939, 0.084]</td></tr><tr><th scope="row">Higher order · first group</th><td>+0.272% [−0.699, 1.293]</td><td>−0.855% [−2.008, 0.129]</td></tr><tr><th scope="row">Higher order · replication</th><td>+0.772% [0.025, 1.445]</td><td>+0.661% [0.036, 1.291]</td></tr></tbody></table>
+<p class="c29-small">Positive values favor matching. The researchers averaged both request sequences within each world and used 20,000 paired bootstrap resamples of whole worlds. Each row represents 12 worlds.</p>
+<details><summary>What persisted?</summary><p>Across 384 paired histories, the local states stayed distinct through eight shared requests. A new combination could itself contain earlier combinations. Changing when stored matches became available changed which steps were grouped together. An ordinary priority queue can implement the same supplied scheduling rule.</p>
+<p>The pair panels each passed 2 of 17 criteria. The higher-order panels passed 3 and 4. Every required comparison over the entire history failed, as did the checks for an advantage after a revision. These tests show memory and a change in behavior. They leave an overall learning advantage unproven.</p></details></div>
+<div><h3>Why did direct calculation win?</h3>
+<p>The machine needed to return just one vector per request. Combining transformations meant moving and checking a whole matrix even when a stored match was available. Direct calculation could work on the vector throughout.</p>
+<table><caption>Same requested outputs · CPU time in milliseconds</caption><thead><tr><th scope="col">Method</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">Direct application</th><td>59.087</td><td>60.216</td></tr><tr><th scope="row">Fixed prefix tree</th><td>105.243</td><td>105.015</td></tr><tr><th scope="row">Adaptive prefix tree</th><td>171.365</td><td>168.352</td></tr><tr><th scope="row">Local rule with a priority queue</th><td>268.108</td><td>271.335</td></tr><tr><th scope="row">Global parser</th><td>373.094</td><td>376.130</td></tr></tbody></table>
+<p class="c29-small">These CPU times come from a separate software comparison. Each method returned the same 1,344 requested outputs per group. The five timing rounds repeated the workload.</p>
+<details><summary>A lower bound on modeled work</summary>
+<p>For a vector of width <i>d</i>, the study charged at least <span class="c29-formula">13d²</span> units per merge. One direct application cost <span class="c29-formula">4d² + d</span>. Both paths paid for a final application. Across 18 merges, the local path therefore had at least <span class="c29-formula">18(9d² − d)</span> extra units to pay.</p>
+<p>For widths 2, 4 and 8 the minimum extra costs predicted before grading were 612, 2,520 and 10,224 units. The smallest observed gaps were 1,550, 8,294 and 51,470. This bound applies to the specified accounting, 19 transformations and one requested vector. It makes no prediction about hardware energy or elapsed time.</p></details></div>
+</section>
+
+<section class="rec-pair" id="evidence">
+<div><div class="kicker">Evidence and limits</div><h2>How to read the counts</h2>
+<p>The arithmetic record contains 2,691 repeated scalar checks and 596,715 checks of individual computation steps. The separate local study checked 13,536 vector results and their modeled costs across 48 worlds. Repeated checks do not increase the number of worlds.</p>
+<p>The local checker compares published counts, costs and the two recorded examples. The underlying traces and grading tools remain private. Both independent checks were internal. External reproduction remains open.</p>
+<nav class="rec-more"><a href="catalog/cycle29.json">Recorded measurements ↗</a><a href="docs/reproduction.md">Check locally</a></nav></div>
+<div><details open><summary>Verification across repeated work</summary>
+<p>The 2,691 arithmetic output checks cover 2,340 target results, 324 ordinary source results and 27 shared source results. The team checked 596,715 executed arithmetic steps. The 99 distinct plan records include proposed plans.</p>
+<p>The local study checked 13,536 vector outputs with cost records, 10,752 conventional outputs with full costs and 13,440 software outputs across five methods. These checks reuse the same worlds.</p></details>
+<details><summary>Internal evidence · SHA-256</summary><p>These fingerprints identify the records checked within the project. Access to the original records is required to verify their contents independently. Both groups were run internally.</p><ul class="c29-hashes"><li>Arithmetic reuse report<code>efff6fc92289f7320cd039a3b7b7d99a356c0847483548ad9c9d716ffa6f6631</code></li><li>Operation counts and CPU measurements<code>1f65cc3348fc0a6e2de34b8aa1a778bba43013a03f4262a63a31fb455f6d3c47</code></li><li>Arithmetic profiles and cost accounting<code>1d65835e9f00b7f2a39fbf15835db6ceee618d03341d69c8d3cf28672de06212</code></li><li>Local composition protocol<code>d45d85f22e8f9914aa3958b7a7e2db5c6b2c8c8b57a9303c70ec9a675331b02b</code></li><li>Cohort commitments<code>e887cc8678e8208f507904592db3b0619e4570cc868c5e2fa45656a2463802cf</code></li><li>Sealed trace inventory<code>86345f30237477ca5b750a405a944625c2bfb80ea2e4f62c21b423931db24104</code></li><li>Lower bound on modeled work<code>6e52dbd7982eac8a00ee1c63b02a121010fc28c81e91b9cdabe06e3652a1dc70</code></li><li>First internal cohort check<code>5ca0b11e3646bd2b93636450a066f491f4fe5857c722a4256211360c1b0ddc52</code></li><li>Second internal cohort check<code>af23775ae32f04519e5df002a93249cb8a746a877e8f22b4a8c1d82f0d279101</code></li><li>Lower bound verification<code>748b7ed15fde52849e3aefb690f941b3975c04ef0294edd33f8ca251b83dd9c8</code></li><li>Local composition report<code>5351756f632ca7a63481e400528dec550623fb1c4ba62b11ecdef4c27da04941</code></li></ul></details></div>
+</section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Can the cost of choosing what to reuse fall below the work that reuse saves?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-28.html#walkthrough">← Cycle 28 · Following the signs</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/site-record.md">Verify this edition</a><a href="updates.html#cycle-29">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
+<div><b>Participate</b><a href="README.md">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-29.1</span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

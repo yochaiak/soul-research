@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 28** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 29** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -87,3 +87,9 @@ All three full histories cost more than the strongest conventional alternatives.
 [Cycle 28](../cycle-28.html#controls) compared two output requirements in a separate arithmetic study. A saving in local operations depends on what must be returned. The polynomial study used two disclosed histories. Including the original work, the grouped proof took 1.800 and 4.919 ms of CPU. Starting over took 3.271 and 15.354 ms. Conventional reuse took 1.407 and 4.311 ms.
 
 The two batches were designed to complement each other. The same proof algorithm was available to a conventional solver. The cost test failed at both degrees and the study stopped before fresh trials.
+
+## Counting work and measuring time
+
+[Cycle 29](../cycle-29.html#controls) reports a separate study of local composition. Keep its modeled work separate from the measured CPU times in each experiment. For the two arithmetic profiles the complete reuse procedure took 14.779 and 71.114 ms of CPU. The strongest fixed conventional methods took 1.366 and 28.936 ms. The comparison of step counts used a different ordinary algorithm.
+
+Neither arithmetic profile advanced to a fresh numerical cohort. The separate local study missed its full criteria in all four panels. Timing and modeled work are different measurements. No hardware energy was measured.

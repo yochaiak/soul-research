@@ -1,0 +1,1023 @@
+{
+  "id": 29,
+  "date": "2026-12-21",
+  "question": "When does a shorter calculation take longer?",
+  "status": "Recorded · fewer operations, higher total CPU cost",
+  "scope": "Two disclosed arithmetic profiles. A separate study of local composition used two internal groups of 24 generated worlds, with 12 worlds per panel.",
+  "finding": "Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.",
+  "example": "For four inputs, an earlier recipe cut the partial batch from 751 steps to 633. Across the whole workload the reuse procedure took 14.779 ms of CPU. The fastest conventional comparison took 1.366 ms. The two comparisons use different baselines.",
+  "method": "The team supplied the arithmetic identity, mapping between inputs, planners and selection rule. Earlier tasks provided recipes for intermediate products. Each new numerical answer was computed afresh. Ordinary algorithms could also reuse that information.",
+  "limitation": "Neither arithmetic profile advanced to a fresh numerical cohort. The separate local study missed its full criteria in all four panels. Timing and modeled work are different measurements. No hardware energy was measured.",
+  "next": "Can the cost of choosing what to reuse fall below the work that reuse saves?",
+  "reproduction": "The local checker compares published counts, costs and the two recorded examples. The underlying traces and grading tools remain private. Both independent checks were internal. External reproduction remains open.",
+  "denominator": "The arithmetic record contains 2,691 repeated scalar checks and 596,715 checks of individual computation steps. The separate local study checked 13,536 vector results and their modeled costs across 48 worlds. Repeated checks do not increase the number of worlds.",
+  "comparators": "For the two arithmetic profiles the complete reuse procedure took 14.779 and 71.114 ms of CPU. The strongest fixed conventional methods took 1.366 and 28.936 ms. The comparison of step counts used a different ordinary algorithm.",
+  "metrics": {
+    "arithmetic": {
+      "scope": "Two fixed disclosed designs, fifteen modes, three rotations. Repeated checks, no prospective numerical cohort.",
+      "unique_plan_records": 99,
+      "distinct_numeric_vectors": 12,
+      "checks": {
+        "target": 2340,
+        "ordinary_source": 324,
+        "nodes": 596715,
+        "shared_source": 27
+      },
+      "profiles": [
+        {
+          "profile": "q4-p6-e64-m1024",
+          "ordinary_nodes": [
+            749,
+            751,
+            749,
+            261
+          ],
+          "acquired_nodes": [
+            508,
+            633,
+            749,
+            261
+          ],
+          "full_current_only_basis": 508,
+          "composition_rows": [
+            [
+              6,
+              6,
+              4
+            ],
+            [
+              6,
+              5,
+              4
+            ],
+            [
+              6,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "whole_cpu_ms": {
+            "OpenSSL-cache": 1.366,
+            "acquired-DAG": 14.779,
+            "free-selection-DAG": 2.295,
+            "capture-disabled": 4.835
+          },
+          "strongest_fixed": "OpenSSL-cache"
+        },
+        {
+          "profile": "q6-p10-e128-m4096",
+          "ordinary_nodes": [
+            2583,
+            2587,
+            2587,
+            563
+          ],
+          "acquired_nodes": [
+            1320,
+            1572,
+            2587,
+            563
+          ],
+          "full_current_only_basis": 1320,
+          "composition_rows": [
+            [
+              10,
+              10,
+              8
+            ],
+            [
+              10,
+              9,
+              7
+            ],
+            [
+              10,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "whole_cpu_ms": {
+            "current-basis": 28.936,
+            "acquired-DAG": 71.114,
+            "free-selection-DAG": 18.24,
+            "capture-disabled": 34.105
+          },
+          "strongest_fixed": "current-basis"
+        }
+      ],
+      "node_order": [
+        "full",
+        "partial",
+        "unrelated",
+        "short"
+      ],
+      "composition_columns": [
+        "target count",
+        "used pairs",
+        "among used, intermediate nodes from different source traces"
+      ],
+      "comparison": "Current requests plus source. Ordinary binary for node count, strongest fixed implementation for CPU. Free selection omits current lookup and construction only. Conventional reuse has the same inputs."
+    },
+    "composition": {
+      "scope": "Two internally run cohorts, 24 worlds each, 12 per panel. Counterbalanced timing rounds are repeated work, not sample size.",
+      "units": "Modeled events. Savings are paired whole-world percent against the stated control. Triples show means and reported 95% bootstrap limits. No hardware energy.",
+      "combined_checks": {
+        "equalPrimitiveInventoryGroups": 864,
+        "identicalRevisionPrefixes": 96,
+        "guaranteedNoncommutingPrimitiveChecks": 48,
+        "exactContactProposalChecks": 640344,
+        "exactCompoundBirthChecks": 102220,
+        "exactOrderedIntervalProductFusions": 243648,
+        "exactLosingContactChecks": 396696,
+        "exactFullPhysicalCostChecks": 13536,
+        "exactFreshVectorOutputs": 13536,
+        "exactTransportEntryHopChecks": 44702984,
+        "exactContactProposalBoundAndGeometryChecks": 13536,
+        "exactPreviouslyStoredProductHitChecks": 76934,
+        "exactCompleteMaterialEpisodes": 1776,
+        "exactSiteCatalogPermutationCharges": 96,
+        "exactPaidResetCapacityAndStateChecks": 96,
+        "exactOrdinaryOutputAndFullCostChecks": 10752,
+        "exactOrdinaryOptimalKnownSegmentChecks": 5376,
+        "exactHeldCatalogSameOutputs": 1056,
+        "exactCommonFutureMaterialStateChecks": 3072,
+        "heldCatalogRateScheduleComparisons": 288,
+        "exactTaskOnlyTaggedVectorOutputs": 13440,
+        "equalDirectedPairInventoryGroups": 432
+      },
+      "cohorts": {
+        "primary": {
+          "official_checks": {
+            "equalPrimitiveInventoryGroups": 432,
+            "identicalRevisionPrefixes": 48,
+            "guaranteedNoncommutingPrimitiveChecks": 24,
+            "exactContactProposalChecks": 320171,
+            "exactCompoundBirthChecks": 50829,
+            "exactOrderedIntervalProductFusions": 121824,
+            "exactLosingContactChecks": 198347,
+            "exactFullPhysicalCostChecks": 6768,
+            "exactFreshVectorOutputs": 6768,
+            "exactTransportEntryHopChecks": 22372512,
+            "exactContactProposalBoundAndGeometryChecks": 6768,
+            "exactPreviouslyStoredProductHitChecks": 38701,
+            "exactCompleteMaterialEpisodes": 888,
+            "exactSiteCatalogPermutationCharges": 48,
+            "exactPaidResetCapacityAndStateChecks": 48,
+            "exactOrdinaryOutputAndFullCostChecks": 5376,
+            "exactOrdinaryOptimalKnownSegmentChecks": 2688,
+            "exactHeldCatalogSameOutputs": 528,
+            "exactCommonFutureMaterialStateChecks": 1536,
+            "heldCatalogRateScheduleComparisons": 144,
+            "exactTaskOnlyTaggedVectorOutputs": 6720,
+            "equalDirectedPairInventoryGroups": 216
+          },
+          "bounds": {
+            "2": {
+              "queries": 2256,
+              "direct": 500,
+              "minimum_excess": 1550,
+              "lower_bound": 612
+            },
+            "4": {
+              "queries": 2256,
+              "direct": 1912,
+              "minimum_excess": 8294,
+              "lower_bound": 2520
+            },
+            "8": {
+              "queries": 2256,
+              "direct": 7472,
+              "minimum_excess": 51470,
+              "lower_bound": 10224
+            }
+          },
+          "panels": {
+            "pair": {
+              "n": 12,
+              "complete_work_percent": {
+                "early": {
+                  "crossed": [
+                    8.033,
+                    5.667,
+                    10.417
+                  ],
+                  "shuffled": [
+                    9.385,
+                    7.035,
+                    11.578
+                  ],
+                  "frozen": [
+                    -7.238,
+                    -8.581,
+                    -5.943
+                  ],
+                  "equalRates": [
+                    4.271,
+                    3.086,
+                    5.345
+                  ]
+                },
+                "full": {
+                  "crossed": [
+                    2.842,
+                    1.771,
+                    3.88
+                  ],
+                  "shuffled": [
+                    2.973,
+                    1.947,
+                    4.023
+                  ],
+                  "frozen": [
+                    -7.874,
+                    -8.682,
+                    -7.077
+                  ],
+                  "equalRates": [
+                    1.032,
+                    0.44,
+                    1.632
+                  ]
+                },
+                "late": {
+                  "crossed": [
+                    0.758,
+                    -0.334,
+                    1.597
+                  ],
+                  "shuffled": [
+                    0.28,
+                    -0.74,
+                    1.256
+                  ],
+                  "frozen": [
+                    -8.463,
+                    -9.385,
+                    -7.573
+                  ],
+                  "equalRates": [
+                    -0.938,
+                    -1.87,
+                    0.037
+                  ]
+                }
+              },
+              "matched_lifetime_percent": {
+                "nocat": [
+                  -76.043,
+                  -93.854,
+                  -57.772
+                ],
+                "primitive": [
+                  -20.258,
+                  -21.711,
+                  -18.717
+                ],
+                "direct": [
+                  -869.219,
+                  -921.283,
+                  -819.648
+                ],
+                "global": [
+                  -76.464,
+                  -92.39,
+                  -61.039
+                ],
+                "trie": [
+                  -80.502,
+                  -82.922,
+                  -78.281
+                ],
+                "trie-frozen": [
+                  -167.088,
+                  -174.245,
+                  -160.421
+                ],
+                "paidEmpty": [
+                  -2.752,
+                  -3.672,
+                  -1.857
+                ],
+                "equal": [
+                  0.616,
+                  0.266,
+                  0.986
+                ],
+                "frozen": [
+                  -4.484,
+                  -4.923,
+                  -4.039
+                ]
+              },
+              "hierarchy_changes_per_four": [
+                3.958,
+                3.875,
+                4.0
+              ],
+              "nested_hits_above_primitive": [
+                9.125,
+                8.25,
+                10.0
+              ],
+              "after_revision_percent": {
+                "crossed": [
+                  -0.132,
+                  -0.529,
+                  0.243
+                ],
+                "shuffled": [
+                  0.001,
+                  -0.282,
+                  0.29
+                ]
+              },
+              "passed_gates": 2,
+              "gates": {
+                "crossed": false,
+                "shuffled": false,
+                "geometryResidual": false,
+                "equalRates": false,
+                "frozen": false,
+                "primitiveOnly": false,
+                "nestedReuseBeyondPrimitive": true,
+                "changedCompositionHierarchy": true,
+                "lifetime-nocat": false,
+                "lifetime-primitive": false,
+                "lifetime-direct": false,
+                "lifetime-global": false,
+                "lifetime-trie": false,
+                "lifetime-trie-frozen": false,
+                "lifetime-paidEmpty": false,
+                "revision-crossed": false,
+                "revision-shuffled": false
+              },
+              "qualified": false
+            },
+            "higher": {
+              "n": 12,
+              "complete_work_percent": {
+                "early": {
+                  "crossed": [
+                    1.403,
+                    0.077,
+                    2.83
+                  ],
+                  "shuffled": [
+                    -1.297,
+                    -3.146,
+                    0.433
+                  ],
+                  "frozen": [
+                    -6.083,
+                    -7.362,
+                    -4.7
+                  ],
+                  "equalRates": [
+                    5.004,
+                    3.96,
+                    6.042
+                  ]
+                },
+                "full": {
+                  "crossed": [
+                    1.034,
+                    0.305,
+                    1.749
+                  ],
+                  "shuffled": [
+                    -0.585,
+                    -1.437,
+                    0.306
+                  ],
+                  "frozen": [
+                    -6.665,
+                    -7.797,
+                    -5.488
+                  ],
+                  "equalRates": [
+                    3.892,
+                    2.775,
+                    4.934
+                  ]
+                },
+                "late": {
+                  "crossed": [
+                    0.272,
+                    -0.699,
+                    1.293
+                  ],
+                  "shuffled": [
+                    -0.855,
+                    -2.008,
+                    0.129
+                  ],
+                  "frozen": [
+                    -7.273,
+                    -9.053,
+                    -5.469
+                  ],
+                  "equalRates": [
+                    2.74,
+                    1.364,
+                    4.088
+                  ]
+                }
+              },
+              "matched_lifetime_percent": {
+                "nocat": [
+                  -84.899,
+                  -103.826,
+                  -68.237
+                ],
+                "primitive": [
+                  -18.469,
+                  -19.403,
+                  -17.538
+                ],
+                "direct": [
+                  -918.974,
+                  -976.503,
+                  -864.879
+                ],
+                "global": [
+                  -85.348,
+                  -101.74,
+                  -67.998
+                ],
+                "trie": [
+                  -94.109,
+                  -97.006,
+                  -91.287
+                ],
+                "trie-frozen": [
+                  -189.638,
+                  -198.391,
+                  -180.538
+                ],
+                "paidEmpty": [
+                  -1.852,
+                  -2.55,
+                  -1.131
+                ],
+                "equal": [
+                  2.3,
+                  1.636,
+                  2.93
+                ],
+                "frozen": [
+                  -3.729,
+                  -4.357,
+                  -3.07
+                ]
+              },
+              "hierarchy_changes_per_four": [
+                3.917,
+                3.792,
+                4.0
+              ],
+              "nested_hits_above_primitive": [
+                8.042,
+                7.167,
+                8.875
+              ],
+              "after_revision_percent": {
+                "crossed": [
+                  0.358,
+                  -0.218,
+                  0.924
+                ],
+                "shuffled": [
+                  0.095,
+                  -0.418,
+                  0.576
+                ]
+              },
+              "passed_gates": 3,
+              "gates": {
+                "crossed": false,
+                "shuffled": false,
+                "geometryResidual": false,
+                "equalRates": true,
+                "frozen": false,
+                "primitiveOnly": false,
+                "nestedReuseBeyondPrimitive": true,
+                "changedCompositionHierarchy": true,
+                "lifetime-nocat": false,
+                "lifetime-primitive": false,
+                "lifetime-direct": false,
+                "lifetime-global": false,
+                "lifetime-trie": false,
+                "lifetime-trie-frozen": false,
+                "lifetime-paidEmpty": false,
+                "revision-crossed": false,
+                "revision-shuffled": false
+              },
+              "qualified": false
+            }
+          },
+          "example": {
+            "scope": "Higher panel world 1. Width two, future A. Final four queries. Direct late work is four times the fixed per-query cost.",
+            "late_work": {
+              "matched": 18907,
+              "crossed": 19229,
+              "shuffled": 19197,
+              "equal_rates": 20079,
+              "frozen": 17664,
+              "direct": 2000
+            },
+            "lifetime_work": {
+              "composition": 63327,
+              "primitive": 52780,
+              "nocat": 28700,
+              "direct": 7000,
+              "global": 29161,
+              "trie": 32652,
+              "trie-frozen": 21403,
+              "equal": 65791,
+              "frozen": 61117,
+              "paidEmpty": 62539
+            },
+            "changed_trees": 4
+          }
+        },
+        "replication": {
+          "official_checks": {
+            "equalPrimitiveInventoryGroups": 432,
+            "identicalRevisionPrefixes": 48,
+            "guaranteedNoncommutingPrimitiveChecks": 24,
+            "exactContactProposalChecks": 320173,
+            "exactCompoundBirthChecks": 51391,
+            "exactOrderedIntervalProductFusions": 121824,
+            "exactLosingContactChecks": 198349,
+            "exactFullPhysicalCostChecks": 6768,
+            "exactFreshVectorOutputs": 6768,
+            "exactTransportEntryHopChecks": 22330472,
+            "exactContactProposalBoundAndGeometryChecks": 6768,
+            "exactPreviouslyStoredProductHitChecks": 38233,
+            "exactCompleteMaterialEpisodes": 888,
+            "exactSiteCatalogPermutationCharges": 48,
+            "exactPaidResetCapacityAndStateChecks": 48,
+            "exactOrdinaryOutputAndFullCostChecks": 5376,
+            "exactOrdinaryOptimalKnownSegmentChecks": 2688,
+            "exactHeldCatalogSameOutputs": 528,
+            "exactCommonFutureMaterialStateChecks": 1536,
+            "heldCatalogRateScheduleComparisons": 144,
+            "exactTaskOnlyTaggedVectorOutputs": 6720,
+            "equalDirectedPairInventoryGroups": 216
+          },
+          "bounds": {
+            "2": {
+              "queries": 2256,
+              "direct": 500,
+              "minimum_excess": 1550,
+              "lower_bound": 612
+            },
+            "4": {
+              "queries": 2256,
+              "direct": 1912,
+              "minimum_excess": 8294,
+              "lower_bound": 2520
+            },
+            "8": {
+              "queries": 2256,
+              "direct": 7472,
+              "minimum_excess": 51470,
+              "lower_bound": 10224
+            }
+          },
+          "panels": {
+            "pair": {
+              "n": 12,
+              "complete_work_percent": {
+                "early": {
+                  "crossed": [
+                    8.463,
+                    6.822,
+                    10.056
+                  ],
+                  "shuffled": [
+                    11.39,
+                    9.95,
+                    12.677
+                  ],
+                  "frozen": [
+                    -7.044,
+                    -8.574,
+                    -5.767
+                  ],
+                  "equalRates": [
+                    4.342,
+                    3.162,
+                    5.432
+                  ]
+                },
+                "full": {
+                  "crossed": [
+                    2.448,
+                    1.64,
+                    3.268
+                  ],
+                  "shuffled": [
+                    2.642,
+                    1.831,
+                    3.458
+                  ],
+                  "frozen": [
+                    -8.691,
+                    -10.003,
+                    -7.491
+                  ],
+                  "equalRates": [
+                    0.487,
+                    -0.342,
+                    1.364
+                  ]
+                },
+                "late": {
+                  "crossed": [
+                    -0.073,
+                    -1.119,
+                    1.032
+                  ],
+                  "shuffled": [
+                    -0.998,
+                    -1.939,
+                    0.084
+                  ],
+                  "frozen": [
+                    -9.039,
+                    -11.016,
+                    -7.177
+                  ],
+                  "equalRates": [
+                    -1.667,
+                    -3.061,
+                    -0.216
+                  ]
+                }
+              },
+              "matched_lifetime_percent": {
+                "nocat": [
+                  -75.313,
+                  -92.268,
+                  -58.162
+                ],
+                "primitive": [
+                  -20.161,
+                  -21.236,
+                  -19.044
+                ],
+                "direct": [
+                  -867.329,
+                  -925.143,
+                  -813.099
+                ],
+                "global": [
+                  -75.75,
+                  -90.903,
+                  -60.979
+                ],
+                "trie": [
+                  -82.065,
+                  -85.087,
+                  -78.937
+                ],
+                "trie-frozen": [
+                  -167.377,
+                  -176.119,
+                  -158.337
+                ],
+                "paidEmpty": [
+                  -2.815,
+                  -3.505,
+                  -2.106
+                ],
+                "equal": [
+                  0.298,
+                  -0.197,
+                  0.811
+                ],
+                "frozen": [
+                  -4.965,
+                  -5.713,
+                  -4.295
+                ]
+              },
+              "hierarchy_changes_per_four": [
+                3.958,
+                3.875,
+                4.0
+              ],
+              "nested_hits_above_primitive": [
+                9.042,
+                8.292,
+                9.833
+              ],
+              "after_revision_percent": {
+                "crossed": [
+                  0.19,
+                  -0.121,
+                  0.466
+                ],
+                "shuffled": [
+                  0.296,
+                  -0.02,
+                  0.635
+                ]
+              },
+              "passed_gates": 2,
+              "gates": {
+                "crossed": false,
+                "shuffled": false,
+                "geometryResidual": false,
+                "equalRates": false,
+                "frozen": false,
+                "primitiveOnly": false,
+                "nestedReuseBeyondPrimitive": true,
+                "changedCompositionHierarchy": true,
+                "lifetime-nocat": false,
+                "lifetime-primitive": false,
+                "lifetime-direct": false,
+                "lifetime-global": false,
+                "lifetime-trie": false,
+                "lifetime-trie-frozen": false,
+                "lifetime-paidEmpty": false,
+                "revision-crossed": false,
+                "revision-shuffled": false
+              },
+              "qualified": false
+            },
+            "higher": {
+              "n": 12,
+              "complete_work_percent": {
+                "early": {
+                  "crossed": [
+                    2.403,
+                    0.654,
+                    4.098
+                  ],
+                  "shuffled": [
+                    0.363,
+                    -1.518,
+                    2.171
+                  ],
+                  "frozen": [
+                    -7.438,
+                    -9.08,
+                    -5.822
+                  ],
+                  "equalRates": [
+                    5.379,
+                    4.27,
+                    6.626
+                  ]
+                },
+                "full": {
+                  "crossed": [
+                    1.539,
+                    0.944,
+                    2.113
+                  ],
+                  "shuffled": [
+                    0.355,
+                    -0.207,
+                    0.899
+                  ],
+                  "frozen": [
+                    -7.599,
+                    -8.735,
+                    -6.448
+                  ],
+                  "equalRates": [
+                    4.03,
+                    3.552,
+                    4.524
+                  ]
+                },
+                "late": {
+                  "crossed": [
+                    0.772,
+                    0.025,
+                    1.445
+                  ],
+                  "shuffled": [
+                    0.661,
+                    0.036,
+                    1.291
+                  ],
+                  "frozen": [
+                    -6.959,
+                    -8.827,
+                    -5.173
+                  ],
+                  "equalRates": [
+                    3.034,
+                    2.013,
+                    3.985
+                  ]
+                }
+              },
+              "matched_lifetime_percent": {
+                "nocat": [
+                  -83.387,
+                  -101.156,
+                  -66.073
+                ],
+                "primitive": [
+                  -18.521,
+                  -19.824,
+                  -17.302
+                ],
+                "direct": [
+                  -910.948,
+                  -968.448,
+                  -855.672
+                ],
+                "global": [
+                  -83.842,
+                  -100.026,
+                  -67.21
+                ],
+                "trie": [
+                  -93.587,
+                  -97.028,
+                  -90.204
+                ],
+                "trie-frozen": [
+                  -191.094,
+                  -201.411,
+                  -180.348
+                ],
+                "paidEmpty": [
+                  -1.55,
+                  -2.192,
+                  -0.903
+                ],
+                "equal": [
+                  2.39,
+                  2.109,
+                  2.677
+                ],
+                "frozen": [
+                  -4.279,
+                  -4.917,
+                  -3.635
+                ]
+              },
+              "hierarchy_changes_per_four": [
+                3.708,
+                3.5,
+                3.917
+              ],
+              "nested_hits_above_primitive": [
+                7.958,
+                6.958,
+                9.042
+              ],
+              "after_revision_percent": {
+                "crossed": [
+                  0.071,
+                  -0.317,
+                  0.41
+                ],
+                "shuffled": [
+                  0.166,
+                  -0.264,
+                  0.559
+                ]
+              },
+              "passed_gates": 4,
+              "gates": {
+                "crossed": false,
+                "shuffled": false,
+                "geometryResidual": true,
+                "equalRates": true,
+                "frozen": false,
+                "primitiveOnly": false,
+                "nestedReuseBeyondPrimitive": true,
+                "changedCompositionHierarchy": true,
+                "lifetime-nocat": false,
+                "lifetime-primitive": false,
+                "lifetime-direct": false,
+                "lifetime-global": false,
+                "lifetime-trie": false,
+                "lifetime-trie-frozen": false,
+                "lifetime-paidEmpty": false,
+                "revision-crossed": false,
+                "revision-shuffled": false
+              },
+              "qualified": false
+            }
+          },
+          "example": {
+            "scope": "Higher panel world 1. Width two, future A. Final four queries. Direct late work is four times the fixed per-query cost.",
+            "late_work": {
+              "matched": 18715,
+              "crossed": 18602,
+              "shuffled": 18418,
+              "equal_rates": 19456,
+              "frozen": 17174,
+              "direct": 2000
+            },
+            "lifetime_work": {
+              "composition": 64397,
+              "primitive": 53564,
+              "nocat": 28700,
+              "direct": 7000,
+              "global": 29161,
+              "trie": 35194,
+              "trie-frozen": 23669,
+              "equal": 66275,
+              "frozen": 61321,
+              "paidEmpty": 62694
+            },
+            "changed_trees": 3
+          }
+        }
+      },
+      "persistent_history_pairs": 384,
+      "task_only_cpu_ms": {
+        "composition": [
+          268.108,
+          271.335
+        ],
+        "global": [
+          373.094,
+          376.13
+        ],
+        "trie": [
+          171.365,
+          168.352
+        ],
+        "frozen_trie": [
+          105.243,
+          105.015
+        ],
+        "direct": [
+          59.087,
+          60.216
+        ]
+      },
+      "cpu_scope": "Author reports per cohort, 1344 tagged vector outputs for each of five modes with five timed rounds. No timing rerun or recomputed intervals.",
+      "attribution": "Fixed cache scheduling law, explained by an ordinary priority queue. No qualified late history advantage, all four tests of the full 17-gate decision failed."
+    }
+  },
+  "application": "In the separate software comparison, direct application took 59.087 and 60.216 ms of CPU. An ordinary priority queue implementing the local rule took 268.108 and 271.335 ms. The released software is unchanged.",
+  "physical": "Matching prior experience changed later combinations. In the recorded example the advantage over a swapped history reversed in the second group. Direct application cost less in both.",
+  "evidence": [
+    {
+      "source": "Arithmetic reuse report",
+      "sha256": "efff6fc92289f7320cd039a3b7b7d99a356c0847483548ad9c9d716ffa6f6631"
+    },
+    {
+      "source": "Operation counts and CPU measurements",
+      "sha256": "1f65cc3348fc0a6e2de34b8aa1a778bba43013a03f4262a63a31fb455f6d3c47"
+    },
+    {
+      "source": "Arithmetic profiles and cost accounting",
+      "sha256": "1d65835e9f00b7f2a39fbf15835db6ceee618d03341d69c8d3cf28672de06212"
+    },
+    {
+      "source": "Local composition protocol",
+      "sha256": "d45d85f22e8f9914aa3958b7a7e2db5c6b2c8c8b57a9303c70ec9a675331b02b"
+    },
+    {
+      "source": "Cohort commitments",
+      "sha256": "e887cc8678e8208f507904592db3b0619e4570cc868c5e2fa45656a2463802cf"
+    },
+    {
+      "source": "Sealed trace inventory",
+      "sha256": "86345f30237477ca5b750a405a944625c2bfb80ea2e4f62c21b423931db24104"
+    },
+    {
+      "source": "Lower bound on modeled work",
+      "sha256": "6e52dbd7982eac8a00ee1c63b02a121010fc28c81e91b9cdabe06e3652a1dc70"
+    },
+    {
+      "source": "First internal cohort check",
+      "sha256": "5ca0b11e3646bd2b93636450a066f491f4fe5857c722a4256211360c1b0ddc52"
+    },
+    {
+      "source": "Second internal cohort check",
+      "sha256": "af23775ae32f04519e5df002a93249cb8a746a877e8f22b4a8c1d82f0d279101"
+    },
+    {
+      "source": "Lower bound verification",
+      "sha256": "748b7ed15fde52849e3aefb690f941b3975c04ef0294edd33f8ca251b83dd9c8"
+    },
+    {
+      "source": "Local composition report",
+      "sha256": "5351756f632ca7a63481e400528dec550623fb1c4ba62b11ecdef4c27da04941"
+    }
+  ]
+}

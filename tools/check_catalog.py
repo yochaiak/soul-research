@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="508ddc5bc63cb83c686971963bad58664bd8dc3c1f9e4b8663409fe27c2b0c7d", "extended study record")
+    require(digest(CATALOG)=="29e901077c83b1d2f11ec72adcce610cf08637bdff55f5fd13a8a27eaba304ef", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -88,6 +88,9 @@ def study_record():
             continue
         if r["cycle"] == 28:
             require(sorted(v["metrics"]) == ['arithmetic', 'example', 'isolation'], "28 evidence groups")
+            continue
+        if r["cycle"] == 29:
+            require(sorted(v["metrics"]) == ['arithmetic', 'composition'], "29 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -594,6 +597,55 @@ def study_record():
         t = digits28["all_width_task_cpu_ms_by_cohort"][contract]
         require(all(0 < t["direct"][i] < min(t["signed_scalar"][i],t["signed_packed"][i]) for i in (0,1)),
                 "28 equal-output software CPU")
+    study29 = read("catalog/cycle29.json")
+    require(len(study29["evidence"]) == 11, "29 published fingerprints")
+    block29 = study29["metrics"]["arithmetic"]
+    ck = block29["checks"]
+    require(ck["target"] + ck["ordinary_source"] + ck["shared_source"] == 2691
+            and ck["nodes"] == 596715 and block29["unique_plan_records"] == 99
+            and block29["node_order"] == ["full","partial","unrelated","short"], "29 repeated checks")
+    require(len(block29["profiles"]) == 2, "29 profiles")
+    for i, sample in enumerate(block29["profiles"]):
+        require(sample["ordinary_nodes"][1] == [751,2587][i] and sample["acquired_nodes"][1] == [633,1572][i]
+                and sample["acquired_nodes"][0] == sample["full_current_only_basis"] == [508,1320][i]
+                and sample["acquired_nodes"][2:] == sample["ordinary_nodes"][2:], "29 node counts")
+        require([c[2] for c in sample["composition_rows"]] == [[4,4,0,0],[8,7,0,0]][i],
+                "29 recorded multi-source rows")
+        cost = sample["whole_cpu_ms"]
+        require(cost["acquired-DAG"] == [14.779,71.114][i]
+                and cost[sample["strongest_fixed"]] == [1.366,28.936][i]
+                and cost["free-selection-DAG"] == [2.295,18.240][i], "29 total costs")
+    local29 = study29["metrics"]["composition"]
+    totals = local29["combined_checks"]
+    require(totals["exactFreshVectorOutputs"] == totals["exactFullPhysicalCostChecks"] == 13536
+            and totals["exactTaskOnlyTaggedVectorOutputs"] == 13440 and local29["persistent_history_pairs"] == 384,
+            "29 local study denominators")
+    cohorts = local29["cohorts"]
+    for i, name in enumerate(("primary","replication")):
+        panel = cohorts[name]
+        for label, value in totals.items():
+            require(value == sum(c["official_checks"][label] for c in cohorts.values()), "29 cohort counts")
+        for label, expected in (("pair",2),("higher",3+i)):
+            outcome = panel["panels"][label]
+            require(outcome["n"] == 12 and len(outcome["gates"]) == 17 and not outcome["qualified"]
+                    and sum(outcome["gates"].values()) == outcome["passed_gates"] == expected, "29 registered decision")
+            for control in ("crossed","shuffled"):
+                mean, lower, upper = outcome["complete_work_percent"]["late"][control]
+                require(lower <= mean <= upper and mean < 5, "29 late criterion")
+        witness = panel["example"]
+        recorded = witness["late_work"]
+        require([recorded[k] for k in ("matched","crossed","shuffled","equal_rates","frozen","direct")] ==
+                [[18907,19229,19197,20079,17664,2000],[18715,18602,18418,19456,17174,2000]][i]
+                and recorded["crossed"] - recorded["matched"] == [322,-113][i]
+                and witness["changed_trees"] == 4-i, "29 late example and reversal")
+        require(witness["lifetime_work"]["composition"] == [63327,64397][i]
+                and witness["lifetime_work"]["direct"] == 7000, "29 complete example")
+        for width in (2,4,8):
+            bound = panel["bounds"][str(width)]
+            require(bound["queries"] == 2256 and bound["minimum_excess"] >= bound["lower_bound"] ==
+                    18*(9*width*width-width), "29 modeled lower bound")
+    require(local29["task_only_cpu_ms"]["direct"] == [59.087,60.216] and
+            local29["task_only_cpu_ms"]["composition"] == [268.108,271.335], "29 software trials")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -853,6 +905,24 @@ def explain28():
     print("No condition met every learning criterion. No new study or timing run.")
 
 
+def explain29():
+    """Read recorded costs and differences. No timing or discovery run."""
+    m = read("catalog/cycle29.json")["metrics"]
+    print("Cycle 29 · fewer steps and more total CPU time")
+    for p in m["arithmetic"]["profiles"]:
+        times = p["whole_cpu_ms"]
+        fixed = p["strongest_fixed"]
+        print(p["profile"], "partial batch steps, ordinary and reuse", p["ordinary_nodes"][1], p["acquired_nodes"][1])
+        print(f'Whole history CPU · {fixed} {times[fixed]:.3f} ms · reuse {times["acquired-DAG"]:.3f} ms')
+    print("Separate local study · higher panel, world 1, final four requests of future A")
+    for name,c in m["composition"]["cohorts"].items():
+        w = c["example"]["late_work"]
+        print(f'{name} · swapped minus matching {w["crossed"]-w["matched"]:+,} modeled units · direct {w["direct"]:,}')
+        for panel,v in c["panels"].items():
+            print(f'{panel} · {v["passed_gates"]} of 17 checks passed · qualified {v["qualified"]}')
+    print("No new observations or timings. The software and modeled costs use different units.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -888,6 +958,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-26", action="store_true", help="add update, exchange and readout costs and compare proof timings for Cycle 26")
     parser.add_argument("--explain-27", action="store_true", help="compare assignment costs, retained edges and separate memory outcomes for Cycle 27")
     parser.add_argument("--explain-28", action="store_true", help="inspect bracket changes, complete CPU costs and signed-digit controls for Cycle 28")
+    parser.add_argument("--explain-29", action="store_true", help="compare operation counts, measured CPU time and the separate composition study for Cycle 29")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -910,5 +981,7 @@ if __name__ == "__main__":
         explain27()
     if args.explain_28:
         explain28()
+    if args.explain_29:
+        explain29()
     if args.regrade:
         regrade()
