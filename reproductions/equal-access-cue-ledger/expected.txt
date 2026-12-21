@@ -1,0 +1,16 @@
+8 source bits, 128 hops per round trip, 4 idle ticks
+arm | local exact probability | query hops | total hops | far reads | cue agreement | unchecked shortcut accuracy
+clean cue | 1/8 | 112 | 240 | 15/8 | 1 | 1
+clean replacement | 0 | 128 | 256 | 2 | 1/2 | 15/16
+hidden noise cue | 0 | 128 | 256 | 2 | 17/32 | 241/256
+hidden noise replacement | 0 | 128 | 256 | 2 | 1/2 | 15/16
+audited noise cue | 81/2048 | 1967/16 | 4015/16 | 4015/2048 | 17/32 | 241/256
+audited noise replacement | 0 | 128 | 256 | 2 | 1/2 | 15/16
+fresh without prefetch | 0 | 128 | 128 | 1 | n/a | n/a
+Each arm initializes 8 far bits, waits 4 ticks, reads one query address and emits one answer.
+Prepared arms each draw one reference bit, write/read/reset one local cue, and schedule 4 idle steps.
+Expected local flip events in a noisy hold: 1
+Audited arms additionally initialize/read/reset one flag and update it at 4 idle steps.
+Both exact observers agree on every observation and costed action.
+Each paired cue removal preserves the complete allowed-record law.
+The ledger contains simulated operations; device measurements are unavailable.

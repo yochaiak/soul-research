@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "far_bank_bits": 8,
+  "corridor_hops_each_way": 64,
+  "prepared_address": 0,
+  "idle_ticks": 4,
+  "noisy_flip_probability": "1/4"
+}
