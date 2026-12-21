@@ -24,6 +24,8 @@ The 512-document replay was also paired with the [lazy-import candidate](../docu
 
 An instrumented Desktop test now measures the corresponding approval and source checks around the native path. All 90 paired groups return the same complete receipts and citations as serial native queries. [Native follow-up and timing pairs](native.md) · [Existing workbook and inventory controls](stock-controls.md) · [Scheduling an already-ready group](../closed-group-scheduling/)
 
+Sharing ordered postings inside that native group reduced its broker-inclusive time by a further 17.1% for eight heavily overlapping plans on the deepest synthetic fixture. A separate compiler studies exact numeric projection on complete document and passage postings. The real workbook renderer shows why the faster stock overview cannot stand in for independent query receipts. [Shared-posting comparison](shared-postings.md) · [Exact subset transform](../subset-frequency-transform/) · [Renderer receipt contract](renderer-receipts.md)
+
 ## Replay
 
 Use macOS, Python 3.11 and the currently installed worker dependencies. The runner generates a new fixture under your chosen private work directory. It uses the passed Desktop source, runs each child with network access denied and publishes only aggregate timings.
