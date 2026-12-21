@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="29e901077c83b1d2f11ec72adcce610cf08637bdff55f5fd13a8a27eaba304ef", "extended study record")
+    require(digest(CATALOG)=="9dc2a579842f06791a6fc2e7d72b6da75e54cc17a39c8b6048450c319898f582", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -91,6 +91,9 @@ def study_record():
             continue
         if r["cycle"] == 29:
             require(sorted(v["metrics"]) == ['arithmetic', 'composition'], "29 evidence groups")
+            continue
+        if r["cycle"] == 30:
+            require(sorted(v["metrics"]) == ['cohorts', 'counts', 'examples', 'metadata'], "30 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -646,6 +649,47 @@ def study_record():
                     18*(9*width*width-width), "29 modeled lower bound")
     require(local29["task_only_cpu_ms"]["direct"] == [59.087,60.216] and
             local29["task_only_cpu_ms"]["composition"] == [268.108,271.335], "29 software trials")
+    study30 = read("catalog/cycle30.json")
+    require(len(study30["evidence"]) == 9, "30 evidence identities")
+    m30 = study30["metrics"]
+    totals = m30["counts"]
+    require(totals["worlds"] == 48 and totals["events"] == 34224 and
+            totals["vectors"] == 27840 and totals["updates"] == 6384 and
+            totals["events"] == totals["vectors"] + totals["updates"] and
+            totals["task_outputs"] == 38208, "30 counts and repeated outputs")
+    methods = ["candidate", "direct", "global", "tree", "frozen", "reset"]
+    for j, name in enumerate(["stable", "churn"]):
+        example = m30["examples"][name]
+        work = example["lifetime"]
+        require([work[k] for k in methods] ==
+                [[32947,41648,23886,29455,29427,39312],[22780,10904,16499,9621,18470,23032]][j]
+                and work["direct"] - work["candidate"] == [8701,-11876][j], "30 full work")
+        require(example["world"] == j and example["early"] == [[2488,8599,6663],[2726]*3][j]
+                and example["late"] == [[2488]*3,[2726]*3][j], "30 histories")
+    for j, name in enumerate(["primary", "replication"]):
+        group = m30["cohorts"][name]
+        stable, churn = group["stable"], group["churn"]
+        require([stable["passed"], churn["passed"]] == [2,1], "30 qualification")
+        require(stable["early"]["crossed"][0] == 77.914 and stable["full"]["crossed"][0] == 48.106
+                and stable["early"]["shuffled"][0] == [30.586,31.060][j], "30 initial effect")
+        for condition in [stable, churn]:
+            for period in ["late", "revised_late"]:
+                require(all(condition[period][h] == [0,0,0] for h in ("crossed", "shuffled")),
+                        "30 no late advantage")
+            for triple in condition["lifetime"].values():
+                require(len(triple) == 3 and triple[1] <= triple[0] <= triple[2], "30 interval")
+        require([stable["lifetime"][k][0] for k in methods[1:5]] ==
+                [[28.762,-27.334,-9.443,-7.890],[28.792,-27.281,-6.244,-7.895]][j] and
+                stable["lifetime"]["direct"][1] > 0 and
+                churn["lifetime"]["direct"][0] == [-113.785,-113.786][j], "30 savings vs complete work")
+        times = group["task_cpu_ms"]
+        require([times[k] for k in methods[:4]] ==
+                [[92.772,94.264,97.811,81.694],[93.031,93.858,97.407,83.798]][j]
+                and times["tree"] == min(times.values()), "30 measured task CPU")
+    meta30 = m30["metadata"]
+    require(meta30["programs"] == 420 and meta30["nodes"] == 412188 and meta30["pairs"] == 1680
+            and meta30["incremental_ms"] == 1.393 and meta30["budget_ms"] == 0.884,
+            "30 separate timing check")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -923,6 +967,31 @@ def explain29():
     print("No new observations or timings. The software and modeled costs use different units.")
 
 
+def explain30():
+    """Compare two saved examples. No new calculations are timed."""
+    m = read("catalog/cycle30.json")["metrics"]
+    print("Cycle 30 · when is a shortcut worth keeping?")
+    print("Two different worlds in the first group · modeled work, including upkeep")
+    for label, panel in (("Stable","stable"),("Frequent edits","churn")):
+        work = m["examples"][panel]["lifetime"]
+        diff = work["direct"] - work["candidate"]
+        print(f'{label} · direct {work["direct"]:,} · shortcuts {work["candidate"]:,} · saved {diff:+,}')
+        print(f'  Global {work["global"]:,} · tree {work["tree"]:,} · frozen {work["frozen"]:,} · reset {work["reset"]:,}')
+        for stage in ("early", "late"):
+            values = m["examples"][panel][stage]
+            print(" ", stage, "· matching, swapped and shuffled", *values)
+    for label, group in m["cohorts"].items():
+        print(label, "· complete work saved against direct calculation, mean and 95% interval")
+        for panel in ("stable", "churn"):
+            terms = group[panel]
+            mean, low, high = terms["lifetime"]["direct"]
+            print(f'  {panel} · {mean:+.3f}% [{low:.3f}, {high:.3f}] · {terms["passed"]} of 12 conditions met')
+        times = group["task_cpu_ms"]
+        print(f'  Separate task CPU · shortcuts {times["candidate"]:.3f} ms · tree {times["tree"]:.3f} ms')
+    print("An early advantage from matching history disappeared in the late requests.")
+    print("These are internal recorded results. The software test did not measure energy.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -959,6 +1028,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-27", action="store_true", help="compare assignment costs, retained edges and separate memory outcomes for Cycle 27")
     parser.add_argument("--explain-28", action="store_true", help="inspect bracket changes, complete CPU costs and signed-digit controls for Cycle 28")
     parser.add_argument("--explain-29", action="store_true", help="compare operation counts, measured CPU time and the separate composition study for Cycle 29")
+    parser.add_argument("--explain-30", action="store_true", help="compare two recorded change rates with direct and adaptive methods for Cycle 30")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -983,5 +1053,7 @@ if __name__ == "__main__":
         explain28()
     if args.explain_29:
         explain29()
+    if args.explain_30:
+        explain30()
     if args.regrade:
         regrade()

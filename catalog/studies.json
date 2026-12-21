@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 29,
+  "latest_cycle": 30,
   "record": [
     {
       "cycle": 11,
@@ -437,6 +437,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "4002ee0dd37de07ca94448e97bf2c75d825fe504a3db5528189c789862c7a081"
+    },
+    {
+      "cycle": 30,
+      "source": "catalog/cycle30.json",
+      "page": "cycle-30.html",
+      "question": "When is a shortcut worth keeping?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "daa75849943cff57d8fcdd4b931963fb338b5c3769a207b8283d422f19fe069d"
     }
   ]
 }

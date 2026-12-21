@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 29** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 30** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -140,3 +140,11 @@ The local checker compares published signs, intervals, counts and timings. The o
 Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.
 
 The local checker compares published counts, costs and the two recorded examples. The underlying traces and grading tools remain private. Both independent checks were internal. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle29.json).
+
+## When stored work expires
+
+[Cycle 30](../cycle-30.html) follows [Cycle 29](../cycle-29.html#walkthrough) by making reuse optional. A shortcut can save work while its inputs hold steady. Each edit forces the system to check which shortcuts still apply. The researchers supplied the operations, storage limits and rules for making, choosing and retiring shortcuts. Each request brought new numbers. The system could store a combination of operations for later use. An edit invalidated every shortcut that depended on the changed operation before the system acknowledged the edit.
+
+When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly.
+
+The catalog checker verifies selected counts and compares the two recorded examples. Both groups were checked inside the project. The original traces and grading programs remain private. Independent external reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle30.json).

@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 29** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 30** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -93,3 +93,9 @@ The two batches were designed to complement each other. The same proof algorithm
 [Cycle 29](../cycle-29.html#controls) reports a separate study of local composition. Keep its modeled work separate from the measured CPU times in each experiment. For the two arithmetic profiles the complete reuse procedure took 14.779 and 71.114 ms of CPU. The strongest fixed conventional methods took 1.366 and 28.936 ms. The comparison of step counts used a different ordinary algorithm.
 
 Neither arithmetic profile advanced to a fresh numerical cohort. The separate local study missed its full criteria in all four panels. Timing and modeled work are different measurements. No hardware energy was measured.
+
+## A saving depends on the comparison
+
+[Cycle 30](../cycle-30.html#controls) records two workloads and two distinct measures. Modeled work includes the cost of maintaining shortcuts. A separate test measures CPU time for the requested outputs. A conventional method with a global view used less modeled work in all 24 stable worlds. A tree that updated groups only when needed split the stable worlds evenly with local shortcuts. It was fastest in the separate CPU test in both groups.
+
+A matching history reduced early work in stable worlds. Later, matching, swapped and shuffled histories cost the same, even when their stored shortcuts differed. Neither group met all the prespecified criteria for learning and economic benefit.

@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 30 · When is a shortcut worth keeping? · SOUL</title><meta name="description" content="When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 30 · When is a shortcut worth keeping? · SOUL"><meta property="og:description" content="When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk30.css"><script defer src="walk30.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s30">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a aria-current="page" href="cycle-30.html">Cycle 30</a></nav>
+<header class="c30-top">
+<div class="kicker">Cycle 30 · 21 Dec 2026 · Recorded study</div>
+<h1>When is a shortcut worth keeping?</h1>
+<p class="rec-lead">When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Try two cases ↓</a><a href="#cost">Follow the history</a><a href="#controls">Compare all 48 worlds</a><a href="#evidence">Check the evidence</a></nav>
+</header>
+
+<section id="walkthrough" aria-labelledby="c30-title">
+<div class="c30-cap"><h2 id="c30-title">What happens when the rules change?</h2><span>Recorded replay · two examples</span></div>
+<p class="c30-intro">Imagine passing a list of numbers through eight steps in order. The machine can remember how to do several steps in one calculation. That shortcut works on a fresh list, too. Edit a step and the machine must discard every shortcut that depends on it.</p>
+<p class="c30-intro">Compare local shortcuts with direct calculation in each case. The two runs have different lengths. Each bar includes the earlier work, the new requests and the cost of keeping stored shortcuts valid.</p>
+<div class="c30-controls" role="group" data-c30-controls aria-label="Choose a recorded workload" hidden><button type="button" data-c30-view="stable" aria-controls="c30-output">Stable requests</button><button type="button" data-c30-view="churn" aria-controls="c30-output">Frequent edits</button></div>
+<div id="c30-announcement" class="c30-sr" role="status" aria-atomic="true"></div>
+<div id="c30-output"><section data-c30-result="stable" aria-labelledby="c30-stable">
+<div><div class="c30-tag">Stable requests · vs direct</div>
+<h3 data-c30-summary id="c30-stable"><strong>8,701</strong> work units saved.</h3>
+<p class="c30-explanation">The same sequence kept coming back. A stored shortcut could process fresh inputs. The global cache still cost less.</p>
+<dl class="c30-vitals"><div><dt>Requests</dt><dd>64</dd></div>
+<div><dt>Source updates</dt><dd>2</dd></div>
+<div><dt>World ID</dt><dd>0</dd></div></dl></div>
+<div class="c30-plot"><div class="c30-tag">Whole run · lower is better</div>
+<ul aria-label="Modeled work units for each method"><li data-c30-method="candidate" data-units="32947">
+<span>Local shortcuts</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="32947" height="10"/></svg>
+<strong>32,947</strong></li><li data-c30-method="direct" data-units="41648">
+<span>Direct calculation</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="41648" height="10"/></svg>
+<strong>41,648</strong></li><li data-c30-method="global" data-units="23886">
+<span>Global cache</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="23886" height="10"/></svg>
+<strong>23,886</strong></li><li data-c30-method="tree" data-units="29455">
+<span>Lazy tree</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="29455" height="10"/></svg>
+<strong>29,455</strong></li><li data-c30-method="frozen" data-units="29427">
+<span>Frozen catalog</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="29427" height="10"/></svg>
+<strong>29,427</strong></li><li data-c30-method="reset" data-units="39312">
+<span>Paid reset</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="39312" height="10"/></svg>
+<strong>39,312</strong></li></ul>
+<div class="c30-axis">Linear scale · 0 to 42,000 work units</div></div></section><section data-c30-result="churn" aria-labelledby="c30-churn">
+<div><div class="c30-tag">Frequent edits · vs direct</div>
+<h3 data-c30-summary id="c30-churn"><strong>11,876</strong> work units extra.</h3>
+<p class="c30-explanation">An edit came before every request. The machine built 16 shortcuts and reused none. The lazy tree cost the least.</p>
+<dl class="c30-vitals"><div><dt>Requests</dt><dd>16</dd></div>
+<div><dt>Source updates</dt><dd>16</dd></div>
+<div><dt>World ID</dt><dd>1</dd></div></dl></div>
+<div class="c30-plot"><div class="c30-tag">Whole run · lower is better</div>
+<ul aria-label="Modeled work units for each method"><li data-c30-method="candidate" data-units="22780">
+<span>Local shortcuts</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="22780" height="10"/></svg>
+<strong>22,780</strong></li><li data-c30-method="direct" data-units="10904">
+<span>Direct calculation</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="10904" height="10"/></svg>
+<strong>10,904</strong></li><li data-c30-method="global" data-units="16499">
+<span>Global cache</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="16499" height="10"/></svg>
+<strong>16,499</strong></li><li data-c30-method="tree" data-units="9621">
+<span>Lazy tree</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="9621" height="10"/></svg>
+<strong>9,621</strong></li><li data-c30-method="frozen" data-units="18470">
+<span>Frozen catalog</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="18470" height="10"/></svg>
+<strong>18,470</strong></li><li data-c30-method="reset" data-units="23032">
+<span>Paid reset</span>
+<svg viewBox="0 0 42000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<rect class="c30-fill" width="23032" height="10"/></svg>
+<strong>23,032</strong></li></ul>
+<div class="c30-axis">Linear scale · 0 to 42,000 work units</div></div></section></div>
+<p class="c30-guide">Both examples come from the first group. Each uses the first recorded sequence, A. It passes four numbers at a time through eight of 24 possible steps. The bars count modeled work such as arithmetic, moving data, storing shortcuts and clearing them. Switching views reads recorded totals. See <a href="#timings">measured CPU time</a> separately.</p>
+<details class="c30-guide"><summary>What does each method remember?</summary>
+<p>The local method can store two shortcuts at each starting site. It uses the longest valid one that fits. The direct method applies each step separately. A global cache can choose the cheapest combination of intervals it already knows. A lazy tree splits a sequence into halves and builds the groups it needs on demand.</p>
+<p>The frozen catalog stops adding shortcuts after the initial history but still discards invalid ones. The paid reset clears the catalog after that history and charges the work of clearing it. The same requests and edits reach every method within a case.</p></details>
+</section>
+
+<section class="rec-pair" id="cost">
+<div><div class="kicker">The effect of experience</div><h2>A head start that disappeared</h2>
+<p>The researchers kept the earlier requests and edits the same and changed their order. All three histories ended with identical source values and versions. The matching history left a shortcut ready for the next sequence. The swapped history favored another sequence. The third shuffled the earlier events.</p>
+<table><caption>World 0 · modeled work during the 32 new requests</caption><thead><tr><th scope="col">Prior history</th><th scope="col">First eight</th><th scope="col">Last eight</th></tr></thead><tbody><tr class="accent"><th scope="row">Matching</th><td>2,488</td><td>2,488</td></tr><tr><th scope="row">Swapped</th><td>8,599</td><td>2,488</td></tr><tr><th scope="row">Shuffled</th><td>6,663</td><td>2,488</td></tr></tbody></table>
+<p>The swapped run built seven shortcuts in the first eight requests. By the last eight, all three histories could use the same shortcut. Other entries in memory still differed.</p></div>
+<div><h3>Did this happen again?</h3>
+<p>Across both groups of stable worlds, matching history cut work relative to swapping by 77.914% in the first quarter of new requests. The last quarter tied exactly, even after researchers shifted the requested range and changed the source.</p>
+<table><caption>Stable requests · average work saved by matching history, in percent</caption><thead><tr><th scope="col">Window</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">First quarter vs swap</th><td>+77.914%</td><td>+77.914%</td></tr><tr><th scope="row">First quarter vs shuffle</th><td>+30.586%</td><td>+31.060%</td></tr><tr><th scope="row">Full future vs swap</th><td>+48.106%</td><td>+48.106%</td></tr><tr><th scope="row">Full future vs shuffle</th><td>+15.681%</td><td>+15.513%</td></tr><tr><th scope="row">Last quarter vs swap</th><td>0%</td><td>0%</td></tr><tr><th scope="row">Last quarter vs shuffle</th><td>0%</td><td>0%</td></tr></tbody></table>
+<p class="c30-small">These windows start after the earlier experience. With frequent edits, all three histories tied in each window. In each group the stable swapped and matching states remained distinct in all 48 paired comparisons across 12 worlds and four future sequences.</p>
+<details><summary>What did the researchers supply?</summary>
+<p>They chose how to combine adjacent steps, which shortcut to use, when to replace it and how to clear stale entries. An ordinary implementation of the same rule reproduced the complete sequence of operations. Experience supplied the stored transformations. Every new list received a fresh calculation.</p>
+<p>Each site holds a matrix. A shortcut stores the combined matrix for up to eight consecutive sites. An update clears affected shortcuts before the next request, even if the numerical value stays the same. A shortcut can save arithmetic while the data still travels the original route. <a href="cycle-29.html#walkthrough">Cycle 29</a> required the entire sequence to be combined. Here the machine could keep applying steps directly.</p></details></div>
+</section>
+
+<section class="rec-pair" id="controls">
+<div><div class="kicker">All 48 worlds</div><h2>Count the whole run</h2>
+<p>The researchers generated two groups of 24 worlds. Each world had 24 or 32 sites, and each input contained four or eight numbers. Each group split evenly between stable worlds and frequent edits. Local shortcuts beat direct calculation in every stable world. A global cache and a frozen catalog both beat the local method in every world across both conditions.</p>
+<p>In each stable group, local shortcuts reduced the number of applications from 12,288 to 2,880. With frequent edits the local method built 384 shortcuts per group without reusing one.</p>
+<aside>The stable condition passed 2 of 12 predefined criteria in each group. Frequent edits passed 1 of 12. The only test both conditions passed was beating the paid reset. The stable condition also beat direct calculation. Neither met the full standard for a lasting advantage.</aside>
+<details><summary>What if the request shifts?</summary>
+<p>After changes to the stable sequence, the local method saved an average 2.120% against direct calculation in the first group and 2.166% in the replication. The respective 95% intervals ran from −0.718% to 4.944% and −0.646% to 4.963%. Both include zero. Only six of 12 worlds improved in each group.</p></details></div>
+<div class="c30-records"><h3>Which comparison matters?</h3>
+<p>Positive values favor local shortcuts. Negative values favor the named alternative. Each percentage compares work saved with that alternative’s total cost. The researchers averaged paired percentages by world and estimated 95% intervals by resampling whole worlds. Local shortcuts beat the tree in six of 12 stable worlds in each group. In the replication, the interval against the tree includes zero.</p>
+<table><caption>Stable requests · average work saved and 95% interval, in percent</caption><thead><tr><th scope="col">Compared with</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">Direct calculation</th><td>+28.762% [24.674, 32.823]</td><td>+28.792% [24.722, 32.834]</td></tr><tr><th scope="row">Global cache</th><td>−27.334% [−32.749, −21.934]</td><td>−27.281% [−32.667, −21.914]</td></tr><tr><th scope="row">Lazy tree</th><td>−9.443% [−20.111, −0.247]</td><td>−6.244% [−14.418, 1.438]</td></tr><tr><th scope="row">Frozen catalog</th><td>−7.890% [−9.918, −5.869]</td><td>−7.895% [−9.925, −5.872]</td></tr><tr><th scope="row">Paid reset</th><td>+19.312% [17.751, 20.876]</td><td>+19.317% [17.759, 20.878]</td></tr></tbody></table><table><caption>Frequent edits · average work saved and 95% interval, in percent</caption><thead><tr><th scope="col">Compared with</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">Direct calculation</th><td>−113.785% [−114.769, −112.767]</td><td>−113.786% [−114.640, −112.903]</td></tr><tr><th scope="row">Global cache</th><td>−26.459% [−33.960, −19.169]</td><td>−26.459% [−33.821, −19.200]</td></tr><tr><th scope="row">Lazy tree</th><td>−106.986% [−124.994, −85.187]</td><td>−94.346% [−116.356, −70.611]</td></tr><tr><th scope="row">Frozen catalog</th><td>−27.620% [−30.142, −25.047]</td><td>−27.619% [−30.135, −25.077]</td></tr><tr><th scope="row">Paid reset</th><td>+0.884% [0.699, 1.072]</td><td>+0.884% [0.699, 1.073]</td></tr></tbody></table></div>
+</section>
+
+<section class="rec-pair" id="evidence">
+<div id="timings"><div class="kicker">Measured separately</div><h2>The lazy tree ran fastest</h2>
+<p>In the recorded software test, local shortcuts finished slightly ahead of direct calculation in both groups. The conventional lazy tree finished ahead of both.</p>
+<table><caption>Median CPU time in milliseconds · same required outputs</caption><thead><tr><th scope="col">Method</th><th scope="col">First group</th><th scope="col">Replication</th></tr></thead><tbody><tr class="accent"><th scope="row">Local shortcuts</th><td>92.772</td><td>93.031</td></tr><tr><th scope="row">Direct calculation</th><td>94.264</td><td>93.858</td></tr><tr><th scope="row">Global cache</th><td>97.811</td><td>97.407</td></tr><tr><th scope="row">Lazy tree</th><td>81.694</td><td>83.798</td></tr></tbody></table>
+<p class="c30-small">Each method returned 4,776 exact outputs per group across the original and revised workloads. Five rounds repeated that work. These timings exclude the optional research trace. The study did not measure electricity use.</p></div>
+<div><h3>How to check these figures</h3>
+<p>The two groups each contained 12 stable worlds and 12 with frequent edits. Within each world, the system received fresh vectors. Each task in the separate CPU comparison was processed four ways.</p>
+<p>The two groups produced 34,224 event records. These cover 27,840 vector results and 6,384 updates. The 38,208 outputs in the CPU test include the four methods applied to each request.</p>
+<p>The catalog checker verifies selected counts and compares the two recorded examples. Both groups were checked inside the project. The original traces and grading programs remain private. Independent external reproduction remains open.</p>
+<nav class="rec-more"><a href="catalog/cycle30.json">Recorded measurements ↗</a><a href="docs/reproduction.md.html">Check locally</a></nav>
+<details><summary>How did the team check the stored shortcuts?</summary>
+<p>An internal checker followed each update and compared each new result with direct calculation. It also checked the stored transformations, including those that remained available after an edit. The different costs reflect exact outputs under different procedures.</p></details>
+<details><summary>A separate lookup test</summary>
+<p>The team also tested a lookup index on previously disclosed planning data. It checked 420 programs and 412,188 steps. The guarded procedure added 1.393 ms relative to its comparison, over an earlier illustrative allowance of 0.884 ms. This test covered existing records only. The released Engine and its interface are unchanged.</p></details>
+<details><summary>Internal evidence · SHA-256</summary><p>Both groups ran within the project. These fingerprints identify the records used for internal checks. Independent verification of those records requires access to the originals.</p><ul class="c30-hashes"><li>Separate metadata timing report<code>afed46e221a49d60ce0782b868650bb4b5cc49ca414be718a32148baeaefd1bb</code></li><li>Recorded metadata timing results<code>8c5dd1ec715dd28320559d4b8cdecf8c4e884389a017102ef4880352d970a4a9</code></li><li>Metadata timing protocol<code>363251f7d830762a67a2356827660f0ff333e934d82c38647e7cd4af366afabe</code></li><li>Prespecified conditions and checks<code>2dc02f8f9648dc32fa17e7c7c8192b9e30733d1449e3b5fd70a40e70e84a1321</code></li><li>Cohort commitments<code>efb85287bea8a37ff0c06234d48d90483d1fc606bcaabb66dbc827f7359ae98e</code></li><li>Sealed record inventory<code>5d92364e3b525ae971c2b5f625a3e8289d8742f7c720fef8b44fd905cac084ca</code></li><li>First internal check<code>36461a237e392c890321dd280da5c5b08bcb4a0966fa77f074e5dad32db93871</code></li><li>Second internal check<code>a1d57f847f5f060af78241f86542242a47fbd41eae8aa2babdbbab01807499d2</code></li><li>Shortcut study report<code>3afba406a3f5c0007561f516da26da4640eeb4e5aa63703115328c3f1b5643d2</code></li></ul></details></div>
+</section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Can a system tell when a shortcut will last long enough to repay its cost?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-29.html#walkthrough">← Cycle 29 · Shorter calculations</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/site-record.md.html">Verify this edition</a><a href="updates.html#cycle-30">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-30.1</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

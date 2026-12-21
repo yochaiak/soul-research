@@ -2,15 +2,15 @@
 
 # SOUL Research
 
-## New in the research record · Cycle 29
+## New in the research record · Cycle 30
 
-**[When does a shorter calculation take longer?](https://yochaiak.github.io/soul-research/cycle-29.html)** Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.
+**[When is a shortcut worth keeping?](https://yochaiak.github.io/soul-research/cycle-30.html)** When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly.
 
-[Compare the costs](https://yochaiak.github.io/soul-research/cycle-29.html#walkthrough) · [Selected measurements](catalog/cycle29.json) · [Cycle 28 signs](cycle-28.html#walkthrough) · [Cycle 27 assignment](cycle-27.html#walkthrough) · [Cycle 26 memory](cycle-26.html#walkthrough) · [Cycle 25 routes](cycle-25.html#walkthrough) · [Cycle 24 costs](cycle-24.html#cost) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
+[Change the workload](https://yochaiak.github.io/soul-research/cycle-30.html#walkthrough) · [Selected measurements](catalog/cycle30.json) · [Cycle 29 steps](cycle-29.html#walkthrough) · [Cycle 28 signs](cycle-28.html#walkthrough) · [Cycle 27 assignment](cycle-27.html#walkthrough) · [Cycle 26 memory](cycle-26.html#walkthrough) · [Cycle 25 routes](cycle-25.html#walkthrough) · [Cycle 24 costs](cycle-24.html#cost) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
 
-[Research edition · record-29.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research edition · record-30.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 29. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 30. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
@@ -97,7 +97,7 @@ Across 256 fresh worlds, 1,536 of 1,536 original outlets matched the target. Shu
 
 ## Verify locally
 
-[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–29. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
+[Choose the right source](docs/reproduction.md#choose-your-source) for a recorded result. A [current Research ZIP](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) includes the checks for Cycles 19–30. The signed v0.1.0 kit preserves the original lab. You can [rebuild and compare the page](docs/reproduction.md#rebuild-the-lab-from-a-local-copy) with Python alone.
 
 Run the complete offline suite with Python 3.11+ and Node 24 using `python3.11 -B tools/check.py`. It replays the remapped Engine module against 552 native trials, rebuilds the lab, checks saved receipts and repeats the material study.
 

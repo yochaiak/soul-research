@@ -1,0 +1,445 @@
+{
+  "id": 30,
+  "date": "2026-12-21",
+  "question": "When is a shortcut worth keeping?",
+  "status": "Recorded · a saving on stable inputs, a loss under frequent edits",
+  "scope": "Two internal groups of 24 generated worlds. Each group included 12 stable worlds and 12 with frequent changes.",
+  "finding": "When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly.",
+  "example": "In one stable world the system spent 32,947 units of work, including maintenance. Direct calculation cost 41,648 and a conventional method with a global view cost 23,886. In a different world with frequent edits, the shortcut method cost 22,780 units and direct calculation cost 10,904.",
+  "method": "The researchers supplied the operations, storage limits and rules for making, choosing and retiring shortcuts. Each request brought new numbers. The system could store a combination of operations for later use. An edit invalidated every shortcut that depended on the changed operation before the system acknowledged the edit.",
+  "limitation": "A matching history reduced early work in stable worlds. Later, matching, swapped and shuffled histories cost the same, even when their stored shortcuts differed. Neither group met all the prespecified criteria for learning and economic benefit.",
+  "next": "Can a system tell when a shortcut will last long enough to repay its cost?",
+  "reproduction": "The catalog checker verifies selected counts and compares the two recorded examples. Both groups were checked inside the project. The original traces and grading programs remain private. Independent external reproduction remains open.",
+  "denominator": "The two groups each contained 12 stable worlds and 12 with frequent edits. Within each world, the system received fresh vectors. Each task in the separate CPU comparison was processed four ways.",
+  "comparators": "A conventional method with a global view used less modeled work in all 24 stable worlds. A tree that updated groups only when needed split the stable worlds evenly with local shortcuts. It was fastest in the separate CPU test in both groups.",
+  "metrics": {
+    "examples": {
+      "stable": {
+        "world": 0,
+        "early": [
+          2488,
+          8599,
+          6663
+        ],
+        "late": [
+          2488,
+          2488,
+          2488
+        ],
+        "lifetime": {
+          "candidate": 32947,
+          "direct": 41648,
+          "global": 23886,
+          "tree": 29455,
+          "frozen": 29427,
+          "reset": 39312
+        }
+      },
+      "churn": {
+        "world": 1,
+        "early": [
+          2726,
+          2726,
+          2726
+        ],
+        "late": [
+          2726,
+          2726,
+          2726
+        ],
+        "lifetime": {
+          "candidate": 22780,
+          "direct": 10904,
+          "global": 16499,
+          "tree": 9621,
+          "frozen": 18470,
+          "reset": 23032
+        }
+      }
+    },
+    "cohorts": {
+      "primary": {
+        "stable": {
+          "early": {
+            "crossed": [
+              77.914,
+              74.49,
+              81.337
+            ],
+            "shuffled": [
+              30.586,
+              18.251,
+              43.035
+            ]
+          },
+          "late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "crossed": [
+              48.106,
+              43.075,
+              53.137
+            ],
+            "shuffled": [
+              15.681,
+              8.927,
+              22.591
+            ]
+          },
+          "revised_late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "lifetime": {
+            "direct": [
+              28.762,
+              24.674,
+              32.823
+            ],
+            "global": [
+              -27.334,
+              -32.749,
+              -21.934
+            ],
+            "tree": [
+              -9.443,
+              -20.111,
+              -0.247
+            ],
+            "frozen": [
+              -7.89,
+              -9.918,
+              -5.869
+            ],
+            "reset": [
+              19.312,
+              17.751,
+              20.876
+            ]
+          },
+          "passed": 2
+        },
+        "churn": {
+          "early": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "revised_late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "lifetime": {
+            "direct": [
+              -113.785,
+              -114.769,
+              -112.767
+            ],
+            "global": [
+              -26.459,
+              -33.96,
+              -19.169
+            ],
+            "tree": [
+              -106.986,
+              -124.994,
+              -85.187
+            ],
+            "frozen": [
+              -27.62,
+              -30.142,
+              -25.047
+            ],
+            "reset": [
+              0.884,
+              0.699,
+              1.072
+            ]
+          },
+          "passed": 1
+        },
+        "task_cpu_ms": {
+          "candidate": 92.772,
+          "direct": 94.264,
+          "global": 97.811,
+          "tree": 81.694
+        }
+      },
+      "replication": {
+        "stable": {
+          "early": {
+            "crossed": [
+              77.914,
+              74.49,
+              81.337
+            ],
+            "shuffled": [
+              31.06,
+              18.947,
+              44.081
+            ]
+          },
+          "late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "crossed": [
+              48.106,
+              43.075,
+              53.137
+            ],
+            "shuffled": [
+              15.513,
+              8.483,
+              23.876
+            ]
+          },
+          "revised_late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "lifetime": {
+            "direct": [
+              28.792,
+              24.722,
+              32.834
+            ],
+            "global": [
+              -27.281,
+              -32.667,
+              -21.914
+            ],
+            "tree": [
+              -6.244,
+              -14.418,
+              1.438
+            ],
+            "frozen": [
+              -7.895,
+              -9.925,
+              -5.872
+            ],
+            "reset": [
+              19.317,
+              17.759,
+              20.878
+            ]
+          },
+          "passed": 2
+        },
+        "churn": {
+          "early": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "revised_late": {
+            "crossed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shuffled": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "lifetime": {
+            "direct": [
+              -113.786,
+              -114.64,
+              -112.903
+            ],
+            "global": [
+              -26.459,
+              -33.821,
+              -19.2
+            ],
+            "tree": [
+              -94.346,
+              -116.356,
+              -70.611
+            ],
+            "frozen": [
+              -27.619,
+              -30.135,
+              -25.077
+            ],
+            "reset": [
+              0.884,
+              0.699,
+              1.073
+            ]
+          },
+          "passed": 1
+        },
+        "task_cpu_ms": {
+          "candidate": 93.031,
+          "direct": 93.858,
+          "global": 97.407,
+          "tree": 83.798
+        }
+      }
+    },
+    "counts": {
+      "worlds": 48,
+      "events": 34224,
+      "vectors": 27840,
+      "updates": 6384,
+      "task_outputs": 38208
+    },
+    "metadata": {
+      "programs": 420,
+      "nodes": 412188,
+      "pairs": 1680,
+      "incremental_ms": 1.393,
+      "budget_ms": 0.884
+    }
+  },
+  "application": "A separate timing check used previously disclosed metadata. The checked procedure added 1.393 ms against an earlier illustrative allowance of 0.884 ms. It did not test new numerical inputs. The released Engine and its API are unchanged.",
+  "physical": "The units charge for computation, moving data, building and checking shortcuts, keeping them and invalidating them. They measure work under a particular model. Hardware energy was not measured.",
+  "evidence": [
+    {
+      "source": "Separate metadata timing report",
+      "sha256": "afed46e221a49d60ce0782b868650bb4b5cc49ca414be718a32148baeaefd1bb"
+    },
+    {
+      "source": "Recorded metadata timing results",
+      "sha256": "8c5dd1ec715dd28320559d4b8cdecf8c4e884389a017102ef4880352d970a4a9"
+    },
+    {
+      "source": "Metadata timing protocol",
+      "sha256": "363251f7d830762a67a2356827660f0ff333e934d82c38647e7cd4af366afabe"
+    },
+    {
+      "source": "Prespecified conditions and checks",
+      "sha256": "2dc02f8f9648dc32fa17e7c7c8192b9e30733d1449e3b5fd70a40e70e84a1321"
+    },
+    {
+      "source": "Cohort commitments",
+      "sha256": "efb85287bea8a37ff0c06234d48d90483d1fc606bcaabb66dbc827f7359ae98e"
+    },
+    {
+      "source": "Sealed record inventory",
+      "sha256": "5d92364e3b525ae971c2b5f625a3e8289d8742f7c720fef8b44fd905cac084ca"
+    },
+    {
+      "source": "First internal check",
+      "sha256": "36461a237e392c890321dd280da5c5b08bcb4a0966fa77f074e5dad32db93871"
+    },
+    {
+      "source": "Second internal check",
+      "sha256": "a1d57f847f5f060af78241f86542242a47fbd41eae8aa2babdbbab01807499d2"
+    },
+    {
+      "source": "Shortcut study report",
+      "sha256": "3afba406a3f5c0007561f516da26da4640eeb4e5aa63703115328c3f1b5643d2"
+    }
+  ]
+}
