@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="9dc2a579842f06791a6fc2e7d72b6da75e54cc17a39c8b6048450c319898f582", "extended study record")
+    require(digest(CATALOG)=="2f637fec0167fbb1f9bdf181e5bddb9bed96550439ae30ff2ec41af5dbbabc6d", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -94,6 +94,9 @@ def study_record():
             continue
         if r["cycle"] == 30:
             require(sorted(v["metrics"]) == ['cohorts', 'counts', 'examples', 'metadata'], "30 evidence groups")
+            continue
+        if r["cycle"] == 31:
+            require(sorted(v["metrics"]) == ['cohorts', 'counts', 'examples', 'information', 'intrinsic'], "31 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -690,6 +693,34 @@ def study_record():
     require(meta30["programs"] == 420 and meta30["nodes"] == 412188 and meta30["pairs"] == 1680
             and meta30["incremental_ms"] == 1.393 and meta30["budget_ms"] == 0.884,
             "30 separate timing check")
+    study31 = read("catalog/cycle31.json")
+    require(len(study31["evidence"]) == 7, "31 evidence identities")
+    m31 = study31["metrics"]
+    require(m31["counts"]==dict(worlds=48, pulses=280080, replacements=279552, gate_contacts=175104,
+        gate_changes=60747, exchanges=62755, null_exchanges=17996, causal_probes=1152,
+        ordinary_outputs=444096), "31 event counts")
+    for i, group in enumerate(("primary", "replication")):
+        rows = m31["examples"][group]
+        c31 = m31["cohorts"][group]
+        require(len(rows)==12 and all(row["out_of"]==64 for row in rows), "31 world counts")
+        h31=c31["B8"]["late_hits"]
+        require(h31["out_of"]==768 and all(h31[k]==sum(r[k] for r in rows) for k in h31), "31 late prediction counts")
+        require([h31[k] for k in ("matched","crossed","shuffled","none","transition")]==
+                [[323,270,297,319,342],[314,291,286,319,337]][i], "31 history controls")
+        require([c31[b]["gates_passed"] for b in ("B4","B8")]==[[1,5],[2,4]][i] and
+                all(c31[b]["qualified"] is False for b in ("B4","B8")), "31 qualification")
+        require(c31["B8"]["contrasts_pp"]["raw_specific"][1]>0 and
+                c31["B8"]["contrasts_pp"]["raw_vs_none"][1]<0, "31 different controls")
+    for j, info in enumerate(m31["information"]):
+        require(info["B"]==1+j and info["L"]==1 and info["known_law_predictive_bits"]==0 and
+                0 < info["raw_predictive_bits"] < info["predictive_bits"] < info["retained_bits"], "31 tiny models")
+    plans31=m31["intrinsic"]
+    require([sum(x[k] for x in plans31.values()) for k in ("programs","nodes","match_rows")]==[420,414967,1260], "31 plans")
+    q31=plans31["q6"]
+    require(q31["selected"]==[1320,1572,2587,563] and q31["ordinary"]==[1320,2587,2587,563] and
+            q31["absolute_ms"]==1.557 and q31["incremental_ms"]==0.339 and
+            q31["native_ms"]["source-bucket-count-once"]==1.302 and
+            q31["native_ms"]["source-bucket-double-build"]==2.183, "31 separate planning cost")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -992,6 +1023,24 @@ def explain30():
     print("These are internal recorded results. The software test did not measure energy.")
 
 
+def explain31():
+    """Explain the historical comparison of two simulated groups."""
+    m = read("catalog/cycle31.json")["metrics"]
+    print("Cycle 31 · can a changing material predict what comes next?")
+    print("Eight grains per port · correct predictions in the last 32 steps of both branches")
+    for group, c in m["cohorts"].items():
+        counts = c["B8"]["late_hits"]
+        print(group, "·", counts["out_of"], "answers")
+        for name, value in counts.items():
+            if name != "out_of":
+                print(" ", name, value, f'{100 * value / counts["out_of"]:.2f}%')
+    print("A matching past helped against the other history. Exchange did not reliably beat separate reservoirs.")
+    plans = m["intrinsic"]["q6"]["native_ms"]
+    print("Separate planning CPU in ms · earlier, revised and current inputs only")
+    print(*(f"{plans[k]:.3f}" for k in ("source-bucket-double-build","source-bucket-count-once","native-current-basis")))
+    print("These checks reuse recorded counts. No new physical or numerical experiment ran.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1029,6 +1078,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-28", action="store_true", help="inspect bracket changes, complete CPU costs and signed-digit controls for Cycle 28")
     parser.add_argument("--explain-29", action="store_true", help="compare operation counts, measured CPU time and the separate composition study for Cycle 29")
     parser.add_argument("--explain-30", action="store_true", help="compare two recorded change rates with direct and adaptive methods for Cycle 30")
+    parser.add_argument("--explain-31", action="store_true", help="inspect physical controls and separate planning times for Cycle 31")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1055,5 +1105,7 @@ if __name__ == "__main__":
         explain29()
     if args.explain_30:
         explain30()
+    if args.explain_31:
+        explain31()
     if args.regrade:
         regrade()

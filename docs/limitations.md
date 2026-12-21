@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 30** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 31** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -99,3 +99,9 @@ Neither arithmetic profile advanced to a fresh numerical cohort. The separate lo
 [Cycle 30](../cycle-30.html#controls) records two workloads and two distinct measures. Modeled work includes the cost of maintaining shortcuts. A separate test measures CPU time for the requested outputs. A conventional method with a global view used less modeled work in all 24 stable worlds. A tree that updated groups only when needed split the stable worlds evenly with local shortcuts. It was fastest in the separate CPU test in both groups.
 
 A matching history reduced early work in stable worlds. Later, matching, swapped and shuffled histories cost the same, even when their stored shortcuts differed. Neither group met all the prespecified criteria for learning and economic benefit.
+
+## What produced the prediction?
+
+[Cycle 31](../cycle-31.html#controls) compares simulated materials with different rules for exchanging grains. The arithmetic planning measurements concern a separate workload. Ordinary transition counts reached 45% expected accuracy late in the run. The materials reached about 38–41%. Their expected correct answers per unit of modeled work were between 47.51% and 54.35% of what separate reservoirs achieved.
+
+Every configuration missed some of its eleven tests. Changing only the connections did not establish a causal benefit. In the four-grain model, a new contact overwrote the opening’s previous state before that state could affect the tested action.

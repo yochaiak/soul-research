@@ -1,0 +1,1844 @@
+{
+  "id": 31,
+  "date": "2026-12-21",
+  "question": "Can a changing material predict what comes next?",
+  "status": "Recorded · matching experience helped, exchange remained unproven",
+  "scope": "48 generated worlds in two internal groups. Two simulated materials used four or eight grains per color. A separate timing study used earlier arithmetic plans.",
+  "finding": "In the eight-grain model, a matching past led to more correct predictions than a mismatched past in both groups. Blocking exchanges between reservoirs worked about as well. The test did not establish that the changing connections improved prediction.",
+  "example": "In the first group, the material got 323 of 768 late predictions right with a matching past and 270 with the other history. Separate reservoirs got 319 right. Ordinary transition counts got 342.",
+  "method": "The team supplied four color inputs, a rule for storing the next color, the contact and exchange rules, and a way to draw an answer. Experience changed which grains and connections remained. Each world paired two histories.",
+  "limitation": "Every configuration missed some of its eleven tests. Changing only the connections did not establish a causal benefit. In the four-grain model, a new contact overwrote the opening’s previous state before that state could affect the tested action.",
+  "next": "Can changing the connections improve a prediction beyond what the stored colors already tell us?",
+  "reproduction": "The catalog checks the recorded counts and comparisons. The team sealed both groups before internal grading. The public extract supports a check of these totals. An external rerun would require the original generators and records.",
+  "denominator": "Each group had 12 worlds per configuration. The last 32 predictions in each of two branches give 768 scored answers per configuration and group. Comparisons pair the two branches within each world.",
+  "comparators": "Ordinary transition counts reached 45% expected accuracy late in the run. The materials reached about 38–41%. Their expected correct answers per unit of modeled work were between 47.51% and 54.35% of what separate reservoirs achieved.",
+  "metrics": {
+    "counts": {
+      "causal_probes": 1152,
+      "exchanges": 62755,
+      "gate_changes": 60747,
+      "gate_contacts": 175104,
+      "null_exchanges": 17996,
+      "ordinary_outputs": 444096,
+      "pulses": 280080,
+      "replacements": 279552,
+      "worlds": 48
+    },
+    "intrinsic": {
+      "q4": {
+        "native_ms": {
+          "native-binary": 0.316,
+          "native-current-basis": 0.302,
+          "ordinary-count-once": 0.35,
+          "source-bucket-double-build": 0.606,
+          "source-bucket-count-once": 0.394,
+          "source-scan-count-once": 0.47
+        },
+        "wrapped_ms": {
+          "native-binary": 0.381,
+          "native-current-basis": 0.369,
+          "ordinary-count-once": 0.434,
+          "source-bucket-double-build": 0.672,
+          "source-bucket-count-once": 0.468,
+          "source-scan-count-once": 0.544
+        },
+        "source_native_ms": 0.09,
+        "source_wrapped_ms": 0.317,
+        "incremental_ms": 0.182,
+        "absolute_ms": 0.484,
+        "wrapped_incremental_ms": 0.416,
+        "reduction_pct": 34.98,
+        "selected": [
+          508,
+          633,
+          749,
+          261
+        ],
+        "ordinary": [
+          508,
+          751,
+          749,
+          261
+        ],
+        "programs": 210,
+        "nodes": 109207,
+        "match_rows": 504
+      },
+      "q6": {
+        "native_ms": {
+          "native-binary": 1.431,
+          "native-current-basis": 1.218,
+          "ordinary-count-once": 1.395,
+          "source-bucket-double-build": 2.183,
+          "source-bucket-count-once": 1.302,
+          "source-scan-count-once": 1.656
+        },
+        "wrapped_ms": {
+          "native-binary": 1.575,
+          "native-current-basis": 1.354,
+          "ordinary-count-once": 1.565,
+          "source-bucket-double-build": 2.322,
+          "source-bucket-count-once": 1.439,
+          "source-scan-count-once": 1.799
+        },
+        "source_native_ms": 0.255,
+        "source_wrapped_ms": 0.776,
+        "incremental_ms": 0.339,
+        "absolute_ms": 1.557,
+        "wrapped_incremental_ms": 0.861,
+        "reduction_pct": 40.36,
+        "selected": [
+          1320,
+          1572,
+          2587,
+          563
+        ],
+        "ordinary": [
+          1320,
+          2587,
+          2587,
+          563
+        ],
+        "programs": 210,
+        "nodes": 305760,
+        "match_rows": 756
+      }
+    },
+    "information": [
+      {
+        "B": 1,
+        "L": 1,
+        "ceiling_bits": 0.5310044064107188,
+        "conditional_state_entries": 690,
+        "full_exact_future_weight": 6912000,
+        "full_exact_prefix_weight": 345600,
+        "full_state_x_entries": 402,
+        "known_law_predictive_bits": 0.0,
+        "nonpredictive_bits": 3.145107663933113,
+        "predictive_bits": 0.15519289224476296,
+        "prefixes": 64,
+        "raw_predictive_bits": 0.052603162172473183,
+        "retained_bits": 3.3003005561778758,
+        "transitions": 2
+      },
+      {
+        "B": 2,
+        "L": 1,
+        "ceiling_bits": 0.5310044064107188,
+        "conditional_state_entries": 39106,
+        "full_exact_future_weight": 7077888000,
+        "full_exact_prefix_weight": 353894400,
+        "full_state_x_entries": 16426,
+        "known_law_predictive_bits": 0.0,
+        "nonpredictive_bits": 2.7429471717907417,
+        "predictive_bits": 0.1327368275596328,
+        "prefixes": 64,
+        "raw_predictive_bits": 0.018662479702884704,
+        "retained_bits": 2.8756839993503744,
+        "transitions": 2
+      }
+    ],
+    "cohorts": {
+      "primary": {
+        "B4": {
+          "worlds": 12,
+          "late_hits": {
+            "matched": 310,
+            "crossed": 306,
+            "shuffled": 299,
+            "none": 334,
+            "transition": 338,
+            "out_of": 768
+          },
+          "accuracy": {
+            "expected": {
+              "bayes": 0.45,
+              "context": 0.45,
+              "fixed": 0.3546875,
+              "none": 0.4109375,
+              "open": 0.30572916666666666,
+              "reactive": 0.38906250000000003,
+              "switchbayes": 0.4479166666666667,
+              "transition": 0.45,
+              "unigram": 0.25885416666666666,
+              "window32": 0.43906249999999997
+            },
+            "raw": {
+              "bayes": 0.4557291666666667,
+              "context": 0.4661458333333333,
+              "fixed": 0.3723958333333333,
+              "none": 0.4348958333333333,
+              "open": 0.3046875,
+              "reactive": 0.4036458333333333,
+              "switchbayes": 0.4505208333333333,
+              "transition": 0.4401041666666667,
+              "unigram": 0.2643229166666667,
+              "window32": 0.4596354166666667
+            }
+          },
+          "gates_passed": 1,
+          "gates": {
+            "expected_donor_gate": false,
+            "expected_latch_permute": false,
+            "expected_revision": false,
+            "expected_shuffle": false,
+            "expected_specific": false,
+            "expected_vs_fixed": true,
+            "expected_vs_none": false,
+            "raw_latch_permute": false,
+            "raw_specific": false,
+            "raw_vs_fixed": false,
+            "raw_vs_none": false
+          },
+          "qualified": false,
+          "contrasts_pp": {
+            "expected_cold": [
+              3.22916667,
+              1.25,
+              5.52083333
+            ],
+            "expected_donor_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_donor_pigment": [
+              4.79166667,
+              1.97916667,
+              7.70833333
+            ],
+            "expected_frozen": [
+              0.20833333,
+              -1.5625,
+              1.97916667
+            ],
+            "expected_gate_reset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_latch_permute": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_pigment_permute": [
+              3.02083333,
+              0.72916667,
+              5.52083333
+            ],
+            "expected_reordered_A": [
+              -0.15625,
+              -0.9375,
+              0.57291667
+            ],
+            "expected_revision": [
+              -2.8125,
+              -4.0625,
+              -1.45833333
+            ],
+            "expected_shuffle": [
+              0.67708333,
+              -0.20833333,
+              1.61458333
+            ],
+            "expected_specific": [
+              0.3125,
+              -0.9375,
+              1.71875
+            ],
+            "expected_vs_bayes": [
+              -6.09375,
+              -7.44791667,
+              -4.6875
+            ],
+            "expected_vs_context": [
+              -6.09375,
+              -7.44791667,
+              -4.6875
+            ],
+            "expected_vs_fixed": [
+              3.4375,
+              1.82291667,
+              5.0
+            ],
+            "expected_vs_none": [
+              -2.1875,
+              -3.125,
+              -1.30208333
+            ],
+            "expected_vs_open": [
+              8.33333333,
+              5.46875,
+              11.19791667
+            ],
+            "expected_vs_switchbayes": [
+              -5.88541667,
+              -7.1875,
+              -4.47916667
+            ],
+            "expected_vs_transition": [
+              -6.09375,
+              -7.44791667,
+              -4.6875
+            ],
+            "expected_vs_unigram": [
+              13.02083333,
+              9.0625,
+              16.5625
+            ],
+            "expected_vs_window32": [
+              -5.0,
+              -6.35416667,
+              -3.69791667
+            ],
+            "raw_cold": [
+              5.98958333,
+              1.5625,
+              10.67708333
+            ],
+            "raw_donor_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_donor_pigment": [
+              4.16666667,
+              0.52083333,
+              7.8125
+            ],
+            "raw_frozen": [
+              2.60416667,
+              0.0,
+              5.20833333
+            ],
+            "raw_gate_reset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_latch_permute": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_pigment_permute": [
+              5.20833333,
+              0.52083333,
+              9.89583333
+            ],
+            "raw_reordered_A": [
+              0.13020833,
+              -1.04166667,
+              1.43229167
+            ],
+            "raw_revision": [
+              -3.125,
+              -7.03125,
+              1.04166667
+            ],
+            "raw_shuffle": [
+              1.43229167,
+              -0.52083333,
+              3.64583333
+            ],
+            "raw_specific": [
+              0.52083333,
+              -2.08333333,
+              3.25520833
+            ],
+            "raw_vs_bayes": [
+              -5.20833333,
+              -10.28645833,
+              -1.04166667
+            ],
+            "raw_vs_context": [
+              -6.25,
+              -11.328125,
+              -1.171875
+            ],
+            "raw_vs_fixed": [
+              3.125,
+              -0.26041667,
+              6.90104167
+            ],
+            "raw_vs_none": [
+              -3.125,
+              -5.46875,
+              -0.65104167
+            ],
+            "raw_vs_open": [
+              9.89583333,
+              6.25,
+              14.19270833
+            ],
+            "raw_vs_switchbayes": [
+              -4.6875,
+              -8.203125,
+              -1.30208333
+            ],
+            "raw_vs_transition": [
+              -3.64583333,
+              -9.375,
+              1.43229167
+            ],
+            "raw_vs_unigram": [
+              13.93229167,
+              7.421875,
+              19.921875
+            ],
+            "raw_vs_window32": [
+              -5.59895833,
+              -8.984375,
+              -2.60416667
+            ]
+          },
+          "efficiency_pct": 47.51,
+          "lifetime_forecasts": 6168,
+          "economics": {
+            "bayes": {
+              "expected_hits": 2770.0000000000005,
+              "raw_hits": 2798,
+              "work": 813792
+            },
+            "context": {
+              "expected_hits": 2728.0,
+              "raw_hits": 2676,
+              "work": 211080
+            },
+            "fixed": {
+              "expected_hits": 2172.4,
+              "raw_hits": 2267,
+              "work": 83484
+            },
+            "none": {
+              "expected_hits": 2492.4,
+              "raw_hits": 2559,
+              "work": 61968
+            },
+            "open": {
+              "expected_hits": 1914.4,
+              "raw_hits": 1953,
+              "work": 104976
+            },
+            "reactive": {
+              "expected_hits": 2286.8,
+              "raw_hits": 2390,
+              "work": 119670
+            },
+            "switchbayes": {
+              "expected_hits": 2753.2000000000003,
+              "raw_hits": 2734,
+              "work": 1109280
+            },
+            "transition": {
+              "expected_hits": 2739.2000000000003,
+              "raw_hits": 2731,
+              "work": 92880
+            },
+            "unigram": {
+              "expected_hits": 1623.2,
+              "raw_hits": 1614,
+              "work": 92664
+            },
+            "window32": {
+              "expected_hits": 2706.4,
+              "raw_hits": 2743,
+              "work": 132072
+            }
+          }
+        },
+        "B8": {
+          "worlds": 12,
+          "late_hits": {
+            "matched": 323,
+            "crossed": 270,
+            "shuffled": 297,
+            "none": 319,
+            "transition": 342,
+            "out_of": 768
+          },
+          "accuracy": {
+            "expected": {
+              "bayes": 0.45,
+              "context": 0.45,
+              "fixed": 0.38854166666666673,
+              "none": 0.4114583333333333,
+              "open": 0.30312500000000003,
+              "reactive": 0.41250000000000003,
+              "switchbayes": 0.44895833333333335,
+              "transition": 0.45,
+              "unigram": 0.25677083333333334,
+              "window32": 0.44114583333333335
+            },
+            "raw": {
+              "bayes": 0.4505208333333333,
+              "context": 0.4466145833333333,
+              "fixed": 0.3932291666666667,
+              "none": 0.4153645833333333,
+              "open": 0.3216145833333333,
+              "reactive": 0.4205729166666667,
+              "switchbayes": 0.4609375,
+              "transition": 0.4453125,
+              "unigram": 0.2591145833333333,
+              "window32": 0.4583333333333333
+            }
+          },
+          "gates_passed": 5,
+          "gates": {
+            "expected_donor_gate": false,
+            "expected_latch_permute": false,
+            "expected_revision": false,
+            "expected_shuffle": true,
+            "expected_specific": true,
+            "expected_vs_fixed": true,
+            "expected_vs_none": false,
+            "raw_latch_permute": false,
+            "raw_specific": true,
+            "raw_vs_fixed": true,
+            "raw_vs_none": false
+          },
+          "qualified": false,
+          "contrasts_pp": {
+            "expected_cold": [
+              11.66666667,
+              10.10416667,
+              12.91666667
+            ],
+            "expected_donor_gate": [
+              0.3125,
+              0.0,
+              0.83333333
+            ],
+            "expected_donor_pigment": [
+              12.70833333,
+              10.3125,
+              15.41666667
+            ],
+            "expected_frozen": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_gate_reset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_latch_permute": [
+              0.20833333,
+              0.0,
+              0.625
+            ],
+            "expected_pigment_permute": [
+              13.75,
+              11.04166667,
+              16.97916667
+            ],
+            "expected_reordered_A": [
+              0.72916667,
+              -0.10416667,
+              1.92708333
+            ],
+            "expected_revision": [
+              0.3125,
+              -0.9375,
+              1.5625
+            ],
+            "expected_shuffle": [
+              4.0625,
+              3.17708333,
+              5.05208333
+            ],
+            "expected_specific": [
+              4.53125,
+              3.38541667,
+              5.57291667
+            ],
+            "expected_vs_bayes": [
+              -3.75,
+              -4.58333333,
+              -2.86458333
+            ],
+            "expected_vs_context": [
+              -3.75,
+              -4.58333333,
+              -2.86458333
+            ],
+            "expected_vs_fixed": [
+              2.39583333,
+              1.25,
+              3.54166667
+            ],
+            "expected_vs_none": [
+              0.10416667,
+              -0.57291667,
+              0.83333333
+            ],
+            "expected_vs_open": [
+              10.9375,
+              8.80208333,
+              13.17708333
+            ],
+            "expected_vs_switchbayes": [
+              -3.64583333,
+              -4.47916667,
+              -2.8125
+            ],
+            "expected_vs_transition": [
+              -3.75,
+              -4.58333333,
+              -2.86458333
+            ],
+            "expected_vs_unigram": [
+              15.57291667,
+              13.69791667,
+              17.1875
+            ],
+            "expected_vs_window32": [
+              -2.86458333,
+              -3.75,
+              -1.97916667
+            ],
+            "raw_cold": [
+              15.625,
+              12.23958333,
+              19.27083333
+            ],
+            "raw_donor_gate": [
+              1.04166667,
+              0.0,
+              2.34375
+            ],
+            "raw_donor_pigment": [
+              16.14583333,
+              8.33333333,
+              24.21875
+            ],
+            "raw_frozen": [
+              1.30208333,
+              0.52083333,
+              2.08333333
+            ],
+            "raw_gate_reset": [
+              0.78125,
+              0.0,
+              1.5625
+            ],
+            "raw_latch_permute": [
+              0.78125,
+              0.0,
+              2.08333333
+            ],
+            "raw_pigment_permute": [
+              16.14583333,
+              11.19791667,
+              21.35416667
+            ],
+            "raw_reordered_A": [
+              1.82291667,
+              0.52083333,
+              3.25520833
+            ],
+            "raw_revision": [
+              -0.78125,
+              -2.34375,
+              1.04166667
+            ],
+            "raw_shuffle": [
+              3.38541667,
+              1.43229167,
+              5.59895833
+            ],
+            "raw_specific": [
+              6.90104167,
+              5.078125,
+              8.85416667
+            ],
+            "raw_vs_bayes": [
+              -2.99479167,
+              -6.90104167,
+              1.30208333
+            ],
+            "raw_vs_context": [
+              -2.60416667,
+              -7.421875,
+              2.34375
+            ],
+            "raw_vs_fixed": [
+              2.734375,
+              1.171875,
+              4.55729167
+            ],
+            "raw_vs_none": [
+              0.52083333,
+              -0.78125,
+              1.69270833
+            ],
+            "raw_vs_open": [
+              9.89583333,
+              7.16145833,
+              12.76041667
+            ],
+            "raw_vs_switchbayes": [
+              -4.03645833,
+              -7.94270833,
+              -0.52083333
+            ],
+            "raw_vs_transition": [
+              -2.47395833,
+              -7.03125,
+              2.34375
+            ],
+            "raw_vs_unigram": [
+              16.14583333,
+              11.19791667,
+              20.83333333
+            ],
+            "raw_vs_window32": [
+              -3.77604167,
+              -7.16145833,
+              -0.390625
+            ]
+          },
+          "efficiency_pct": 54.35,
+          "lifetime_forecasts": 6168,
+          "economics": {
+            "bayes": {
+              "expected_hits": 2765.6000000000004,
+              "raw_hits": 2738,
+              "work": 813792
+            },
+            "context": {
+              "expected_hits": 2726.8,
+              "raw_hits": 2716,
+              "work": 211080
+            },
+            "fixed": {
+              "expected_hits": 2278.8,
+              "raw_hits": 2250,
+              "work": 77304
+            },
+            "none": {
+              "expected_hits": 2404.4,
+              "raw_hits": 2381,
+              "work": 62352
+            },
+            "open": {
+              "expected_hits": 1826.4,
+              "raw_hits": 1806,
+              "work": 105360
+            },
+            "reactive": {
+              "expected_hits": 2384.4,
+              "raw_hits": 2357,
+              "work": 113760
+            },
+            "switchbayes": {
+              "expected_hits": 2757.6,
+              "raw_hits": 2777,
+              "work": 1109280
+            },
+            "transition": {
+              "expected_hits": 2741.6000000000004,
+              "raw_hits": 2776,
+              "work": 92880
+            },
+            "unigram": {
+              "expected_hits": 1576.8000000000002,
+              "raw_hits": 1622,
+              "work": 92664
+            },
+            "window32": {
+              "expected_hits": 2700.4,
+              "raw_hits": 2664,
+              "work": 132072
+            }
+          }
+        },
+        "task_cpu_ms": {
+          "bayes": 228.698,
+          "context": 33.804,
+          "identical": 27.303,
+          "switchbayes": 334.572,
+          "transition": 24.721,
+          "unigram": 22.331,
+          "window32": 27.67,
+          "reactive_material": 11.535
+        },
+        "task_forecasts_per_method": 37008,
+        "checks": {
+          "causal_probes": 576,
+          "exchanges": 31355,
+          "gate_changes": 30012,
+          "gate_contacts": 87552,
+          "null_exchanges": 9279,
+          "ordinary_outputs": 222048,
+          "pulses": 140040,
+          "replacements": 139776
+        }
+      },
+      "replication": {
+        "B4": {
+          "worlds": 12,
+          "late_hits": {
+            "matched": 284,
+            "crossed": 280,
+            "shuffled": 283,
+            "none": 304,
+            "transition": 339,
+            "out_of": 768
+          },
+          "accuracy": {
+            "expected": {
+              "bayes": 0.45,
+              "context": 0.45,
+              "fixed": 0.34218750000000003,
+              "none": 0.4088541666666667,
+              "open": 0.296875,
+              "reactive": 0.37604166666666666,
+              "switchbayes": 0.4484375,
+              "transition": 0.45,
+              "unigram": 0.24791666666666667,
+              "window32": 0.4421875
+            },
+            "raw": {
+              "bayes": 0.4192708333333333,
+              "context": 0.42578125,
+              "fixed": 0.34375,
+              "none": 0.3958333333333333,
+              "open": 0.30859375,
+              "reactive": 0.3697916666666667,
+              "switchbayes": 0.4635416666666667,
+              "transition": 0.44140625,
+              "unigram": 0.22265625,
+              "window32": 0.4596354166666667
+            }
+          },
+          "gates_passed": 2,
+          "gates": {
+            "expected_donor_gate": false,
+            "expected_latch_permute": false,
+            "expected_revision": false,
+            "expected_shuffle": false,
+            "expected_specific": false,
+            "expected_vs_fixed": true,
+            "expected_vs_none": false,
+            "raw_latch_permute": false,
+            "raw_specific": false,
+            "raw_vs_fixed": true,
+            "raw_vs_none": false
+          },
+          "qualified": false,
+          "contrasts_pp": {
+            "expected_cold": [
+              7.8125,
+              4.89583333,
+              10.72916667
+            ],
+            "expected_donor_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_donor_pigment": [
+              9.375,
+              6.77083333,
+              12.08333333
+            ],
+            "expected_frozen": [
+              0.52083333,
+              -0.20833333,
+              1.25
+            ],
+            "expected_gate_reset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_latch_permute": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_pigment_permute": [
+              7.29166667,
+              5.10416667,
+              9.6875
+            ],
+            "expected_reordered_A": [
+              -0.05208333,
+              -1.09375,
+              0.88541667
+            ],
+            "expected_revision": [
+              -2.70833333,
+              -4.79166667,
+              -0.83333333
+            ],
+            "expected_shuffle": [
+              0.10416667,
+              -1.40625,
+              1.35416667
+            ],
+            "expected_specific": [
+              0.05208333,
+              -1.04166667,
+              0.9375
+            ],
+            "expected_vs_bayes": [
+              -7.39583333,
+              -8.69791667,
+              -6.09375
+            ],
+            "expected_vs_context": [
+              -7.39583333,
+              -8.69791667,
+              -6.09375
+            ],
+            "expected_vs_fixed": [
+              3.38541667,
+              2.1875,
+              4.89583333
+            ],
+            "expected_vs_none": [
+              -3.28125,
+              -4.53125,
+              -2.03125
+            ],
+            "expected_vs_open": [
+              7.91666667,
+              6.30208333,
+              9.42708333
+            ],
+            "expected_vs_switchbayes": [
+              -7.23958333,
+              -8.48958333,
+              -6.09375
+            ],
+            "expected_vs_transition": [
+              -7.39583333,
+              -8.69791667,
+              -6.09375
+            ],
+            "expected_vs_unigram": [
+              12.8125,
+              9.27083333,
+              16.09375
+            ],
+            "expected_vs_window32": [
+              -6.61458333,
+              -7.86458333,
+              -5.41666667
+            ],
+            "raw_cold": [
+              9.63541667,
+              5.20833333,
+              13.80208333
+            ],
+            "raw_donor_gate": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_donor_pigment": [
+              9.11458333,
+              5.72916667,
+              12.5
+            ],
+            "raw_frozen": [
+              0.0,
+              -2.86458333,
+              3.125
+            ],
+            "raw_gate_reset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_latch_permute": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "raw_pigment_permute": [
+              9.11458333,
+              5.98958333,
+              12.5
+            ],
+            "raw_reordered_A": [
+              0.390625,
+              -0.13020833,
+              0.91145833
+            ],
+            "raw_revision": [
+              -2.60416667,
+              -7.03125,
+              1.82291667
+            ],
+            "raw_shuffle": [
+              0.13020833,
+              -2.99479167,
+              2.86458333
+            ],
+            "raw_specific": [
+              0.52083333,
+              -1.30208333,
+              2.34375
+            ],
+            "raw_vs_bayes": [
+              -4.94791667,
+              -7.94270833,
+              -2.60416667
+            ],
+            "raw_vs_context": [
+              -5.59895833,
+              -8.984375,
+              -1.69270833
+            ],
+            "raw_vs_fixed": [
+              2.60416667,
+              0.65104167,
+              4.81770833
+            ],
+            "raw_vs_none": [
+              -2.60416667,
+              -5.859375,
+              0.390625
+            ],
+            "raw_vs_open": [
+              6.11979167,
+              2.99479167,
+              9.11458333
+            ],
+            "raw_vs_switchbayes": [
+              -9.375,
+              -13.80208333,
+              -4.81770833
+            ],
+            "raw_vs_transition": [
+              -7.16145833,
+              -10.546875,
+              -3.25520833
+            ],
+            "raw_vs_unigram": [
+              14.71354167,
+              9.765625,
+              20.3125
+            ],
+            "raw_vs_window32": [
+              -8.984375,
+              -12.890625,
+              -4.6875
+            ]
+          },
+          "efficiency_pct": 48.5,
+          "lifetime_forecasts": 6168,
+          "economics": {
+            "bayes": {
+              "expected_hits": 2766.0,
+              "raw_hits": 2769,
+              "work": 813792
+            },
+            "context": {
+              "expected_hits": 2733.6,
+              "raw_hits": 2671,
+              "work": 211080
+            },
+            "fixed": {
+              "expected_hits": 2116.4,
+              "raw_hits": 2107,
+              "work": 83484
+            },
+            "none": {
+              "expected_hits": 2436.0,
+              "raw_hits": 2328,
+              "work": 61968
+            },
+            "open": {
+              "expected_hits": 1840.0,
+              "raw_hits": 1802,
+              "work": 104976
+            },
+            "reactive": {
+              "expected_hits": 2273.6,
+              "raw_hits": 2231,
+              "work": 119250
+            },
+            "switchbayes": {
+              "expected_hits": 2746.4,
+              "raw_hits": 2653,
+              "work": 1109280
+            },
+            "transition": {
+              "expected_hits": 2742.8,
+              "raw_hits": 2709,
+              "work": 92880
+            },
+            "unigram": {
+              "expected_hits": 1590.4,
+              "raw_hits": 1594,
+              "work": 92664
+            },
+            "window32": {
+              "expected_hits": 2695.6,
+              "raw_hits": 2608,
+              "work": 132072
+            }
+          }
+        },
+        "B8": {
+          "worlds": 12,
+          "late_hits": {
+            "matched": 314,
+            "crossed": 291,
+            "shuffled": 286,
+            "none": 319,
+            "transition": 337,
+            "out_of": 768
+          },
+          "accuracy": {
+            "expected": {
+              "bayes": 0.45,
+              "context": 0.45,
+              "fixed": 0.38437499999999997,
+              "none": 0.40781249999999997,
+              "open": 0.2911458333333334,
+              "reactive": 0.40156250000000004,
+              "switchbayes": 0.44687499999999997,
+              "transition": 0.45,
+              "unigram": 0.2765625,
+              "window32": 0.44635416666666666
+            },
+            "raw": {
+              "bayes": 0.4661458333333333,
+              "context": 0.4388020833333333,
+              "fixed": 0.3854166666666667,
+              "none": 0.4153645833333333,
+              "open": 0.3138020833333333,
+              "reactive": 0.4088541666666667,
+              "switchbayes": 0.4505208333333333,
+              "transition": 0.4388020833333333,
+              "unigram": 0.2786458333333333,
+              "window32": 0.4322916666666667
+            }
+          },
+          "gates_passed": 4,
+          "gates": {
+            "expected_donor_gate": false,
+            "expected_latch_permute": false,
+            "expected_revision": false,
+            "expected_shuffle": true,
+            "expected_specific": true,
+            "expected_vs_fixed": false,
+            "expected_vs_none": false,
+            "raw_latch_permute": false,
+            "raw_specific": true,
+            "raw_vs_fixed": true,
+            "raw_vs_none": false
+          },
+          "qualified": false,
+          "contrasts_pp": {
+            "expected_cold": [
+              10.0,
+              8.33333333,
+              11.875
+            ],
+            "expected_donor_gate": [
+              0.3125,
+              -0.3125,
+              0.9375
+            ],
+            "expected_donor_pigment": [
+              10.625,
+              8.64583333,
+              12.70833333
+            ],
+            "expected_frozen": [
+              -0.3125,
+              -0.83333333,
+              0.0
+            ],
+            "expected_gate_reset": [
+              -0.10416667,
+              -0.41666667,
+              0.20833333
+            ],
+            "expected_latch_permute": [
+              -0.41666667,
+              -1.25,
+              0.3125
+            ],
+            "expected_pigment_permute": [
+              8.95833333,
+              6.04166667,
+              11.875
+            ],
+            "expected_reordered_A": [
+              -0.36458333,
+              -1.19791667,
+              0.26041667
+            ],
+            "expected_revision": [
+              0.20833333,
+              -0.72916667,
+              1.45833333
+            ],
+            "expected_shuffle": [
+              2.91666667,
+              2.03125,
+              3.85416667
+            ],
+            "expected_specific": [
+              2.91666667,
+              1.35416667,
+              4.21875
+            ],
+            "expected_vs_bayes": [
+              -4.84375,
+              -6.25,
+              -3.48958333
+            ],
+            "expected_vs_context": [
+              -4.84375,
+              -6.25,
+              -3.48958333
+            ],
+            "expected_vs_fixed": [
+              1.71875,
+              0.72916667,
+              2.55208333
+            ],
+            "expected_vs_none": [
+              -0.625,
+              -1.66666667,
+              0.36458333
+            ],
+            "expected_vs_open": [
+              11.04166667,
+              9.32291667,
+              12.76041667
+            ],
+            "expected_vs_switchbayes": [
+              -4.53125,
+              -5.98958333,
+              -3.17708333
+            ],
+            "expected_vs_transition": [
+              -4.84375,
+              -6.25,
+              -3.48958333
+            ],
+            "expected_vs_unigram": [
+              12.5,
+              9.58333333,
+              15.26041667
+            ],
+            "expected_vs_window32": [
+              -4.47916667,
+              -5.9375,
+              -3.07291667
+            ],
+            "raw_cold": [
+              8.33333333,
+              3.64583333,
+              13.54166667
+            ],
+            "raw_donor_gate": [
+              -0.26041667,
+              -1.04166667,
+              0.52083333
+            ],
+            "raw_donor_pigment": [
+              5.72916667,
+              2.08333333,
+              9.89583333
+            ],
+            "raw_frozen": [
+              -0.26041667,
+              -1.5625,
+              1.30208333
+            ],
+            "raw_gate_reset": [
+              -0.26041667,
+              -1.04166667,
+              0.52083333
+            ],
+            "raw_latch_permute": [
+              0.26041667,
+              -1.04166667,
+              1.5625
+            ],
+            "raw_pigment_permute": [
+              10.15625,
+              5.72916667,
+              14.58333333
+            ],
+            "raw_reordered_A": [
+              -0.26041667,
+              -1.171875,
+              0.52083333
+            ],
+            "raw_revision": [
+              1.04166667,
+              -1.04166667,
+              3.125
+            ],
+            "raw_shuffle": [
+              3.64583333,
+              1.5625,
+              5.59895833
+            ],
+            "raw_specific": [
+              2.99479167,
+              0.78125,
+              5.078125
+            ],
+            "raw_vs_bayes": [
+              -5.72916667,
+              -10.15625,
+              -1.171875
+            ],
+            "raw_vs_context": [
+              -2.99479167,
+              -8.72395833,
+              2.734375
+            ],
+            "raw_vs_fixed": [
+              2.34375,
+              0.13020833,
+              4.42708333
+            ],
+            "raw_vs_none": [
+              -0.65104167,
+              -1.953125,
+              0.52083333
+            ],
+            "raw_vs_open": [
+              9.50520833,
+              7.421875,
+              11.45833333
+            ],
+            "raw_vs_switchbayes": [
+              -4.16666667,
+              -8.85416667,
+              0.65104167
+            ],
+            "raw_vs_transition": [
+              -2.99479167,
+              -6.640625,
+              0.65104167
+            ],
+            "raw_vs_unigram": [
+              13.02083333,
+              7.55208333,
+              18.75
+            ],
+            "raw_vs_window32": [
+              -2.34375,
+              -7.03125,
+              2.21354167
+            ]
+          },
+          "efficiency_pct": 54.27,
+          "lifetime_forecasts": 6168,
+          "economics": {
+            "bayes": {
+              "expected_hits": 2766.8,
+              "raw_hits": 2826,
+              "work": 813792
+            },
+            "context": {
+              "expected_hits": 2728.4,
+              "raw_hits": 2703,
+              "work": 211080
+            },
+            "fixed": {
+              "expected_hits": 2305.6,
+              "raw_hits": 2287,
+              "work": 76908
+            },
+            "none": {
+              "expected_hits": 2419.6000000000004,
+              "raw_hits": 2411,
+              "work": 62352
+            },
+            "open": {
+              "expected_hits": 1843.2,
+              "raw_hits": 1850,
+              "work": 105360
+            },
+            "reactive": {
+              "expected_hits": 2393.2000000000003,
+              "raw_hits": 2371,
+              "work": 113646
+            },
+            "switchbayes": {
+              "expected_hits": 2746.4,
+              "raw_hits": 2804,
+              "work": 1109280
+            },
+            "transition": {
+              "expected_hits": 2745.2000000000003,
+              "raw_hits": 2747,
+              "work": 92880
+            },
+            "unigram": {
+              "expected_hits": 1560.0,
+              "raw_hits": 1533,
+              "work": 92664
+            },
+            "window32": {
+              "expected_hits": 2715.6000000000004,
+              "raw_hits": 2697,
+              "work": 132072
+            }
+          }
+        },
+        "task_cpu_ms": {
+          "bayes": 223.868,
+          "context": 33.672,
+          "identical": 26.375,
+          "switchbayes": 337.487,
+          "transition": 25.369,
+          "unigram": 23.478,
+          "window32": 28.508,
+          "reactive_material": 11.64
+        },
+        "task_forecasts_per_method": 37008,
+        "checks": {
+          "causal_probes": 576,
+          "exchanges": 31400,
+          "gate_changes": 30735,
+          "gate_contacts": 87552,
+          "null_exchanges": 8717,
+          "ordinary_outputs": 222048,
+          "pulses": 140040,
+          "replacements": 139776
+        }
+      }
+    },
+    "examples": {
+      "primary": [
+        {
+          "index": 0,
+          "out_of": 64,
+          "matched": 20,
+          "crossed": 18,
+          "shuffled": 22,
+          "none": 20,
+          "transition": 23,
+          "gate_interventions_changed": 2,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 25.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 10.0,
+          "expected_vs_none_pp": 0.0,
+          "expected_specific_pp": 4.375
+        },
+        {
+          "index": 1,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 20,
+          "shuffled": 23,
+          "none": 22,
+          "transition": 30,
+          "gate_interventions_changed": 0,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 7.5,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 15.0,
+          "expected_vs_none_pp": 1.25,
+          "expected_specific_pp": 5.0
+        },
+        {
+          "index": 2,
+          "out_of": 64,
+          "matched": 33,
+          "crossed": 24,
+          "shuffled": 31,
+          "none": 33,
+          "transition": 33,
+          "gate_interventions_changed": 0,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 15.0,
+          "expected_donor_gate_pp": 1.25,
+          "expected_donor_pigment_pp": 10.0,
+          "expected_vs_none_pp": -1.25,
+          "expected_specific_pp": 7.5
+        },
+        {
+          "index": 3,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 17,
+          "shuffled": 22,
+          "none": 22,
+          "transition": 27,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 2.5,
+          "expected_pigment_permute_pp": 13.75,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 11.25,
+          "expected_vs_none_pp": 0.625,
+          "expected_specific_pp": 4.375
+        },
+        {
+          "index": 4,
+          "out_of": 64,
+          "matched": 25,
+          "crossed": 24,
+          "shuffled": 24,
+          "none": 25,
+          "transition": 23,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 12.5,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 8.75,
+          "expected_vs_none_pp": -1.875,
+          "expected_specific_pp": 0.0
+        },
+        {
+          "index": 5,
+          "out_of": 64,
+          "matched": 27,
+          "crossed": 23,
+          "shuffled": 26,
+          "none": 30,
+          "transition": 38,
+          "gate_interventions_changed": 2,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 16.25,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 18.75,
+          "expected_vs_none_pp": 0.0,
+          "expected_specific_pp": 5.0
+        },
+        {
+          "index": 6,
+          "out_of": 64,
+          "matched": 24,
+          "crossed": 21,
+          "shuffled": 20,
+          "none": 24,
+          "transition": 30,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 15.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 20.0,
+          "expected_vs_none_pp": -0.625,
+          "expected_specific_pp": 3.125
+        },
+        {
+          "index": 7,
+          "out_of": 64,
+          "matched": 29,
+          "crossed": 25,
+          "shuffled": 22,
+          "none": 26,
+          "transition": 31,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 10.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 11.25,
+          "expected_vs_none_pp": 0.625,
+          "expected_specific_pp": 6.875
+        },
+        {
+          "index": 8,
+          "out_of": 64,
+          "matched": 31,
+          "crossed": 25,
+          "shuffled": 28,
+          "none": 31,
+          "transition": 26,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 22.5,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 20.0,
+          "expected_vs_none_pp": -1.25,
+          "expected_specific_pp": 5.0
+        },
+        {
+          "index": 9,
+          "out_of": 64,
+          "matched": 29,
+          "crossed": 24,
+          "shuffled": 23,
+          "none": 27,
+          "transition": 19,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 10.0,
+          "expected_donor_gate_pp": 2.5,
+          "expected_donor_pigment_pp": 6.25,
+          "expected_vs_none_pp": 0.0,
+          "expected_specific_pp": 2.5
+        },
+        {
+          "index": 10,
+          "out_of": 64,
+          "matched": 32,
+          "crossed": 25,
+          "shuffled": 31,
+          "none": 31,
+          "transition": 34,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 8.75,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 8.75,
+          "expected_vs_none_pp": 3.125,
+          "expected_specific_pp": 6.25
+        },
+        {
+          "index": 11,
+          "out_of": 64,
+          "matched": 27,
+          "crossed": 24,
+          "shuffled": 25,
+          "none": 28,
+          "transition": 28,
+          "gate_interventions_changed": 0,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 8.75,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 12.5,
+          "expected_vs_none_pp": 0.625,
+          "expected_specific_pp": 4.375
+        }
+      ],
+      "replication": [
+        {
+          "index": 0,
+          "out_of": 64,
+          "matched": 26,
+          "crossed": 23,
+          "shuffled": 25,
+          "none": 27,
+          "transition": 28,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 0.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 18.75,
+          "expected_vs_none_pp": 0.0,
+          "expected_specific_pp": 5.0
+        },
+        {
+          "index": 1,
+          "out_of": 64,
+          "matched": 30,
+          "crossed": 33,
+          "shuffled": 28,
+          "none": 30,
+          "transition": 30,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 1.25,
+          "expected_pigment_permute_pp": 10.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 12.5,
+          "expected_vs_none_pp": -4.375,
+          "expected_specific_pp": -3.75
+        },
+        {
+          "index": 2,
+          "out_of": 64,
+          "matched": 26,
+          "crossed": 25,
+          "shuffled": 24,
+          "none": 26,
+          "transition": 26,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 3.75,
+          "expected_donor_gate_pp": 1.25,
+          "expected_donor_pigment_pp": 7.5,
+          "expected_vs_none_pp": 0.0,
+          "expected_specific_pp": 1.875
+        },
+        {
+          "index": 3,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 24,
+          "shuffled": 19,
+          "none": 23,
+          "transition": 26,
+          "gate_interventions_changed": 2,
+          "expected_latch_permute_pp": 1.25,
+          "expected_pigment_permute_pp": 12.5,
+          "expected_donor_gate_pp": 1.25,
+          "expected_donor_pigment_pp": 15.0,
+          "expected_vs_none_pp": 0.625,
+          "expected_specific_pp": 3.125
+        },
+        {
+          "index": 4,
+          "out_of": 64,
+          "matched": 32,
+          "crossed": 27,
+          "shuffled": 29,
+          "none": 31,
+          "transition": 29,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": -3.75,
+          "expected_pigment_permute_pp": 12.5,
+          "expected_donor_gate_pp": -2.5,
+          "expected_donor_pigment_pp": 8.75,
+          "expected_vs_none_pp": 1.875,
+          "expected_specific_pp": 4.375
+        },
+        {
+          "index": 5,
+          "out_of": 64,
+          "matched": 26,
+          "crossed": 21,
+          "shuffled": 22,
+          "none": 26,
+          "transition": 29,
+          "gate_interventions_changed": 2,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 13.75,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 10.0,
+          "expected_vs_none_pp": -1.875,
+          "expected_specific_pp": 6.25
+        },
+        {
+          "index": 6,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 21,
+          "shuffled": 22,
+          "none": 23,
+          "transition": 29,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 6.25,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 7.5,
+          "expected_vs_none_pp": 1.25,
+          "expected_specific_pp": 4.375
+        },
+        {
+          "index": 7,
+          "out_of": 64,
+          "matched": 31,
+          "crossed": 29,
+          "shuffled": 31,
+          "none": 35,
+          "transition": 28,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": -2.5,
+          "expected_pigment_permute_pp": 10.0,
+          "expected_donor_gate_pp": 2.5,
+          "expected_donor_pigment_pp": 12.5,
+          "expected_vs_none_pp": -1.875,
+          "expected_specific_pp": 2.5
+        },
+        {
+          "index": 8,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 23,
+          "shuffled": 25,
+          "none": 24,
+          "transition": 27,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 10.0,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 12.5,
+          "expected_vs_none_pp": -1.25,
+          "expected_specific_pp": 1.25
+        },
+        {
+          "index": 9,
+          "out_of": 64,
+          "matched": 19,
+          "crossed": 14,
+          "shuffled": 13,
+          "none": 17,
+          "transition": 26,
+          "gate_interventions_changed": 2,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 7.5,
+          "expected_donor_gate_pp": 1.25,
+          "expected_donor_pigment_pp": 5.0,
+          "expected_vs_none_pp": 1.875,
+          "expected_specific_pp": 5.625
+        },
+        {
+          "index": 10,
+          "out_of": 64,
+          "matched": 32,
+          "crossed": 28,
+          "shuffled": 26,
+          "none": 32,
+          "transition": 27,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": -1.25,
+          "expected_pigment_permute_pp": 18.75,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 7.5,
+          "expected_vs_none_pp": -0.625,
+          "expected_specific_pp": 3.75
+        },
+        {
+          "index": 11,
+          "out_of": 64,
+          "matched": 23,
+          "crossed": 23,
+          "shuffled": 22,
+          "none": 25,
+          "transition": 32,
+          "gate_interventions_changed": 4,
+          "expected_latch_permute_pp": 0.0,
+          "expected_pigment_permute_pp": 2.5,
+          "expected_donor_gate_pp": 0.0,
+          "expected_donor_pigment_pp": 10.0,
+          "expected_vs_none_pp": -3.125,
+          "expected_specific_pp": 0.625
+        }
+      ]
+    }
+  },
+  "application": "A separate planning check cut CPU time from 2.183 to 1.302 ms on a larger disclosed case by counting candidate steps and building only the chosen plan. This measured planning on existing inputs. The calculation itself was not rerun.",
+  "physical": "This was a simulation. A work unit counts prescribed events. It does not measure heat, energy or the behavior of a physical device.",
+  "evidence": [
+    {
+      "source": "Exact planning report",
+      "sha256": "4f613fb7b22bc8915d9c482f45542ba200eee85e5a9a2816d101a56dfea6217d"
+    },
+    {
+      "source": "Planning conditions",
+      "sha256": "61b97b68a2d1086afdafbc06bfc038fc989415d0ca436875ad5dea092e21fca3"
+    },
+    {
+      "source": "Material model protocol",
+      "sha256": "e737d2c238642ba66c80fbcb40358e937b56072869539d610b21b1aac454d825"
+    },
+    {
+      "source": "Prospective record seal",
+      "sha256": "c6da88bfc40bc09b362bdaba491cc5164caf405ad64f5de88fa8d5d17ee93792"
+    },
+    {
+      "source": "First internal grade",
+      "sha256": "9258c344c87761dd416eaec39792882a7cd54d1c02f7985b22504539f29fc341"
+    },
+    {
+      "source": "Second internal grade",
+      "sha256": "d7eced339bb4716a90d364a2ac3849933c993b9ed0ce6415ff7efcb7a4378dbb"
+    },
+    {
+      "source": "Physical model report",
+      "sha256": "e80c4792bf87b67a8ca4f296335a0363aed9352a6693598a975f26dfcd498671"
+    }
+  ]
+}
