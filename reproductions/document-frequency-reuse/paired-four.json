@@ -1,0 +1,4278 @@
+{
+  "documents": 17948,
+  "sqlite": "3.53.2",
+  "threads": 4,
+  "rounds": [
+    {
+      "scenario": "overlap",
+      "iteration": 0,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 363.334125,
+          "cpu_ms": 404.737,
+          "per_ms": [
+            89.389167,
+            31.690709,
+            32.18375,
+            27.146958,
+            31.830458,
+            25.468667,
+            24.96325,
+            0.034209,
+            44.200792,
+            29.206667,
+            27.180417,
+            0.022208
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 233.672083,
+          "cpu_ms": 245.886,
+          "per_ms": [
+            109.745542,
+            14.215792,
+            15.026625,
+            13.400208,
+            14.449584,
+            12.8015,
+            10.742916,
+            0.023834,
+            16.964125,
+            13.406083,
+            12.86775,
+            0.019041
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 252.3095,
+          "cpu_ms": 265.669,
+          "per_ms": [
+            38.250042,
+            24.041042,
+            26.729708,
+            22.849333,
+            24.834125,
+            18.706292,
+            18.847958,
+            0.028083,
+            30.9305,
+            24.757542,
+            22.298042,
+            0.02575
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 1,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 252.569959,
+          "cpu_ms": 266.021,
+          "per_ms": [
+            39.843417,
+            24.501708,
+            24.998291,
+            21.944208,
+            25.049292,
+            19.681708,
+            18.447375,
+            0.039833,
+            30.912375,
+            24.596291,
+            22.516,
+            0.028791
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 238.376709,
+          "cpu_ms": 251.327,
+          "per_ms": [
+            113.793,
+            13.782917,
+            14.610625,
+            13.358375,
+            15.060708,
+            10.951458,
+            11.212417,
+            0.034084,
+            17.953959,
+            14.220792,
+            13.361875,
+            0.026833
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 315.740792,
+          "cpu_ms": 402.271,
+          "per_ms": [
+            40.016834,
+            31.713125,
+            33.958209,
+            30.028417,
+            33.874375,
+            25.875708,
+            24.815791,
+            0.028458,
+            37.768417,
+            29.947417,
+            27.678333,
+            0.024625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 2,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 319.477125,
+          "cpu_ms": 405.189,
+          "per_ms": [
+            39.366792,
+            31.222417,
+            31.808,
+            27.017167,
+            32.814916,
+            26.863958,
+            26.749042,
+            0.035542,
+            41.975,
+            30.136167,
+            31.439917,
+            0.035667
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 253.849,
+          "cpu_ms": 267.913,
+          "per_ms": [
+            39.884292,
+            25.042875,
+            25.92325,
+            21.913375,
+            25.435,
+            19.233709,
+            18.600459,
+            0.025792,
+            30.830458,
+            24.623625,
+            22.298375,
+            0.027333
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 232.016792,
+          "cpu_ms": 244.86,
+          "per_ms": [
+            109.024542,
+            13.517167,
+            14.404125,
+            13.55225,
+            14.25,
+            11.036666,
+            11.387542,
+            0.031333,
+            17.181459,
+            14.049709,
+            13.5495,
+            0.021667
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 3,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 260.761417,
+          "cpu_ms": 273.13,
+          "per_ms": [
+            39.513083,
+            24.8985,
+            28.708666,
+            22.511459,
+            27.116,
+            21.382541,
+            18.779458,
+            0.024583,
+            30.469041,
+            24.793708,
+            22.525083,
+            0.028459
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 314.717791,
+          "cpu_ms": 403.041,
+          "per_ms": [
+            40.284375,
+            32.190084,
+            34.011375,
+            27.553417,
+            33.662958,
+            25.934875,
+            24.690792,
+            0.0275,
+            38.194875,
+            30.697959,
+            27.422208,
+            0.036625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 232.907541,
+          "cpu_ms": 245.475,
+          "per_ms": [
+            109.252542,
+            13.563792,
+            14.122583,
+            12.956542,
+            14.32025,
+            10.976041,
+            11.22025,
+            0.038583,
+            17.654584,
+            14.633292,
+            14.127625,
+            0.030375
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 4,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 229.443875,
+          "cpu_ms": 242.598,
+          "per_ms": [
+            109.48,
+            13.956333,
+            14.340834,
+            13.160166,
+            14.405792,
+            10.392542,
+            10.743333,
+            0.022,
+            16.749583,
+            13.294708,
+            12.870833,
+            0.019167
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 247.446958,
+          "cpu_ms": 257.713,
+          "per_ms": [
+            37.476125,
+            23.524708,
+            25.193541,
+            21.11375,
+            24.119875,
+            18.5695,
+            18.183875,
+            0.02725,
+            30.277375,
+            26.616084,
+            22.310042,
+            0.024625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 332.667792,
+          "cpu_ms": 407.521,
+          "per_ms": [
+            38.724583,
+            32.08625,
+            39.186292,
+            31.462584,
+            39.399917,
+            31.368917,
+            26.35125,
+            0.02675,
+            36.619833,
+            29.608917,
+            27.791041,
+            0.029625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 5,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 246.8825,
+          "cpu_ms": 258.653,
+          "per_ms": [
+            113.866791,
+            15.357625,
+            16.35125,
+            14.197209,
+            15.830083,
+            13.102,
+            11.526458,
+            0.023417,
+            17.484042,
+            14.637833,
+            14.464834,
+            0.02825
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 308.101791,
+          "cpu_ms": 393.963,
+          "per_ms": [
+            38.892958,
+            30.870375,
+            33.341042,
+            26.884083,
+            32.316792,
+            25.642542,
+            24.967833,
+            0.028208,
+            36.976875,
+            30.717166,
+            27.425292,
+            0.027083
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 251.630875,
+          "cpu_ms": 264.763,
+          "per_ms": [
+            38.871791,
+            24.77175,
+            25.423625,
+            21.5155,
+            24.897583,
+            19.861875,
+            19.379,
+            0.026667,
+            30.262375,
+            24.588167,
+            21.993792,
+            0.027834
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 6,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 234.655833,
+          "cpu_ms": 248.235,
+          "per_ms": [
+            110.4245,
+            14.489209,
+            14.473209,
+            13.944625,
+            15.273541,
+            10.709667,
+            10.744916,
+            0.026833,
+            17.188666,
+            14.032833,
+            13.301208,
+            0.034875
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 304.557333,
+          "cpu_ms": 386.93,
+          "per_ms": [
+            37.761208,
+            31.321291,
+            31.604834,
+            26.794875,
+            31.332042,
+            25.878708,
+            24.890208,
+            0.035,
+            36.178667,
+            29.276625,
+            29.445333,
+            0.02775
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 253.854292,
+          "cpu_ms": 268.937,
+          "per_ms": [
+            40.412916,
+            25.298875,
+            25.65175,
+            21.957458,
+            24.843583,
+            19.159958,
+            18.880292,
+            0.028958,
+            30.621916,
+            24.671958,
+            22.2825,
+            0.032042
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 7,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 251.494834,
+          "cpu_ms": 264.677,
+          "per_ms": [
+            38.837667,
+            25.082459,
+            25.818917,
+            21.66575,
+            25.061667,
+            19.434125,
+            18.9405,
+            0.036,
+            30.785833,
+            24.508708,
+            21.286625,
+            0.025959
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 315.098625,
+          "cpu_ms": 405.784,
+          "per_ms": [
+            38.204666,
+            31.916334,
+            33.447875,
+            28.138,
+            34.407583,
+            25.387,
+            24.74825,
+            0.036208,
+            39.261292,
+            30.488875,
+            29.020416,
+            0.030208
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 232.512709,
+          "cpu_ms": 248.236,
+          "per_ms": [
+            109.769834,
+            13.8655,
+            14.598375,
+            13.350167,
+            15.049166,
+            10.922916,
+            10.604125,
+            0.030333,
+            17.412916,
+            13.667167,
+            13.211917,
+            0.020166
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 8,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 233.09725,
+          "cpu_ms": 245.834,
+          "per_ms": [
+            108.922875,
+            14.067916,
+            14.553709,
+            13.453875,
+            14.404792,
+            10.923083,
+            11.306667,
+            0.035,
+            17.446333,
+            13.945083,
+            14.004417,
+            0.024209
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 249.421291,
+          "cpu_ms": 262.812,
+          "per_ms": [
+            39.754083,
+            24.824459,
+            25.57925,
+            21.550791,
+            24.826375,
+            18.951125,
+            18.168917,
+            0.030375,
+            30.222125,
+            24.054542,
+            21.430833,
+            0.019666
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 301.462875,
+          "cpu_ms": 383.216,
+          "per_ms": [
+            39.442708,
+            31.469125,
+            31.940708,
+            26.45075,
+            31.290291,
+            25.038084,
+            24.158541,
+            0.024334,
+            35.527917,
+            28.748417,
+            27.328917,
+            0.031625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 9,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 302.040042,
+          "cpu_ms": 385.028,
+          "per_ms": [
+            37.881166,
+            31.519417,
+            31.870084,
+            26.677792,
+            31.865792,
+            25.571083,
+            24.788125,
+            0.0325,
+            36.176417,
+            29.097583,
+            26.511083,
+            0.0395
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 246.845709,
+          "cpu_ms": 259.623,
+          "per_ms": [
+            37.496625,
+            24.168583,
+            25.523125,
+            21.490791,
+            24.294542,
+            18.780208,
+            18.261208,
+            0.027375,
+            31.677917,
+            23.9715,
+            21.124042,
+            0.021417
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 231.76875,
+          "cpu_ms": 243.917,
+          "per_ms": [
+            107.572208,
+            14.610875,
+            14.292875,
+            13.278208,
+            14.387125,
+            10.65825,
+            10.935833,
+            0.026,
+            17.783916,
+            14.655833,
+            13.534417,
+            0.020875
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 10,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 252.017833,
+          "cpu_ms": 266.102,
+          "per_ms": [
+            40.297416,
+            24.12575,
+            25.323875,
+            21.776167,
+            25.259791,
+            19.268083,
+            18.583959,
+            0.032417,
+            30.053917,
+            24.546084,
+            22.714708,
+            0.024625
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 232.560792,
+          "cpu_ms": 245.615,
+          "per_ms": [
+            110.790334,
+            13.459708,
+            14.646209,
+            13.338416,
+            14.740917,
+            10.674291,
+            10.649709,
+            0.02775,
+            17.40425,
+            13.638167,
+            13.16075,
+            0.019958
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 311.0265,
+          "cpu_ms": 398.783,
+          "per_ms": [
+            36.867375,
+            31.692667,
+            34.783417,
+            27.670583,
+            32.005375,
+            25.469042,
+            25.484417,
+            0.0315,
+            38.375667,
+            31.356459,
+            27.251791,
+            0.026875
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "overlap",
+      "iteration": 11,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 306.098208,
+          "cpu_ms": 389.536,
+          "per_ms": [
+            38.14725,
+            30.585334,
+            31.85875,
+            27.543958,
+            32.46725,
+            25.622542,
+            25.031417,
+            0.035167,
+            36.326834,
+            31.035917,
+            27.405959,
+            0.026083
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 233.955625,
+          "cpu_ms": 246.646,
+          "per_ms": [
+            111.489417,
+            14.172333,
+            14.382875,
+            13.491666,
+            14.242583,
+            10.706166,
+            10.815667,
+            0.026084,
+            17.061542,
+            13.857792,
+            13.6735,
+            0.025291
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 117405,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 254.545,
+          "cpu_ms": 268.258,
+          "per_ms": [
+            40.296042,
+            24.248083,
+            25.629667,
+            22.563542,
+            25.291125,
+            19.274125,
+            18.783583,
+            0.040375,
+            30.986625,
+            25.128625,
+            22.25025,
+            0.040292
+          ],
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 117405,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 0,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 181.822959,
+          "cpu_ms": 121.42,
+          "per_ms": [
+            26.414083,
+            20.961667,
+            18.232959,
+            17.680917,
+            23.947958,
+            14.139792,
+            27.547209,
+            32.889667
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 109.766833,
+          "cpu_ms": 115.733,
+          "per_ms": [
+            29.497042,
+            20.98275,
+            7.134125,
+            8.675542,
+            9.572625,
+            7.75925,
+            12.751291,
+            13.386792
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 203.890542,
+          "cpu_ms": 217.668,
+          "per_ms": [
+            71.808458,
+            51.400084,
+            10.312916,
+            12.970708,
+            13.492542,
+            12.538667,
+            16.782209,
+            14.576792
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 1,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 104.059708,
+          "cpu_ms": 111.257,
+          "per_ms": [
+            25.831083,
+            21.092916,
+            7.101958,
+            8.488916,
+            9.619167,
+            7.48125,
+            12.213917,
+            12.22425
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 190.734792,
+          "cpu_ms": 207.693,
+          "per_ms": [
+            68.524833,
+            45.364125,
+            9.948,
+            12.728708,
+            13.560167,
+            10.362375,
+            16.192833,
+            14.044792
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 103.813542,
+          "cpu_ms": 111.3,
+          "per_ms": [
+            26.189583,
+            20.669208,
+            7.101167,
+            8.417958,
+            9.437292,
+            7.649875,
+            12.092458,
+            12.249417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 2,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 106.290667,
+          "cpu_ms": 114.122,
+          "per_ms": [
+            26.320167,
+            21.7075,
+            7.206875,
+            8.31825,
+            9.424583,
+            7.429375,
+            12.9125,
+            12.964125
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 198.894833,
+          "cpu_ms": 216.986,
+          "per_ms": [
+            70.907042,
+            47.75025,
+            10.929333,
+            13.01175,
+            13.839584,
+            11.339042,
+            16.482583,
+            14.626875
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 107.61175,
+          "cpu_ms": 115.202,
+          "per_ms": [
+            27.856167,
+            20.780416,
+            7.507541,
+            8.811875,
+            9.757834,
+            7.479292,
+            12.834458,
+            12.574875
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 3,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 200.472666,
+          "cpu_ms": 217.264,
+          "per_ms": [
+            70.976208,
+            48.108042,
+            10.82625,
+            12.608125,
+            14.371709,
+            10.899167,
+            17.399083,
+            15.275709
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 107.328125,
+          "cpu_ms": 114.341,
+          "per_ms": [
+            25.561375,
+            20.532916,
+            8.217958,
+            9.177292,
+            9.709125,
+            7.728458,
+            13.133375,
+            13.258167
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 106.250792,
+          "cpu_ms": 114.016,
+          "per_ms": [
+            25.81825,
+            22.154666,
+            7.775958,
+            9.306458,
+            9.463708,
+            7.371167,
+            12.125667,
+            12.228167
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 4,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 193.566542,
+          "cpu_ms": 210.4,
+          "per_ms": [
+            70.176542,
+            45.975208,
+            10.312042,
+            12.58925,
+            13.191125,
+            10.504541,
+            16.260375,
+            14.549417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 104.888625,
+          "cpu_ms": 112.707,
+          "per_ms": [
+            26.000333,
+            21.4045,
+            7.250458,
+            8.393292,
+            9.322042,
+            7.5345,
+            12.46925,
+            12.507125
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 101.625542,
+          "cpu_ms": 109.166,
+          "per_ms": [
+            25.391125,
+            20.501,
+            6.916,
+            8.314041,
+            9.181584,
+            7.202916,
+            11.982167,
+            12.130459
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 5,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 104.649375,
+          "cpu_ms": 112.014,
+          "per_ms": [
+            25.359875,
+            20.458125,
+            7.303166,
+            8.266875,
+            9.081209,
+            7.216625,
+            11.7535,
+            15.20375
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 107.097,
+          "cpu_ms": 115.005,
+          "per_ms": [
+            28.080625,
+            21.182042,
+            6.895,
+            8.368,
+            9.739625,
+            7.577333,
+            12.631,
+            12.615917
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 194.657917,
+          "cpu_ms": 211.765,
+          "per_ms": [
+            70.405584,
+            46.285041,
+            10.6185,
+            12.622958,
+            13.258583,
+            10.454125,
+            16.252542,
+            14.752833
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 6,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 104.816042,
+          "cpu_ms": 110.582,
+          "per_ms": [
+            25.567375,
+            22.623083,
+            7.021792,
+            8.298625,
+            9.535416,
+            7.39575,
+            12.248333,
+            12.116917
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 99.823917,
+          "cpu_ms": 107.275,
+          "per_ms": [
+            24.906209,
+            19.827042,
+            6.769625,
+            8.03575,
+            8.946333,
+            7.109459,
+            12.017875,
+            12.206708
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 193.349042,
+          "cpu_ms": 210.783,
+          "per_ms": [
+            68.408625,
+            44.811834,
+            10.215459,
+            13.492917,
+            14.245041,
+            10.971791,
+            16.448791,
+            14.74675
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 7,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 155.740125,
+          "cpu_ms": 119.084,
+          "per_ms": [
+            67.226709,
+            30.237583,
+            6.927583,
+            8.37875,
+            9.498125,
+            8.043583,
+            12.44125,
+            12.978541
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 112.577583,
+          "cpu_ms": 114.832,
+          "per_ms": [
+            32.441542,
+            21.840959,
+            7.150584,
+            8.4465,
+            10.006625,
+            7.565375,
+            12.406542,
+            12.711709
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 199.935417,
+          "cpu_ms": 216.899,
+          "per_ms": [
+            73.10025,
+            46.760834,
+            10.91475,
+            13.145208,
+            13.528875,
+            11.131,
+            16.884958,
+            14.461375
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 8,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 194.478834,
+          "cpu_ms": 211.949,
+          "per_ms": [
+            69.431459,
+            45.189833,
+            10.613583,
+            13.807208,
+            14.379709,
+            10.723667,
+            16.290167,
+            14.035042
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 103.993958,
+          "cpu_ms": 111.653,
+          "per_ms": [
+            25.928041,
+            20.806958,
+            6.96425,
+            8.2195,
+            9.688417,
+            7.620375,
+            12.292791,
+            12.467167
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 102.5775,
+          "cpu_ms": 110.101,
+          "per_ms": [
+            25.313042,
+            20.487667,
+            6.823125,
+            8.301042,
+            9.3325,
+            7.456917,
+            12.3705,
+            12.485833
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 9,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 101.535292,
+          "cpu_ms": 108.599,
+          "per_ms": [
+            25.254583,
+            20.328709,
+            6.935792,
+            8.305042,
+            9.218792,
+            7.245209,
+            11.97875,
+            12.262959
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 189.366625,
+          "cpu_ms": 206.122,
+          "per_ms": [
+            67.88975,
+            44.549,
+            10.422125,
+            12.308,
+            13.023208,
+            10.425125,
+            16.133875,
+            14.608459
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 104.135875,
+          "cpu_ms": 111.469,
+          "per_ms": [
+            25.406417,
+            19.924,
+            6.707708,
+            8.881042,
+            9.933417,
+            8.015167,
+            12.829458,
+            12.431584
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 10,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 197.165666,
+          "cpu_ms": 214.382,
+          "per_ms": [
+            69.984083,
+            47.484167,
+            10.681125,
+            13.101625,
+            13.677583,
+            10.876709,
+            16.777458,
+            14.573334
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 109.400667,
+          "cpu_ms": 115.724,
+          "per_ms": [
+            25.889208,
+            24.894959,
+            7.345333,
+            8.828833,
+            9.790625,
+            7.383125,
+            12.402959,
+            12.856166
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 106.791542,
+          "cpu_ms": 114.439,
+          "per_ms": [
+            27.023625,
+            21.396792,
+            7.124833,
+            8.564875,
+            9.94075,
+            7.617458,
+            12.415083,
+            12.700166
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "iteration": 11,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 103.645083,
+          "cpu_ms": 111.281,
+          "per_ms": [
+            26.02975,
+            20.164542,
+            7.310333,
+            8.775208,
+            9.533916,
+            7.395,
+            12.155167,
+            12.274292
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 195.535666,
+          "cpu_ms": 212.817,
+          "per_ms": [
+            69.154542,
+            46.532834,
+            11.049791,
+            13.507333,
+            13.832834,
+            10.898208,
+            16.226542,
+            14.32475
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "memo_bytes": 1263882,
+          "whole_bytes": 71556,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 105.319625,
+          "cpu_ms": 112.296,
+          "per_ms": [
+            25.791208,
+            20.208125,
+            6.8675,
+            9.024083,
+            9.903166,
+            7.635375,
+            13.0015,
+            12.880958
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 365630,
+          "whole_bytes": 71556,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 0,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 76.415417,
+          "cpu_ms": 104.016,
+          "per_ms": [
+            38.460834,
+            0.041875,
+            0.026042,
+            0.018,
+            37.785292,
+            0.040417,
+            0.02075,
+            0.018792
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 127.80575,
+          "cpu_ms": 141.869,
+          "per_ms": [
+            110.152,
+            0.0285,
+            0.019417,
+            0.017709,
+            17.514083,
+            0.03075,
+            0.021792,
+            0.017917
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 71.217125,
+          "cpu_ms": 85.598,
+          "per_ms": [
+            39.415458,
+            0.034,
+            0.0335,
+            0.02125,
+            31.622375,
+            0.038166,
+            0.028416,
+            0.020375
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 1,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 75.956625,
+          "cpu_ms": 103.878,
+          "per_ms": [
+            38.204292,
+            0.033167,
+            0.019625,
+            0.017292,
+            37.612584,
+            0.029375,
+            0.019167,
+            0.017375
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 68.07625,
+          "cpu_ms": 81.139,
+          "per_ms": [
+            38.354625,
+            0.026417,
+            0.019292,
+            0.01825,
+            29.598042,
+            0.023292,
+            0.016458,
+            0.016417
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 125.256542,
+          "cpu_ms": 137.954,
+          "per_ms": [
+            108.126416,
+            0.038542,
+            0.024666,
+            0.025625,
+            16.980125,
+            0.022709,
+            0.018291,
+            0.016917
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 2,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 125.57125,
+          "cpu_ms": 138.133,
+          "per_ms": [
+            108.484041,
+            0.029125,
+            0.019542,
+            0.018417,
+            16.945667,
+            0.034459,
+            0.019208,
+            0.01725
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 74.334542,
+          "cpu_ms": 101.189,
+          "per_ms": [
+            37.274583,
+            0.028,
+            0.029208,
+            0.022667,
+            36.859042,
+            0.034417,
+            0.065041,
+            0.018083
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 71.567833,
+          "cpu_ms": 84.192,
+          "per_ms": [
+            38.629083,
+            0.028417,
+            0.0235,
+            0.02225,
+            32.796584,
+            0.028875,
+            0.018375,
+            0.017541
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 3,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 68.207541,
+          "cpu_ms": 80.786,
+          "per_ms": [
+            37.740416,
+            0.034708,
+            0.023875,
+            0.023958,
+            30.317625,
+            0.023041,
+            0.017042,
+            0.024
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 124.342292,
+          "cpu_ms": 136.792,
+          "per_ms": [
+            107.136375,
+            0.0375,
+            0.023584,
+            0.017167,
+            17.044042,
+            0.036292,
+            0.0265,
+            0.017375
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 76.616167,
+          "cpu_ms": 105.344,
+          "per_ms": [
+            37.472458,
+            0.023917,
+            0.0165,
+            0.015625,
+            39.009375,
+            0.037333,
+            0.019458,
+            0.017625
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 4,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 128.8465,
+          "cpu_ms": 140.864,
+          "per_ms": [
+            111.496167,
+            0.034417,
+            0.0265,
+            0.02525,
+            17.177959,
+            0.033292,
+            0.023125,
+            0.026875
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 70.520416,
+          "cpu_ms": 85.115,
+          "per_ms": [
+            39.476084,
+            0.034125,
+            0.025292,
+            0.017833,
+            30.885875,
+            0.034041,
+            0.018208,
+            0.025792
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 82.903417,
+          "cpu_ms": 114.681,
+          "per_ms": [
+            43.314833,
+            0.036459,
+            0.02825,
+            0.018667,
+            39.407458,
+            0.04275,
+            0.026416,
+            0.025042
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 5,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 70.275541,
+          "cpu_ms": 83.493,
+          "per_ms": [
+            38.95175,
+            0.035125,
+            0.020875,
+            0.019416,
+            31.148542,
+            0.039625,
+            0.027458,
+            0.029125
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 76.9965,
+          "cpu_ms": 106.116,
+          "per_ms": [
+            38.933958,
+            0.036042,
+            0.025792,
+            0.018,
+            37.903166,
+            0.03425,
+            0.022708,
+            0.01875
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 130.271166,
+          "cpu_ms": 143.821,
+          "per_ms": [
+            112.766541,
+            0.034625,
+            0.018542,
+            0.016833,
+            17.34775,
+            0.036166,
+            0.024667,
+            0.022167
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 6,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 73.601208,
+          "cpu_ms": 86.709,
+          "per_ms": [
+            40.948125,
+            0.035042,
+            0.023833,
+            0.023667,
+            32.476083,
+            0.03975,
+            0.027334,
+            0.022708
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 130.671792,
+          "cpu_ms": 144.288,
+          "per_ms": [
+            112.904291,
+            0.032292,
+            0.019458,
+            0.017042,
+            17.621292,
+            0.032708,
+            0.024459,
+            0.016709
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 74.915916,
+          "cpu_ms": 102.252,
+          "per_ms": [
+            38.250458,
+            0.029375,
+            0.020625,
+            0.016166,
+            36.526459,
+            0.032541,
+            0.019208,
+            0.017417
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 7,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 128.528375,
+          "cpu_ms": 141.058,
+          "per_ms": [
+            110.635583,
+            0.027417,
+            0.021417,
+            0.0175,
+            17.738208,
+            0.035458,
+            0.027833,
+            0.021333
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 69.954666,
+          "cpu_ms": 83.379,
+          "per_ms": [
+            39.164625,
+            0.042125,
+            0.02625,
+            0.022208,
+            30.62325,
+            0.031333,
+            0.023708,
+            0.0175
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 74.933333,
+          "cpu_ms": 100.674,
+          "per_ms": [
+            37.844166,
+            0.038917,
+            0.022958,
+            0.025875,
+            36.920875,
+            0.027583,
+            0.028333,
+            0.020916
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 8,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 76.068292,
+          "cpu_ms": 105.043,
+          "per_ms": [
+            38.646416,
+            0.032208,
+            0.030625,
+            0.017042,
+            37.254958,
+            0.035375,
+            0.027334,
+            0.021209
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 128.873375,
+          "cpu_ms": 141.167,
+          "per_ms": [
+            111.803166,
+            0.031708,
+            0.025625,
+            0.026334,
+            16.9085,
+            0.0285,
+            0.023042,
+            0.023333
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 72.571292,
+          "cpu_ms": 84.289,
+          "per_ms": [
+            40.079375,
+            0.031625,
+            0.020417,
+            0.01725,
+            32.34075,
+            0.030375,
+            0.025875,
+            0.0215
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 9,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 127.84675,
+          "cpu_ms": 140.994,
+          "per_ms": [
+            110.463292,
+            0.037375,
+            0.03,
+            0.022666,
+            17.211875,
+            0.031042,
+            0.028792,
+            0.017917
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 74.926917,
+          "cpu_ms": 101.496,
+          "per_ms": [
+            37.933125,
+            0.0315,
+            0.019375,
+            0.018125,
+            36.848708,
+            0.030959,
+            0.022958,
+            0.018
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 68.415041,
+          "cpu_ms": 81.566,
+          "per_ms": [
+            38.026709,
+            0.029417,
+            0.023958,
+            0.023125,
+            30.239541,
+            0.032667,
+            0.018167,
+            0.017875
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 10,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 77.353584,
+          "cpu_ms": 105.745,
+          "per_ms": [
+            39.963917,
+            0.031792,
+            0.021709,
+            0.016083,
+            37.234709,
+            0.038583,
+            0.019708,
+            0.023417
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 69.886334,
+          "cpu_ms": 84.398,
+          "per_ms": [
+            39.605916,
+            0.032792,
+            0.021583,
+            0.016416,
+            30.142083,
+            0.029875,
+            0.01825,
+            0.016375
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 125.814833,
+          "cpu_ms": 138.938,
+          "per_ms": [
+            107.806458,
+            0.078583,
+            0.025667,
+            0.016875,
+            17.797875,
+            0.036083,
+            0.025291,
+            0.025125
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "repeat_and_permute",
+      "iteration": 11,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 69.906917,
+          "cpu_ms": 82.6,
+          "per_ms": [
+            39.15375,
+            0.039209,
+            0.028375,
+            0.0265,
+            30.591416,
+            0.024292,
+            0.023625,
+            0.016125
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 75.323375,
+          "cpu_ms": 102.071,
+          "per_ms": [
+            38.103416,
+            0.034958,
+            0.029875,
+            0.027,
+            37.061625,
+            0.030209,
+            0.017208,
+            0.015458
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 28502,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 125.606125,
+          "cpu_ms": 138.506,
+          "per_ms": [
+            108.62075,
+            0.0325,
+            0.031917,
+            0.017666,
+            16.816166,
+            0.031458,
+            0.02275,
+            0.03
+          ],
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "memo_bytes": 491325,
+          "whole_bytes": 28502,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 0,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 151.644375,
+          "cpu_ms": 177.039,
+          "per_ms": [
+            37.849583,
+            19.073291,
+            18.249167,
+            38.519625,
+            19.433708,
+            18.507333
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 175.917041,
+          "cpu_ms": 215.896,
+          "per_ms": [
+            37.899625,
+            25.470083,
+            25.432542,
+            37.43425,
+            25.002792,
+            24.669375
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 256.95575,
+          "cpu_ms": 282.498,
+          "per_ms": [
+            107.024667,
+            10.378625,
+            10.503083,
+            108.186583,
+            10.471459,
+            10.377875
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 1,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 149.012083,
+          "cpu_ms": 175.041,
+          "per_ms": [
+            37.129,
+            18.286625,
+            17.903667,
+            38.083417,
+            18.973916,
+            18.625
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 262.809708,
+          "cpu_ms": 288.237,
+          "per_ms": [
+            108.643291,
+            10.664292,
+            10.843958,
+            111.521458,
+            10.787083,
+            10.335125
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 247.107291,
+          "cpu_ms": 224.086,
+          "per_ms": [
+            37.21,
+            25.64925,
+            25.517125,
+            37.624875,
+            80.493666,
+            40.604
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 2,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 266.070208,
+          "cpu_ms": 291.771,
+          "per_ms": [
+            113.165834,
+            10.998209,
+            10.442708,
+            110.644208,
+            10.556292,
+            10.243292
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 190.44925,
+          "cpu_ms": 195.605,
+          "per_ms": [
+            55.125417,
+            21.880833,
+            21.218833,
+            48.020166,
+            22.029917,
+            22.162
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 201.455084,
+          "cpu_ms": 235.003,
+          "per_ms": [
+            55.243625,
+            25.71325,
+            24.772292,
+            39.370917,
+            28.49,
+            27.856417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 3,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 184.775208,
+          "cpu_ms": 225.109,
+          "per_ms": [
+            42.485666,
+            26.00375,
+            25.133459,
+            39.172166,
+            26.09475,
+            25.877333
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 156.906375,
+          "cpu_ms": 185.584,
+          "per_ms": [
+            39.202542,
+            19.38775,
+            19.445792,
+            41.358625,
+            18.873916,
+            18.625334
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 269.4065,
+          "cpu_ms": 296.925,
+          "per_ms": [
+            113.895584,
+            10.817458,
+            10.371958,
+            112.354916,
+            11.28,
+            10.673166
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 4,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 268.863875,
+          "cpu_ms": 294.859,
+          "per_ms": [
+            111.990959,
+            10.807167,
+            10.740542,
+            112.962792,
+            11.200292,
+            11.148541
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 180.286083,
+          "cpu_ms": 221.743,
+          "per_ms": [
+            37.919625,
+            26.036584,
+            25.402833,
+            37.460542,
+            26.875958,
+            26.581292
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 153.63925,
+          "cpu_ms": 181.225,
+          "per_ms": [
+            39.756,
+            19.243375,
+            18.521542,
+            39.154791,
+            18.710667,
+            18.243125
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 5,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 177.038541,
+          "cpu_ms": 215.612,
+          "per_ms": [
+            37.48925,
+            26.198583,
+            24.57025,
+            37.352333,
+            26.058875,
+            25.360708
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 268.829541,
+          "cpu_ms": 294.711,
+          "per_ms": [
+            112.37825,
+            10.778208,
+            11.430666,
+            112.496333,
+            11.045208,
+            10.686875
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 156.472583,
+          "cpu_ms": 186.506,
+          "per_ms": [
+            39.8745,
+            18.651625,
+            18.466667,
+            41.436375,
+            19.214791,
+            18.817208
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 6,
+      "order": [
+        "whole_only",
+        "document_ids",
+        "passage_bits"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 179.980625,
+          "cpu_ms": 222.03,
+          "per_ms": [
+            39.244,
+            25.557792,
+            24.86275,
+            38.697417,
+            26.432333,
+            25.177708
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 155.70425,
+          "cpu_ms": 181.265,
+          "per_ms": [
+            38.744084,
+            20.999833,
+            19.397375,
+            39.053,
+            18.868541,
+            18.629042
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 264.777708,
+          "cpu_ms": 290.78,
+          "per_ms": [
+            111.086167,
+            10.865167,
+            10.771708,
+            110.928792,
+            10.652708,
+            10.460417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 7,
+      "order": [
+        "document_ids",
+        "whole_only",
+        "passage_bits"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 153.702458,
+          "cpu_ms": 182.2,
+          "per_ms": [
+            39.213917,
+            19.587875,
+            18.761667,
+            38.921167,
+            18.614417,
+            18.592709
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 176.695125,
+          "cpu_ms": 217.319,
+          "per_ms": [
+            37.765083,
+            25.759708,
+            25.180917,
+            37.805209,
+            25.164667,
+            25.010583
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 265.485208,
+          "cpu_ms": 291.33,
+          "per_ms": [
+            111.08475,
+            10.948333,
+            10.867125,
+            110.999458,
+            10.803625,
+            10.768208
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 8,
+      "order": [
+        "whole_only",
+        "passage_bits",
+        "document_ids"
+      ],
+      "arms": {
+        "whole_only": {
+          "wall_ms": 180.450583,
+          "cpu_ms": 222.028,
+          "per_ms": [
+            38.444583,
+            26.573959,
+            25.579042,
+            38.727625,
+            26.141083,
+            24.9755
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 269.160208,
+          "cpu_ms": 293.9,
+          "per_ms": [
+            110.526417,
+            11.031209,
+            11.25325,
+            114.55025,
+            11.05775,
+            10.727459
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 152.007667,
+          "cpu_ms": 179.135,
+          "per_ms": [
+            37.756708,
+            18.869,
+            18.754125,
+            39.898042,
+            18.664542,
+            18.05475
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 9,
+      "order": [
+        "document_ids",
+        "passage_bits",
+        "whole_only"
+      ],
+      "arms": {
+        "document_ids": {
+          "wall_ms": 151.863958,
+          "cpu_ms": 177.757,
+          "per_ms": [
+            39.704416,
+            19.109208,
+            18.2575,
+            37.837875,
+            18.69175,
+            18.252416
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "passage_bits": {
+          "wall_ms": 261.037958,
+          "cpu_ms": 287.265,
+          "per_ms": [
+            107.927167,
+            11.149625,
+            10.820875,
+            109.774917,
+            10.718542,
+            10.631417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 175.050583,
+          "cpu_ms": 215.029,
+          "per_ms": [
+            37.636125,
+            25.143958,
+            25.102584,
+            37.588833,
+            25.10225,
+            24.468416
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 10,
+      "order": [
+        "passage_bits",
+        "whole_only",
+        "document_ids"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 262.831375,
+          "cpu_ms": 288.932,
+          "per_ms": [
+            109.948833,
+            10.563375,
+            10.384667,
+            110.142042,
+            10.848084,
+            10.931958
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 176.020834,
+          "cpu_ms": 217.967,
+          "per_ms": [
+            37.501834,
+            25.098791,
+            24.520625,
+            38.404375,
+            25.848458,
+            24.638583
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 151.167375,
+          "cpu_ms": 176.245,
+          "per_ms": [
+            38.373083,
+            19.0785,
+            18.367959,
+            37.742875,
+            18.915583,
+            18.679417
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    },
+    {
+      "scenario": "revision",
+      "iteration": 11,
+      "order": [
+        "passage_bits",
+        "document_ids",
+        "whole_only"
+      ],
+      "arms": {
+        "passage_bits": {
+          "wall_ms": 265.271416,
+          "cpu_ms": 291.517,
+          "per_ms": [
+            110.917833,
+            11.230542,
+            11.129208,
+            110.564667,
+            10.527583,
+            10.887958
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "memo_bytes": 491325,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "document_ids": {
+          "wall_ms": 173.595459,
+          "cpu_ms": 182.073,
+          "per_ms": [
+            38.189208,
+            18.848542,
+            25.145583,
+            53.724875,
+            18.957833,
+            18.719916
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 206029,
+          "whole_bytes": 33075,
+          "denials": 3
+        },
+        "whole_only": {
+          "wall_ms": 176.096959,
+          "cpu_ms": 216.618,
+          "per_ms": [
+            38.162834,
+            25.374667,
+            24.721417,
+            37.443125,
+            25.355625,
+            25.030458
+          ],
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "memo_bytes": 0,
+          "whole_bytes": 33075,
+          "denials": 3
+        }
+      }
+    }
+  ],
+  "summary": {
+    "overlap": {
+      "whole_only": {
+        "median_ms": 312.8721455,
+        "median_cpu_ms": 400.52700000000004,
+        "max_phase_memo_bytes": 0,
+        "requests": 12,
+        "first_round_counts": {
+          "whole_hits": 2,
+          "phrase_hits": 0,
+          "phrase_fts": 30,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "passage_bits": {
+        "median_ms": 233.0023955,
+        "median_cpu_ms": 245.86,
+        "max_phase_memo_bytes": 491325,
+        "requests": 12,
+        "first_round_counts": {
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 1,
+          "denials": 3
+        }
+      },
+      "document_ids": {
+        "median_ms": 252.1636665,
+        "median_cpu_ms": 265.845,
+        "max_phase_memo_bytes": 206029,
+        "requests": 12,
+        "first_round_counts": {
+          "whole_hits": 2,
+          "phrase_hits": 26,
+          "phrase_fts": 4,
+          "union_fts": 10,
+          "witness_fts": 30,
+          "witness_reads": 30,
+          "index_maps": 0,
+          "denials": 3
+        }
+      }
+    },
+    "disjoint": {
+      "document_ids": {
+        "median_ms": 105.78520850000001,
+        "median_cpu_ms": 113.3615,
+        "max_phase_memo_bytes": 365630,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "whole_only": {
+        "median_ms": 104.39262500000001,
+        "median_cpu_ms": 111.7415,
+        "max_phase_memo_bytes": 0,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 8,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "passage_bits": {
+        "median_ms": 195.0967915,
+        "median_cpu_ms": 212.383,
+        "max_phase_memo_bytes": 1263882,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 1,
+          "denials": 3
+        }
+      }
+    },
+    "repeat_and_permute": {
+      "whole_only": {
+        "median_ms": 76.01245850000001,
+        "median_cpu_ms": 103.947,
+        "max_phase_memo_bytes": 0,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 6,
+          "phrase_hits": 0,
+          "phrase_fts": 8,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "passage_bits": {
+        "median_ms": 127.82625,
+        "median_cpu_ms": 140.929,
+        "max_phase_memo_bytes": 491325,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 0,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 1,
+          "denials": 3
+        }
+      },
+      "document_ids": {
+        "median_ms": 70.1151035,
+        "median_cpu_ms": 83.8425,
+        "max_phase_memo_bytes": 206029,
+        "requests": 8,
+        "first_round_counts": {
+          "whole_hits": 6,
+          "phrase_hits": 4,
+          "phrase_fts": 4,
+          "union_fts": 2,
+          "witness_fts": 8,
+          "witness_reads": 8,
+          "index_maps": 0,
+          "denials": 3
+        }
+      }
+    },
+    "revision": {
+      "document_ids": {
+        "median_ms": 153.67085400000002,
+        "median_cpu_ms": 181.245,
+        "max_phase_memo_bytes": 206029,
+        "requests": 6,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "whole_only": {
+        "median_ms": 178.50958300000002,
+        "median_cpu_ms": 219.85500000000002,
+        "max_phase_memo_bytes": 0,
+        "requests": 6,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 0,
+          "phrase_fts": 16,
+          "union_fts": 6,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 0,
+          "denials": 3
+        }
+      },
+      "passage_bits": {
+        "median_ms": 265.378312,
+        "median_cpu_ms": 291.4235,
+        "max_phase_memo_bytes": 491325,
+        "requests": 6,
+        "first_round_counts": {
+          "whole_hits": 0,
+          "phrase_hits": 8,
+          "phrase_fts": 8,
+          "union_fts": 0,
+          "witness_fts": 16,
+          "witness_reads": 16,
+          "index_maps": 2,
+          "denials": 3
+        }
+      }
+    }
+  },
+  "changed_source": {
+    "arms": 3,
+    "before_counts": [
+      2,
+      3
+    ],
+    "after_counts": [
+      3,
+      1
+    ],
+    "exact_before_and_after": true,
+    "denials_before_cache": 6
+  }
+}

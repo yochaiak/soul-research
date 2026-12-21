@@ -1,0 +1,1613 @@
+{
+  "worlds": 21,
+  "permutation_costs": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+  ],
+  "cases": [
+    {
+      "regime": "aligned",
+      "seed": 145291,
+      "costs": {
+        "uniform": {
+          "donor_units": 278,
+          "held_units": 1119,
+          "held_queries": 481,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 278,
+          "held_units": 1091,
+          "held_queries": 467,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 278,
+          "held_units": 1091,
+          "held_queries": 467,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 278,
+          "held_units": 1187,
+          "held_queries": 515,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 278,
+          "held_units": 1091,
+          "held_queries": 465,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2195584,
+        "uniform": 2058667,
+        "empirical_optimal": 5321000,
+        "empirical_unrestricted": 15845208,
+        "learned_one_step": 2869542
+      },
+      "paired_ns": {
+        "forest": [
+          2200000,
+          2112708,
+          2252208,
+          2060375,
+          2126958,
+          2195584,
+          2246625
+        ],
+        "uniform": [
+          2152292,
+          2058667,
+          2006083,
+          1929042,
+          2085708,
+          2023625,
+          2065542
+        ],
+        "empirical_optimal": [
+          5299208,
+          5113375,
+          5243959,
+          5394833,
+          5495708,
+          5321000,
+          5330208
+        ],
+        "empirical_unrestricted": [
+          15663417,
+          16146250,
+          15845208,
+          16245208,
+          15727417,
+          15758333,
+          16201083
+        ],
+        "learned_one_step": [
+          2898209,
+          2808042,
+          2894083,
+          2800917,
+          2929584,
+          2869542,
+          2789583
+        ]
+      }
+    },
+    {
+      "regime": "aligned",
+      "seed": 145333,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 267,
+          "held_units": 1088,
+          "held_queries": 464,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 267,
+          "held_units": 1092,
+          "held_queries": 466,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 267,
+          "held_units": 1092,
+          "held_queries": 466,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 267,
+          "held_units": 1102,
+          "held_queries": 471,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 267,
+          "held_units": 1148,
+          "held_queries": 494,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2116292,
+        "uniform": 2029250,
+        "empirical_optimal": 5278709,
+        "empirical_unrestricted": 15766708,
+        "learned_one_step": 2848916
+      },
+      "paired_ns": {
+        "forest": [
+          2080292,
+          2123833,
+          2146250,
+          2087125,
+          2116292,
+          2095167,
+          2193458
+        ],
+        "uniform": [
+          2029250,
+          1995959,
+          2036750,
+          1956500,
+          2030167,
+          2005625,
+          2109250
+        ],
+        "empirical_optimal": [
+          5247792,
+          5256708,
+          5278709,
+          5354208,
+          5178166,
+          5301125,
+          5356250
+        ],
+        "empirical_unrestricted": [
+          15766708,
+          15977167,
+          15966000,
+          15625250,
+          15693458,
+          15665542,
+          16116125
+        ],
+        "learned_one_step": [
+          2881917,
+          2887125,
+          2785416,
+          2799250,
+          2764958,
+          2884042,
+          2848916
+        ]
+      }
+    },
+    {
+      "regime": "aligned",
+      "seed": 145349,
+      "costs": {
+        "forest": {
+          "donor_units": 302,
+          "held_units": 1190,
+          "held_queries": 518,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 302,
+          "held_units": 1116,
+          "held_queries": 481,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 302,
+          "held_units": 1113,
+          "held_queries": 476,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 302,
+          "held_units": 1132,
+          "held_queries": 489,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 302,
+          "held_units": 1116,
+          "held_queries": 481,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2134167,
+        "uniform": 2059500,
+        "empirical_optimal": 5291916,
+        "empirical_unrestricted": 15815417,
+        "learned_one_step": 2827625
+      },
+      "paired_ns": {
+        "forest": [
+          2125083,
+          2175584,
+          2134167,
+          2149708,
+          2149292,
+          2132333,
+          2075791
+        ],
+        "uniform": [
+          2009625,
+          2120833,
+          2069416,
+          2077125,
+          2034250,
+          2059500,
+          2028917
+        ],
+        "empirical_optimal": [
+          5268834,
+          5315542,
+          5348166,
+          5234625,
+          5338750,
+          5291916,
+          5264500
+        ],
+        "empirical_unrestricted": [
+          16004959,
+          15925416,
+          15815417,
+          15804167,
+          15560500,
+          16031583,
+          15685791
+        ],
+        "learned_one_step": [
+          2826167,
+          2827625,
+          2858292,
+          2820708,
+          2882375,
+          2829750,
+          2798959
+        ]
+      }
+    },
+    {
+      "regime": "aligned",
+      "seed": 145361,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 276,
+          "held_units": 1106,
+          "held_queries": 476,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 276,
+          "held_units": 1126,
+          "held_queries": 490,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 276,
+          "held_units": 1178,
+          "held_queries": 516,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 276,
+          "held_units": 1102,
+          "held_queries": 478,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 276,
+          "held_units": 1102,
+          "held_queries": 478,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2090834,
+        "uniform": 1993875,
+        "empirical_optimal": 5237417,
+        "empirical_unrestricted": 15625125,
+        "learned_one_step": 2870500
+      },
+      "paired_ns": {
+        "forest": [
+          2090834,
+          2092833,
+          2085959,
+          2078375,
+          2103666,
+          2083000,
+          2133083
+        ],
+        "uniform": [
+          2017583,
+          1978458,
+          1974958,
+          1973416,
+          1993875,
+          2108125,
+          2108667
+        ],
+        "empirical_optimal": [
+          5333250,
+          5237417,
+          5162125,
+          5144875,
+          6360833,
+          5399667,
+          5220916
+        ],
+        "empirical_unrestricted": [
+          15625125,
+          15946584,
+          15517375,
+          15476750,
+          15548625,
+          15638041,
+          16562333
+        ],
+        "learned_one_step": [
+          2809375,
+          2870500,
+          2767541,
+          2769542,
+          2962209,
+          2920083,
+          2891750
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 145291,
+      "costs": {
+        "uniform": {
+          "donor_units": 278,
+          "held_units": 1268,
+          "held_queries": 612,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 278,
+          "held_units": 1128,
+          "held_queries": 542,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 278,
+          "held_units": 1126,
+          "held_queries": 534,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 278,
+          "held_units": 1276,
+          "held_queries": 616,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 278,
+          "held_units": 1112,
+          "held_queries": 534,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2158375,
+        "uniform": 2072042,
+        "empirical_optimal": 5280334,
+        "empirical_unrestricted": 15865166,
+        "learned_one_step": 2827625
+      },
+      "paired_ns": {
+        "forest": [
+          2189708,
+          2169250,
+          2099583,
+          2094917,
+          2099000,
+          2198042,
+          2158375
+        ],
+        "uniform": [
+          2093334,
+          2122541,
+          2035583,
+          2001334,
+          2034166,
+          2148167,
+          2072042
+        ],
+        "empirical_optimal": [
+          5407042,
+          5280334,
+          5223208,
+          5147291,
+          5407750,
+          5245334,
+          5322792
+        ],
+        "empirical_unrestricted": [
+          15865166,
+          15678708,
+          15468541,
+          15433292,
+          16018791,
+          15880834,
+          15957833
+        ],
+        "learned_one_step": [
+          2840042,
+          2816750,
+          2827625,
+          2792625,
+          2924042,
+          2923750,
+          2818000
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 145333,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 267,
+          "held_units": 1087,
+          "held_queries": 524,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 267,
+          "held_units": 1086,
+          "held_queries": 524,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 267,
+          "held_units": 1083,
+          "held_queries": 518,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 267,
+          "held_units": 1254,
+          "held_queries": 608,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 267,
+          "held_units": 1262,
+          "held_queries": 612,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2170000,
+        "uniform": 2101792,
+        "empirical_optimal": 5432500,
+        "empirical_unrestricted": 16012917,
+        "learned_one_step": 2979833
+      },
+      "paired_ns": {
+        "forest": [
+          2122709,
+          2509708,
+          2223458,
+          2160458,
+          2309000,
+          2134750,
+          2170000
+        ],
+        "uniform": [
+          2153917,
+          2007834,
+          2170709,
+          2103959,
+          2026000,
+          2101792,
+          2067666
+        ],
+        "empirical_optimal": [
+          5540125,
+          5570250,
+          5256083,
+          5363500,
+          5607667,
+          5381542,
+          5432500
+        ],
+        "empirical_unrestricted": [
+          16012917,
+          15874792,
+          16142291,
+          16393292,
+          16077208,
+          15992209,
+          15857625
+        ],
+        "learned_one_step": [
+          2979833,
+          2800500,
+          2880541,
+          3091292,
+          3001041,
+          2839583,
+          3096750
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 145349,
+      "costs": {
+        "forest": {
+          "donor_units": 302,
+          "held_units": 1273,
+          "held_queries": 615,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 302,
+          "held_units": 1121,
+          "held_queries": 539,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 302,
+          "held_units": 1121,
+          "held_queries": 538,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 302,
+          "held_units": 1265,
+          "held_queries": 611,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 302,
+          "held_units": 1122,
+          "held_queries": 539,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2111041,
+        "uniform": 2029084,
+        "empirical_optimal": 5235917,
+        "empirical_unrestricted": 15535667,
+        "learned_one_step": 2850916
+      },
+      "paired_ns": {
+        "forest": [
+          2231000,
+          2114875,
+          2111041,
+          2089000,
+          2109792,
+          2118458,
+          2098084
+        ],
+        "uniform": [
+          2018375,
+          2026667,
+          2044209,
+          2019167,
+          2029084,
+          2097834,
+          2036292
+        ],
+        "empirical_optimal": [
+          5388750,
+          5215167,
+          5218583,
+          5181917,
+          5235917,
+          5379000,
+          5347792
+        ],
+        "empirical_unrestricted": [
+          15423708,
+          15471625,
+          15377416,
+          15535667,
+          15645916,
+          16218667,
+          15804917
+        ],
+        "learned_one_step": [
+          2924791,
+          2828250,
+          2811666,
+          2813416,
+          3062375,
+          2866750,
+          2850916
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 145361,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 276,
+          "held_units": 1066,
+          "held_queries": 518,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 276,
+          "held_units": 1222,
+          "held_queries": 596,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 276,
+          "held_units": 1230,
+          "held_queries": 600,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 276,
+          "held_units": 1081,
+          "held_queries": 521,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 276,
+          "held_units": 1082,
+          "held_queries": 526,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2154500,
+        "uniform": 2107500,
+        "empirical_optimal": 5241875,
+        "empirical_unrestricted": 15895584,
+        "learned_one_step": 2852209
+      },
+      "paired_ns": {
+        "forest": [
+          2093292,
+          2098208,
+          2132458,
+          2278041,
+          2302250,
+          2154500,
+          2188917
+        ],
+        "uniform": [
+          2035708,
+          2118875,
+          2016792,
+          2110583,
+          2162917,
+          2076917,
+          2107500
+        ],
+        "empirical_optimal": [
+          5262958,
+          5176709,
+          5520625,
+          5416458,
+          5154541,
+          5151500,
+          5241875
+        ],
+        "empirical_unrestricted": [
+          15423375,
+          15745000,
+          15776875,
+          16070958,
+          15895584,
+          16181000,
+          15935084
+        ],
+        "learned_one_step": [
+          2856667,
+          2868458,
+          2852209,
+          2838708,
+          3112000,
+          2785416,
+          2830916
+        ]
+      }
+    },
+    {
+      "regime": "drift",
+      "seed": 145291,
+      "costs": {
+        "uniform": {
+          "donor_units": 278,
+          "held_units": 1198,
+          "held_queries": 549,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 278,
+          "held_units": 1106,
+          "held_queries": 503,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 278,
+          "held_units": 1106,
+          "held_queries": 503,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 278,
+          "held_units": 1248,
+          "held_queries": 574,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 278,
+          "held_units": 1108,
+          "held_queries": 502,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2189167,
+        "uniform": 2125125,
+        "empirical_optimal": 5507166,
+        "empirical_unrestricted": 15923041,
+        "learned_one_step": 2941125
+      },
+      "paired_ns": {
+        "forest": [
+          2107250,
+          2236625,
+          2257083,
+          2189167,
+          2099500,
+          2230625,
+          2152542
+        ],
+        "uniform": [
+          2087291,
+          2217375,
+          2150750,
+          2125125,
+          2065125,
+          2127958,
+          1986458
+        ],
+        "empirical_optimal": [
+          5241667,
+          5507166,
+          5637084,
+          5535459,
+          5236208,
+          5716208,
+          5425458
+        ],
+        "empirical_unrestricted": [
+          15610834,
+          16179458,
+          16666833,
+          15919083,
+          15541333,
+          16343334,
+          15923041
+        ],
+        "learned_one_step": [
+          2798708,
+          2808000,
+          3358792,
+          3054500,
+          3028000,
+          2941125,
+          2885708
+        ]
+      }
+    },
+    {
+      "regime": "drift",
+      "seed": 145333,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 267,
+          "held_units": 1102,
+          "held_queries": 502,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 267,
+          "held_units": 1115,
+          "held_queries": 509,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 267,
+          "held_units": 1111,
+          "held_queries": 504,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 267,
+          "held_units": 1181,
+          "held_queries": 542,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 267,
+          "held_units": 1199,
+          "held_queries": 551,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2135417,
+        "uniform": 2035833,
+        "empirical_optimal": 5326333,
+        "empirical_unrestricted": 15997917,
+        "learned_one_step": 2911500
+      },
+      "paired_ns": {
+        "forest": [
+          2101666,
+          2189417,
+          2135208,
+          2136625,
+          2113875,
+          2198166,
+          2135417
+        ],
+        "uniform": [
+          1997125,
+          2032250,
+          2101916,
+          2164584,
+          2035833,
+          1998875,
+          2038166
+        ],
+        "empirical_optimal": [
+          5383125,
+          5358833,
+          5255292,
+          5324584,
+          5318541,
+          5378291,
+          5326333
+        ],
+        "empirical_unrestricted": [
+          15643667,
+          16044667,
+          16287208,
+          15839542,
+          15997917,
+          15548750,
+          16441417
+        ],
+        "learned_one_step": [
+          2886500,
+          2806875,
+          2920417,
+          2931500,
+          2863958,
+          2911500,
+          2929125
+        ]
+      }
+    },
+    {
+      "regime": "drift",
+      "seed": 145349,
+      "costs": {
+        "forest": {
+          "donor_units": 302,
+          "held_units": 1217,
+          "held_queries": 561,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 302,
+          "held_units": 1123,
+          "held_queries": 514,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 302,
+          "held_units": 1131,
+          "held_queries": 516,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 302,
+          "held_units": 1187,
+          "held_queries": 546,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 302,
+          "held_units": 1123,
+          "held_queries": 514,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2160458,
+        "uniform": 2063333,
+        "empirical_optimal": 5316875,
+        "empirical_unrestricted": 15796500,
+        "learned_one_step": 2878875
+      },
+      "paired_ns": {
+        "forest": [
+          2274416,
+          2132625,
+          2149750,
+          2507958,
+          2160458,
+          2091917,
+          2160916
+        ],
+        "uniform": [
+          2052125,
+          2023791,
+          2089167,
+          2063375,
+          2095083,
+          2034167,
+          2063333
+        ],
+        "empirical_optimal": [
+          5624500,
+          5306917,
+          5316875,
+          5423917,
+          5395167,
+          5297416,
+          5288917
+        ],
+        "empirical_unrestricted": [
+          15712209,
+          15659583,
+          15956416,
+          16076584,
+          15796500,
+          15841833,
+          15792000
+        ],
+        "learned_one_step": [
+          2881834,
+          2909958,
+          2880625,
+          2844667,
+          2878875,
+          2850959,
+          2803041
+        ]
+      }
+    },
+    {
+      "regime": "drift",
+      "seed": 145361,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 276,
+          "held_units": 1089,
+          "held_queries": 497,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 276,
+          "held_units": 1167,
+          "held_queries": 540,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 276,
+          "held_units": 1201,
+          "held_queries": 557,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 276,
+          "held_units": 1090,
+          "held_queries": 501,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 276,
+          "held_units": 1089,
+          "held_queries": 501,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2112042,
+        "uniform": 2029792,
+        "empirical_optimal": 5355334,
+        "empirical_unrestricted": 15754917,
+        "learned_one_step": 2861208
+      },
+      "paired_ns": {
+        "forest": [
+          2060417,
+          2193292,
+          2112042,
+          2181875,
+          2078708,
+          2109792,
+          2263750
+        ],
+        "uniform": [
+          2029792,
+          1998583,
+          2055000,
+          2000417,
+          2000875,
+          2174292,
+          2033500
+        ],
+        "empirical_optimal": [
+          5355334,
+          5187250,
+          5422667,
+          5581459,
+          5231042,
+          5194334,
+          5511791
+        ],
+        "empirical_unrestricted": [
+          15783125,
+          15779583,
+          15754917,
+          15745375,
+          15600583,
+          15645875,
+          16435541
+        ],
+        "learned_one_step": [
+          2905250,
+          2861208,
+          2850000,
+          2796916,
+          2948667,
+          2768792,
+          2937542
+        ]
+      }
+    },
+    {
+      "regime": "unstructured",
+      "seed": 145291,
+      "costs": {
+        "uniform": {
+          "donor_units": 338,
+          "held_units": 1310,
+          "held_queries": 597,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 338,
+          "held_units": 1317,
+          "held_queries": 599,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 338,
+          "held_units": 1316,
+          "held_queries": 597,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 338,
+          "held_units": 1384,
+          "held_queries": 634,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 338,
+          "held_units": 1362,
+          "held_queries": 613,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2140375,
+        "uniform": 2061958,
+        "empirical_optimal": 5235750,
+        "empirical_unrestricted": 15621750,
+        "learned_one_step": 3042208
+      },
+      "paired_ns": {
+        "forest": [
+          2198334,
+          2128791,
+          2128292,
+          2140375,
+          2142542,
+          2137541,
+          2172291
+        ],
+        "uniform": [
+          2165333,
+          2061958,
+          2029334,
+          2009708,
+          2065541,
+          2127791,
+          2034000
+        ],
+        "empirical_optimal": [
+          5500959,
+          5230333,
+          5209875,
+          5212833,
+          5251417,
+          5296292,
+          5235750
+        ],
+        "empirical_unrestricted": [
+          15827500,
+          15580542,
+          15602625,
+          16188583,
+          15513542,
+          15636875,
+          15621750
+        ],
+        "learned_one_step": [
+          3054958,
+          3042208,
+          2997834,
+          3052375,
+          2979166,
+          3118042,
+          3031584
+        ]
+      }
+    },
+    {
+      "regime": "unstructured",
+      "seed": 145333,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 339,
+          "held_units": 1377,
+          "held_queries": 615,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 339,
+          "held_units": 1349,
+          "held_queries": 610,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 339,
+          "held_units": 1349,
+          "held_queries": 610,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 339,
+          "held_units": 1356,
+          "held_queries": 614,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 339,
+          "held_units": 1436,
+          "held_queries": 654,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2163291,
+        "uniform": 2044250,
+        "empirical_optimal": 5286000,
+        "empirical_unrestricted": 15640333,
+        "learned_one_step": 2990125
+      },
+      "paired_ns": {
+        "forest": [
+          2163291,
+          2155959,
+          2168959,
+          2120500,
+          2173625,
+          2151833,
+          2178458
+        ],
+        "uniform": [
+          2042875,
+          2038334,
+          2053334,
+          2008583,
+          2052542,
+          2080334,
+          2044250
+        ],
+        "empirical_optimal": [
+          5286000,
+          5307125,
+          5201250,
+          5218042,
+          5435292,
+          5279333,
+          6406166
+        ],
+        "empirical_unrestricted": [
+          15555791,
+          15616208,
+          15697875,
+          15981958,
+          15640333,
+          15745417,
+          15548125
+        ],
+        "learned_one_step": [
+          2978542,
+          2938000,
+          2928292,
+          3098333,
+          3046000,
+          2990125,
+          3098250
+        ]
+      }
+    },
+    {
+      "regime": "unstructured",
+      "seed": 145349,
+      "costs": {
+        "forest": {
+          "donor_units": 341,
+          "held_units": 1361,
+          "held_queries": 621,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 341,
+          "held_units": 1303,
+          "held_queries": 592,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "learned_one_step": {
+          "donor_units": 341,
+          "held_units": 1346,
+          "held_queries": 608,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 341,
+          "held_units": 1289,
+          "held_queries": 585,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 341,
+          "held_units": 1309,
+          "held_queries": 592,
+          "max_held_units": 10,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2167042,
+        "uniform": 2064167,
+        "empirical_optimal": 5328083,
+        "empirical_unrestricted": 15768750,
+        "learned_one_step": 3049958
+      },
+      "paired_ns": {
+        "forest": [
+          2167042,
+          2193625,
+          2122375,
+          2106709,
+          2264333,
+          2227875,
+          2144042
+        ],
+        "uniform": [
+          2113416,
+          2063709,
+          2064167,
+          2024125,
+          2091917,
+          2098875,
+          2025250
+        ],
+        "empirical_optimal": [
+          5328083,
+          5396458,
+          5262958,
+          5242291,
+          5405042,
+          5492750,
+          5229958
+        ],
+        "empirical_unrestricted": [
+          15818708,
+          15768750,
+          15561042,
+          15866000,
+          15906625,
+          15426917,
+          15595458
+        ],
+        "learned_one_step": [
+          3124333,
+          3049958,
+          3016083,
+          3023625,
+          3100000,
+          3107542,
+          3003791
+        ]
+      }
+    },
+    {
+      "regime": "unstructured",
+      "seed": 145361,
+      "costs": {
+        "learned_one_step": {
+          "donor_units": 332,
+          "held_units": 1345,
+          "held_queries": 613,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "uniform": {
+          "donor_units": 332,
+          "held_units": 1327,
+          "held_queries": 607,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "forest": {
+          "donor_units": 332,
+          "held_units": 1391,
+          "held_queries": 639,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_unrestricted": {
+          "donor_units": 332,
+          "held_units": 1327,
+          "held_queries": 607,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        },
+        "empirical_optimal": {
+          "donor_units": 332,
+          "held_units": 1327,
+          "held_queries": 607,
+          "max_held_units": 9,
+          "guarantee": 9,
+          "forest_guarantee": 9
+        }
+      },
+      "median_ns": {
+        "forest": 2188375,
+        "uniform": 2034792,
+        "empirical_optimal": 5313458,
+        "empirical_unrestricted": 15829166,
+        "learned_one_step": 3158792
+      },
+      "paired_ns": {
+        "forest": [
+          2113417,
+          2219792,
+          2237250,
+          2174167,
+          2148375,
+          2188375,
+          2191250
+        ],
+        "uniform": [
+          2019959,
+          2107333,
+          2016917,
+          2023292,
+          2250875,
+          2069750,
+          2034792
+        ],
+        "empirical_optimal": [
+          5303250,
+          5676875,
+          5311542,
+          5432833,
+          5278959,
+          5313458,
+          5334250
+        ],
+        "empirical_unrestricted": [
+          15560000,
+          16060625,
+          15829166,
+          15755792,
+          16191042,
+          15679333,
+          16063417
+        ],
+        "learned_one_step": [
+          2993917,
+          3179833,
+          3158792,
+          3072792,
+          3485250,
+          3168500,
+          3050417
+        ]
+      }
+    }
+  ]
+}
