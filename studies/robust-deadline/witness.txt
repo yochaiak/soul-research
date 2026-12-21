@@ -1,0 +1,3 @@
+Matched q=3/4 conditional on each first state and each first sign.
+True timely hazard 1/12; every timely terminal reward contribution is negative.
+Exact reversal-only lower bound at c=1/256 is 1/1024; state-dependent optimum is 0.

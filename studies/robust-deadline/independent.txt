@@ -1,0 +1,3 @@
+Checked 360 exact panels with 100 terminal/attempt policies per model.
+A common feasible adverse law also bounds arbitrary mixtures in both stated uncertainty sets.
+At h=1/64, q=1/2, c=1/512: reversal-only 185/16384, state/reversal 97/32768, raw-dependent optimum 0.

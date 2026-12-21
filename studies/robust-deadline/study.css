@@ -1,0 +1,15 @@
+fieldset label { gap: .8rem; }
+fieldset input[type=range] { margin-bottom: 1rem; }
+fieldset output, .results dd { font-variant-numeric: tabular-nums; color: var(--accent); }
+.results { margin: .65rem 0 0; }
+.results div { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; padding-block: .48rem; border-bottom: 1px solid var(--line); }
+.results dd { margin: 0; font-weight: 650; text-align: end; white-space: nowrap; }
+.sample { display: inline-block; width: 1.02rem; border-top: 2px solid #17574b; vertical-align: middle; margin-inline-end: .25rem; }
+.sample.reversal { border-color: #a15332; border-top-style: dashed; }
+.sample.state { border-color: #33496b; border-top-style: dotted; }
+.event { min-height: 3rem; margin: .65rem 0; }
+figure { margin: .75rem 0 0; }
+canvas { display: block; width: 100%; height: 260px; }
+figcaption, .hint { color: var(--muted); }
+figcaption { font-size: .86rem; }
+.notes code { overflow-wrap: anywhere; }

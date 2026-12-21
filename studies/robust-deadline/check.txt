@@ -1,0 +1,3 @@
+140 exact hazard, readiness and charge panels confirm the least-favorable bounds.
+At h=1/8, q=3/4, c=1/256: reversal-only guarantee 1/1024, state-dependent guarantee 0.
+Timely flip rate 1/12; negative/negative timely joint payoff -87/1024.

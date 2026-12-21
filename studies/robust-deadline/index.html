@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What can a completion rate guarantee? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-79">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 79</p>
+    <h1 id="title">What can a completion rate guarantee?</h1>
+    <p class="intro-copy">A completion rate measures how often evidence arrives. The guarantee for a paid read also depends on which cases arrive. Three models give different answers while recording the same completion rate.</p>
+  </section>
+  <section class="workbench" aria-label="Compare deadline assumptions">
+    <section class="source" aria-labelledby="settings-title">
+      <h2 id="settings-title">Set the observable inputs</h2>
+      <fieldset id="controls" disabled>
+        <label for="completion">Chance of a timely read <output id="completion-value" for="completion">75%</output></label>
+        <input id="completion" type="range" min="0" max="100" step="1" value="75">
+        <label for="hazard">Overall source reversal rate <output id="hazard-value" for="hazard">12.50%</output></label>
+        <input id="hazard" type="range" min="0" max="32" step="1" value="8">
+        <label for="charge">Charge for trying a second read <output id="charge-value" for="charge">0.003906</output></label>
+        <input id="charge" type="range" min="0" max="256" step="1" value="16">
+      </fieldset>
+      <p class="hint">Acting on the current negative state earns 2 if correct and loses 3 otherwise. Abstaining earns zero. The first read is supplied. A requested second read is charged even when it arrives too late.</p>
+      <dl class="results" aria-label="Value under each timing model">
+        <div><dt><span class="sample independent"></span>Independent arrivals</dt><dd id="independent">+0.005737</dd></div>
+        <div><dt><span class="sample reversal"></span>Arrivals can favor reversals</dt><dd id="reversal">+0.000977</dd></div>
+        <div><dt><span class="sample state"></span>Arrivals can favor a hidden state</dt><dd id="state">0.000000</dd></div>
+      </dl>
+    </section>
+    <section class="work" aria-labelledby="decision-title">
+      <h2 id="decision-title">Guaranteed value per decision</h2>
+      <p id="decision" class="event" role="status">A paid read has guaranteed value under the reversal-only model. Allowing hidden-state-dependent arrival removes this guarantee.</p>
+      <figure>
+        <canvas id="chart" width="500" height="270" role="img" aria-label="The modeled net value across completion rates for independent arrivals, reversal-dependent arrivals, and hidden-state-dependent arrivals. Exact values at the selected rate appear in the results list."></canvas>
+        <figcaption>Each curve gives the best worst-case net value under its stated timing model. All three include the same read charge. The vertical marker shows the selected completion rate.</figcaption>
+      </figure>
+      <noscript><p>Use the published proofs to reproduce the default case without JavaScript. At 75% timely completion, reversal probability 1/8 and a charge of 1/256, the reversal-only guarantee is 1/1024. The broader state-dependent model gives zero.</p></noscript>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="assumptions-title">
+    <h2 id="assumptions-title">What can the deadline depend on?</h2>
+    <p><b>Independent arrivals.</b> Timely reads see the same source transitions as the whole population. The paid-read result from Cycle 78 applies.</p>
+    <p><b>Arrivals can favor reversals.</b> The timing mechanism may favor contacts where the source flipped. Knowing the overall flip rate and completion rate bounds how many timely reads come from a reversal.</p>
+    <p><b>Arrivals can favor a hidden state.</b> Deadlines may additionally depend on which state the source started in. Completion is still equally likely after either first raw sign, and given the hidden path, raw read noise is independent of the deadline. The timely population can nevertheless favor the wrong state.</p>
+    <details><summary>Read the exact lower bounds</summary><p>Let <code>h</code> be the overall reversal probability, <code>q</code> the completion probability and <code>c</code> the read charge. Define <code>lo = max(0,q+h−1)</code> and <code>hi = min(q,h)</code>. After a first negative, the worst-case gross values are <code>max(0,15q−78h)/256</code> for reversal-dependent arrivals and <code>max(0,15q−351hi+273lo)/256</code> when arrivals can also depend on the first hidden state. Subtract the charge, keep the positive part and multiply by 1/2 to average over first signs.</p><p><a href="proof.md" download>Download the full derivation and assumptions</a>.</p></details>
+  </section>
+  <section class="notes" aria-labelledby="witness-title">
+    <h2 id="witness-title">Same completion rate, different evidence</h2>
+    <p>At the default inputs, the reversal-only model guarantees <b>1/1024</b> unit per decision. A state-dependent schedule can still complete 3 out of 4 reads after either first sign, while making every timely action lose. Even a timely flip rate of 1/12 cannot reveal the imbalance between the two starting states.</p>
+    <details><summary>What changes if readiness also sees the raw sign?</summary><p>At reversal probability 1/64, completion probability 1/2 and charge 1/512, the state-and-reversal model still guarantees 97/32768 per episode. Allowing the deadline to use the first raw sign can reduce the optimum to zero, even with free reads and the same completion rates after both first signs. <a href="review.md" download>Download the independent proof and counterexample</a>.</p></details>
+    <p>A conventional threshold rule based on the same inputs attains the guarantees. Measure which cases complete and validate the model on a representative sample before using the rule. These are exact decision values for the binary model. <a href="../deadline-value/index.html">See the independent-deadline experiment</a>.</p>
+  </section>
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact checks</h2>
+    <p>Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS replay.py | diff -u check.txt -</code> to verify 140 hazard, readiness and charge cases.</p>
+    <p>Download <a href="independent.py" download>independent.py</a> and <a href="independent.txt" download>independent.txt</a>. Run <code>python3 -IBS independent.py | diff -u independent.txt -</code> for the independent comparison of 100 possible policies across 360 sets of inputs.</p>
+    <p>Download <a href="witness.py" download>witness.py</a> and <a href="witness.txt" download>witness.txt</a>. Run <code>python3 -IBS witness.py | diff -u witness.txt -</code> for the directly enumerated state-dependent witness.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>
