@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When can a proof survive a change? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-84">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 84</p>
+    <h1 id="title">When can a proof survive a change?</h1>
+    <p class="intro-copy">The old table guaranteed a positive payoff. New routes can erase that gain even when every original measurement remains valid. Supply an independently verified flow limit and see how much of the old guarantee carries forward.</p>
+  </section>
+
+  <section class="workbench" aria-label="Proof revision experiment">
+    <section class="source" aria-labelledby="controls-title">
+      <h2 id="controls-title">Set the verified limits</h2>
+      <p class="hint">The added routes form a two-edge loop and a three-edge loop. Both use the same path out of A. The original row and column totals are fixed in this experiment.</p>
+      <fieldset id="controls" disabled>
+        <label for="budget">Maximum total flow on new routes <output id="budget-value" for="budget">3</output></label>
+        <input id="budget" type="range" min="0" max="24" step="1" value="12" aria-valuetext="3">
+        <div class="ends" aria-hidden="true"><span>0</span><span>6</span></div>
+        <label class="extra"><input id="cap" type="checkbox"><span>Also verify that the three-edge loop carries at most ½</span></label>
+      </fieldset>
+      <p class="hint">Flow and payoff are separate model quantities. The additional check has its own acquisition and verification cost.</p>
+    </section>
+
+    <section class="work" aria-labelledby="result-title">
+      <h2 id="result-title">What the revised proof guarantees</h2>
+      <div class="proof-status" role="status">
+        <strong id="decision">Positive payoff certified</strong>
+        <span>Exact lower payoff using the verified constraints <b id="bound">1</b></span>
+        <span>Lower bound treating added flow edge by edge <b id="coarse">−4</b></span>
+      </div>
+      <table>
+        <thead><tr><th scope="col">Flow in a worst feasible table</th><th scope="col">Amount</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Two-edge loop A → B → A</th><td id="pair">0</td></tr>
+          <tr><th scope="row">Three-edge loop A → B → C → A</th><td id="triangle">1</td></tr>
+          <tr><th scope="row">Shared edge A → B</th><td id="shared">1</td></tr>
+        </tbody>
+      </table>
+      <p class="hint">Without a verified bound below the full feasible flow of 6, the original payoff of 11 can fall to −9.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="change-title">
+    <h2 id="change-title">Why the routes must be checked together</h2>
+    <p>When each old component is balanced, every unit sent out through new routes must return. In this example the two loops can reduce payoff by 5 and 10 units respectively for 2 and 3 units of new flow. The largest loss per unit is therefore 10/3. A total bound of 3 preserves a guaranteed payoff of 1.</p>
+    <p>At a total bound of 15/4, the shared-flow certificate gives −3/2. An independent cap of ½ on the three-edge loop sharpens the bound to +3/8. Raise the total bound to 4 with the same cap and the exact lower payoff is −1/4.</p>
+  </section>
+
+  <section class="notes scope" aria-labelledby="scope-title">
+    <h2 id="scope-title">When the same proof needs more evidence</h2>
+    <p>An unchanged list of allowed cells is insufficient if their caps change. In the scope audit, increasing a cap without opening a new cell changed the minimum from +1 to −2. Changing a component’s margins can also force flow through a one-way route, which requires a balance correction. A decision requires evidence that the revised inputs admit a feasible table.</p>
+    <p>The modeled cost of verifying a sparse revision was 11 units versus 28 to read and recheck all the records. An equally informed conventional warm start can use the same retained proof. The comparison assumes there is a trusted source for the complete change and its bounds.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the result</h2>
+    <p><a href="proof.md" download>Download the flow and proof derivation</a>. Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>, then run <code>python3 -IBS replay.py | diff -u check.txt -</code>.</p>
+    <p><a href="scope.md" download>Download the audit of changed caps and margins</a>. Check it with <a href="scope-replay.py" download>scope-replay.py</a> and <a href="scope-check.txt" download>scope-check.txt</a>.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

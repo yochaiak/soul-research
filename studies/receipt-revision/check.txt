@@ -1,0 +1,7 @@
+The old verified dual and its witness both attain 11.
+15 independently enumerated tables confirm two interacting cycles and a harmless one-way edit.
+833 exact cap/budget panels match independent vertex optima.
+Sharp shared-flow loss per unit is 10/3; verified total flow below 33/10 preserves positive payoff.
+At total flow 3, ordinary same-data proof repair certifies +1; unverified reuse can face -9.
+With triangle cap 1/2 and total budget 4, exact bound -1/4 improves on safe envelope -7/3.
+With the same triangle cap and total budget 15/4, a selective check certifies +3/8.

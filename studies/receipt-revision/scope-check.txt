@@ -1,0 +1,6 @@
+540 exact revision panels matched full fixed-potential evaluation.
+Of 381 feasible panels, 336 fixed witnesses were tight; the rest remained safe.
+Under the same support pattern, widening a cap changes the verified payoff from +1 to -2.
+Tightening another edge gives exact +7/4 with ordinary updated potentials; the old witness stays at -2.
+An infeasible RHS/cap combination still yields a vacuous +19/4 fixed bound.
+Nine exact RHS revisions force one-way flow; ignoring component imbalance gives +8 instead of -2 at full change.

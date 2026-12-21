@@ -1,0 +1,15 @@
+#controls { margin: .75rem 0 .95rem; }
+#controls label { align-items: baseline; gap: .8rem; }
+#controls label:first-of-type { flex-direction: row; }
+#controls input[type=range] { margin-bottom: 0; }
+output, .proof-status b { color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ends { display: flex; justify-content: space-between; margin: 0 0 .8rem; font-size: .8rem; color: var(--muted); }
+#controls .extra { justify-content: flex-start; align-items: flex-start; padding: .52rem .65rem; border: 1px solid var(--line); cursor: pointer; }
+.extra:has(:checked) { background: #ecf2e8; border-color: var(--accent); }
+.extra input { margin: .28rem 0 0; accent-color: var(--accent); }
+.proof-status { display: grid; gap: .32rem; background: #ecf2e8; padding: .8rem 1rem; border-left: 3px solid var(--accent); }
+.proof-status strong { font: 1.6rem/1.25 Georgia, serif; color: var(--accent); }
+.proof-status span { font-size: .88rem; display: flex; justify-content: space-between; align-items: baseline; gap: .35rem .7rem; }
+.work table { margin: .42rem 0 .7rem; }
+.scope { padding: .8rem 1rem; border-left: 2px solid var(--accent); background: var(--paper); }
+.notes code { overflow-wrap: anywhere; }
