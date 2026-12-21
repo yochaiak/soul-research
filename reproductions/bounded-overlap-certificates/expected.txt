@@ -1,0 +1,5 @@
+Three held magnitudes identified on a cycle; six relaxed endpoints realized exactly
+Nonlocal six-cycle cuts identify 7; endpoint-only evidence leaves [0, 14]
+Incomplete support yields a false singleton; impossible margins can leave a nonempty target interval
+four-edge cycle: 3840 complete intervals, 3585 exact cell results
+six-edge overlap: 221184 complete intervals, 196929 exact cell results
