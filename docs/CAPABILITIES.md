@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 39 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 40 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 40 · Can two different rules give the same answer every time? | Outside the portable API | [Recorded comparison](../cycle-40.html) · [Data](../catalog/cycle40.json) | No product claim |
 | Cycle 39 · When does it pay to do a shared step only once? | Outside the portable API | [Recorded comparison](../cycle-39.html) · [Data](../catalog/cycle39.json) | No product claim |
 | Cycle 38 · Can a learned rule become a tool for another task? | Outside the portable API | [Recorded comparison](../cycle-38.html) · [Data](../catalog/cycle38.json) | No product claim |
 | Cycle 37 · Can one query check 128 possible links? | Outside the portable API | [Recorded comparison](../cycle-37.html) · [Data](../catalog/cycle37.json) | No product claim |
@@ -50,6 +51,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 40
+
+**[Can two different rules give the same answer every time?](../cycle-40.html)** After 12 observations, SOUL had nine distinct inputs. That was enough to prove that two different programs give the same mathematical answer for every rational input. A later observation ruled both out as explanations of the target.
+
+Start with 2. One program goes through 5 and 26 to reach 677. The other goes through 11 and 26 to reach 677. Their saved proof still holds after both fail to explain the answer at 9.
+
+An identity cannot show which rule a target follows. Equal formulas can also behave differently when an intermediate value exceeds the machine’s range. No timing or cost advantage was established.
+
+A separate analysis of passive motion found that ordinary dynamics could explain the history effects. No device or simulation ran. No energy advantage was established.
+
+The optional research check preserves both program positions and the existing prediction and refusal rules. Public software remains at version 0.1.0.
 
 ## Cycle 39
 

@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="861e7dace464dcd35d06b6ca35d68851ea219f102f53798095fb7c5850bbe881", "extended study record")
+    require(digest(CATALOG)=="f36ddb96b9173cee79e9101f5d904caf70413f8708583c44bf9475a230dcc87e", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -121,6 +121,9 @@ def study_record():
             continue
         if r["cycle"] == 39:
             require(sorted(v["metrics"]) == ['cases', 'compiles', 'doubling', 'groupColumns', 'groups', 'nativeTests', 'perGroup', 'records', 'repeats', 'scope', 'searches', 'shifts', 'steps', 'visits', 'words'], "39 evidence groups")
+            continue
+        if r["cycle"] == 40:
+            require(sorted(v["metrics"]) == ['baseDegree', 'collision', 'conflict', 'derivedDegree', 'first', 'nativeSizes', 'nativeTests', 'receipts', 'records', 'refused', 'saturation', 'saved', 'scope', 'snapshots', 'story', 'wasmSizes', 'words'], "40 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1256,6 +1259,38 @@ def study_record():
                 "39 first strict advantage")
     require([v["warm"][0] for v in m39["cases"]] == [96.535,-6.590,-4.505,-2.089],
             "39 preserve all three losses")
+    # Check the selected examples and their arithmetic, without a new study.
+    from fractions import Fraction as F40
+    r40 = read("catalog/cycle40.json")
+    m40 = r40["metrics"]
+    require(r40["id"] == 40 and len(r40["evidence"]) == 8 and
+            all(m40["scope"][k] is False for k in
+                ("timed","installed","serialized","externalReplication","physicalRun")), "40 limits")
+    require((m40["records"],m40["words"],m40["snapshots"],m40["refused"],m40["receipts"],m40["nativeTests"])
+            == (658,16555,577,12,25,44), "40 totals and repeats")
+    require(m40["nativeSizes"] == [48,120,1136,528,6960] and m40["wasmSizes"] == [40,112,1104,528,6952],
+            "40 object sizes")
+    def path40(x):
+        a = x*x+1
+        u = 2*x*x+3
+        b = a*a+1
+        v = F40(u*u-2*u+5,4)
+        return (a,b,b*b+1),(u,v,v*v+1)
+    xs40 = [F40(0),F40(0,-7),F40(1,2),F40(2,4),F40(-1,-2),*range(-8,-1)]
+    tags40 = [112,115,116,117,118,120,122,124,126,128,130,132]
+    require(m40["story"] == [[t,i,len(set(xs40[:i]))] for i,t in enumerate(tags40,1)], "40 distinct trajectory")
+    require(path40(0) == ((1,2,5),(3,2,5)) and path40(2) == path40(-2) == ((5,26,677),(11,26,677))
+            and path40(xs40[2])[0][-1] == F40(1937,256)
+            and all(path40(x)[0][-1] == path40(x)[1][-1] for x in xs40),
+            "40 rational examples")
+    require(m40["first"] == dict(tag=133, accepted=len(xs40), lower=9, distinct=len(set(xs40)))
+            and m40["first"]["lower"] == m40["baseDegree"]+1 == 2**3+1
+            and m40["derivedDegree"] == 4*m40["baseDegree"] == 32, "40 sufficient bound")
+    require(m40["conflict"] == dict(x=9,survivors=0)
+            and m40["saved"] == dict(x=2,left=path40(2)[0][-1],right=path40(2)[1][-1]), "40 conflict and saved pair")
+    require(m40["collision"] == dict(inputs=[29,50,0],buckets=[137,137,364])
+            and m40["saturation"] == dict(accepted=513,distinct=513,lower=512), "40 counter limits")
+    require(all(not -(2**127) <= x*2 < 2**127 for x in (-(2**127),2**127-1)), "40 intermediate overflow")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1718,6 +1753,23 @@ def explain39():
         print(f"  Paid plan · {decision} in all {m['repeats']} paired repeats")
     print("Common program acquisition excluded. A ready plan still lost in three workloads. Direct search remains the default.")
     print("Affine composition and repeated-input caching were not timed. No claim of faster learning or deployment.")
+def explain40():
+    m = read("catalog/cycle40.json")["metrics"]
+    proof, saved = m["first"], m["saved"]
+    print("Cycle 40 · can two different rules give the same answer every time?")
+    print("P uses A → A → A. Q uses U → V → A. A(x) = x² + 1, U(x) = 2x² + 3 and V(x) = (x² − 2x + 5)/4.")
+    print("At 0 both give 5. The first five accepted observations contain only two distinct inputs.")
+    print(f"First proof · {proof['accepted']} accepted, {proof['lower']} guaranteed distinct, {proof['distinct']} independently counted. The degree bound is {m['baseDegree']}.")
+    print(f"A common square first and A last give degree {m['derivedDegree']}. The proof still starts from degree {m['baseDegree']}.")
+    print(f"At {m['conflict']['x']} the target contradicted both. Surviving positions · {m['conflict']['survivors']}.")
+    print(f"Saved programs at {saved['x']} · P = {saved['left']} and Q = {saved['right']}.")
+    print("At the signed integer limits, doubling before halving overflows while returning the input succeeds.")
+    print(f"Conservative counting · {m['saturation']['lower']} occupied slots for {m['saturation']['distinct']} distinct inputs.")
+    print(f"Native and WebAssembly · {m['records']} records and {m['words']} words each. {m['snapshots']} snapshots, {m['refused']} refusals, {m['nativeTests']} native tests.")
+    print(f"The {m['receipts']} certificate records include repeated, reversed and derived cases. The checker was independent within the project.")
+    print("The grammar, arithmetic, counter and root theorem were supplied. Ordinary substitution proves V(U(x)) = A(A(x)) directly.")
+    print("Separate earlier shift workload · 396 rule evaluations versus at most 76 with ordinary symbolic grouping, by calculation. Grouping costs excluded.")
+    print("No timing or deployment advantage established. A separate passive-motion analysis ran no experiment.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1764,6 +1816,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-37", action="store_true", help="inspect recorded grouped and streamed queries for Cycle 37")
     parser.add_argument("--explain-38", action="store_true", help="follow three recorded selections and inspect a contradiction for Cycle 38")
     parser.add_argument("--explain-39", action="store_true", help="compare the cost of doing a repeated step once across four workloads for Cycle 39")
+    parser.add_argument("--explain-40", action="store_true", help="follow two programs from repeated inputs to a proof and then a failed prediction for Cycle 40")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1808,5 +1861,7 @@ if __name__ == "__main__":
         explain38()
     if args.explain_39:
         explain39()
+    if args.explain_40:
+        explain40()
     if args.regrade:
         regrade()
