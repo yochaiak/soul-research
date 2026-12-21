@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="dbada617b47f6a18ff5510ad78d915b1075e285c5d3e2a244b2c31c10e643429", "extended study record")
+    require(digest(CATALOG)=="44e2245418e5fcb7bbba808df9966cc5ba8cda459a9cffc414ddfc2195f1d797", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -109,6 +109,9 @@ def study_record():
             continue
         if r["cycle"] == 35:
             require(sorted(v["metrics"]) == ['compatibility', 'core_tests', 'cpu_measured', 'detail_limit', 'external_replication', 'full_export_v2_qualified', 'installed_app_tested', 'loose_native_or_raw_logs_opened', 'model_calls', 'office_export_timed', 'prior_key_discovery_timed', 'proof_formats', 'queries_uncached', 'rerun', 'source_package', 'supplemental_tests', 'supplied_sql', 'timing', 'typed_cases', 'warm_comparison'], "35 evidence groups")
+            continue
+        if r["cycle"] == 36:
+            require(sorted(v["metrics"]) == ['assignment', 'directOrPacked', 'followUp', 'historical', 'medians', 'profiles', 'queries', 'scope', 'signedPairs35', 'withheldInitial'], "36 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1025,6 +1028,61 @@ def study_record():
             and later35["alternate_retained_after_deletion"] and later35["final_version_substitution_refused"]
             and not any(later35[k] for k in ("installed_app_tested","power_loss_tested","concurrent_render_revocation_tested")),
             "35 later document controls are separate from elapsed timing")
+    # Work from the selected measurements. No database or worker is needed.
+    from decimal import Decimal as D36
+    from statistics import median as median36
+    from fractions import Fraction as F36
+    study36 = read("catalog/cycle36.json")
+    m36 = study36["metrics"]
+    history36 = m36["historical"]
+    scope36 = m36["scope"]
+    require(study36["id"] == 36 and len(study36["evidence"]) == 12 and
+            m36["followUp"] == dict(positions=22,matches=3,restored=True,rechecked=3,queries=3,actual=31,expected=30,unused=1,timed=False) and
+            all(not scope36[k] for k in ("priorKnowledge", "engineRun", "modelCalls", "totalCPU", "energy",
+                                        "installed", "externalReplication")), "36 recorded comparison only")
+    require(m36["profiles"] == 2 and [m36["profiles"]+n for n in m36["directOrPacked"]] ==
+            m36["queries"] == [34, 11] and m36["withheldInitial"] == "data_duplicate_join", "36 query accounting")
+    require(history36["controlAcceptedProofs"] + scope36["withheldControls"] == history36["controlTurns"] == 11
+            and history36["controlCandidatePositions"] == 332 and history36["controlCompleteMatches"] == 44
+            and history36["focusedTurns"] == 2 and history36["focusedCandidatePositions"] == 256
+            and history36["focusedCompleteMatches"] == 144, "36 additional controls")
+    totals36 = [0, 0, 0]
+    def diff36(pair):
+        return 100 * (1 - pair[1] / pair[0])
+    for kind36, hits36 in (("aliases",128),("near-alias",16)):
+        row36 = m36["medians"][kind36]
+        trials36 = row36["trials"]
+        require(len(trials36) == scope36["pairedRepeats"] == 3 and
+                [v["firstMethod"] for v in trials36] == ["legacy","pool","legacy"], "36 order of methods")
+        wall36 = [median36(v["wallMs"][i] for v in trials36) for i in (0,1)]
+        pair36 = [diff36(v["wallMs"]) for v in trials36]
+        require(min(pair36)>0 and wall36 == row36["wallMs"] and row36["fullMatchesPerTurn"]==hits36
+                and round(diff36(wall36),3)==row36["wallReductionPct"]
+                and round(median36(pair36),3)==row36["pairedMedianPct"]
+                and [round(min(pair36),3),round(max(pair36),3)]==row36["rangePct"], "36 time and pair summaries")
+        require(round(-diff36(row36["peakBytes"]),3)==row36["peakIncreasePct"]>0
+                and round(diff36(row36["nativeWallMs"]),3)==row36["nativeWallReductionPct"]
+                and round(diff36(row36["rendererUs"]),2)==row36["rendererReductionPct"], "36 distinct resources")
+        x36,y36 = map(D36,row36["firstUnroundedMs"])
+        require([float(round(v,3)) for v in (x36,y36)]==row36["firstResultMs"] and
+                round(y36-x36,3)==D36(str(row36["firstDelayMs"]))>0, "36 first result uses original precision")
+        totals36[0]+=2*len(trials36)
+        totals36[1]+=2*len(trials36)*hits36
+        totals36[2]+=len(trials36)*sum(m36["queries"])
+    require(len(m36["medians"])==scope36["syntheticInputs"]==2 and
+            totals36==[history36["pairedTurns"],history36["pairedCompleteMatches"],history36["pairedQueries"]]==[12,864,270]
+            and totals36[0]*scope36["positionsPerRequest"]==history36["pairedCandidatePositions"]==1536,
+            "36 repeated positions and contacts")
+    a36=m36["assignment"]
+    q36=F36(a36["repeatProbability"])
+    require(a36["clients"]==6 and a36["switchMean"]==49 and a36["switchShortest"]==7 and
+            F36(a36["switchWithinSeven"])==F36(1,64) and
+            q36+(1-q36)*a36["switchMean"]==a36["retained"]==13 and a36["reset"]==25 and
+            q36+(1-q36)*a36["switchShortest"]==F36(a36["shortest"])==F36(5,2) and
+            a36["states"]*2==a36["checks"]==190 and a36["cases"]==24 and a36["mixtures"]==30,
+            "36 assignment handoffs separate from time")
+    require(m36["signedPairs35"]==dict(supplied=True,accuracyRatioLimit="9/8",base=7,strictExtraLimit=1),
+            "35 ideal supplied pair bound")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1413,6 +1471,23 @@ def explain35():
     print("Later integration · one earlier document resumed without a new query or write.")
 
 
+def explain36():
+    """Read six recorded pairs. All times refer to specific, authored tests."""
+    m=read("catalog/cycle36.json")["metrics"]
+    print("Cycle 36 · can one count replace many searches?")
+    print("Queries per request · 2 profiles plus 32 or 9 candidate queries · 34 → 11")
+    for name,d in m["medians"].items():
+        print(name, "· earlier then grouped columns in ms")
+        for i,trial in enumerate(d["trials"],1):
+            a,b=trial["wallMs"]
+            print(f"Pair {i} · {a:.3f} → {b:.3f} · {trial['firstMethod']} ran first")
+        a,b=d["wallMs"]
+        print(f"Median · {a:.3f} → {b:.3f} ms · {d['wallReductionPct']}% lower")
+        print(f"Peak memory · {d['peakIncreasePct']}% higher · first internal result +{d['firstDelayMs']} ms")
+    print("12 requests · 1536 repeated positions · two synthetic inputs · no learned state")
+    print("Separate assignment model · 13 retained, 25 reset, 2.5 shortest expected handoffs")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1455,6 +1530,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-33", action="store_true", help="compare planning costs and the projected benefit of reuse for Cycle 33")
     parser.add_argument("--explain-34", action="store_true", help="compare three recorded choices and inspect all 22 feasible targets for Cycle 34")
     parser.add_argument("--explain-35", action="store_true", help="inspect three paired follow-ups on one synthetic request for Cycle 35")
+    parser.add_argument("--explain-36", action="store_true", help="inspect execution times and peak memory on two synthetic inputs for Cycle 36")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1491,5 +1567,7 @@ if __name__ == "__main__":
         explain34()
     if args.explain_35:
         explain35()
+    if args.explain_36:
+        explain36()
     if args.regrade:
         regrade()
