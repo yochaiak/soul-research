@@ -30,6 +30,8 @@ The next worksheet prototype shares one native worker and releases each individu
 
 The active-job candidate connects those credits to ordinary native cancellation and the real SQLite conversation journal. The eight-sheet result remains about three times faster at the headless turn boundary. A separate native frequency test measures packed document projection against exact canonical passage-count reuse. [Active-job and journal qualification](worksheet-active-jobs.md) · [Native packed frequency comparison](native-packed-frequency.md) · [Anonymous native timing pairs](native-packed-frequency-pairs.json)
 
+Two packaged WKWebView launches verify actual worksheet IPC and journal resume. A separate warm-index PDF proof preserves ordered citations and checks the cold-index fallback and authority fences. [Packaged worksheet qualification](worksheet-webview.md) · [Warm PDF frequency groups](warm-pdf-frequency.md) · [Paired PDF measurements](warm-pdf-frequency-pairs.json)
+
 ## Replay
 
 Use macOS, Python 3.11 and the currently installed worker dependencies. The runner generates a new fixture under your chosen private work directory. It uses the passed Desktop source, runs each child with network access denied and publishes only aggregate timings.

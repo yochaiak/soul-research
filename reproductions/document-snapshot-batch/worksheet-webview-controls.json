@@ -1,0 +1,136 @@
+{
+  "environment": {
+    "platform": "macOS arm64",
+    "webview": "WKWebView",
+    "isolatedLaunches": 2,
+    "signing": "ad hoc, deep strict verification",
+    "workbookSheets": 3,
+    "expectedCounts": [
+      11,
+      28,
+      45
+    ]
+  },
+  "scenarios": {
+    "en": {
+      "finalCounts": [
+        "11",
+        "28",
+        "45"
+      ],
+      "committedPrefixSizes": [
+        1,
+        2
+      ],
+      "deliveredMembers": [
+        1,
+        2,
+        3
+      ],
+      "acceptedCredits": [
+        1,
+        2
+      ],
+      "terminal": "ok",
+      "cancelledByRenderer": false,
+      "journalConflict": false,
+      "finalGrantList": true
+    },
+    "he": {
+      "finalCounts": [
+        "11",
+        "28",
+        "45"
+      ],
+      "committedPrefixSizes": [
+        1,
+        2
+      ],
+      "deliveredMembers": [
+        1,
+        2,
+        3
+      ],
+      "acceptedCredits": [
+        1,
+        2
+      ],
+      "terminal": "ok",
+      "cancelledByRenderer": false,
+      "journalConflict": false,
+      "finalGrantList": true
+    },
+    "conflict": {
+      "finalCounts": null,
+      "committedPrefixSizes": [
+        1
+      ],
+      "deliveredMembers": [
+        1,
+        2
+      ],
+      "acceptedCredits": [
+        1,
+        2
+      ],
+      "terminal": "ok",
+      "cancelledByRenderer": false,
+      "journalConflict": true,
+      "finalGrantList": false
+    },
+    "stop": {
+      "finalCounts": null,
+      "committedPrefixSizes": [
+        1
+      ],
+      "deliveredMembers": [
+        1
+      ],
+      "acceptedCredits": [],
+      "terminal": "data_cancelled",
+      "cancelledByRenderer": true,
+      "journalConflict": false,
+      "finalGrantList": false
+    },
+    "revocation": {
+      "finalCounts": null,
+      "committedPrefixSizes": [
+        1
+      ],
+      "deliveredMembers": [
+        1
+      ],
+      "acceptedCredits": [],
+      "terminal": "data_cancelled",
+      "cancelledByRenderer": false,
+      "journalConflict": false,
+      "finalGrantList": false
+    },
+    "timeout": {
+      "finalCounts": [
+        "11"
+      ],
+      "committedPrefixSizes": [
+        1
+      ],
+      "deliveredMembers": [
+        1
+      ],
+      "acceptedCredits": [],
+      "terminal": "data_timeout",
+      "cancelledByRenderer": false,
+      "journalConflict": false,
+      "finalGrantList": true
+    }
+  },
+  "coldResume": {
+    "offset": 1,
+    "counts": [
+      "28",
+      "45"
+    ],
+    "ordinaryQueries": 2,
+    "newWorksheetSeries": 0,
+    "finalGrantList": true
+  }
+}
