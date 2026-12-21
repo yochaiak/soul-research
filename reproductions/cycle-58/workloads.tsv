@@ -1,0 +1,7 @@
+# name        ordered laws  count  first numerator                       numerator step  raw denominator  optional changed index:n:d
+example       reciprocal    5      -2                                    1               1
+center-drift  reciprocal    5      -2                                    1               1                2:9:1
+invalid-input reciprocal    5      -2                                    1               1                2:0:0
+overflow      scale         3      85070591730234615865843651857942052863  1               1
+long-affine   reciprocal    8193   -8192                                 2               2
+late-drift    reciprocal    8193   -8192                                 2               2                8191:777:2
