@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 29 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 30 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 30 · When is a shortcut worth keeping? | Outside the portable API | [Recorded comparison](../cycle-30.html) · [Data](../catalog/cycle30.json) | No product claim |
 | Cycle 29 · When does a shorter calculation take longer? | Outside the portable API | [Recorded comparison](../cycle-29.html) · [Data](../catalog/cycle29.json) | No product claim |
 | Cycle 28 · Can an old proof survive a change in the equation? | Outside the portable API | [Recorded comparison](../cycle-28.html) · [Data](../catalog/cycle28.json) | No product claim |
 | Cycle 27 · Can an old assignment help solve a new one? | Outside the portable API | [Recorded comparison](../cycle-27.html) · [Data](../catalog/cycle27.json) | No product claim |
@@ -40,6 +41,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 30
+
+**[When is a shortcut worth keeping?](../cycle-30.html)** When the same sequence kept returning, local shortcuts saved about 29% of modeled work against direct calculation. A conventional method with a global view did better in every stable world. With frequent edits, shortcuts cost more than twice as much as calculating directly.
+
+In one stable world the system spent 32,947 units of work, including maintenance. Direct calculation cost 41,648 and a conventional method with a global view cost 23,886. In a different world with frequent edits, the shortcut method cost 22,780 units and direct calculation cost 10,904.
+
+A matching history reduced early work in stable worlds. Later, matching, swapped and shuffled histories cost the same, even when their stored shortcuts differed. Neither group met all the prespecified criteria for learning and economic benefit.
+
+The units charge for computation, moving data, building and checking shortcuts, keeping them and invalidating them. They measure work under a particular model. Hardware energy was not measured.
+
+A separate timing check used previously disclosed metadata. The checked procedure added 1.393 ms against an earlier illustrative allowance of 0.884 ms. It did not test new numerical inputs. The released Engine and its API are unchanged.
 
 ## Cycle 29
 
