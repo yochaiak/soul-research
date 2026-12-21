@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What do missing reports leave unknown? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-89">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 89</p>
+    <h1 id="title">What do missing reports leave unknown?</h1>
+    <p class="intro-copy">Suppose the queue reports that a quarter of requests will return and a quarter have ended. The other half are silent. Identical visible reports can hide very different outcomes for those requests.</p>
+  </section>
+  <section class="workbench" aria-label="Report delivery uncertainty and upkeep policy">
+    <section class="source" aria-labelledby="assumptions">
+      <h2 id="assumptions">Set the delivery assumption</h2>
+      <fieldset id="controls" disabled>
+        <label for="odds">Bound on the delivery odds ratio <output id="odds-value" for="odds">3×</output></label>
+        <input type="range" id="odds" min="1" max="6" value="3">
+        <label for="price">Fee to resolve a missing status <output id="price-value" for="price">1.5</output></label>
+        <input type="range" id="price" min="0" max="3" value="1.5" step=".25">
+      </fieldset>
+      <p class="hint">The odds ratio must lie between 1 divided by this bound and the bound itself. This constraint requires evidence beyond the delivered reports.</p>
+      <dl class="values">
+        <div><dt>Possible chance of return after silence</dt><dd id="range-value">1/4–3/4</dd></div>
+        <div><dt>Keep threshold if that chance were known</dt><dd>4/11</dd></div>
+      </dl>
+      <p id="uncertainty" class="hint">Both choices are optimal in different compatible worlds.</p>
+    </section>
+    <section class="work" aria-labelledby="consequence">
+      <h2 id="consequence">Decide what the fee must buy</h2>
+      <table>
+        <caption>Fee ceilings per missing report</caption>
+        <thead><tr><th scope="col">Decision objective</th><th scope="col">Ceiling</th><th scope="col">At this fee</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Save work in every compatible world</th><td id="uniform">1</td><td id="uniform-action">Skip</td></tr>
+          <tr><th scope="row">Minimize worst total work</th><td id="absolute">1</td><td id="absolute-action">Skip</td></tr>
+          <tr><th scope="row">Maximize worst savings relative to cold</th><td id="normalized">7/4</td><td id="normalized-action">Resolve</td></tr>
+        </tbody>
+      </table>
+      <p id="regret" class="result" role="status">Without another report, a 17/22 chance of maintaining caps expected regret at 85/88 work units.</p>
+      <p class="hint">Maintaining costs 4 now and saves up to 11 later. A returning query costs 15 to rebuild if the subtotal is discarded. Regret compares with the best uninspected choice in the actual world.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="scope">
+    <h2 id="scope">What can validate the missing branch?</h2>
+    <p>A prospective audit can sample silent requests before authorization or queue status changes. A comparison based only on delivered statuses cannot identify the missing branch. The bound on delivery selection or an audit on the same scope supplies the extra information.</p>
+    <p>The writer still verifies current source and authorization before serving any result. This study gives exact work for a controlled decision model. The <a href="../queue-reports/index.html">previous cycle</a> assumes calibrated report delivery.</p>
+  </section>
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the counterexample</h2>
+    <p>Download the <a href="proof.md" download>proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3.11 -IBS replay.py</code> or use a newer Python release.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

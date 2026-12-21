@@ -1,0 +1,6 @@
+Same observed queue reports, feasible missing-return probabilities: 1/4 and 3/4.
+With upkeep 4 and warm value 11, random keep 17/22, worst regret 85/88 per missing report.
+Resolution price caps: maximin savings 7/4, uniform improvement 1, minimax absolute work 1.
+At fee 3/2 the resolver improves low-world cost 15/4 to 7/2 and worsens high-world cost 7 to 15/2.
+Exact delivery feasibility, minimax regret and three resolution criteria agree across 576 scope/price cases.
+Exact finite missing-label identified interval agrees with all completions in 219 audit profiles.

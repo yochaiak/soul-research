@@ -1,0 +1,8 @@
+#odds-value, #price-value, .values dd { font-variant-numeric: tabular-nums; }
+#controls label:not(:first-child) { margin-top: .65rem; }
+.values { margin: 1rem 0 .55rem; }
+.values div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; align-items: baseline; padding: .4rem 0; border-bottom: 1px solid var(--line); }
+.values dd { margin: 0; color: var(--accent); font-weight: 650; }
+table caption { text-align: left; padding: 0 .38rem .35rem; font-weight: 650; }
+tbody th { font-weight: 500; }
+.result { margin: .9rem 0 .65rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }
