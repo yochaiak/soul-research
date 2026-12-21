@@ -1,0 +1,11 @@
+{
+  "matchingAcceptedPackets": 204,
+  "matchingRejectedPackets": 24,
+  "matchingStateRows": 1830,
+  "physicalContactsRepresented": 27566,
+  "nonlinearContactsRepresented": 4624,
+  "maxPacketPulses": 128,
+  "signedHiddenMacOSWebViewLaunches": 2,
+  "firstApplicationCheckpointReopened": true,
+  "reference": "independent exact rational per-contact recurrence and explicit heat dissipation"
+}
