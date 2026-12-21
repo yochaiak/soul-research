@@ -12,3 +12,9 @@ On generated three-page fixtures at 20 inline and 260 manifest-streamed document
 Each pair evaluates eight initially uncached plans over two equally warmed indexes. All 96 ordered receipts per arm agree in answers and citations, with runtime and cache telemetry excluded from the semantic comparison. The native interval includes source and grant checks, application job dispatch, sandbox startup, query execution and citation generation. Cold stock setup was measured separately. Results cover the native macOS dispatcher and synthetic text-layer PDFs. OCR-heavy workloads and public-archive-scale native batching remain open.
 
 [Timing pairs](pdf-application-job-pairs.json) · [Native authority fixture](pdf-application-job-controls.json)
+
+## Packaged Desktop checks
+
+Two hidden macOS arm64 WKWebView launches in an ad-hoc signed test bundle checked the actual Tauri bridge and SQLite journal on four authorized text-layer PDFs with eight indexed pages. The English cold request took the two ordinary queries after warm admission refused it. The Hebrew warm request reached one native group. Both returned correct counts of three and two, with all citation excerpts checked. Restart recovered both replies. It also rebuilt altered display fields from the retained member receipts and withheld a corrupted member and a malformed group marker.
+
+A real late grant revoke blocked the final renderer check and withheld the result from both the UI and journal. An earlier real WebView run exposed that an early Stop ended the channel shared with the pending request. In the final run, the Stop had its own channel. The registration frame reached the renderer, which sent a second scoped Stop, and the native group returned cancellation. Neither a visible result nor a saved receipt survived. The fixture uses an isolated QA entry and profile. The native timing table does not include these packaged launches. [Packaged results](pdf-application-job-webview.json)
