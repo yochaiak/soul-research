@@ -1,0 +1,24 @@
+{
+  "packets": 70,
+  "channels": 91,
+  "contacts": 732,
+  "channel_length_distribution": {
+    "1": 11,
+    "2": 35,
+    "3": 12,
+    "4": 6,
+    "6": 6,
+    "7": 2,
+    "8": 1,
+    "9": 13,
+    "10": 5
+  },
+  "packet_channel_count_distribution": {
+    "1": 63,
+    "2": 4,
+    "3": 2,
+    "14": 1
+  },
+  "eight_pulse_tail_shapes": 16,
+  "eight_pulse_tail_shapes_with_multiple_prefixes": 1
+}

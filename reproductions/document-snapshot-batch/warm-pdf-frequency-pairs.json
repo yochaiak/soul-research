@@ -1,0 +1,706 @@
+[
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1252,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 64,
+    "layout": "permuted",
+    "originalUs": 92172,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 1524,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 92660,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28786688,
+      28344320,
+      28835840,
+      28770304
+    ],
+    "repeat": 0,
+    "scalarCanonicalUs": 88300,
+    "serialUs": 672476,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1252,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 64,
+    "layout": "permuted",
+    "originalUs": 91609,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 1524,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 91461,
+    "pages": 8,
+    "peakWorkerBytes": [
+      29016064,
+      28426240,
+      28672000,
+      28835840
+    ],
+    "repeat": 1,
+    "scalarCanonicalUs": 90773,
+    "serialUs": 650091,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1252,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 64,
+    "layout": "permuted",
+    "originalUs": 90223,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 1524,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 92997,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28786688,
+      28246016,
+      28327936,
+      28590080
+    ],
+    "repeat": 2,
+    "scalarCanonicalUs": 88533,
+    "serialUs": 670746,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1252,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 64,
+    "layout": "permuted",
+    "originalUs": 89394,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 1524,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 92016,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28868608,
+      28327936,
+      28934144,
+      28393472
+    ],
+    "repeat": 3,
+    "scalarCanonicalUs": 91715,
+    "serialUs": 666172,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1964,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 64,
+    "layout": "overlap",
+    "originalUs": 91343,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 2344,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 92703,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28852224,
+      28491776,
+      28409856,
+      28590080
+    ],
+    "repeat": 0,
+    "scalarCanonicalUs": 89314,
+    "serialUs": 653256,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1964,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 64,
+    "layout": "overlap",
+    "originalUs": 90603,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 2344,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 92409,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28819456,
+      28852224,
+      28622848,
+      28459008
+    ],
+    "repeat": 1,
+    "scalarCanonicalUs": 97752,
+    "serialUs": 671849,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1964,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 64,
+    "layout": "overlap",
+    "originalUs": 91600,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 2344,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 89108,
+    "pages": 8,
+    "peakWorkerBytes": [
+      28459008,
+      28672000,
+      28639232,
+      28639232
+    ],
+    "repeat": 2,
+    "scalarCanonicalUs": 90853,
+    "serialUs": 678097,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 1964,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 64,
+    "layout": "overlap",
+    "originalUs": 90039,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 2344,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 92162,
+    "pages": 8,
+    "peakWorkerBytes": [
+      29147136,
+      28164096,
+      28688384,
+      28540928
+    ],
+    "repeat": 3,
+    "scalarCanonicalUs": 88746,
+    "serialUs": 662901,
+    "setupUs": [
+      473559,
+      190957,
+      193603,
+      184129
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 4028,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 384,
+    "layout": "permuted",
+    "originalUs": 113383,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 4588,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 112615,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29392896,
+      28721152,
+      28966912,
+      29016064
+    ],
+    "repeat": 0,
+    "scalarCanonicalUs": 115972,
+    "serialUs": 818969,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 4028,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 384,
+    "layout": "permuted",
+    "originalUs": 115372,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 4588,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 115514,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29327360,
+      29376512,
+      29474816,
+      29360128
+    ],
+    "repeat": 1,
+    "scalarCanonicalUs": 113250,
+    "serialUs": 824320,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 4028,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 384,
+    "layout": "permuted",
+    "originalUs": 113278,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 4588,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 109168,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29016064,
+      28393472,
+      28966912,
+      28803072
+    ],
+    "repeat": 2,
+    "scalarCanonicalUs": 111860,
+    "serialUs": 800087,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 4028,
+      "scalarQueries": 8,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "documents": 384,
+    "layout": "permuted",
+    "originalUs": 119182,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 56,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 4588,
+      "scalarQueries": 0,
+      "sqliteReads": 8,
+      "unionHits": 7,
+      "unionReads": 1
+    },
+    "packedCanonicalUs": 117213,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29016064,
+      29114368,
+      28966912,
+      28999680
+    ],
+    "repeat": 3,
+    "scalarCanonicalUs": 117014,
+    "serialUs": 905207,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 7132,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 384,
+    "layout": "overlap",
+    "originalUs": 105855,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 7920,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 116551,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29179904,
+      28655616,
+      28868608,
+      29065216
+    ],
+    "repeat": 0,
+    "scalarCanonicalUs": 119711,
+    "serialUs": 845367,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 7132,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 384,
+    "layout": "overlap",
+    "originalUs": 114316,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 7920,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 115995,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29343744,
+      29097984,
+      28737536,
+      28901376
+    ],
+    "repeat": 1,
+    "scalarCanonicalUs": 118235,
+    "serialUs": 846414,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 7132,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 384,
+    "layout": "overlap",
+    "originalUs": 102575,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 7920,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 115611,
+    "pages": 12,
+    "peakWorkerBytes": [
+      28999680,
+      29081600,
+      29179904,
+      29065216
+    ],
+    "repeat": 2,
+    "scalarCanonicalUs": 116476,
+    "serialUs": 804146,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  },
+  {
+    "canonical": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 0,
+      "peakPostingBytes": 7132,
+      "scalarQueries": 8,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "documents": 384,
+    "layout": "overlap",
+    "originalUs": 115996,
+    "packed": {
+      "capacitySkips": 0,
+      "hits": 37,
+      "invalidations": 0,
+      "packedQueries": 8,
+      "peakPostingBytes": 7920,
+      "scalarQueries": 0,
+      "sqliteReads": 11,
+      "unionHits": 0,
+      "unionReads": 8
+    },
+    "packedCanonicalUs": 116775,
+    "pages": 12,
+    "peakWorkerBytes": [
+      29097984,
+      29229056,
+      29491200,
+      29081600
+    ],
+    "repeat": 3,
+    "scalarCanonicalUs": 115137,
+    "serialUs": 857940,
+    "setupUs": [
+      554149,
+      540421,
+      538474,
+      516105
+    ]
+  }
+]
