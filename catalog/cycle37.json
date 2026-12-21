@@ -1,0 +1,368 @@
+{
+  "id": 37,
+  "date": "2026-12-21",
+  "question": "Can one query check 128 possible links?",
+  "status": "Recorded · fewer queries and lower peak memory",
+  "scope": "Two small synthetic files each contained eight columns and two rows. The same files went to both methods in each pair. Both checked links in each direction.",
+  "finding": "One query replaced nine checks on groups of columns. Two source checks still ran. The median wait fell from 1.56 seconds to 0.63 and 0.64 seconds on two small inputs. Peak worker memory also fell.",
+  "example": "Reversing the second row in one file put the first column’s match at the other end. The program found all eight matching pairs, or 16 directions. When the columns were identical, all 128 directions matched.",
+  "method": "The earlier procedure counted values in groups of columns. The new procedure streamed the tagged rows once and kept exact counts for each field. Both were conventional programs supplied by the researchers. Neither required a model or learned state.",
+  "limitation": "Only two small text inputs were timed, with three pairs per input. The calculation establishes value coverage in the current files. It cannot establish what the columns mean or predict performance on larger tables.",
+  "next": "How much data can one query handle before storing all those counts costs more than grouping the work?",
+  "reproduction": "A local checker reproduces the timing summaries from the recorded pairs. Application sources and raw traces stay outside this extract. Researchers on the same project checked the results. External replication remains open.",
+  "denominator": "Six pairs produced 12 timed requests with 128 directions each. The 1536 positions include repeats. The separate controls and follow-up requests do not add timed pairs.",
+  "comparators": "Against the Cycle 36 method on the same inputs, the reductions of median elapsed times were 59.477% and 59.220%. The medians of the individual paired reductions were 59.119% and 60.604%.",
+  "metrics": {
+    "profiles": 2,
+    "queries": [
+      11,
+      3
+    ],
+    "candidates": [
+      9,
+      1
+    ],
+    "batches": 2,
+    "inputRows": 4,
+    "medians": {
+      "aliases": {
+        "wallMs": [
+          1555.9397909999998,
+          630.5150409999997
+        ],
+        "nativeQueryWallMs": [
+          1425,
+          510
+        ],
+        "firstNativeReadyMs": [
+          265.29520799999955,
+          244.19875000000047
+        ],
+        "rendererCPUTotalUs": [
+          13573,
+          3503
+        ],
+        "workerPeakBytes": [
+          108773376,
+          98205696
+        ],
+        "fullMatchesPerTurn": 128,
+        "sourceBytes": 176,
+        "trials": [
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              1815.414167,
+              816.548542
+            ]
+          },
+          {
+            "firstMethod": "program",
+            "wallMs": [
+              1555.9397909999998,
+              630.5150409999997
+            ]
+          },
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              1537.0702920000003,
+              628.3669590000009
+            ]
+          }
+        ],
+        "wallReductionPct": 59.477,
+        "peakReductionPct": 9.715,
+        "pairedMedianPct": 59.119,
+        "rangePct": [
+          55.021,
+          59.477
+        ]
+      },
+      "near-alias": {
+        "wallMs": [
+          1563.4203749999997,
+          637.5698339999999
+        ],
+        "nativeQueryWallMs": [
+          1420,
+          517
+        ],
+        "firstNativeReadyMs": [
+          271.73020800000086,
+          251.39879199999996
+        ],
+        "rendererCPUTotalUs": [
+          7278,
+          2938
+        ],
+        "workerPeakBytes": [
+          107479040,
+          97861632
+        ],
+        "fullMatchesPerTurn": 16,
+        "sourceBytes": 224,
+        "trials": [
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              1548.4138750000002,
+              637.5698339999999
+            ]
+          },
+          {
+            "firstMethod": "program",
+            "wallMs": [
+              1563.4203749999997,
+              615.9188750000003
+            ]
+          },
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              1735.2395000000015,
+              647.8598330000004
+            ]
+          }
+        ],
+        "wallReductionPct": 59.22,
+        "peakReductionPct": 8.948,
+        "pairedMedianPct": 60.604,
+        "rangePct": [
+          58.824,
+          62.665
+        ]
+      }
+    },
+    "historical": {
+      "pairedTurns": 12,
+      "pairedCandidatePositions": 1536,
+      "pairedCompleteMatches": 864,
+      "pairedNativeQueries": 84,
+      "focusedTurns": 2,
+      "focusedCandidatePositions": 256,
+      "focusedCompleteMatches": 144,
+      "primaryControlTurns": 18,
+      "primaryControlAcceptedProofs": 12,
+      "primaryControlCandidatePositions": 301,
+      "primaryControlCompleteMatches": 125,
+      "primaryControlWithheldProofs": 6
+    },
+    "scope": {
+      "syntheticInputs": 2,
+      "pairedRepeats": 3,
+      "positionsPerRequest": 128,
+      "priorKnowledge": false,
+      "engineRun": false,
+      "modelCalls": 0,
+      "totalCPU": false,
+      "energy": false,
+      "installed": false,
+      "externalReplication": false
+    },
+    "followUp": {
+      "paid": 15,
+      "expected": 15,
+      "absoluteDifference": 10,
+      "offsets": [
+        5,
+        -5
+      ],
+      "rechecked": 3,
+      "financeQueries": [
+        3,
+        0,
+        0
+      ],
+      "timed": false
+    },
+    "composition": {
+      "positions": 48,
+      "records": 104,
+      "words": 1682,
+      "lawCount": 3,
+      "trainingPairsPerLaw": 4,
+      "observations": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "directAndPairMasks": [
+        [
+          7,
+          460551
+        ],
+        [
+          2,
+          1026
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "visits": [
+        12,
+        4,
+        2,
+        0
+      ],
+      "answer": "-17/72",
+      "measuredSpeed": false
+    },
+    "transport": {
+      "settings": 25,
+      "policies_per_setting": 4,
+      "stationary": {
+        "material": "14941/41800",
+        "known": "13/40",
+        "fixed_toward_lower_bound": "9/20"
+      },
+      "stable_columns": [
+        "material",
+        "greedy",
+        "finite optimum"
+      ],
+      "switched_columns": [
+        "material",
+        "stationary prior",
+        "boundary reset",
+        "supplied boundary online",
+        "supplied boundary optimum"
+      ],
+      "rows": [
+        {
+          "horizon": 4,
+          "stable": [
+            "499/200",
+            "10881/4000",
+            "12187/5000"
+          ],
+          "switched": [
+            "119/40",
+            "15361/4000",
+            "677/200",
+            "10881/4000",
+            "12187/5000"
+          ]
+        },
+        {
+          "horizon": 8,
+          "stable": [
+            "618251/125000",
+            "206781209/40000000",
+            "47423029/10000000"
+          ],
+          "switched": [
+            "699689/125000",
+            "311974169/40000000",
+            "24321/4000",
+            "206781209/40000000",
+            "47423029/10000000"
+          ]
+        },
+        {
+          "horizon": 16,
+          "stable": [
+            "30713022408949/3125000000000",
+            "199498626162682653/20000000000000000",
+            "46725876779041597/5000000000000000"
+          ],
+          "switched": [
+            "65984392515077/6250000000000",
+            "312078865220961053/20000000000000000",
+            "439521049/40000000",
+            "199498626162682653/20000000000000000",
+            "46759146323976247/5000000000000000"
+          ]
+        },
+        {
+          "horizon": 32,
+          "stable": [
+            "611285930300012354243777901209/31250000000000000000000000000",
+            "782999999433280158401247412040057/40000000000000000000000000000000",
+            "185455836852631350697745000873449/10000000000000000000000000000000"
+          ],
+          "switched": [
+            "1274023954270476982690557912517/62500000000000000000000000000",
+            "1249896119413262440838080760648057/40000000000000000000000000000000",
+            "411996991332807453/20000000000000000",
+            "782999999433280158401247412040057/40000000000000000000000000000000",
+            "185559795693918092114613600913699/10000000000000000000000000000000"
+          ]
+        }
+      ]
+    },
+    "compatibility": {
+      "normalAndGrouped": 10,
+      "earlierRoute": 4,
+      "sameWorker": false,
+      "timed": false
+    }
+  },
+  "application": "A separate report found 15 paid and 15 expected. One invoice was over by five and another was short by five. Separate work on composing learned rules and on material memory played no part in the timing. The public Engine is unchanged.",
+  "physical": "Peak worker memory fell by 9.715% and 8.948%. The timing excludes startup, initial access, saving and independent checks. Renderer CPU excludes the worker. Total CPU and energy were not measured.",
+  "evidence": [
+    {
+      "source": "Conventional alternative",
+      "sha256": "c0397eb426fe02a33dc55c59acca11b4ae94a5e4950ca318805672afadfd5bc8"
+    },
+    {
+      "source": "Bounded comparison protocol",
+      "sha256": "728f6afecdb1b37a52c533fcd1e9d2ced8b31ab738965435c9737df1e8e05d70"
+    },
+    {
+      "source": "Original report before correction",
+      "sha256": "cdff70f25c562cf09e648e943fb0f35cd39cbe9755b73716dca9051e8496284c"
+    },
+    {
+      "source": "Scope and refusal checks",
+      "sha256": "32ef50d1d08a024ae4b228fa2b2f490595f1c5b4f6b6f3691cc1d9bfbd04b39b"
+    },
+    {
+      "source": "Six measured pairs and separate controls",
+      "sha256": "9136b85e9ea549ea8ef48c48efdc89f1a0c5687bf3de31d5298cc8fa92994bba"
+    },
+    {
+      "source": "Exact cost tables",
+      "sha256": "de23f8a3d76ba3ad78c9631c154766ea7802ea875e5891b4fc2a2bffc4aed39e"
+    },
+    {
+      "source": "Original material comparison",
+      "sha256": "a7e7662bdb094d22817811cb136c0c2b015587a84f8531b12539952028a79e6d"
+    },
+    {
+      "source": "Change-aware control table",
+      "sha256": "90f71d3ce55306cd9968fe2ba8808ce9d351bac26c356a5494618699d83c599b"
+    },
+    {
+      "source": "Stronger control review",
+      "sha256": "3dd8e18e5dd461b9b05ea037b5f83c32372b0288d68147d228f9cea42294ba19"
+    },
+    {
+      "source": "Composition protocol",
+      "sha256": "2adaec1c72554738c6c5f8a27fe121cc00574f1a9f2fc8ee4d2e0426066df75d"
+    },
+    {
+      "source": "Composition exact checks",
+      "sha256": "778fb90b537ee52011f82f6cdb74b4aca0a5aa77e13b6b2ab026aa752e049ed3"
+    },
+    {
+      "source": "Composition report and counting convention",
+      "sha256": "da0f6d5b243fef71643a9b58ae4dff7eaeca47215e9b0f23c8349aede2bce21c"
+    },
+    {
+      "source": "Correction to the number of batches",
+      "sha256": "a01813eab2f2ddade7fc3b864b537f2601662a32dea9642eb2a1004e95c9291d"
+    },
+    {
+      "source": "Separate compatibility checks on a later build",
+      "sha256": "d2c05ac4806c547dfe17756fed43bb186850d734142e2ec25083b492d181629f"
+    }
+  ]
+}

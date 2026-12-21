@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 36,
+  "latest_cycle": 37,
   "record": [
     {
       "cycle": 11,
@@ -500,6 +500,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "8774cb5df07fd73f28223b784eb07e9039f0358086f5e018c7cdcc37455b7ed4"
+    },
+    {
+      "cycle": 37,
+      "source": "catalog/cycle37.json",
+      "page": "cycle-37.html",
+      "question": "Can one query check 128 possible links?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "c095b3ed2633d26cce8a40160346bd27edeb7a66e05c438338d019b3d915914c"
     }
   ]
 }

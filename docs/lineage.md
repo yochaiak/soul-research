@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 36** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 37** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -196,3 +196,11 @@ The local checker verifies the paired times, medians and percentage reductions f
 Grouping candidate columns reduced the number of queries from 34 to 11 per request. The median wait fell from about 4.59 to 1.57 seconds on one input and from 4.58 to 1.57 on the other. Peak memory rose by 19.042% and 16.287%.
 
 The checker reads the recorded pairs and verifies the medians, costs and denominators. Application code, private input records and execution traces are outside this extract. Independent external replication remains open. [Selected measurements and fingerprints](../catalog/cycle36.json).
+
+## Counting values in one pass
+
+[Cycle 37](../cycle-37.html) follows [Cycle 36](../cycle-36.html#walkthrough) by comparing the earlier grouped procedure with a single streamed query. The [composition example](../cycle-37.html#composition37) and [material model](../cycle-37.html#transport37) are separate. The earlier procedure counted values in groups of columns. The new procedure streamed the tagged rows once and kept exact counts for each field. Both were conventional programs supplied by the researchers. Neither required a model or learned state.
+
+One query replaced nine checks on groups of columns. Two source checks still ran. The median wait fell from 1.56 seconds to 0.63 and 0.64 seconds on two small inputs. Peak worker memory also fell.
+
+A local checker reproduces the timing summaries from the recorded pairs. Application sources and raw traces stay outside this extract. Researchers on the same project checked the results. External replication remains open. [Selected measurements and fingerprints](../catalog/cycle37.json).
