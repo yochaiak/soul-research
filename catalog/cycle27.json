@@ -1,0 +1,595 @@
+{
+  "id": 27,
+  "date": "2026-12-21",
+  "question": "Can an old assignment help solve a new one?",
+  "status": "Recorded · a new optimum at higher cost",
+  "scope": "Three disclosed assignment histories and a separate record lookup study in two internal cohorts.",
+  "finding": "The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster.",
+  "example": "Each old assignment cost 186,447 under the new prices. The best new assignment cost 31,196. Of its 96 pairs, 92 fell outside the retained connections. The latest source alone also sufficed when researchers supplied the mapping.",
+  "method": "Researchers supplied the assignment algorithms and the rule for retaining equalities. Earlier solutions determined which connections to keep. The solver checked the new costs and proved that no cheaper complete assignment existed.",
+  "limitation": "All three full histories cost more than the strongest conventional alternatives. The one large saving with a supplied mapping came on a target where an old answer remained optimal. The assignment study stopped before fresh trials.",
+  "next": "When can the cost of checking an old constraint fall below the cost of solving from scratch?",
+  "reproduction": "The public checker compares recorded costs and counts. The original inputs and full internal grading tools remain private. Independent external reproduction remains open.",
+  "denominator": "Four source matrices and nine targets gave 13 distinct certificates. The 264 timed checks include 216 target checks, 36 direct source checks and 12 shared source checks across three repetitions.",
+  "comparators": "The 96-pair target took 0.205 ms of CPU with both histories and 0.078 ms with a conventional solver. With the mapping supplied for free, one history took 0.084 ms.",
+  "metrics": {
+    "example": {
+      "size": 96,
+      "components_each": 4,
+      "union_components": 1,
+      "retained_edges_each": 188,
+      "union_edges": 365,
+      "retained_capacity": 14,
+      "outside_union": 92,
+      "matched_inside": 4,
+      "mapped_cost_each": 186447,
+      "optimal_cost": 31196,
+      "ordinary_ms": 0.078,
+      "actual_ms": 0.205,
+      "supplied_single_ms": 0.084
+    },
+    "assignment": {
+      "histories": [
+        {
+          "size": 48,
+          "cpu_ms_target_then_total": {
+            "scipy-JV": [
+              0.337,
+              0.415
+            ],
+            "native-greedy": [
+              0.045,
+              0.056
+            ],
+            "native-zero": [
+              0.07,
+              0.094
+            ],
+            "ordinary-warm-oracle": [
+              0.176,
+              0.201
+            ],
+            "forest-single-oracle": [
+              0.132,
+              0.192
+            ],
+            "forest-union-oracle": [
+              0.161,
+              0.224
+            ],
+            "forest-actual": [
+              0.579,
+              0.736
+            ],
+            "capture-disabled": [
+              0.319,
+              0.552
+            ]
+          },
+          "targets_ordinary_free_roles_actual": [
+            [
+              0.015,
+              0.029,
+              0.036
+            ],
+            [
+              0.017,
+              0.031,
+              0.263
+            ],
+            [
+              0.013,
+              0.072,
+              0.25
+            ]
+          ]
+        },
+        {
+          "size": 96,
+          "cpu_ms_target_then_total": {
+            "scipy-JV": [
+              1.382,
+              2.334
+            ],
+            "native-greedy": [
+              0.264,
+              0.323
+            ],
+            "native-zero": [
+              0.242,
+              0.335
+            ],
+            "ordinary-warm-oracle": [
+              0.525,
+              0.635
+            ],
+            "forest-single-oracle": [
+              0.952,
+              1.166
+            ],
+            "forest-union-oracle": [
+              1.345,
+              1.553
+            ],
+            "forest-actual": [
+              2.085,
+              3.117
+            ],
+            "capture-disabled": [
+              1.211,
+              2.243
+            ]
+          },
+          "targets_ordinary_free_roles_actual": [
+            [
+              0.078,
+              0.084,
+              0.205
+            ],
+            [
+              0.063,
+              0.669,
+              1.167
+            ],
+            [
+              0.099,
+              0.184,
+              0.716
+            ]
+          ]
+        },
+        {
+          "size": 192,
+          "cpu_ms_target_then_total": {
+            "scipy-JV": [
+              1.578,
+              2.243
+            ],
+            "native-greedy": [
+              1.076,
+              1.491
+            ],
+            "native-zero": [
+              1.067,
+              1.472
+            ],
+            "ordinary-warm-oracle": [
+              1.348,
+              1.763
+            ],
+            "forest-single-oracle": [
+              0.937,
+              1.52
+            ],
+            "forest-union-oracle": [
+              1.03,
+              1.55
+            ],
+            "forest-actual": [
+              5.178,
+              7.13
+            ],
+            "capture-disabled": [
+              1.541,
+              3.493
+            ]
+          },
+          "targets_ordinary_free_roles_actual": [
+            [
+              0.566,
+              0.182,
+              1.6
+            ],
+            [
+              0.087,
+              0.205,
+              1.535
+            ],
+            [
+              0.397,
+              0.558,
+              2.014
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "distinct_sources": 4,
+        "distinct_targets": 9,
+        "shared_source_checks": 12,
+        "direct_source_checks": 36,
+        "target_checks": 216
+      },
+      "distinct_matrices": 13,
+      "timed_checks": 264,
+      "methods": 8,
+      "direct_source_methods": 3,
+      "repeats": 3,
+      "targets_per_history": 3,
+      "target_saving_percent": 10,
+      "prospective_cohorts": 0,
+      "passed": false,
+      "timing": "Median process CPU in ms for three targets, then for the full history including sources. Build, loading and independent grading are separate. Each target row compares the fastest ordinary, fastest supplied mapping and actual method. These individual minima can come from different methods.",
+      "mapping": "Oracle rows supply the role mapping without charging for it. The actual method determines the mapping and pays for verification and fallback. At size 192 the fast target retained a valid mapped optimum."
+    },
+    "material": [
+      {
+        "cohort": "primary",
+        "worlds": 24,
+        "worlds_per_panel": 12,
+        "panels": {
+          "association": {
+            "early": {
+              "crossed": [
+                5.541829,
+                1.659171,
+                10.473993
+              ],
+              "shuffled": [
+                -1.211738,
+                -2.73607,
+                -0.109445
+              ]
+            },
+            "late": {
+              "crossed": [
+                -0.080106,
+                -0.28904,
+                0.04872
+              ],
+              "shuffled": [
+                0.012233,
+                -0.072809,
+                0.109509
+              ]
+            },
+            "revised_late": {
+              "crossed": [
+                0.290372,
+                0.0,
+                0.741946
+              ],
+              "shuffled": [
+                0.222528,
+                -0.315812,
+                0.983398
+              ]
+            },
+            "lifetime": {
+              "none": [
+                -14.239933,
+                -24.705959,
+                -3.684368
+              ],
+              "front": [
+                16.108531,
+                8.048718,
+                24.458712
+              ],
+              "count": [
+                6.961132,
+                4.189346,
+                10.069535
+              ],
+              "count-frozen": [
+                -11.421121,
+                -15.268997,
+                -7.312344
+              ],
+              "directory": [
+                -26.393397,
+                -39.64607,
+                -12.750007
+              ]
+            }
+          },
+          "temporal": {
+            "early": {
+              "crossed": [
+                -0.429778,
+                -1.463403,
+                0.417543
+              ],
+              "shuffled": [
+                -0.119411,
+                -0.709992,
+                0.50106
+              ]
+            },
+            "late": {
+              "crossed": [
+                0.000394,
+                -0.379431,
+                0.335731
+              ],
+              "shuffled": [
+                0.162757,
+                -0.447816,
+                0.769771
+              ]
+            },
+            "revised_late": {
+              "crossed": [
+                -0.292567,
+                -0.64602,
+                -0.020243
+              ],
+              "shuffled": [
+                -0.723864,
+                -1.403911,
+                -0.130441
+              ]
+            },
+            "lifetime": {
+              "none": [
+                -33.595592,
+                -36.211927,
+                -30.95122
+              ],
+              "front": [
+                19.152295,
+                10.71099,
+                27.449151
+              ],
+              "count": [
+                7.00938,
+                4.659153,
+                9.335165
+              ],
+              "count-frozen": [
+                -11.259261,
+                -15.100145,
+                -7.113966
+              ],
+              "directory": [
+                -48.377131,
+                -54.535512,
+                -42.033995
+              ]
+            }
+          }
+        },
+        "gates_per_panel": 12,
+        "passed_per_panel": 2,
+        "paired": {
+          "initially_equal": 32,
+          "later_equal": 118,
+          "still_distinct": 42
+        },
+        "positions": 541632,
+        "misses": 31851,
+        "hops": 1854360,
+        "swaps": 247208,
+        "record_transfers": 494416,
+        "exact_task_checks": 391680,
+        "task_methods": 6,
+        "outputs_per_task_method": 65280,
+        "balance_checks": 296,
+        "two_record_conditions": 4
+      },
+      {
+        "cohort": "replication",
+        "worlds": 24,
+        "worlds_per_panel": 12,
+        "panels": {
+          "association": {
+            "early": {
+              "crossed": [
+                4.939132,
+                0.011531,
+                10.424498
+              ],
+              "shuffled": [
+                -0.450846,
+                -1.810136,
+                0.658752
+              ]
+            },
+            "late": {
+              "crossed": [
+                0.132154,
+                -0.279189,
+                0.67565
+              ],
+              "shuffled": [
+                0.00064,
+                -0.087776,
+                0.089697
+              ]
+            },
+            "revised_late": {
+              "crossed": [
+                0.283279,
+                0.0,
+                0.693931
+              ],
+              "shuffled": [
+                0.299315,
+                -0.263557,
+                1.161501
+              ]
+            },
+            "lifetime": {
+              "none": [
+                -14.989533,
+                -25.787582,
+                -4.198425
+              ],
+              "front": [
+                16.375932,
+                8.370701,
+                24.60365
+              ],
+              "count": [
+                6.398247,
+                3.875131,
+                9.387751
+              ],
+              "count-frozen": [
+                -12.721209,
+                -16.528154,
+                -8.581308
+              ],
+              "directory": [
+                -26.700621,
+                -39.951708,
+                -13.227283
+              ]
+            }
+          },
+          "temporal": {
+            "early": {
+              "crossed": [
+                -0.024834,
+                -0.961776,
+                1.05795
+              ],
+              "shuffled": [
+                -1.115545,
+                -2.429139,
+                0.124106
+              ]
+            },
+            "late": {
+              "crossed": [
+                -0.031084,
+                -0.269449,
+                0.220464
+              ],
+              "shuffled": [
+                -0.196467,
+                -0.560856,
+                0.10931
+              ]
+            },
+            "revised_late": {
+              "crossed": [
+                0.168129,
+                -0.223662,
+                0.551439
+              ],
+              "shuffled": [
+                0.099897,
+                -0.020016,
+                0.2786
+              ]
+            },
+            "lifetime": {
+              "none": [
+                -32.405364,
+                -36.390825,
+                -28.168526
+              ],
+              "front": [
+                19.189624,
+                10.579945,
+                27.63355
+              ],
+              "count": [
+                6.59677,
+                4.432443,
+                8.919851
+              ],
+              "count-frozen": [
+                -12.20189,
+                -15.585886,
+                -8.737579
+              ],
+              "directory": [
+                -46.825424,
+                -51.527185,
+                -41.701653
+              ]
+            }
+          }
+        },
+        "gates_per_panel": 12,
+        "passed_per_panel": 2,
+        "paired": {
+          "initially_equal": 44,
+          "later_equal": 112,
+          "still_distinct": 36
+        },
+        "positions": 541632,
+        "misses": 31836,
+        "hops": 1861314,
+        "swaps": 248984,
+        "record_transfers": 497968,
+        "exact_task_checks": 391680,
+        "task_methods": 6,
+        "outputs_per_task_method": 65280,
+        "balance_checks": 296,
+        "two_record_conditions": 4
+      }
+    ],
+    "material_example": {
+      "world": 5,
+      "width": 8,
+      "future_inputs": 408,
+      "late_outputs": 204,
+      "events": {
+        "matched": 5078,
+        "crossed": 5050,
+        "shuffled": 4964,
+        "frozen": 3940
+      }
+    },
+    "intervals": "Mean signed work saving in percent, lower and upper paired 95% bootstrap bounds across 12 worlds. Positive values favor matching history. The denominator is the comparison method’s event count.",
+    "lookup_cpu_ms_first_then_second": {
+      "dictionary": [
+        15.09,
+        14.851
+      ],
+      "transpose": [
+        25.149,
+        24.627
+      ],
+      "full_explicit": [
+        2513.876,
+        2499.058
+      ],
+      "full_indexed": [
+        2953.714,
+        3150.257
+      ]
+    },
+    "full_trace_rotations": 3,
+    "task_rotations": 5
+  },
+  "application": "For lookup answers alone a conventional dictionary used 15.090 and 14.851 ms of CPU, against 25.149 and 24.627 ms for adjacent swaps. This comparison excludes full trajectory reconstruction. No software change follows.",
+  "physical": "A separate study followed 48 worlds. Histories could leave different layouts with identical answers. Moving records as requests arrived beat two costly controls but lost to keeping records still and to a directory. The 1,083,264 checked positions reuse these worlds. The event counts do not measure hardware energy.",
+  "evidence": [
+    {
+      "source": "Assignment study",
+      "sha256": "343e651b6c13e492d34874c2a33c8b63b302bcd35eb35e1eb72c877039692b25"
+    },
+    {
+      "source": "Assignment decision rule",
+      "sha256": "dc661fdf9812736d8e88b14c3c0cf35b1d90f37bdb281c66cb6136b3a32a5acd"
+    },
+    {
+      "source": "Three disclosed assignment histories",
+      "sha256": "9aa0627d3325836721bde496446ab2116f728d3fdf434fd5eb6e1ad93cab3ef2"
+    },
+    {
+      "source": "Record lookup study",
+      "sha256": "9addbfb6a8cf3aa5fbb0a35a181d27e96a791d35bc1efe19304ef656ba67e670"
+    },
+    {
+      "source": "Record lookup protocol",
+      "sha256": "94079a42d0a86a24b24af6a5b95e47379a67c9d5edb6e95c70131142e1d7d929"
+    },
+    {
+      "source": "Cohort commitments",
+      "sha256": "f4c015621c3a0b1b9547f9dd4f62fea49acc38fa65f37c5cf0a21b5f03a7cf20"
+    },
+    {
+      "source": "First internal lookup grade",
+      "sha256": "12893185380481d808f036b04f84a9727eab25f8f8cc1a33acff562635d37fc3"
+    },
+    {
+      "source": "Second internal lookup grade",
+      "sha256": "b357dbba1ea6f1a3ca05290f738084a58042ae4659fd35a94042a9c9a482be30"
+    }
+  ]
+}

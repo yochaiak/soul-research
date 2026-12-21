@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="67c4b9e3255214bdfb48a4d6a1519f210cee55b1d65af9dfa289459bf0fdc3ef", "extended study record")
+    require(digest(CATALOG)=="d32f4951a77fdeb36095c6726067a4091f19a5bc1755ff971282053f12b4ca0a", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -82,6 +82,9 @@ def study_record():
             continue
         if r["cycle"] == 26:
             require(set(v["metrics"]) == {"example","arithmetic","intervals","arithmetic_cpu_ms_first_then_second","full_trace_rotations","task_rotations","disclosed_proofs"}, "26 evidence groups")
+            continue
+        if r["cycle"] == 27:
+            require(set(v["metrics"]) == {"assignment","example","full_trace_rotations","intervals","lookup_cpu_ms_first_then_second","material","material_example","task_rotations"}, "27 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -457,6 +460,58 @@ def study_record():
         require(abs(100*(1-estimated/base)-h["hindsight_saving_percent"]) < .01
                 and not h["free_mapping_passed"] and h["hindsight_saving_percent"] < proofs["target_saving_percent"],
                 "26 version sums and decision")
+    study27 = read("catalog/cycle27.json")["metrics"]
+    x = study27["example"]
+    require(x["size"] == 96 and x["mapped_cost_each"] == 186447 and x["optimal_cost"] == 31196, "27 current objective")
+    require(x["outside_union"] + x["matched_inside"] == 96 and x["matched_inside"] == 4 < x["retained_capacity"] == 14
+            and x["components_each"] == 4 and x["union_components"] == 1
+            and x["union_edges"] == 365 < 2*x["retained_edges_each"] == 376, "27 capacity and pairs used")
+    a = study27["assignment"]
+    c = a["counts"]
+    histories = a["histories"]
+    require(c["distinct_sources"] + c["distinct_targets"] == a["distinct_matrices"] == 13
+            and len(histories)*a["targets_per_history"] == c["distinct_targets"] == 9, "27 distinct matrices")
+    require(c["distinct_targets"]*a["methods"]*a["repeats"] == c["target_checks"] == 216
+            and c["distinct_sources"]*a["repeats"] == c["shared_source_checks"] == 12
+            and c["shared_source_checks"]*a["direct_source_methods"] == c["direct_source_checks"] == 36
+            and sum(c[k] for k in ("target_checks","direct_source_checks","shared_source_checks"))
+            == a["timed_checks"] == 264, "27 repeated checks")
+    for history in histories:
+        costs = history["cpu_ms_target_then_total"]
+        require(len(costs) == 8 and all(0 < target <= whole for target,whole in costs.values()), "27 timing")
+        best = min(costs[k][1] for k in ("scipy-JV","native-greedy","native-zero","ordinary-warm-oracle"))
+        require(best < min(costs[k][1] for k in ("forest-actual","forest-single-oracle","forest-union-oracle")),
+                "27 complete histories")
+    require(histories[1]["targets_ordinary_free_roles_actual"][0] ==
+            [x["ordinary_ms"],x["supplied_single_ms"],x["actual_ms"]] == [.078,.084,.205], "27 single target")
+    costs = histories[2]["cpu_ms_target_then_total"]
+    require(costs["forest-single-oracle"] == [.937,1.520] and costs["native-zero"] == [1.067,1.472]
+            and histories[2]["targets_ordinary_free_roles_actual"][0] == [.566,.182,1.600]
+            and not a["passed"] and a["prospective_cohorts"] == 0, "27 supplied mapping and whole history")
+    groups = study27["material"]
+    require(len(groups) == 2 and [sum(g[k] for g in groups) for k in ("positions","misses","hops","swaps")]
+            == [1083264,63687,3715674,496192], "27 lookup counts")
+    for i,g in enumerate(groups):
+        paired = g["paired"]
+        require(sum(paired.values()) == 192 and [paired[k] for k in ("initially_equal","later_equal","still_distinct")]
+                == [[32,118,42],[44,112,36]][i], "27 equal starts and later convergence")
+        require(g["swaps"]*2 == g["record_transfers"] and g["task_methods"]*g["outputs_per_task_method"]
+                == g["exact_task_checks"] == 391680 and g["worlds"] == 2*g["worlds_per_panel"] == 24
+                and g["passed_per_panel"] == 2 and g["gates_per_panel"] == 12, "27 separate lookup denominators")
+        for panel in ("association","temporal"):
+            s = g["panels"][panel]
+            for comparison in ("crossed","shuffled"):
+                value,low,high = s["late"][comparison]
+                require(low < value < high and low < 0 < high, "27 late intervals")
+            require(all(s["lifetime"][k][0] < 0 for k in ("none","count-frozen","directory"))
+                    and all(s["lifetime"][k][0] > 0 for k in ("front","count")), "27 controls")
+    lookup = study27["material_example"]
+    require(lookup["future_inputs"] == 2*lookup["late_outputs"] == 408
+            and [lookup["events"][k] for k in ("matched","crossed","shuffled","frozen")] == [5078,5050,4964,3940],
+            "27 same final outputs")
+    clocks = study27["lookup_cpu_ms_first_then_second"]
+    require(all(clocks["dictionary"][i] < clocks["transpose"][i] and clocks["full_explicit"][i] < clocks["full_indexed"][i]
+                for i in range(2)), "27 separate CPU scopes")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -665,6 +720,32 @@ def explain26():
     print("Recorded aggregates only. No prediction or timing run.")
 
 
+def explain27():
+    """Read the published aggregates without reconstructing hidden assignments."""
+    study = read("catalog/cycle27.json")["metrics"]
+    x = study["example"]
+    print("Cycle 27 · assignment of 96 pairs · lower cost is better")
+    print(f"Each old assignment at current prices {x['mapped_cost_each']:,} · new optimum {x['optimal_cost']:,}")
+    print(f"Old connections alone can cover {x['retained_capacity']} pairs at most.")
+    print(f"The optimum uses {x['matched_inside']} retained pairs and {x['outside_union']} others.")
+    print("One target · CPU ms")
+    for name,key in (("Conventional","ordinary_ms"),("One history with supplied mapping","supplied_single_ms"),
+                     ("Two histories with actual mapping","actual_ms")):
+        print(f"{name} · {x[key]:.3f}")
+    print("Three targets per history · median CPU ms for targets then whole history including sources")
+    for h in study["assignment"]["histories"]:
+        costs = h["cpu_ms_target_then_total"]
+        best = min(("scipy-JV","native-greedy","native-zero","ordinary-warm-oracle"),key=lambda k: costs[k][1])
+        for method in (best,"forest-single-oracle","forest-actual"):
+            batch,total = costs[method]
+            print(f"{h['size']} · {method} · {batch:.3f} then {total:.3f}")
+    print("Oracle rows get a free mapping. At size 192 the old mapped answer still solved the fast target.")
+    print("Separate lookup example · final 204 outputs · modeled events")
+    for name,events in study["material_example"]["events"].items():
+        print(f"{name} · {events:,}")
+    print("Recorded aggregates only. No solving or timing run.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -698,6 +779,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-24", action="store_true", help="compare matched reuse, adaptive selection and cold costs for Cycle 24")
     parser.add_argument("--explain-25", action="store_true", help="compare early and late routing, CPU repeats and disclosed matrix costs for Cycle 25")
     parser.add_argument("--explain-26", action="store_true", help="add update, exchange and readout costs and compare proof timings for Cycle 26")
+    parser.add_argument("--explain-27", action="store_true", help="compare assignment costs, retained edges and separate memory outcomes for Cycle 27")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -716,5 +798,7 @@ if __name__ == "__main__":
         explain25()
     if args.explain_26:
         explain26()
+    if args.explain_27:
+        explain27()
     if args.regrade:
         regrade()

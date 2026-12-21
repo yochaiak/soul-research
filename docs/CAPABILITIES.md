@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 26 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 27 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 27 · Can an old assignment help solve a new one? | Outside the portable API | [Recorded comparison](../cycle-27.html) · [Data](../catalog/cycle27.json) | No product claim |
 | Cycle 26 · If a machine remembers, does it work less? | Outside the portable API | [Recorded comparison](../cycle-26.html) · [Data](../catalog/cycle26.json) | No product claim |
 | Cycle 25 · Can two different pasts lead to exactly the same future? | Outside the portable API | [Recorded comparison](../cycle-25.html) · [Data](../catalog/cycle25.json) | No product claim |
 | Cycle 24 · Can a useful shortcut still cost more overall? | Outside the portable API | [Recorded comparison](../cycle-24.html) · [Data](../catalog/cycle24.json) | Separate private checks only |
@@ -37,6 +38,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 27
+
+**[Can an old assignment help solve a new one?](../cycle-27.html)** The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster.
+
+Each old assignment cost 186,447 under the new prices. The best new assignment cost 31,196. Of its 96 pairs, 92 fell outside the retained connections. The latest source alone also sufficed when researchers supplied the mapping.
+
+All three full histories cost more than the strongest conventional alternatives. The one large saving with a supplied mapping came on a target where an old answer remained optimal. The assignment study stopped before fresh trials.
+
+A separate study followed 48 worlds. Histories could leave different layouts with identical answers. Moving records as requests arrived beat two costly controls but lost to keeping records still and to a directory. The 1,083,264 checked positions reuse these worlds. The event counts do not measure hardware energy.
+
+For lookup answers alone a conventional dictionary used 15.090 and 14.851 ms of CPU, against 25.149 and 24.627 ms for adjacent swaps. This comparison excludes full trajectory reconstruction. No software change follows.
 
 ## Cycle 26
 

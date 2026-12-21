@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 26** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 27** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -116,3 +116,11 @@ The public check recomputes arithmetic from selected measurements. Full paths, p
 Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind.
 
 The public checker adds the recorded costs and checks the denominators. The internal checker graded sealed results. The original traces and full grading tools remain private. External reproduction is open. [Selected measurements and fingerprints](../catalog/cycle26.json).
+
+## When the old answer is no longer optimal
+
+[Cycle 27](../cycle-27.html) asks which parts of an earlier assignment can still help. The separate memory study follows [Cycle 26](../cycle-26.html#walkthrough) by tracking which states remain distinct. Researchers supplied the assignment algorithms and the rule for retaining equalities. Earlier solutions determined which connections to keep. The solver checked the new costs and proved that no cheaper complete assignment existed.
+
+The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster.
+
+The public checker compares recorded costs and counts. The original inputs and full internal grading tools remain private. Independent external reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle27.json).
