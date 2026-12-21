@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>How long should a system keep a subtotal current? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-87">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 87</p>
+    <h1 id="title">How long should a system keep a subtotal current?</h1>
+    <p class="intro-copy">A writer can update an exact subtotal at every commit. Each update spends work before a reader asks for the result. Explore what happens when the next authorized query arrives early, arrives late, or never arrives.</p>
+  </section>
+  <section class="workbench" aria-label="Exact subtotal maintenance model">
+    <section class="source" aria-labelledby="setup-title">
+      <h2 id="setup-title">Set the update and query costs</h2>
+      <fieldset id="controls" disabled>
+        <label for="maintain">Work per update <output id="maintain-number" for="maintain">3</output></label>
+        <input type="range" id="maintain" min="1" max="10" value="3">
+        <label for="rebuild">Work to rebuild <output id="rebuild-number" for="rebuild">15</output></label>
+        <input type="range" id="rebuild" min="1" max="40" value="15">
+        <label for="commits">Commits elapsed <output id="commit-number" for="commits">5</output></label>
+        <input type="range" id="commits" min="1" max="40" value="5">
+        <label class="choice"><input type="checkbox" id="returns" checked> An authorized query arrives after these commits</label>
+        <button type="button" id="reset">Reset example</button>
+      </fieldset>
+    </section>
+    <section class="work" aria-labelledby="result-title">
+      <h2 id="result-title">Work spent by each policy</h2>
+      <dl class="results">
+        <div><dt>Rebuild on demand</dt><dd id="cold">15</dd></div>
+        <div><dt>Keep current for <span id="cutoff">4</span> commits</dt><dd id="retained">27</dd></div>
+        <div><dt>Best possible with advance knowledge</dt><dd id="oracle">15</dd></div>
+      </dl>
+      <p class="consequence" id="consequence" role="status">The cutoff pays for four updates, then rebuilds. Its worst-case ratio for a guaranteed return is 9/5.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="index-title">
+    <h2 id="index-title">One indexed record can hold the answer</h2>
+    <p>For a fixed scope, an ordinary indexed subtotal can store the four sufficient statistics and the committed revision in one record. The writer updates it atomically with the source rows. One indexed lookup recovers the current result. The writer pays for every relevant edit. With retained records at both endpoints, subtraction gives the exact change in the subtotal.</p>
+    <p>This design requires a trusted writer that covers every relevant edit and a reader that verifies the current source, revision and authorization. The <a href="../sqlite-revisions/index.html">previous study</a> measured event replay and source snapshots. This study compares retention policies in work units.</p>
+    <p>For scopes from two partitions, shared totals can eliminate redundant records. Two regions crossed with three statuses can use four stored aggregates instead of five. A query for the omitted aggregate needs the other four records in the general case.</p>
+  </section>
+  <section class="notes" aria-labelledby="limits-title">
+    <h2 id="limits-title">The cost of a query that never arrives</h2>
+    <p>With a guaranteed future query and constant update cost, the best deterministic cutoff follows a discrete ski-rental model. The comparison gives the advance-knowledge policy the query horizon and charges both sides the same update and rebuild prices. When a query can disappear, waiting costs zero on that history. Any positive speculative upkeep can then exceed every finite multiple of the best possible cost.</p>
+    <p>See the <a href="proof.md" download>model and proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3 -IBS replay.py</code> with the Python standard library.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+#controls label:not(:first-child) { margin-top: .65rem; }
+#controls output, .results dd { font-variant-numeric: tabular-nums; }
+#controls .choice { justify-content: flex-start; gap: .55rem; align-items: baseline; }
+#controls input[type=checkbox] { margin: .1rem 0; accent-color: var(--accent); }
+#reset { margin-top: .8rem; }
+.results { margin: 0; }
+.results div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; align-items: baseline; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.results dd { margin: 0; color: var(--accent); font-size: 1.5rem; font-weight: 650; }
+.consequence { font-size: .95rem; margin-block: 1rem 0; color: var(--muted); }

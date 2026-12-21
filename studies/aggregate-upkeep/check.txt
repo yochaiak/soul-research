@@ -1,0 +1,6 @@
+Exact cutoff comparisons: 722400 returning schedules
+Example with a return: cutoff 4, cost 27, advance-knowledge cost 15, ratio 9/5
+Same prefix without a return: cutoff cost 12, advance-knowledge cost 0
+Indexed checkpoint and fresh scan agree at revision 2
+Exact change in count, paid count, invoice and payment: (0, 1, 17, 19)
+Joint scope rank confirmed for 511 nonempty 3-by-3 support graphs
