@@ -1,0 +1,162 @@
+{
+  "id": 35,
+  "date": "2026-12-21",
+  "question": "Can two answers share one calculation?",
+  "status": "Recorded · shorter wait on one repeated request",
+  "scope": "A follow-up compared invoices with payments after the link between them was known. The study repeated the same request on one synthetic pair of files. It measured elapsed time for that turn.",
+  "finding": "A request for both the total difference and a list of exceptions used to group the same payments twice. Sharing the grouped rows cut the query count from four to three. The median wait fell from 548.082 ms to 413.173 ms across three pairs.",
+  "example": "In the first pair, two separate calculations took 545.463 ms. Reusing the rows within the request took 421.302 ms. Both returned the same total and the same ordered list.",
+  "method": "The researchers supplied an ordinary SQL query that uses one set of joined rows for both outputs. The system still checked the source totals and the relationship between the files. It reused no saved answer.",
+  "limitation": "The timer excluded the initial search for a relationship and later document export. Only one synthetic workload was timed. There is no measurement of CPU savings, warm runs or performance on unfamiliar files.",
+  "next": "How much time goes into finding the relationship before the calculation can begin?",
+  "reproduction": "The local checker verifies the paired times, medians and percentage reductions from the selected record. The raw traces, application source and test service remain private. External replication is open.",
+  "denominator": "Three paired repeats produced six timed follow-ups on the same synthetic files. The first route alternated between pairs. The later compatibility checks used a separate protocol.",
+  "comparators": "The comparison is between two supplied database procedures. Each percentage uses the difference between the route medians divided by the split median. No learned choice of query was tested.",
+  "metrics": {
+    "timing": {
+      "one_synthetic_fixture": true,
+      "measured_followups": 6,
+      "cold_pairs": [
+        {
+          "order": [
+            "split",
+            "fused"
+          ],
+          "turn_ms": [
+            "545.463",
+            "421.302"
+          ],
+          "query_ms": [
+            491,
+            360
+          ],
+          "turn_pct": "22.763"
+        },
+        {
+          "order": [
+            "fused",
+            "split"
+          ],
+          "turn_ms": [
+            "549.368",
+            "410.244"
+          ],
+          "query_ms": [
+            497,
+            359
+          ],
+          "turn_pct": "25.324"
+        },
+        {
+          "order": [
+            "split",
+            "fused"
+          ],
+          "turn_ms": [
+            "548.082",
+            "413.173"
+          ],
+          "query_ms": [
+            484,
+            362
+          ],
+          "turn_pct": "24.615"
+        }
+      ],
+      "order_for_values": [
+        "split",
+        "fused"
+      ],
+      "queries": {
+        "split": 4,
+        "fused": 3
+      },
+      "route_medians": {
+        "wallMs": {
+          "split_ms": "548.082",
+          "fused_ms": "413.173",
+          "saved_ms": "134.909",
+          "lower_pct": "24.615"
+        },
+        "nativeQueryMs": {
+          "split_ms": "491",
+          "fused_ms": "360",
+          "saved_ms": "131",
+          "lower_pct": "26.680"
+        }
+      }
+    },
+    "core_tests": 3,
+    "supplemental_tests": 1,
+    "typed_cases": 3,
+    "model_calls": 0,
+    "source_package": "0.73.0",
+    "proof_formats": [
+      1,
+      2
+    ],
+    "detail_limit": 32,
+    "queries_uncached": true,
+    "supplied_sql": true,
+    "prior_key_discovery_timed": false,
+    "office_export_timed": false,
+    "cpu_measured": false,
+    "warm_comparison": false,
+    "full_export_v2_qualified": false,
+    "installed_app_tested": false,
+    "external_replication": false,
+    "rerun": false,
+    "loose_native_or_raw_logs_opened": false,
+    "compatibility": {
+      "migrated_v1": true,
+      "v1_recoveries": 1,
+      "v1_repeat_writes": 0,
+      "v1_resume_queries": 0,
+      "historical_cases": 19,
+      "grouped_cases": 20,
+      "inspected_exports": 5,
+      "alternate_reference_tested": true,
+      "alternate_retained_after_deletion": true,
+      "final_version_substitution_refused": true,
+      "power_loss_tested": false,
+      "concurrent_render_revocation_tested": false,
+      "installed_app_tested": false
+    }
+  },
+  "application": "A separate follow-up checked document recovery across two calculation record formats. The original timing comparison did not include that work. No installed update or change to the public Engine is claimed.",
+  "physical": "The median elapsed time inside the queries changed from 491 ms to 360 ms. That time is part of the follow-up. Adding it to the total would count it twice.",
+  "evidence": [
+    {
+      "source": "Cycle 35 timing protocol",
+      "sha256": "dec7b67d69a25d6e218d2ec4ef0cc6315408632676df59ceb38e8e5314f7da75"
+    },
+    {
+      "source": "Cycle 35 timing report",
+      "sha256": "78f96c81c1075b3505a0a001057a094ee6b90a5f4f7f81f898814b8733231454"
+    },
+    {
+      "source": "Cycle 35 paired fixture",
+      "sha256": "9379550692df23b9023e2ff906c92de4611572a2f44288b9cc83b82f3258198d"
+    },
+    {
+      "source": "Cycle 35 typed control",
+      "sha256": "c5fea4e8428d4fe3d68304d04d7bb175d5f393cc1ad2d43946290729ba860384"
+    },
+    {
+      "source": "Cycle 35 timing record",
+      "sha256": "be9945b9ac77a52906a7803113853e0543d38e236f974fb26682b9c68e7202c9"
+    },
+    {
+      "source": "Cycle 35 later compatibility report",
+      "sha256": "d0e3ac947cc74b146e979947dc1c7148dd0ef7b7c0a6152f98195e9ae9fa9070"
+    },
+    {
+      "source": "Cycle 35 later compatibility controls",
+      "sha256": "adb22e50d08e792e3b7e193aa6d483d11c800aa9796ff9f1858774afe8c9d181"
+    },
+    {
+      "source": "Cycle 35 later integration supplement",
+      "sha256": "a5f46c55a9abdcad7e3b151dd07eac86917407516bff4da86f1648482609a06c"
+    }
+  ]
+}

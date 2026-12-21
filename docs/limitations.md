@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 34** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 35** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -123,3 +123,9 @@ The savings on complete calculations were projections. They assumed arithmetic t
 [Cycle 34](../cycle-34.html#controls) reports the cost of choosing an order and the number of operations in each plan. Only the first quantity was timed. An ordinary implementation given the same information chose the same plans and kept the same records. It spent 3.149 ms planning, compared with 3.193 ms for the reuse strategy. The timing difference does not establish an advantage for SOUL.
 
 The original scoring program excluded all 11 methods because it treated required refusals as incomplete coverage. A separate check credited correct refusals and charged their planning time. Reuse still missed the required 5% gain. Both outcomes are preserved.
+
+## Which part of the request was timed?
+
+[Cycle 35](../cycle-35.html#controls) reports elapsed time for one repeated reconciliation request after the files were linked. The comparison is between two supplied database procedures. Each percentage uses the difference between the route medians divided by the split median. No learned choice of query was tested.
+
+The timer excluded the initial search for a relationship and later document export. Only one synthetic workload was timed. There is no measurement of CPU savings, warm runs or performance on unfamiliar files.
