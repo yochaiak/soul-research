@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When is a second read worth paying for? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-78">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 78</p>
+    <h1 id="title">When is a second read worth paying for?</h1>
+    <p class="intro-copy">A second observation can change a decision. Its value depends on the first observation, the chance it arrives on time and what the controller pays for trying.</p>
+  </section>
+  <section class="workbench" aria-label="Charged second-read experiment">
+    <section class="source" aria-labelledby="controls-title">
+      <h2 id="controls-title">Set the deadline and charges</h2>
+      <fieldset id="controls" disabled>
+        <label for="arrival">Chance the second read arrives in time <output id="arrival-value" for="arrival">75%</output></label>
+        <input id="arrival" type="range" min="0" max="100" step="1" value="75">
+        <label for="read">Price to try a second read <output id="read-value" for="read">0.011719</output></label>
+        <input id="read" type="range" min="0" max="88" step="1" value="48">
+        <label for="check">Price to check whether it will arrive <output id="check-value" for="check">0.001953</output></label>
+        <input id="check" type="range" min="0" max="88" step="1" value="8">
+      </fieldset>
+      <p class="hint">The first observation is free. A requested read is charged whether or not it arrives. A perfect availability check costs a separate fee and gives no clue about the source itself.</p>
+      <p class="hint">A correct action earns 2 and a wrong one costs 3. Abstaining earns zero. Each value below averages over first observations and deadlines.</p>
+    </section>
+    <section class="work" aria-labelledby="result-title">
+      <h2 id="result-title">Best decision at each information level</h2>
+      <dl class="results" aria-label="Expected net value">
+        <div><dt>Fix read count in advance</dt><dd id="fixed">0.000000</dd></div>
+        <div><dt>Choose after the first read</dt><dd id="blind">+0.001831</dd></div>
+        <div><dt>Also allow an availability check</dt><dd id="optimized">+0.002319</dd></div>
+      </dl>
+      <p class="event" id="decision" role="status">After a first negative, pay the check fee and read only when the second contact will arrive.</p>
+      <p class="hint" id="fixed-plan">The best fixed plan skips the second read.</p>
+      <noscript><p>At the default prices, adapting after the first read earns 15/8192 units. The optional availability check raises it to 19/8192. The best fixed plan earns zero.</p></noscript>
+    </section>
+  </section>
+  <section class="notes timing" aria-labelledby="timing-title">
+    <h2 id="timing-title">Now make automatic reads free</h2>
+    <p>Keep the same deadline chance and change what reaches the final decision. When the decision sees whether it got one read or two, it can act only after two negatives. With just an untagged bit, every rule abstains until the second contact arrives more than 64/71 of the time.</p>
+    <dl class="results" aria-label="Free reads and timing information">
+      <div><dt>Final decision sees the phase</dt><dd id="tagged">+0.007690</dd></div>
+      <div><dt>Final decision sees only one bit</dt><dd id="untagged">0.000000</dd></div>
+    </dl>
+    <p class="hint">At a timely arrival chance of about 90.14%, the untagged optimum first reaches the break-even point. The two update steps can use different rules. The terminal decoder sees the same bit in either case.</p>
+  </section>
+  <section class="notes" aria-labelledby="mechanism-title">
+    <h2 id="mechanism-title">Why the first read matters</h2>
+    <p>A single sign gives too little confidence to justify acting. Given a first negative, a second negative can make acting worthwhile. A successful second read is then worth <b>21/1024</b> on average before the charge. Given a first positive, it adds zero. A conventional stopping rule captures the full benefit with these observations.</p>
+    <details><summary>Read the exact value expressions</summary><p>Let <code>q</code> be the chance of timely arrival, <code>c</code> the charge for attempting a read, <code>d</code> the availability check fee and <code>B = 21/1024</code>. A fixed plan earns <code>max(0,qB/2−c)</code>. Choosing after the first read earns <code>max(0,qB−c)/2</code>. Allowing the check raises the optimum to <code>max(0,qB−c,q·max(0,B−c)−d)/2</code>.</p><p>With free automatic reads, the tagged optimum is <code>q·21/2048</code> and the untagged optimum is <code>max(0,(213q−192)/2048)</code>. <a href="proof.md" download>Download the complete derivation</a>.</p></details>
+    <p>When charges apply only to completed reads, the availability check saves no read cost. The interactive model assumes the deadline is independent of the hidden state and the observations. Actual latency, readiness accuracy and charges need separate measurement.</p>
+    <details><summary>Why measured completion rates alone are insufficient</summary><p>Two environments complete half of all second reads, even when separated by the first sign. With independent deadlines and charge 1/128, requesting only after a first negative earns 5/4096 units. In the second environment, a second read always arrives on a regime reversal and arrives with probability 3/7 otherwise. All four two-sign action payoffs then become negative. The optimum earns zero even with free reads. A readiness estimate needs to describe which cases complete as well as how many. <a href="limits.md" download>Download the exact counterexample</a>.</p></details>
+  </section>
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact checks</h2>
+    <p>Download <a href="verify.py" download>verify.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS verify.py | diff -u check.txt -</code> to verify 84 priced panels and 89 untagged deadlines.</p>
+    <p>Download <a href="independent.py" download>independent.py</a> and <a href="independent.txt" download>independent.txt</a>. Run <code>python3 -IBS independent.py | diff -u independent.txt -</code> for the independent 256-protocol check.</p>
+    <p>Download <a href="limits.py" download>limits.py</a> and <a href="limits.txt" download>limits.txt</a>. Run <code>python3 -IBS limits.py | diff -u limits.txt -</code> to replay the correlated-deadline control and 60 separate paid-read cases.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

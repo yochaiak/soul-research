@@ -1,0 +1,3 @@
+60 exact charged settings matched, including q=0, q=1 and c at the intrinsic benefit.
+Same q=1/2 conditional on either first sign and charge 1/128: independent blind gate 5/4096, reversal-coupled optimum 0 even with free reads and a free readiness flag.
+With timely-branch hazard h in [0,1/2], the best terminal cell is (39*(1-2*h)-24)/512, with zero at h=5/26.

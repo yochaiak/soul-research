@@ -1,0 +1,3 @@
+256 deterministic protocols checked at the three envelope endpoints.
+Early value -3/32, late value 21/2048, crossover 64/71.
+The stochastic cube is separately affine; the maximum occurs at a deterministic vertex.
