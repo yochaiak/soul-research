@@ -1,0 +1,3 @@
+Revision reuse refreshes exact values, invalidates changed slack and refuses corrupt updates
+70 families, 2435 observable groups, 2435 solved witnesses, 2715 verified anchors
+16430 exact cell classifications (14086 fixed, 2344 ambiguous)

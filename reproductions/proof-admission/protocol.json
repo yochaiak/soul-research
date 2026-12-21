@@ -1,0 +1,17 @@
+{
+  "calibration_seeds": [1001, 1012],
+  "held_seeds": [2001, 2040],
+  "queries_per_stream": 900,
+  "regimes": ["stable", "reverse", "pulsed", "adverse", "blind_drift"],
+  "target_size_distribution": "64 with probability 0.96; 4096 with probability 0.04",
+  "feature_distribution": "four stable producer cohorts, uniformly sampled; template key supplied equally to all policies",
+  "eligibility": "0.99 target authorization; 0.96 proof receipt access and availability, with authoritative revision/support validated only on attempt",
+  "repeat_policy_coin": "independent 1/40 canary choice for all online policies, frozen by trial seed; no labels where the proof is not attempted",
+  "donor_setup_vm_equivalent": 1359,
+  "retention_charge_per_64_queries": 1,
+  "host_operation_sensitivity": [0, 1, 4, 16],
+  "proof_extra_migration_vs_published": [0, 16, 128],
+  "admission_gate": "new policy must beat independently calibrated best conventional adaptive policy by at least 5 percent total modeled work in three of five held regimes at nominal costs and lose no regime by more than 2 percent, with zero exactness failures",
+  "nominal_host_operation_weight": 1,
+  "nominal_migration_charge": 16
+}
