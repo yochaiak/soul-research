@@ -208,7 +208,8 @@ def main():
         result = render(snapshot)
         if args.snapshot.resolve() == args.output.resolve():
             raise ValueError("Output and snapshot must use different paths")
-        args.output.write_text(result, encoding="utf-8", newline="\n")
+        with args.output.open("w", encoding="utf-8", newline="\n") as output:
+            output.write(result)
     except (OSError, UnicodeError, ValueError) as error:
         parser.exit(2, f"Roadmap build failed: {error}\n")
 

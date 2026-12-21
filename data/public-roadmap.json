@@ -20,7 +20,6 @@
           "title": "0.2.0-rc.2 \u00b7 Exact projective workflows",
           "state": "closed",
           "due_on": null,
-          "summary": "Proposed candidate. Verify clean offline source installation on macOS ARM64 and Linux ARM64, record x86-64 scope separately and demonstrate exact Rust and optional WebAssembly workflows. Retain the 0.1.0 transfer ABI. Entry gate is a reproducible package and two independently inspectable checked examples. Delivery window is the next qualification round after these gates, with medium confidence for the candidate scope.",
           "issues": [
             {
               "number": 2,
@@ -37,63 +36,84 @@
               "title": "Add an offline JavaScript example for exact projective results",
               "state": "closed"
             }
-          ]
+          ],
+          "summary": "Proposed candidate. Verify clean offline source installation on macOS ARM64 and Linux ARM64, record x86-64 scope separately and demonstrate exact Rust and optional WebAssembly workflows. Retain the 0.1.0 transfer ABI. Entry gate is a reproducible package and two independently inspectable checked examples. Delivery window is the next qualification round after these gates, with medium confidence for the candidate scope."
         },
         {
           "number": 2,
           "title": "0.2.0 \u00b7 Stable exact workflows",
           "state": "open",
           "due_on": null,
-          "summary": "Ship exact rational workflows and scoped transfer through documented native and WebAssembly interfaces. Require installed replay, compatibility, exact status checks, dependency-source inventory and fresh release authorization. The delivery window follows successful candidate and independent receiver qualification, with medium confidence in scope and an undated release.",
           "issues": [
             {
               "number": 5,
               "title": "Define and enforce the 0.2 stable compatibility gate",
               "state": "open"
+            },
+            {
+              "number": 9,
+              "title": "Qualify the published Engine source on native Linux",
+              "state": "open"
+            },
+            {
+              "number": 10,
+              "title": "Gate stable releases on legacy Wasm ABI and projective fallback replay",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Ship exact rational workflows and scoped transfer through documented native and WebAssembly interfaces. Require installed replay, compatibility, exact status checks, dependency-source inventory and fresh release authorization. The delivery window follows successful candidate and independent receiver qualification, with medium confidence in scope and an undated release."
         },
         {
           "number": 3,
           "title": "0.3.0 \u00b7 Portable, revocable knowledge",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Define explicit knowledge format and version metadata, preserve previous supported state on refusal, and demonstrate transfer, revocation and rollback across independent instances. Delivery is after 0.2.0 plus format review and two migration fixtures, with medium confidence in scope.",
           "issues": [
             {
               "number": 6,
               "title": "Add versioned, recoverable knowledge exchange fixtures",
               "state": "open"
+            },
+            {
+              "number": 11,
+              "title": "Replay portable knowledge after an interrupted host migration",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Define explicit knowledge format and version metadata, preserve previous supported state on refusal, and demonstrate transfer, revocation and rollback across independent instances. Delivery is after 0.2.0 plus format review and two migration fixtures, with medium confidence in scope."
         },
         {
           "number": 4,
           "title": "0.4.0 \u00b7 Measured computation reuse",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Qualify one application-relevant workload with identical exact outcomes against optimized conventional computation and a lifetime ledger. An optional API or optimization ships only after parity and value are verified. Investigation follows 0.3.0 and a representative workload, with low delivery confidence.",
           "issues": [
             {
               "number": 7,
               "title": "Measure exact reuse against conventional computation in one real workload",
               "state": "open"
+            },
+            {
+              "number": 12,
+              "title": "Measure checked projective segments on revision-prone calibration grids",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Qualify one application-relevant workload with identical exact outcomes against optimized conventional computation and a lifetime ledger. An optional API or optimization ships only after parity and value are verified. Investigation follows 0.3.0 and a representative workload, with low delivery confidence."
         },
         {
           "number": 5,
           "title": "0.5.0 \u00b7 Application-facing runtime",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence.",
           "issues": [
             {
               "number": 8,
               "title": "Reproduce a complete embedding with offline recovery",
               "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence."
         }
       ]
     },
@@ -111,7 +131,6 @@
           "title": "0.2.0 \u00b7 Reproducible bounded studies",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed research minor. Provide offline reproducibility for finite workflow substitution and exact stream checks, with bounds, independent grader and preserved limits. Evidence gate is a separate reproduction from the released source. Expected window is the next documentation and qualification round, with medium confidence in scope.",
           "issues": [
             {
               "number": 2,
@@ -122,50 +141,85 @@
               "number": 3,
               "title": "Reproduce exact stream verification with an equally informed baseline",
               "state": "open"
+            },
+            {
+              "number": 8,
+              "title": "Replay the Cycle 57 counterexample from a machine-readable transition fixture",
+              "state": "open"
+            },
+            {
+              "number": 9,
+              "title": "Grade a changed interior input in the Cycle 58 stream reproduction",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed research minor. Provide offline reproducibility for finite workflow substitution and exact stream checks, with bounds, independent grader and preserved limits. Evidence gate is a separate reproduction from the released source. Expected window is the next documentation and qualification round, with medium confidence in scope."
         },
         {
           "number": 2,
           "title": "0.3.0 \u00b7 Inquiry under changing workflows",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Test transfer across unseen renamed or edited workflows and preserve the inquiry cost and counterexamples. A rigorous positive or negative result can satisfy the milestone. Window is after the study kit and held protocols are reproducible, with medium confidence in the validation approach.",
           "issues": [
             {
               "number": 4,
               "title": "Test inquiry cost after independent renaming and behavior changes",
               "state": "open"
+            },
+            {
+              "number": 10,
+              "title": "Freeze matched renamed and edited workflow pairs before scoring inquiry",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Test transfer across unseen renamed or edited workflows and preserve the inquiry cost and counterexamples. A rigorous positive or negative result can satisfy the milestone. Window is after the study kit and held protocols are reproducible, with medium confidence in the validation approach."
         },
         {
           "number": 3,
           "title": "0.4.0 \u00b7 Information and resource accounting",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Compare a bounded physical or computational model against equal information controls with declared observation and maintenance work. Publish reproducible model evidence and limits after independent checks. The scientific outcome and delivery timing remain low confidence.",
           "issues": [
             {
               "number": 5,
               "title": "Quantify the value of a local cue under matched information",
               "state": "open"
+            },
+            {
+              "number": 11,
+              "title": "Record equal observation access and a matched idle ledger for local cue studies",
+              "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Compare a bounded physical or computational model against equal information controls with declared observation and maintenance work. Publish reproducible model evidence and limits after independent checks. The scientific outcome and delivery timing remain low confidence."
         },
         {
           "number": 4,
           "title": "0.5.0 \u00b7 Independent replication paths",
           "state": "open",
           "due_on": null,
-          "summary": "Proposed minor. Package multiple narrowly scoped results for external review and ingest exact or divergent reports without losing context. Ship an independently exercised intake process and one documented end-to-end reproduction. Follows earlier reproducibility rounds, with low timing confidence.",
           "issues": [
             {
               "number": 6,
               "title": "Provide a reproducible template for independent replication reports",
               "state": "open"
             }
-          ]
+          ],
+          "summary": "Proposed minor. Package multiple narrowly scoped results for external review and ingest exact or divergent reports without losing context. Ship an independently exercised intake process and one documented end-to-end reproduction. Follows earlier reproducibility rounds, with low timing confidence."
+        },
+        {
+          "number": 5,
+          "title": "Website \u00b7 GitHub roadmap synchronization",
+          "state": "open",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 12,
+              "title": "Generate the website roadmap from current public GitHub issues",
+              "state": "open"
+            }
+          ],
+          "summary": "Keep the website and pinned roadmap synchronized with public GitHub milestones, published releases and the status of milestone-assigned issues."
         }
       ]
     }
