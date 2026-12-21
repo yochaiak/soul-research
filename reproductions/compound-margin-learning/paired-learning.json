@@ -1,0 +1,990 @@
+{
+  "width": 24,
+  "held": 55,
+  "results": [
+    {
+      "regime": "compositions",
+      "seed": 82101,
+      "all_in_ns": {
+        "warm_flow": [
+          46797166,
+          40553834,
+          40655042,
+          41111334,
+          40469792
+        ],
+        "normalized_memo": [
+          41935291,
+          43969667,
+          41000291,
+          41079458,
+          42778125
+        ],
+        "pair_route_memo": [
+          31654166,
+          31807292,
+          31375958,
+          31104458,
+          31658958
+        ],
+        "weighted_forest": [
+          16000334,
+          16546333,
+          16196958,
+          16227167,
+          16261250
+        ],
+        "integer_basis": [
+          17368458,
+          17107875,
+          16998834,
+          16942625,
+          16819750
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 40655042,
+        "normalized_memo": 41935291,
+        "pair_route_memo": 31654166,
+        "weighted_forest": 16227167,
+        "integer_basis": 16998834
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 25,
+          "misses": 30,
+          "rebuilds": 0,
+          "warm_observations": 30
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 53,
+          "misses": 2,
+          "rebuilds": 0,
+          "warm_observations": 2
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "compositions",
+      "seed": 83003,
+      "all_in_ns": {
+        "warm_flow": [
+          42979042,
+          44525875,
+          42336750,
+          42989667,
+          43174875
+        ],
+        "normalized_memo": [
+          42951084,
+          43534750,
+          42703666,
+          42473500,
+          41778459
+        ],
+        "pair_route_memo": [
+          42012667,
+          41448125,
+          41306041,
+          40721334,
+          40616208
+        ],
+        "weighted_forest": [
+          16662833,
+          16813208,
+          16539042,
+          16467875,
+          16240542
+        ],
+        "integer_basis": [
+          14271833,
+          14362833,
+          14317000,
+          15703000,
+          14050833
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 42989667,
+        "normalized_memo": 42703666,
+        "pair_route_memo": 41306041,
+        "weighted_forest": 16539042,
+        "integer_basis": 14317000
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 3,
+          "misses": 52,
+          "rebuilds": 0,
+          "warm_observations": 52
+        },
+        "pair_route_memo": {
+          "hits": 10,
+          "misses": 45,
+          "rebuilds": 0,
+          "warm_observations": 45
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        }
+      },
+      "novel_held": 50,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "compositions",
+      "seed": 89167,
+      "all_in_ns": {
+        "warm_flow": [
+          43565833,
+          46292167,
+          44922709,
+          44204334,
+          44547958
+        ],
+        "normalized_memo": [
+          45805625,
+          44595458,
+          45059166,
+          45763709,
+          47658292
+        ],
+        "pair_route_memo": [
+          42588000,
+          41449084,
+          45420000,
+          42338000,
+          42010416
+        ],
+        "weighted_forest": [
+          17220125,
+          17169917,
+          17130583,
+          16838833,
+          17015416
+        ],
+        "integer_basis": [
+          20544958,
+          20427667,
+          20440500,
+          20312125,
+          22354750
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 44547958,
+        "normalized_memo": 45763709,
+        "pair_route_memo": 42338000,
+        "weighted_forest": 17130583,
+        "integer_basis": 20440500
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 10,
+          "misses": 45,
+          "rebuilds": 0,
+          "warm_observations": 45
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 49,
+          "misses": 6,
+          "rebuilds": 0,
+          "warm_observations": 6
+        }
+      },
+      "novel_held": 53,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "shift",
+      "seed": 82101,
+      "all_in_ns": {
+        "warm_flow": [
+          40969500,
+          41720542,
+          40362875,
+          42143416,
+          41162667
+        ],
+        "normalized_memo": [
+          41268792,
+          43475500,
+          40655500,
+          41216541,
+          41581375
+        ],
+        "pair_route_memo": [
+          38876750,
+          38995708,
+          38944500,
+          38195833,
+          39263833
+        ],
+        "weighted_forest": [
+          16447375,
+          17841208,
+          16453250,
+          16513791,
+          16536917
+        ],
+        "integer_basis": [
+          29722666,
+          29101041,
+          28122541,
+          27832458,
+          28408458
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 41162667,
+        "normalized_memo": 41268792,
+        "pair_route_memo": 38944500,
+        "weighted_forest": 16513791,
+        "integer_basis": 28408458
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 11,
+          "misses": 44,
+          "rebuilds": 0,
+          "warm_observations": 44
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 27,
+          "misses": 28,
+          "rebuilds": 0,
+          "warm_observations": 28
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "shift",
+      "seed": 83003,
+      "all_in_ns": {
+        "warm_flow": [
+          41687084,
+          42177833,
+          42924625,
+          41970084,
+          43177041
+        ],
+        "normalized_memo": [
+          41441000,
+          41793584,
+          41107583,
+          41370541,
+          43786875
+        ],
+        "pair_route_memo": [
+          36934875,
+          36166250,
+          36486083,
+          34994333,
+          37212917
+        ],
+        "weighted_forest": [
+          17368541,
+          16879250,
+          16924166,
+          16716250,
+          17368292
+        ],
+        "integer_basis": [
+          25731833,
+          26834125,
+          26054542,
+          25573292,
+          26062750
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 42177833,
+        "normalized_memo": 41441000,
+        "pair_route_memo": 36486083,
+        "weighted_forest": 16924166,
+        "integer_basis": 26054542
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 3,
+          "misses": 52,
+          "rebuilds": 0,
+          "warm_observations": 52
+        },
+        "pair_route_memo": {
+          "hits": 18,
+          "misses": 37,
+          "rebuilds": 0,
+          "warm_observations": 37
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 35,
+          "misses": 20,
+          "rebuilds": 0,
+          "warm_observations": 20
+        }
+      },
+      "novel_held": 52,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "shift",
+      "seed": 89167,
+      "all_in_ns": {
+        "warm_flow": [
+          43956042,
+          42523833,
+          42837208,
+          45068583,
+          42840208
+        ],
+        "normalized_memo": [
+          44166792,
+          43915708,
+          42801917,
+          43978416,
+          43210750
+        ],
+        "pair_route_memo": [
+          41946750,
+          41423542,
+          41553625,
+          42196250,
+          42406334
+        ],
+        "weighted_forest": [
+          16549959,
+          16471792,
+          16499000,
+          17860750,
+          16389916
+        ],
+        "integer_basis": [
+          31575667,
+          32417042,
+          30659959,
+          31831333,
+          30880000
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 42840208,
+        "normalized_memo": 43915708,
+        "pair_route_memo": 41946750,
+        "weighted_forest": 16499000,
+        "integer_basis": 31575667
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 9,
+          "misses": 46,
+          "rebuilds": 0,
+          "warm_observations": 46
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 28,
+          "misses": 27,
+          "rebuilds": 0,
+          "warm_observations": 27
+        }
+      },
+      "novel_held": 53,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "unstructured",
+      "seed": 82101,
+      "all_in_ns": {
+        "warm_flow": [
+          22751083,
+          22903500,
+          24468917,
+          23550958,
+          23560584
+        ],
+        "normalized_memo": [
+          23673042,
+          23517584,
+          25902750,
+          24787833,
+          24531708
+        ],
+        "pair_route_memo": [
+          24950834,
+          25212875,
+          24575167,
+          25327541,
+          25848208
+        ],
+        "weighted_forest": [
+          14054334,
+          13977459,
+          13834125,
+          15845792,
+          14068291
+        ],
+        "integer_basis": [
+          24603250,
+          23364583,
+          23655500,
+          24967833,
+          24507167
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 23550958,
+        "normalized_memo": 24531708,
+        "pair_route_memo": 25212875,
+        "weighted_forest": 14054334,
+        "integer_basis": 24507167
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "pair_route_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "unstructured",
+      "seed": 83003,
+      "all_in_ns": {
+        "warm_flow": [
+          24940167,
+          25246125,
+          25575041,
+          24646083,
+          26156958
+        ],
+        "normalized_memo": [
+          25563250,
+          25807042,
+          25614125,
+          25167583,
+          26145833
+        ],
+        "pair_route_memo": [
+          26432708,
+          26339583,
+          27857167,
+          26443292,
+          27191708
+        ],
+        "weighted_forest": [
+          14381916,
+          14193791,
+          14072416,
+          15420875,
+          15304667
+        ],
+        "integer_basis": [
+          25493792,
+          25732584,
+          26135584,
+          26261375,
+          29006542
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 25246125,
+        "normalized_memo": 25614125,
+        "pair_route_memo": 26443292,
+        "weighted_forest": 14381916,
+        "integer_basis": 26135584
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "pair_route_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "unstructured",
+      "seed": 89167,
+      "all_in_ns": {
+        "warm_flow": [
+          24968083,
+          25237833,
+          24336750,
+          25352000,
+          24082416
+        ],
+        "normalized_memo": [
+          25379583,
+          26484791,
+          24729292,
+          24489708,
+          24516084
+        ],
+        "pair_route_memo": [
+          29335375,
+          26249625,
+          26112084,
+          25857791,
+          26473291
+        ],
+        "weighted_forest": [
+          14767625,
+          14918750,
+          14447000,
+          14523000,
+          14369333
+        ],
+        "integer_basis": [
+          25678625,
+          26767875,
+          26679833,
+          25909042,
+          24583334
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 24968083,
+        "normalized_memo": 24729292,
+        "pair_route_memo": 26249625,
+        "weighted_forest": 14523000,
+        "integer_basis": 25909042
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "pair_route_memo": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "weighted_forest": {
+          "hits": 55,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 0
+        },
+        "integer_basis": {
+          "hits": 0,
+          "misses": 55,
+          "rebuilds": 0,
+          "warm_observations": 55
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "pressure",
+      "seed": 82101,
+      "all_in_ns": {
+        "warm_flow": [
+          42470959,
+          41825083,
+          43370458,
+          41981792,
+          41929583
+        ],
+        "normalized_memo": [
+          42555084,
+          43249916,
+          43146667,
+          42826500,
+          43006084
+        ],
+        "pair_route_memo": [
+          37324334,
+          37069417,
+          37055083,
+          37074208,
+          37760500
+        ],
+        "weighted_forest": [
+          24859875,
+          25338250,
+          25217250,
+          25580500,
+          27489042
+        ],
+        "integer_basis": [
+          30481667,
+          31158000,
+          31363458,
+          31484083,
+          31046583
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 41981792,
+        "normalized_memo": 43006084,
+        "pair_route_memo": 37074208,
+        "weighted_forest": 25338250,
+        "integer_basis": 31158000
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 16,
+          "misses": 39,
+          "rebuilds": 0,
+          "warm_observations": 39
+        },
+        "weighted_forest": {
+          "hits": 41,
+          "misses": 14,
+          "rebuilds": 0,
+          "warm_observations": 14
+        },
+        "integer_basis": {
+          "hits": 26,
+          "misses": 29,
+          "rebuilds": 0,
+          "warm_observations": 29
+        }
+      },
+      "novel_held": 55,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "pressure",
+      "seed": 83003,
+      "all_in_ns": {
+        "warm_flow": [
+          43210334,
+          43327167,
+          42993166,
+          42157042,
+          43629375
+        ],
+        "normalized_memo": [
+          41925500,
+          42471667,
+          42143208,
+          41293042,
+          42856834
+        ],
+        "pair_route_memo": [
+          41870459,
+          41049250,
+          41600459,
+          42282042,
+          42196542
+        ],
+        "weighted_forest": [
+          27121458,
+          27155333,
+          26431792,
+          26656083,
+          27967542
+        ],
+        "integer_basis": [
+          32211917,
+          33014166,
+          31504625,
+          31370167,
+          33812916
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 43210334,
+        "normalized_memo": 42143208,
+        "pair_route_memo": 41870459,
+        "weighted_forest": 27121458,
+        "integer_basis": 32211917
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 3,
+          "misses": 52,
+          "rebuilds": 0,
+          "warm_observations": 52
+        },
+        "pair_route_memo": {
+          "hits": 10,
+          "misses": 45,
+          "rebuilds": 0,
+          "warm_observations": 45
+        },
+        "weighted_forest": {
+          "hits": 35,
+          "misses": 20,
+          "rebuilds": 0,
+          "warm_observations": 20
+        },
+        "integer_basis": {
+          "hits": 26,
+          "misses": 29,
+          "rebuilds": 0,
+          "warm_observations": 29
+        }
+      },
+      "novel_held": 50,
+      "graded_held_cells": 61380
+    },
+    {
+      "regime": "pressure",
+      "seed": 89167,
+      "all_in_ns": {
+        "warm_flow": [
+          43414417,
+          43839875,
+          45925542,
+          47306375,
+          44603167
+        ],
+        "normalized_memo": [
+          44013000,
+          44434083,
+          46792458,
+          45244500,
+          44517541
+        ],
+        "pair_route_memo": [
+          44829292,
+          44626458,
+          46821042,
+          45925708,
+          44784584
+        ],
+        "weighted_forest": [
+          29921416,
+          29339375,
+          29705584,
+          30806708,
+          29309417
+        ],
+        "integer_basis": [
+          33117292,
+          33872958,
+          33529792,
+          33848750,
+          33134167
+        ]
+      },
+      "all_in_median_ns": {
+        "warm_flow": 44603167,
+        "normalized_memo": 44517541,
+        "pair_route_memo": 44829292,
+        "weighted_forest": 29705584,
+        "integer_basis": 33529792
+      },
+      "outcomes": {
+        "warm_flow": {
+          "hits": 0,
+          "misses": 0,
+          "rebuilds": 0,
+          "warm_observations": 55
+        },
+        "normalized_memo": {
+          "hits": 1,
+          "misses": 54,
+          "rebuilds": 0,
+          "warm_observations": 54
+        },
+        "pair_route_memo": {
+          "hits": 4,
+          "misses": 51,
+          "rebuilds": 0,
+          "warm_observations": 51
+        },
+        "weighted_forest": {
+          "hits": 32,
+          "misses": 23,
+          "rebuilds": 0,
+          "warm_observations": 23
+        },
+        "integer_basis": {
+          "hits": 24,
+          "misses": 31,
+          "rebuilds": 0,
+          "warm_observations": 31
+        }
+      },
+      "novel_held": 53,
+      "graded_held_cells": 61380
+    }
+  ]
+}
