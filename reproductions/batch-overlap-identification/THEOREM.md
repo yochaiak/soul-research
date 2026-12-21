@@ -1,0 +1,33 @@
+# Exact bounded cell identification in one residual graph
+
+The input is a complete allowed support, current signed row and column margins, and nonnegative integral bounds on every cell. A feasibility algorithm constructs one integral realization `x` from those observations. The verifier checks that anchor's margins and bounds. Its values can differ from the underlying ledger. Reading the true cells directly supplies the target values. A proof receipt must be limited to one authorized evidence scope and revision. [Bounded overlap reproduction](https://github.com/yochaiak/soul-research/pull/19) · [Cycle 94](https://yochaiak.github.io/soul-research/studies/revision-overlap/index.html)
+
+For each oriented cell `e = u → v` with bounds `[L_e, U_e]`, make an arc `u → v` when `x_e < U_e` and an arc `v → u` when `x_e > L_e`. Capacities are the respective positive integral slacks. The arcs share a cell identity.
+
+## Directed variability
+
+The target can increase iff it has a forward arc and there is a path from `v` to `u` after deleting both arcs of the target. The reverse statement holds for a decrease. An alternate path and the chosen target arc form a residual cycle of positive integral capacity, so moving one unit preserves all margins and bounds. Conversely, subtracting `x` from any other feasible integral ledger gives a circulation using only the direction of each nonzero cell change. Its cycle decomposition contains a cycle through a changing target with no reverse mate of that target. Thus the feasibility of either one-unit move determines whether a target is fixed over every realization. [Max-flow/min-cut](https://doi.org/10.4153/CJM-1956-045-5)
+
+This puts pinned cells in the fixed class. A target with endpoints in distinct strongly connected components is fixed. A cell with one residual direction and endpoints in one strongly connected component is flexible. In that last case a simple return path exists, and the forward arc from the return destination to its start cannot occur on a simple return path.
+
+## Two residual directions
+
+Within the target's strongly connected component, forget arc direction and identify the two mate arcs of one cell as a single undirected edge. Retain identities for distinct cells. A two-direction target is fixed iff this undirected edge is a bridge.
+
+An undirected bridge prevents alternative directed paths in both directions. For the converse, delete the two target arcs within the original strongly connected component. If an alternative directed path links the endpoints in either direction, the target is flexible. Otherwise `u` and `v` belong to distinct components of the new condensation DAG, with neither component reaching the other. Every component in this DAG can be reached from one endpoint component and can reach one endpoint component, since restoring the two deleted arcs recovers the original strong connectivity. For a component other than those two, these endpoint components must be distinct by acyclicity, which would supply a forbidden path between the endpoint components. So the new condensation has exactly the two endpoint components and no arc connects them. The undirected edge is a bridge.
+
+Consequently one strongly connected component pass and one undirected bridge pass compute the singleton mask of every cell in `O(V+E)` time and space after feasibility. The mask is invariant across valid anchors because its semantic definition depends only on evidence. For every fixed cell the anchor's value is the exact count. Ambiguous cells require additional authorized evidence or abstention. This result classifies singleton intervals. The complete endpoints and individual move directions can still require directed analysis. SCCs and undirected bridges use standard depth-first algorithms. [Tarjan](https://doi.org/10.1137/0201010)
+
+## Conventional control and transfer
+
+An independent directed control computes strong bridges in each relevant component from standard forward and reverse dominators. An interior cell is fixed iff both directed mates are strong bridges. In a rooted flow graph the bridge into `w` is the unique incoming arc from outside its dominator subtree. A path from the root to such a tail can reach that tail before visiting `w`. Any path to `w` must first use one of these external incoming arcs. The two flow directions detect each loss of strong connectivity. The control implements simple-link Lengauer–Tarjan in both directions. [Lengauer and Tarjan](https://doi.org/10.1145/357062.357071) · [Italiano, Laura, and Santaroni](https://doi.org/10.1016/j.tcs.2011.11.011)
+
+A certificate can retain a synthetic anchor and the residual arc pattern. Across authorized revisions, an independently checked feasible anchor update within the same arc pattern preserves the entire singleton mask, including decisions for cell IDs that have never been queried. For example, with fixed support and bounds, route signed current margin deltas through a spanning forest of previously interior cells. Check the accounting of all declared margin changes and the strict integer slack on each touched cell. The submitted routing gives a feasible updated anchor and unchanged arcs. Compare with ordinary incremental flow maintenance that receives the same evidence. The preparation costs or a boundary-changing revision can eliminate the benefit.
+
+## Independent checks
+
+The callable literal oracle in `oracle_panel.py` enumerates worlds and obtains exact min/max values directly for all 70 held shapes, 2,435 observable margin vectors and 2,715 feasible anchors. Literal bounds and independent target-excluding reachability agree in 16,430 cell decisions, with 14,086 fixed and 2,344 flexible. Negative controls include a reciprocal pair with no valid target-changing circulation, a weak cycle crossing SCCs, a mixed SCC with only one available target-changing direction, a pinned cell inside an SCC, isolates, and balanced but infeasible evidence.
+
+The separately callable directed dominator baseline gives the same mask on every held anchor. Its internal flow-bridge outputs were also compared with literal arc-deletion reachability on 2,466 exhaustive rooted digraphs and 512 seeded rooted graphs with up to 30 vertices, yielding 45,854 checks.
+
+The forest test independently checks cancellation, a request crossing a one-way cell, disconnected components and an alternate cycle with feasible slack. Of 1,024 held feasible sign-preserving revisions, 766 use a verified tree route and 258 conservatively fall back. Every accepted route preserves the exact revised margins and all residual move directions.

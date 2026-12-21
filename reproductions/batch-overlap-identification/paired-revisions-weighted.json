@@ -1,0 +1,398 @@
+{
+  "blocks": 128,
+  "revisions": 45,
+  "panels": [
+    {
+      "seed": 61001,
+      "decisions_scored": 1080,
+      "planning_outcomes": {
+        "cold": {
+          "rebuilt": 45
+        },
+        "forest": {
+          "refused_InteriorForest": 11,
+          "rebuilt": 11,
+          "InteriorForest": 34
+        },
+        "weighted_forest": {
+          "refused_ReserveWeightedForest": 11,
+          "rebuilt": 11,
+          "ReserveWeightedForest": 34
+        },
+        "warm_flow": {
+          "refused_WarmRepair": 11,
+          "rebuilt": 11,
+          "WarmRepair": 34
+        },
+        "forest_then_warm_flow": {
+          "refused_InteriorForest": 11,
+          "refused_WarmRepair": 11,
+          "rebuilt": 11,
+          "InteriorForest": 34
+        },
+        "weighted_then_warm_flow": {
+          "refused_ReserveWeightedForest": 11,
+          "refused_WarmRepair": 11,
+          "rebuilt": 11,
+          "ReserveWeightedForest": 34
+        }
+      },
+      "orders": [
+        [
+          "forest_then_warm_flow",
+          "weighted_then_warm_flow",
+          "cold",
+          "warm_flow",
+          "weighted_forest",
+          "forest"
+        ],
+        [
+          "weighted_then_warm_flow",
+          "forest_then_warm_flow",
+          "cold",
+          "weighted_forest",
+          "warm_flow",
+          "forest"
+        ],
+        [
+          "warm_flow",
+          "cold",
+          "weighted_forest",
+          "weighted_then_warm_flow",
+          "forest_then_warm_flow",
+          "forest"
+        ],
+        [
+          "warm_flow",
+          "weighted_then_warm_flow",
+          "forest",
+          "forest_then_warm_flow",
+          "weighted_forest",
+          "cold"
+        ],
+        [
+          "forest_then_warm_flow",
+          "weighted_forest",
+          "cold",
+          "warm_flow",
+          "forest",
+          "weighted_then_warm_flow"
+        ]
+      ],
+      "lifetime_ns": {
+        "cold": [
+          475006458,
+          464283167,
+          476133833,
+          477937667,
+          477616083
+        ],
+        "forest": [
+          134219542,
+          133555958,
+          135927000,
+          135065583,
+          138615250
+        ],
+        "weighted_forest": [
+          137049041,
+          137216209,
+          141284459,
+          139696084,
+          137615792
+        ],
+        "warm_flow": [
+          135798083,
+          129966416,
+          140595500,
+          134740708,
+          133691417
+        ],
+        "forest_then_warm_flow": [
+          139660083,
+          140149791,
+          146401042,
+          144601792,
+          143484500
+        ],
+        "weighted_then_warm_flow": [
+          149619583,
+          145381042,
+          147428958,
+          155624250,
+          144742833
+        ]
+      },
+      "lifetime_median_ns": {
+        "cold": 476133833,
+        "forest": 135065583,
+        "weighted_forest": 137615792,
+        "warm_flow": 134740708,
+        "forest_then_warm_flow": 143484500,
+        "weighted_then_warm_flow": 147428958
+      }
+    },
+    {
+      "seed": 61021,
+      "decisions_scored": 1080,
+      "planning_outcomes": {
+        "cold": {
+          "rebuilt": 45
+        },
+        "forest": {
+          "InteriorForest": 31,
+          "refused_InteriorForest": 14,
+          "rebuilt": 14
+        },
+        "weighted_forest": {
+          "ReserveWeightedForest": 33,
+          "refused_ReserveWeightedForest": 12,
+          "rebuilt": 12
+        },
+        "warm_flow": {
+          "WarmRepair": 33,
+          "refused_WarmRepair": 12,
+          "rebuilt": 12
+        },
+        "forest_then_warm_flow": {
+          "InteriorForest": 31,
+          "refused_InteriorForest": 14,
+          "refused_WarmRepair": 12,
+          "rebuilt": 12,
+          "WarmRepair": 2
+        },
+        "weighted_then_warm_flow": {
+          "ReserveWeightedForest": 33,
+          "refused_ReserveWeightedForest": 12,
+          "refused_WarmRepair": 12,
+          "rebuilt": 12
+        }
+      },
+      "orders": [
+        [
+          "cold",
+          "weighted_then_warm_flow",
+          "weighted_forest",
+          "forest_then_warm_flow",
+          "forest",
+          "warm_flow"
+        ],
+        [
+          "forest",
+          "forest_then_warm_flow",
+          "weighted_then_warm_flow",
+          "cold",
+          "weighted_forest",
+          "warm_flow"
+        ],
+        [
+          "weighted_forest",
+          "cold",
+          "forest",
+          "weighted_then_warm_flow",
+          "warm_flow",
+          "forest_then_warm_flow"
+        ],
+        [
+          "weighted_forest",
+          "cold",
+          "forest",
+          "forest_then_warm_flow",
+          "warm_flow",
+          "weighted_then_warm_flow"
+        ],
+        [
+          "forest",
+          "forest_then_warm_flow",
+          "weighted_forest",
+          "cold",
+          "warm_flow",
+          "weighted_then_warm_flow"
+        ]
+      ],
+      "lifetime_ns": {
+        "cold": [
+          506551375,
+          517237667,
+          505936542,
+          515572250,
+          525841709
+        ],
+        "forest": [
+          176439125,
+          181840459,
+          180316333,
+          178411667,
+          178834375
+        ],
+        "weighted_forest": [
+          163138708,
+          160850625,
+          156513417,
+          158282375,
+          157673583
+        ],
+        "warm_flow": [
+          157254792,
+          155532334,
+          155840333,
+          155744792,
+          155893750
+        ],
+        "forest_then_warm_flow": [
+          163856625,
+          170546083,
+          169372375,
+          166324792,
+          162326083
+        ],
+        "weighted_then_warm_flow": [
+          173097250,
+          170272250,
+          168707959,
+          169887792,
+          176540125
+        ]
+      },
+      "lifetime_median_ns": {
+        "cold": 515572250,
+        "forest": 178834375,
+        "weighted_forest": 158282375,
+        "warm_flow": 155840333,
+        "forest_then_warm_flow": 166324792,
+        "weighted_then_warm_flow": 170272250
+      }
+    },
+    {
+      "seed": 61031,
+      "decisions_scored": 1080,
+      "planning_outcomes": {
+        "cold": {
+          "rebuilt": 45
+        },
+        "forest": {
+          "InteriorForest": 32,
+          "refused_InteriorForest": 13,
+          "rebuilt": 13
+        },
+        "weighted_forest": {
+          "ReserveWeightedForest": 34,
+          "refused_ReserveWeightedForest": 11,
+          "rebuilt": 11
+        },
+        "warm_flow": {
+          "WarmRepair": 34,
+          "refused_WarmRepair": 11,
+          "rebuilt": 11
+        },
+        "forest_then_warm_flow": {
+          "InteriorForest": 32,
+          "refused_InteriorForest": 13,
+          "refused_WarmRepair": 11,
+          "rebuilt": 11,
+          "WarmRepair": 2
+        },
+        "weighted_then_warm_flow": {
+          "ReserveWeightedForest": 34,
+          "refused_ReserveWeightedForest": 11,
+          "refused_WarmRepair": 11,
+          "rebuilt": 11
+        }
+      },
+      "orders": [
+        [
+          "weighted_forest",
+          "forest",
+          "warm_flow",
+          "weighted_then_warm_flow",
+          "cold",
+          "forest_then_warm_flow"
+        ],
+        [
+          "weighted_then_warm_flow",
+          "cold",
+          "forest_then_warm_flow",
+          "weighted_forest",
+          "forest",
+          "warm_flow"
+        ],
+        [
+          "cold",
+          "weighted_forest",
+          "weighted_then_warm_flow",
+          "forest_then_warm_flow",
+          "warm_flow",
+          "forest"
+        ],
+        [
+          "warm_flow",
+          "forest",
+          "forest_then_warm_flow",
+          "cold",
+          "weighted_forest",
+          "weighted_then_warm_flow"
+        ],
+        [
+          "forest_then_warm_flow",
+          "weighted_forest",
+          "forest",
+          "weighted_then_warm_flow",
+          "cold",
+          "warm_flow"
+        ]
+      ],
+      "lifetime_ns": {
+        "cold": [
+          483485500,
+          481504167,
+          473133916,
+          482706708,
+          483994916
+        ],
+        "forest": [
+          154692334,
+          154250292,
+          158621209,
+          155641666,
+          152560334
+        ],
+        "weighted_forest": [
+          134048917,
+          132989375,
+          140927542,
+          136116208,
+          139552292
+        ],
+        "warm_flow": [
+          129633917,
+          138273000,
+          133278917,
+          135798750,
+          136089750
+        ],
+        "forest_then_warm_flow": [
+          139421792,
+          140017333,
+          144038417,
+          142693625,
+          141081792
+        ],
+        "weighted_then_warm_flow": [
+          143844084,
+          148950250,
+          146959500,
+          142634084,
+          148483333
+        ]
+      },
+      "lifetime_median_ns": {
+        "cold": 482706708,
+        "forest": 154692334,
+        "weighted_forest": 136116208,
+        "warm_flow": 135798750,
+        "forest_then_warm_flow": 141081792,
+        "weighted_then_warm_flow": 146959500
+      }
+    }
+  ]
+}

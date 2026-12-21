@@ -1,0 +1,1728 @@
+{
+  "family": "lanes",
+  "panels": [
+    {
+      "acquisition_ns": [
+        289917,
+        249417,
+        246792,
+        245917,
+        243667,
+        242250,
+        247125
+      ],
+      "ambiguous": 64,
+      "blocks": 8,
+      "cells": 86,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 232000,
+        "scc_undirected_bridges": 103292,
+        "scc_weak_bridges_and_target_search": 219917
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          273417,
+          232000,
+          227584,
+          223875,
+          222667,
+          244833,
+          244500
+        ],
+        "scc_undirected_bridges": [
+          104750,
+          94042,
+          95500,
+          93625,
+          103292,
+          106333,
+          103708
+        ],
+        "scc_weak_bridges_and_target_search": [
+          371958,
+          219917,
+          213959,
+          211417,
+          201167,
+          231208,
+          234292
+        ]
+      },
+      "fixed": 22,
+      "full_median_ns": {
+        "scc_dominator_bridges": 503167,
+        "scc_undirected_bridges": 368000
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          531583,
+          523375,
+          527750,
+          479417,
+          503167,
+          498041,
+          499334
+        ],
+        "scc_undirected_bridges": [
+          341708,
+          386583,
+          386917,
+          351292,
+          354125,
+          368000,
+          369167
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "seed": 59841,
+      "vertices": 66,
+      "witness_differences_from_hidden_ledger": 48
+    },
+    {
+      "acquisition_ns": [
+        1420125,
+        1465833,
+        1432125,
+        1405584,
+        1399791,
+        1436250,
+        1402500
+      ],
+      "ambiguous": 256,
+      "blocks": 32,
+      "cells": 350,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 884250,
+        "scc_undirected_bridges": 411000,
+        "scc_weak_bridges_and_target_search": 2121333
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          1031750,
+          884250,
+          920792,
+          871667,
+          865042,
+          887333,
+          860208
+        ],
+        "scc_undirected_bridges": [
+          462125,
+          433459,
+          467250,
+          411000,
+          405417,
+          401750,
+          401208
+        ],
+        "scc_weak_bridges_and_target_search": [
+          2163458,
+          2081209,
+          2375416,
+          2121333,
+          2134917,
+          2080417,
+          2064250
+        ]
+      },
+      "fixed": 94,
+      "full_median_ns": {
+        "scc_dominator_bridges": 2338625,
+        "scc_undirected_bridges": 1838083
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          2274292,
+          2338625,
+          2289250,
+          2392625,
+          2363458,
+          2355000,
+          2281125
+        ],
+        "scc_undirected_bridges": [
+          1857083,
+          1786708,
+          1837375,
+          1882833,
+          1883125,
+          1838083,
+          1783416
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ]
+      ],
+      "seed": 59841,
+      "vertices": 258,
+      "witness_differences_from_hidden_ledger": 220
+    },
+    {
+      "acquisition_ns": [
+        9287875,
+        9214250,
+        9750792,
+        9295625,
+        9286583,
+        11755583,
+        9465125
+      ],
+      "ambiguous": 1024,
+      "blocks": 128,
+      "cells": 1406,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 4254209,
+        "scc_undirected_bridges": 2168250,
+        "scc_weak_bridges_and_target_search": 34251541
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          4597833,
+          4253125,
+          4139167,
+          4056083,
+          4254209,
+          4352875,
+          4339125
+        ],
+        "scc_undirected_bridges": [
+          2378542,
+          2250083,
+          2035291,
+          2305625,
+          2056166,
+          2168250,
+          2129333
+        ],
+        "scc_weak_bridges_and_target_search": [
+          34227041,
+          34251541,
+          34621500,
+          33272708,
+          35161167,
+          34209875,
+          34637375
+        ]
+      },
+      "fixed": 382,
+      "full_median_ns": {
+        "scc_dominator_bridges": 13770666,
+        "scc_undirected_bridges": 11402708
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          13486542,
+          13770666,
+          13520875,
+          13777292,
+          13925375,
+          13656917,
+          13921458
+        ],
+        "scc_undirected_bridges": [
+          11481875,
+          11365208,
+          11289333,
+          11561416,
+          11351334,
+          11402708,
+          11992708
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "seed": 59841,
+      "vertices": 1026,
+      "witness_differences_from_hidden_ledger": 816
+    },
+    {
+      "acquisition_ns": [
+        60971042,
+        60757375,
+        62072667,
+        59930583,
+        58053916,
+        61197250,
+        57814708
+      ],
+      "ambiguous": 4096,
+      "blocks": 512,
+      "cells": 5630,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 17903875,
+        "scc_undirected_bridges": 8413708,
+        "scc_weak_bridges_and_target_search": 536496167
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          18386834,
+          17879334,
+          17840625,
+          17903875,
+          20115959,
+          17165791,
+          18529458
+        ],
+        "scc_undirected_bridges": [
+          8413708,
+          8686916,
+          8043458,
+          8058667,
+          7962292,
+          8699333,
+          9656458
+        ],
+        "scc_weak_bridges_and_target_search": [
+          536496167,
+          529296959,
+          526851834,
+          548220458,
+          545472625,
+          532931292,
+          548347500
+        ]
+      },
+      "fixed": 1534,
+      "full_median_ns": {
+        "scc_dominator_bridges": 78077667,
+        "scc_undirected_bridges": 68204291
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          75429125,
+          79077916,
+          78683666,
+          78077667,
+          82049833,
+          76599000,
+          74908709
+        ],
+        "scc_undirected_bridges": [
+          66272417,
+          73103833,
+          76538250,
+          68204291,
+          69902166,
+          66083167,
+          67444125
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "seed": 59841,
+      "vertices": 4098,
+      "witness_differences_from_hidden_ledger": 3260
+    },
+    {
+      "acquisition_ns": [
+        253500,
+        239958,
+        236916,
+        251459,
+        241583,
+        233500,
+        234625
+      ],
+      "ambiguous": 64,
+      "blocks": 8,
+      "cells": 86,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 216459,
+        "scc_undirected_bridges": 93333,
+        "scc_weak_bridges_and_target_search": 202458
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          244833,
+          216459,
+          213000,
+          217584,
+          217375,
+          211834,
+          213250
+        ],
+        "scc_undirected_bridges": [
+          97958,
+          92333,
+          93333,
+          91042,
+          93583,
+          92834,
+          96500
+        ],
+        "scc_weak_bridges_and_target_search": [
+          228542,
+          206959,
+          202667,
+          202458,
+          195125,
+          196167,
+          195000
+        ]
+      },
+      "fixed": 22,
+      "full_median_ns": {
+        "scc_dominator_bridges": 452459,
+        "scc_undirected_bridges": 336834
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          470333,
+          462125,
+          452333,
+          450959,
+          453542,
+          452459,
+          450250
+        ],
+        "scc_undirected_bridges": [
+          346000,
+          340292,
+          333000,
+          345792,
+          335959,
+          336834,
+          335542
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "seed": 74297,
+      "vertices": 66,
+      "witness_differences_from_hidden_ledger": 52
+    },
+    {
+      "acquisition_ns": [
+        1424875,
+        1357333,
+        1359000,
+        1358958,
+        1360709,
+        1377458,
+        1356250
+      ],
+      "ambiguous": 256,
+      "blocks": 32,
+      "cells": 350,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 858083,
+        "scc_undirected_bridges": 393917,
+        "scc_weak_bridges_and_target_search": 1973792
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          878791,
+          850500,
+          855834,
+          844584,
+          894791,
+          859750,
+          858083
+        ],
+        "scc_undirected_bridges": [
+          394583,
+          393917,
+          399083,
+          385833,
+          379208,
+          403291,
+          386083
+        ],
+        "scc_weak_bridges_and_target_search": [
+          2081750,
+          1973792,
+          1959916,
+          1925125,
+          2049000,
+          2001458,
+          1947459
+        ]
+      },
+      "fixed": 94,
+      "full_median_ns": {
+        "scc_dominator_bridges": 2198042,
+        "scc_undirected_bridges": 1750875
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          2226875,
+          2214458,
+          2196083,
+          2198042,
+          2198000,
+          2203250,
+          2194542
+        ],
+        "scc_undirected_bridges": [
+          1757333,
+          1753709,
+          1745833,
+          1744125,
+          1750875,
+          1767959,
+          1747708
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ]
+      ],
+      "seed": 74297,
+      "vertices": 258,
+      "witness_differences_from_hidden_ledger": 192
+    },
+    {
+      "acquisition_ns": [
+        8308500,
+        8600125,
+        8413375,
+        8517042,
+        8367167,
+        8514000,
+        8453542
+      ],
+      "ambiguous": 1024,
+      "blocks": 128,
+      "cells": 1406,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 4315334,
+        "scc_undirected_bridges": 2091625,
+        "scc_weak_bridges_and_target_search": 32932875
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          4493750,
+          4315334,
+          4348375,
+          4212667,
+          4277958,
+          4314750,
+          4391208
+        ],
+        "scc_undirected_bridges": [
+          2114875,
+          2091625,
+          2003709,
+          2267125,
+          2268792,
+          2047583,
+          2010417
+        ],
+        "scc_weak_bridges_and_target_search": [
+          32715375,
+          32932875,
+          32765458,
+          38206125,
+          34482375,
+          34541375,
+          32745709
+        ]
+      },
+      "fixed": 382,
+      "full_median_ns": {
+        "scc_dominator_bridges": 13008458,
+        "scc_undirected_bridges": 10868917
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          13134000,
+          13084250,
+          12976417,
+          13008458,
+          12713292,
+          15170417,
+          12833625
+        ],
+        "scc_undirected_bridges": [
+          10609292,
+          10735708,
+          10868917,
+          10965875,
+          10585667,
+          11281125,
+          11462625
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "seed": 74297,
+      "vertices": 1026,
+      "witness_differences_from_hidden_ledger": 808
+    },
+    {
+      "acquisition_ns": [
+        57674917,
+        58885083,
+        57899792,
+        59553833,
+        58539625,
+        58374875,
+        56450750
+      ],
+      "ambiguous": 4096,
+      "blocks": 512,
+      "cells": 5630,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 18544125,
+        "scc_undirected_bridges": 8632708,
+        "scc_weak_bridges_and_target_search": 522304458
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          18268791,
+          19211583,
+          18544125,
+          21426084,
+          18157542,
+          17759375,
+          19208292
+        ],
+        "scc_undirected_bridges": [
+          11403208,
+          8398291,
+          8632708,
+          9180750,
+          8287125,
+          10205708,
+          8296875
+        ],
+        "scc_weak_bridges_and_target_search": [
+          520532209,
+          522304458,
+          522608167,
+          531095292,
+          516603750,
+          523460042,
+          515675250
+        ]
+      },
+      "fixed": 1534,
+      "full_median_ns": {
+        "scc_dominator_bridges": 79253041,
+        "scc_undirected_bridges": 65072875
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          83981208,
+          75982792,
+          79253041,
+          83635250,
+          76062834,
+          79843542,
+          74592959
+        ],
+        "scc_undirected_bridges": [
+          64468250,
+          63275916,
+          65072875,
+          64585916,
+          67361542,
+          67468500,
+          68191959
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "seed": 74297,
+      "vertices": 4098,
+      "witness_differences_from_hidden_ledger": 3184
+    },
+    {
+      "acquisition_ns": [
+        265000,
+        254083,
+        251750,
+        250917,
+        260708,
+        281208,
+        266584
+      ],
+      "ambiguous": 64,
+      "blocks": 8,
+      "cells": 86,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 208291,
+        "scc_undirected_bridges": 93250,
+        "scc_weak_bridges_and_target_search": 210167
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          232709,
+          215208,
+          209917,
+          208125,
+          208291,
+          205709,
+          205667
+        ],
+        "scc_undirected_bridges": [
+          94667,
+          94000,
+          93875,
+          93250,
+          92917,
+          88500,
+          93041
+        ],
+        "scc_weak_bridges_and_target_search": [
+          231667,
+          210917,
+          210167,
+          208375,
+          208000,
+          210125,
+          213875
+        ]
+      },
+      "fixed": 22,
+      "full_median_ns": {
+        "scc_dominator_bridges": 463334,
+        "scc_undirected_bridges": 351208
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          467084,
+          463458,
+          463250,
+          463334,
+          462375,
+          463500,
+          462333
+        ],
+        "scc_undirected_bridges": [
+          350667,
+          350875,
+          351250,
+          350000,
+          353250,
+          351917,
+          351208
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ]
+      ],
+      "seed": 80101,
+      "vertices": 66,
+      "witness_differences_from_hidden_ledger": 56
+    },
+    {
+      "acquisition_ns": [
+        2545584,
+        1319958,
+        1230833,
+        1217958,
+        1390958,
+        1239708,
+        1239750
+      ],
+      "ambiguous": 256,
+      "blocks": 32,
+      "cells": 350,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 860792,
+        "scc_undirected_bridges": 390792,
+        "scc_weak_bridges_and_target_search": 2002500
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          880875,
+          857000,
+          860792,
+          837500,
+          842083,
+          966875,
+          931833
+        ],
+        "scc_undirected_bridges": [
+          460125,
+          388916,
+          397583,
+          378500,
+          382375,
+          390792,
+          399750
+        ],
+        "scc_weak_bridges_and_target_search": [
+          2050666,
+          2018125,
+          1997208,
+          2002500,
+          1961958,
+          1958542,
+          2066208
+        ]
+      },
+      "fixed": 94,
+      "full_median_ns": {
+        "scc_dominator_bridges": 2175208,
+        "scc_undirected_bridges": 1683292
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          2324916,
+          2166584,
+          2350125,
+          2175208,
+          2088125,
+          2101875,
+          2206584
+        ],
+        "scc_undirected_bridges": [
+          1782416,
+          1815083,
+          1741459,
+          1626458,
+          1618000,
+          1607834,
+          1683292
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "seed": 80101,
+      "vertices": 258,
+      "witness_differences_from_hidden_ledger": 200
+    },
+    {
+      "acquisition_ns": [
+        8603750,
+        8741959,
+        9255500,
+        9007500,
+        8828417,
+        8743750,
+        8813459
+      ],
+      "ambiguous": 1024,
+      "blocks": 128,
+      "cells": 1406,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 4222666,
+        "scc_undirected_bridges": 2122042,
+        "scc_weak_bridges_and_target_search": 33032125
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          4514167,
+          4144959,
+          4178166,
+          4222666,
+          4180375,
+          4281708,
+          4272083
+        ],
+        "scc_undirected_bridges": [
+          2197084,
+          1986625,
+          2318666,
+          2000459,
+          2122042,
+          2292875,
+          2112917
+        ],
+        "scc_weak_bridges_and_target_search": [
+          33517791,
+          32825291,
+          33032125,
+          32904292,
+          32759166,
+          34392250,
+          33560875
+        ]
+      },
+      "fixed": 382,
+      "full_median_ns": {
+        "scc_dominator_bridges": 13167584,
+        "scc_undirected_bridges": 10784542
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          14439042,
+          12778750,
+          13560000,
+          12943542,
+          13136625,
+          13778959,
+          13167584
+        ],
+        "scc_undirected_bridges": [
+          10661166,
+          10784542,
+          10895459,
+          10781583,
+          10743084,
+          10960041,
+          10851042
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ]
+      ],
+      "seed": 80101,
+      "vertices": 1026,
+      "witness_differences_from_hidden_ledger": 796
+    },
+    {
+      "acquisition_ns": [
+        54439375,
+        54154625,
+        53060708,
+        52753750,
+        53019750,
+        51219666,
+        54137833
+      ],
+      "ambiguous": 4096,
+      "blocks": 512,
+      "cells": 5630,
+      "classification_median_ns": {
+        "scc_dominator_bridges": 19747125,
+        "scc_undirected_bridges": 8528791,
+        "scc_weak_bridges_and_target_search": 535085250
+      },
+      "classification_ns": {
+        "scc_dominator_bridges": [
+          20637208,
+          20579833,
+          18566625,
+          18497833,
+          20930917,
+          17860833,
+          19747125
+        ],
+        "scc_undirected_bridges": [
+          8160500,
+          9693000,
+          8789209,
+          11041208,
+          8528791,
+          7970041,
+          8254541
+        ],
+        "scc_weak_bridges_and_target_search": [
+          521489042,
+          513534500,
+          541700750,
+          547288500,
+          535085250,
+          527247125,
+          537389416
+        ]
+      },
+      "fixed": 1534,
+      "full_median_ns": {
+        "scc_dominator_bridges": 72316458,
+        "scc_undirected_bridges": 60897041
+      },
+      "full_ns": {
+        "scc_dominator_bridges": [
+          71875708,
+          72316458,
+          71887833,
+          72931500,
+          75356917,
+          70612584,
+          72921583
+        ],
+        "scc_undirected_bridges": [
+          60897041,
+          59631750,
+          60712625,
+          62804333,
+          66369667,
+          61447375,
+          60251834
+        ]
+      },
+      "full_orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ]
+      ],
+      "orders": [
+        [
+          "scc_dominator_bridges",
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges",
+          "scc_undirected_bridges"
+        ],
+        [
+          "scc_weak_bridges_and_target_search",
+          "scc_undirected_bridges",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_weak_bridges_and_target_search",
+          "scc_dominator_bridges"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ],
+        [
+          "scc_undirected_bridges",
+          "scc_dominator_bridges",
+          "scc_weak_bridges_and_target_search"
+        ]
+      ],
+      "seed": 80101,
+      "vertices": 4098,
+      "witness_differences_from_hidden_ledger": 3148
+    }
+  ],
+  "platform": "Darwin-25.2.0-arm64-64bit",
+  "python": "3.14.6",
+  "seeds": [
+    59841,
+    74297,
+    80101
+  ]
+}

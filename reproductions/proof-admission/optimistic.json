@@ -1,0 +1,831 @@
+{
+  "protocol_sha256": "25d4bcf5d9ccfcac7bb8d055d7d610aef2eb301377afe1d468514b17212ac19b",
+  "benchmark_sha256": "84a83c301df1ab761b51004badb5052a53104ecfb8d6ee207ca5e33546e6ae63",
+  "controls": {
+    "64": {
+      "single_cold_receipt_then_proof": 1398,
+      "single_direct": 224,
+      "current_maintained_counter": 26,
+      "oracle_repeat_exact_index_cache": {
+        "1": 224,
+        "2": 250,
+        "5": 328,
+        "8": 406
+      },
+      "cold_proof_repeating_without_answer_cache": {
+        "1": 1398,
+        "2": 1437,
+        "5": 1554,
+        "8": 1671
+      }
+    },
+    "4096": {
+      "single_cold_receipt_then_proof": 59211,
+      "single_direct": 12320,
+      "current_maintained_counter": 26,
+      "oracle_repeat_exact_index_cache": {
+        "1": 12320,
+        "2": 12346,
+        "5": 12424,
+        "8": 12502
+      },
+      "cold_proof_repeating_without_answer_cache": {
+        "1": 59211,
+        "2": 59250,
+        "5": 59367,
+        "8": 59484
+      }
+    },
+    "16384": {
+      "single_cold_receipt_then_proof": 231003,
+      "single_direct": 49184,
+      "current_maintained_counter": 26,
+      "oracle_repeat_exact_index_cache": {
+        "1": 49184,
+        "2": 49210,
+        "5": 49288,
+        "8": 49366
+      },
+      "cold_proof_repeating_without_answer_cache": {
+        "1": 231003,
+        "2": 231042,
+        "5": 231159,
+        "8": 231276
+      }
+    }
+  },
+  "host_operation_weight": 0,
+  "migration_charge": 0,
+  "selected_conventional": "discount_02",
+  "calibration_total": {
+    "always": 33919758,
+    "global_beta": 33904277,
+    "context_beta": 33836697,
+    "discount_02": 33818179,
+    "discount_08": 33858174,
+    "discount_25": 34007302,
+    "discount_50": 34820419
+  },
+  "held": {
+    "stable": {
+      "direct": {
+        "mean_work_per_request": 686.937,
+        "percent_saving_vs_selected_mean": -18.329,
+        "paired_90pct_interval": [
+          -20.15,
+          -16.155
+        ],
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24729723
+        }
+      },
+      "always": {
+        "mean_work_per_request": 586.999,
+        "percent_saving_vs_selected_mean": -0.646,
+        "paired_90pct_interval": [
+          -0.698,
+          -0.586
+        ],
+        "total_attempts": 34230,
+        "successful_attempts": 6096,
+        "refused_receipts": {
+          "loosened": 18403,
+          "stale": 4188,
+          "crossing": 5543
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 1693,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21077034
+        }
+      },
+      "discount_02": {
+        "mean_work_per_request": 583.323,
+        "percent_saving_vs_selected_mean": 0.0,
+        "paired_90pct_interval": [
+          0.0,
+          0.0
+        ],
+        "total_attempts": 19374,
+        "successful_attempts": 5601,
+        "refused_receipts": {
+          "loosened": 9015,
+          "stale": 2092,
+          "crossing": 2666
+        },
+        "exploratory_attempts": 387,
+        "max_prefix_extra_work_vs_index": 1682,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 20944699
+        }
+      },
+      "portfolio": {
+        "mean_work_per_request": 586.897,
+        "percent_saving_vs_selected_mean": -0.641,
+        "paired_90pct_interval": [
+          -0.753,
+          -0.54
+        ],
+        "total_attempts": 13161,
+        "successful_attempts": 4478,
+        "refused_receipts": {
+          "loosened": 5703,
+          "stale": 1282,
+          "crossing": 1698
+        },
+        "exploratory_attempts": 547,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21073366
+        }
+      },
+      "guarded_portfolio": {
+        "mean_work_per_request": 586.897,
+        "percent_saving_vs_selected_mean": -0.641,
+        "paired_90pct_interval": [
+          -0.753,
+          -0.54
+        ],
+        "total_attempts": 13161,
+        "successful_attempts": 4478,
+        "refused_receipts": {
+          "loosened": 5703,
+          "stale": 1282,
+          "crossing": 1698
+        },
+        "exploratory_attempts": 547,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21073366
+        }
+      },
+      "oracle": {
+        "mean_work_per_request": 573.29,
+        "percent_saving_vs_selected_mean": 1.738,
+        "paired_90pct_interval": [
+          1.68,
+          1.793
+        ],
+        "total_attempts": 6096,
+        "successful_attempts": 6096,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 20638443
+        }
+      }
+    },
+    "reverse": {
+      "direct": {
+        "mean_work_per_request": 685.366,
+        "percent_saving_vs_selected_mean": -16.7,
+        "paired_90pct_interval": [
+          -18.475,
+          -14.788
+        ],
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24673176
+        }
+      },
+      "always": {
+        "mean_work_per_request": 587.835,
+        "percent_saving_vs_selected_mean": 0.373,
+        "paired_90pct_interval": [
+          0.23,
+          0.501
+        ],
+        "total_attempts": 34234,
+        "successful_attempts": 5964,
+        "refused_receipts": {
+          "loosened": 18456,
+          "stale": 4224,
+          "crossing": 5590
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 1693,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21107152
+        }
+      },
+      "discount_02": {
+        "mean_work_per_request": 589.969,
+        "percent_saving_vs_selected_mean": 0.0,
+        "paired_90pct_interval": [
+          0.0,
+          0.0
+        ],
+        "total_attempts": 20470,
+        "successful_attempts": 4511,
+        "refused_receipts": {
+          "loosened": 10399,
+          "stale": 2406,
+          "crossing": 3154
+        },
+        "exploratory_attempts": 333,
+        "max_prefix_extra_work_vs_index": 1682,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21183970
+        }
+      },
+      "portfolio": {
+        "mean_work_per_request": 590.819,
+        "percent_saving_vs_selected_mean": -0.159,
+        "paired_90pct_interval": [
+          -0.265,
+          -0.048
+        ],
+        "total_attempts": 11832,
+        "successful_attempts": 3686,
+        "refused_receipts": {
+          "loosened": 5258,
+          "stale": 1220,
+          "crossing": 1668
+        },
+        "exploratory_attempts": 535,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21214568
+        }
+      },
+      "guarded_portfolio": {
+        "mean_work_per_request": 590.819,
+        "percent_saving_vs_selected_mean": -0.159,
+        "paired_90pct_interval": [
+          -0.265,
+          -0.048
+        ],
+        "total_attempts": 11832,
+        "successful_attempts": 3686,
+        "refused_receipts": {
+          "loosened": 5258,
+          "stale": 1220,
+          "crossing": 1668
+        },
+        "exploratory_attempts": 535,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21214568
+        }
+      },
+      "oracle": {
+        "mean_work_per_request": 574.078,
+        "percent_saving_vs_selected_mean": 2.755,
+        "paired_90pct_interval": [
+          2.558,
+          2.928
+        ],
+        "total_attempts": 5964,
+        "successful_attempts": 5964,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 20666796
+        }
+      }
+    },
+    "pulsed": {
+      "direct": {
+        "mean_work_per_request": 683.634,
+        "percent_saving_vs_selected_mean": -15.121,
+        "paired_90pct_interval": [
+          -16.587,
+          -13.471
+        ],
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24610833
+        }
+      },
+      "always": {
+        "mean_work_per_request": 590.908,
+        "percent_saving_vs_selected_mean": 0.776,
+        "paired_90pct_interval": [
+          0.684,
+          0.894
+        ],
+        "total_attempts": 34242,
+        "successful_attempts": 5586,
+        "refused_receipts": {
+          "loosened": 18727,
+          "stale": 4247,
+          "crossing": 5682
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 1693,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21217760
+        }
+      },
+      "discount_02": {
+        "mean_work_per_request": 595.486,
+        "percent_saving_vs_selected_mean": 0.0,
+        "paired_90pct_interval": [
+          0.0,
+          0.0
+        ],
+        "total_attempts": 21454,
+        "successful_attempts": 3771,
+        "refused_receipts": {
+          "loosened": 11567,
+          "stale": 2635,
+          "crossing": 3481
+        },
+        "exploratory_attempts": 324,
+        "max_prefix_extra_work_vs_index": 1682,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21382589
+        }
+      },
+      "portfolio": {
+        "mean_work_per_request": 599.139,
+        "percent_saving_vs_selected_mean": -0.635,
+        "paired_90pct_interval": [
+          -0.752,
+          -0.51
+        ],
+        "total_attempts": 9525,
+        "successful_attempts": 2188,
+        "refused_receipts": {
+          "loosened": 4789,
+          "stale": 1085,
+          "crossing": 1463
+        },
+        "exploratory_attempts": 616,
+        "max_prefix_extra_work_vs_index": 1627,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21514082
+        }
+      },
+      "guarded_portfolio": {
+        "mean_work_per_request": 599.139,
+        "percent_saving_vs_selected_mean": -0.635,
+        "paired_90pct_interval": [
+          -0.752,
+          -0.51
+        ],
+        "total_attempts": 9525,
+        "successful_attempts": 2188,
+        "refused_receipts": {
+          "loosened": 4789,
+          "stale": 1085,
+          "crossing": 1463
+        },
+        "exploratory_attempts": 616,
+        "max_prefix_extra_work_vs_index": 1627,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 21514082
+        }
+      },
+      "oracle": {
+        "mean_work_per_request": 576.976,
+        "percent_saving_vs_selected_mean": 3.144,
+        "paired_90pct_interval": [
+          3.012,
+          3.291
+        ],
+        "total_attempts": 5586,
+        "successful_attempts": 5586,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 20771151
+        }
+      }
+    },
+    "adverse": {
+      "direct": {
+        "mean_work_per_request": 680.269,
+        "percent_saving_vs_selected_mean": -0.878,
+        "paired_90pct_interval": [
+          -1.365,
+          -0.424
+        ],
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24489666
+        }
+      },
+      "always": {
+        "mean_work_per_request": 683.046,
+        "percent_saving_vs_selected_mean": -1.29,
+        "paired_90pct_interval": [
+          -1.331,
+          -1.25
+        ],
+        "total_attempts": 34237,
+        "successful_attempts": 869,
+        "refused_receipts": {
+          "loosened": 21839,
+          "stale": 4957,
+          "crossing": 6572
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 12083,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24534722
+        }
+      },
+      "discount_02": {
+        "mean_work_per_request": 674.4,
+        "percent_saving_vs_selected_mean": 0.0,
+        "paired_90pct_interval": [
+          0.0,
+          0.0
+        ],
+        "total_attempts": 5269,
+        "successful_attempts": 170,
+        "refused_receipts": {
+          "loosened": 3366,
+          "stale": 757,
+          "crossing": 976
+        },
+        "exploratory_attempts": 727,
+        "max_prefix_extra_work_vs_index": 3073,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24223490
+        }
+      },
+      "portfolio": {
+        "mean_work_per_request": 673.877,
+        "percent_saving_vs_selected_mean": 0.078,
+        "paired_90pct_interval": [
+          0.065,
+          0.09
+        ],
+        "total_attempts": 2755,
+        "successful_attempts": 68,
+        "refused_receipts": {
+          "loosened": 1776,
+          "stale": 396,
+          "crossing": 515
+        },
+        "exploratory_attempts": 796,
+        "max_prefix_extra_work_vs_index": 2432,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24204652
+        }
+      },
+      "guarded_portfolio": {
+        "mean_work_per_request": 673.874,
+        "percent_saving_vs_selected_mean": 0.079,
+        "paired_90pct_interval": [
+          0.066,
+          0.09
+        ],
+        "total_attempts": 2734,
+        "successful_attempts": 67,
+        "refused_receipts": {
+          "loosened": 1765,
+          "stale": 391,
+          "crossing": 511
+        },
+        "exploratory_attempts": 790,
+        "max_prefix_extra_work_vs_index": 2404,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24204548
+        }
+      },
+      "oracle": {
+        "mean_work_per_request": 667.067,
+        "percent_saving_vs_selected_mean": 1.098,
+        "paired_90pct_interval": [
+          1.06,
+          1.144
+        ],
+        "total_attempts": 869,
+        "successful_attempts": 869,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24014405
+        }
+      }
+    },
+    "blind_drift": {
+      "direct": {
+        "mean_work_per_request": 685.343,
+        "percent_saving_vs_selected_mean": -9.697,
+        "paired_90pct_interval": [
+          -10.732,
+          -8.386
+        ],
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 24672348
+        }
+      },
+      "always": {
+        "mean_work_per_request": 629.297,
+        "percent_saving_vs_selected_mean": -0.413,
+        "paired_90pct_interval": [
+          -0.48,
+          -0.334
+        ],
+        "total_attempts": 34220,
+        "successful_attempts": 3769,
+        "refused_receipts": {
+          "loosened": 19999,
+          "stale": 4561,
+          "crossing": 5891
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 3719,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 22599774
+        }
+      },
+      "discount_02": {
+        "mean_work_per_request": 626.731,
+        "percent_saving_vs_selected_mean": 0.0,
+        "paired_90pct_interval": [
+          0.0,
+          0.0
+        ],
+        "total_attempts": 14916,
+        "successful_attempts": 2727,
+        "refused_receipts": {
+          "loosened": 7999,
+          "stale": 1822,
+          "crossing": 2368
+        },
+        "exploratory_attempts": 497,
+        "max_prefix_extra_work_vs_index": 1682,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 22507402
+        }
+      },
+      "portfolio": {
+        "mean_work_per_request": 627.003,
+        "percent_saving_vs_selected_mean": -0.052,
+        "paired_90pct_interval": [
+          -0.125,
+          0.018
+        ],
+        "total_attempts": 8077,
+        "successful_attempts": 2147,
+        "refused_receipts": {
+          "loosened": 3907,
+          "stale": 865,
+          "crossing": 1158
+        },
+        "exploratory_attempts": 659,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 22517198
+        }
+      },
+      "guarded_portfolio": {
+        "mean_work_per_request": 627.003,
+        "percent_saving_vs_selected_mean": -0.052,
+        "paired_90pct_interval": [
+          -0.125,
+          0.018
+        ],
+        "total_attempts": 8077,
+        "successful_attempts": 2147,
+        "refused_receipts": {
+          "loosened": 3907,
+          "stale": 865,
+          "crossing": 1158
+        },
+        "exploratory_attempts": 659,
+        "max_prefix_extra_work_vs_index": 1599,
+        "cost_components": {
+          "setup": 54360,
+          "retention": 560,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 22517198
+        }
+      },
+      "oracle": {
+        "mean_work_per_request": 614.567,
+        "percent_saving_vs_selected_mean": 1.969,
+        "paired_90pct_interval": [
+          1.881,
+          2.071
+        ],
+        "total_attempts": 3769,
+        "successful_attempts": 3769,
+        "refused_receipts": {
+          "loosened": 0,
+          "stale": 0,
+          "crossing": 0
+        },
+        "exploratory_attempts": 0,
+        "max_prefix_extra_work_vs_index": 0,
+        "cost_components": {
+          "setup": 0,
+          "retention": 0,
+          "forecast_and_guard": 0,
+          "learning": 0,
+          "migration": 0,
+          "actual_query": 22124395
+        }
+      }
+    }
+  }
+}
