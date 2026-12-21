@@ -1,0 +1,4 @@
+144 first-sign cases agree on deterministic and rational-grid robust policy optima.
+C80 without labels gives zero robust value; one exact targeted timely aggregate certifies 5/4096.
+Trusted timely latest-state counts still leave missed payoff after raw first - in [-13/64,7/64].
+The separate timely and missed minima can disagree with the exact joint adverse fill.

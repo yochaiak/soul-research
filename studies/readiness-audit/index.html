@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Which evidence changes the decision? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-81">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 81</p>
+    <h1 id="title">Which evidence changes the decision?</h1>
+    <p class="intro-copy">The same deadline counts can hide different outcomes. This model shows which hidden-state labels certify a decision and which uncertainty remains after every timely read is labeled.</p>
+  </section>
+
+  <section class="workbench" aria-label="Deadline audit experiment">
+    <section class="source" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Set the available evidence</h2>
+      <p class="hint">The source distribution is known. Every option keeps the counts of delivered and missed reads fixed.</p>
+      <fieldset id="evidence" disabled>
+        <legend class="visually-hidden">Trusted evidence in addition to the source distribution</legend>
+        <label class="option"><input type="radio" name="labels" value="counts" checked><span><strong>Deadline counts</strong><small>Keep the hidden states unobserved.</small></span></label>
+        <label class="option"><input type="radio" name="labels" value="targeted"><span><strong>Labels for two timely negatives</strong><small>Reveal the latest-state count in that one group.</small></span></label>
+        <label class="option"><input type="radio" name="labels" value="all"><span><strong>Labels for all timely reads</strong><small>Reveal the latest-state count in every timely group.</small></span></label>
+      </fieldset>
+      <a class="previous" href="../timely-identification/index.html">See the two laws behind the same counts</a>
+    </section>
+
+    <section class="work" aria-labelledby="decision-title" aria-live="polite">
+      <h2 id="decision-title">What the evidence guarantees</h2>
+      <div class="payoff">
+        <span>Best guaranteed net payoff</span>
+        <strong id="value">0</strong>
+        <span>Reward units per offered episode</span>
+      </div>
+      <p id="policy" class="event">Abstain.</p>
+      <p id="reason">The counts admit a deadline law under which a second read has no value.</p>
+      <dl class="conditions">
+        <div><dt>Possible payoff from acting on misses after a first negative</dt><dd id="miss-value">[−19/32, 1/2]</dd></div>
+      </dl>
+      <p class="hint">The interval reports signed reward per offered episode before the attempt fee. A timely action uses the latest state. An action on a miss uses the first state.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="math-title">
+    <h2 id="math-title">Why one aggregate is enough here</h2>
+    <p>Acting earns +2 for a negative state and −3 otherwise. Buying a second read costs 1/128, even if it misses. The targeted policy buys after a first negative and acts only after a second timely negative. It is profitable when the mass of those episodes with a confirmed negative latest state exceeds 314/4096. The trusted value in this example is 315/4096.</p>
+    <p>The margin in the targeted group is 1/518 in conditional probability. The aggregate represents a population quantity. A fixed audit using only independent labels from this group needs at least 339,301 labels to distinguish the stated profitable law from the break-even law with both error probabilities at most 5%. The bound assumes the other counts and source masses are known exactly.</p>
+    <p>For each observed group, the worst admissible deadline law fills its timely mass starting with the hidden outcomes that pay the least under the chosen policy. The same allocation determines the missed outcomes. An equally informed conventional algorithm attains the guarantee. With equal two-state payoff spans and independently constrained groups, it needs at most four local evaluations per timely group. The review gives a case where unequal spans make a randomized rule strictly better. The model makes no application speed or accuracy claim.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the result</h2>
+    <p><a href="proof.md" download>Download the mathematical derivation and assumptions</a>.</p>
+    <p>Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS replay.py | diff -u check.txt -</code> for the exact checks.</p>
+    <p>Download the <a href="review.md" download>independent derivation</a>, <a href="independent.py" download>independent replay</a> and its <a href="independent.txt" download>expected output</a> to check the conventional baseline and a case where randomization helps.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

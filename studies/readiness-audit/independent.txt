@@ -1,0 +1,5 @@
+30,375 exact allocation comparisons match the common-threshold payoffs.
+Cycle 80 counts give robust zero; the exact timely aggregate certifies 5/4096.
+Complete timely labels still leave missed payoff in [-13/64, 7/64] after raw first minus.
+Unequal-span control gives randomized value 1/8 versus deterministic zero.
+At least 339,301 iid targeted labels are needed for both errors at most 5%.
