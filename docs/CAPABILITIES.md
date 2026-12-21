@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 32 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 33 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 33 · How much does it cost to remember a calculation? | Outside the portable API | [Recorded comparison](../cycle-33.html) · [Data](../catalog/cycle33.json) | No product claim |
 | Cycle 32 · Can fewer steps take more time? | Outside the portable API | [Recorded comparison](../cycle-32.html) · [Data](../catalog/cycle32.json) | No product claim |
 | Cycle 31 · Can a changing material predict what comes next? | Outside the portable API | [Recorded comparison](../cycle-31.html) · [Data](../catalog/cycle31.json) | No product claim |
 | Cycle 30 · When is a shortcut worth keeping? | Outside the portable API | [Recorded comparison](../cycle-30.html) · [Data](../catalog/cycle30.json) | No product claim |
@@ -43,6 +44,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 33
+
+**[How much does it cost to remember a calculation?](../cycle-33.html)** A compact record kept all 16 plans that the old storage limit had excluded. It roughly halved the CPU time spent managing plans compared with storing full graphs under that limit. Planning from the current request alone still took less time in both groups.
+
+In the first group, keeping full graphs under the old limit took 72.651 ms of CPU time. A compact record took 35.635 ms. The fastest method using only current requests took 25.660 ms. Reuse would need to save more than 9.975 ms in arithmetic just to cover that last gap.
+
+The savings on complete calculations were projections. They assumed arithmetic time fell in proportion to the number of steps removed and ignored increases. Even then, estimated savings of 0.602% and 1.045% missed the required 5% in both groups. Cycle 32’s measured result stands.
+
+The CPU measurements cover plan management. The storage figures estimate the size of the retained structures. A separate Cycle 32 probability model found that reinforcing a common color helped under fixed conditions but hurt when the favored color switched. A Cycle 33 analysis of the same model found that the reactive rule changed more selectively but achieved lower long-run accuracy at higher modeled cost under slow switching. Neither calculation used fresh random trials. [Cycle 32 analytic supplement](../cycle-33.html#memory32)
+
+These studies concern research prototypes. The released Engine and its interface are unchanged.
 
 ## Cycle 32
 

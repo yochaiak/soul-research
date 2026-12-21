@@ -1,0 +1,814 @@
+{
+  "id": 33,
+  "date": "2026-12-21",
+  "question": "How much does it cost to remember a calculation?",
+  "status": "Recorded · cheaper storage and planning, no demonstrated saving on complete calculations",
+  "scope": "Two groups of 16 histories from Cycle 32. This study timed the work of keeping and choosing plans. It did not execute the new plans on fresh numbers.",
+  "finding": "A compact record kept all 16 plans that the old storage limit had excluded. It roughly halved the CPU time spent managing plans compared with storing full graphs under that limit. Planning from the current request alone still took less time in both groups.",
+  "example": "In the first group, keeping full graphs under the old limit took 72.651 ms of CPU time. A compact record took 35.635 ms. The fastest method using only current requests took 25.660 ms. Reuse would need to save more than 9.975 ms in arithmetic just to cover that last gap.",
+  "method": "The researchers supplied the arithmetic rules and ways to reconstruct steps. Earlier calculations supplied the successful plans and verified pairs of steps. The compact method kept enough information to reconstruct a needed step on demand. It had no access to previous numerical answers or timings.",
+  "limitation": "The savings on complete calculations were projections. They assumed arithmetic time fell in proportion to the number of steps removed and ignored increases. Even then, estimated savings of 0.602% and 1.045% missed the required 5% in both groups. Cycle 32’s measured result stands.",
+  "next": "Can a machine recognize a useful plan cheaply enough for the next calculation to repay the search?",
+  "reproduction": "The local checker compares the published totals, costs and projections. The original histories, execution logs and grading tools remain private. A separate checker within the project verified the recorded results. External reproduction remains open.",
+  "denominator": "Across 32 histories, the researchers reused 64 initial calculations and 224 later requests. Of the later requests, 220 needed a plan. Eleven methods and three runs per method produced 7,260 plan checks.",
+  "comparators": "An ordinary implementation given the same history and rules made identical choices. The fastest planner used only the current request. It used a supplied mapping of input roles in the first group and left those roles unchanged in the second.",
+  "metrics": {
+    "counts": {
+      "source_certificates": 64,
+      "source_nonleaf_nodes": 118556,
+      "historical_pair_proofs": 127,
+      "current_plan_checks": 7260,
+      "current_nodes": 9256452,
+      "match_rows": 15444,
+      "direct": 216,
+      "pairs": 5400,
+      "implicit_pair_admissions": 1143,
+      "implicit_pair_unavailable": 0,
+      "implicit_pair_duplicate": 0,
+      "capacity_declined": 48,
+      "capacity_recovered": 144,
+      "histories": 32,
+      "request_positions": 288,
+      "source_positions": 64,
+      "target_positions": 224,
+      "nontrivial_target_positions": 220,
+      "previously_declined_sources": 16,
+      "historical_target_programs": 23,
+      "distinct_historical_programs": 52,
+      "modes": 11,
+      "repeats": 3
+    },
+    "correction": {
+      "initial_failure": "AssertionError",
+      "corrected_receipts": 1056,
+      "changed_in_memory_only": [
+        "source.wall_ns",
+        "current.wall_ns",
+        "whole.wall_ns"
+      ],
+      "cpu_or_semantic_fields_changed": false,
+      "reconstructed_from_individual_receipts": true,
+      "retimed": false
+    },
+    "cohorts": {
+      "primary": {
+        "cpu_ms": {
+          "binary-identity": 26.427,
+          "binary-role": 26.293,
+          "basis-identity": 25.796,
+          "basis-role": 25.66,
+          "count-identity": 28.085,
+          "count-role": 28.329,
+          "full-capped": 72.651,
+          "full-expanded": 70.424,
+          "implicit-scan": 37.772,
+          "implicit-lazy": 35.635,
+          "conventional-same": 35.221
+        },
+        "corrected_wall_ms": {
+          "binary-identity": 26.417571,
+          "binary-role": 26.26763,
+          "basis-identity": 25.775371,
+          "basis-role": 25.651913,
+          "count-identity": 28.072632,
+          "count-role": 28.305884,
+          "full-capped": 72.636075,
+          "full-expanded": 70.420206,
+          "implicit-scan": 37.758324,
+          "implicit-lazy": 35.638212,
+          "conventional-same": 35.243409
+        },
+        "planned_nodes": {
+          "binary-identity": 149135,
+          "binary-role": 149147,
+          "basis-identity": 141918,
+          "basis-role": 141930,
+          "count-identity": 141918,
+          "count-role": 141930,
+          "full-capped": 139421,
+          "full-expanded": 135282,
+          "implicit-scan": 135277,
+          "implicit-lazy": 135277,
+          "conventional-same": 135277
+        },
+        "best": "basis-role",
+        "estimated_peak_bytes": {
+          "full-capped": 3815680,
+          "full-expanded": 6101044,
+          "implicit-scan": 35808,
+          "implicit-lazy": 114360
+        },
+        "estimate_source": "report",
+        "projection": {
+          "old_best_mode": "native-current-basis-role",
+          "old_best_whole_cpu_ns": 347120000,
+          "positive_only_proportional_arithmetic_ns": 12653124.057031611,
+          "actual_metadata_extra_ns": 9975000,
+          "old_binary_source_extra_ns": 589000,
+          "projected_positive_only_savings_ns": 2089124.057031611,
+          "projected_savings_ratio": 0.006018449115670693,
+          "smaller_than_old_ordinary_requests": 16,
+          "smaller_than_capped_requests": 9,
+          "fewer_nodes": 6653,
+          "prospective_gate": false,
+          "old_complete_cpu_ms": 347.12,
+          "opportunity_ms": 12.653,
+          "extra_metadata_ms": 9.975,
+          "source_surcharge_ms": 0.589,
+          "net_ms": 2.089,
+          "savings_pct": 0.602,
+          "free_overhead_pct": 3.65,
+          "positive_only_nodes": 6653,
+          "net_nodes": 6653,
+          "measured_numeric": false
+        },
+        "cost_increase_pct": 38.87,
+        "histories": 16,
+        "source_positions": 32,
+        "previously_declined_sources": 8,
+        "target_positions": 112,
+        "nontrivial_target_positions": 110,
+        "historical_pair_proofs": 56
+      },
+      "replication": {
+        "cpu_ms": {
+          "binary-identity": 26.21,
+          "binary-role": 26.111,
+          "basis-identity": 25.591,
+          "basis-role": 25.608,
+          "count-identity": 28.275,
+          "count-role": 27.934,
+          "full-capped": 71.685,
+          "full-expanded": 69.634,
+          "implicit-scan": 37.686,
+          "implicit-lazy": 35.319,
+          "conventional-same": 35.502
+        },
+        "corrected_wall_ms": {
+          "binary-identity": 26.183794,
+          "binary-role": 26.098413,
+          "basis-identity": 25.572762,
+          "basis-role": 25.596673,
+          "count-identity": 28.267213,
+          "count-role": 27.905424,
+          "full-capped": 71.682455,
+          "full-expanded": 69.611998,
+          "implicit-scan": 37.679702,
+          "implicit-lazy": 35.312199,
+          "conventional-same": 35.49658
+        },
+        "planned_nodes": {
+          "binary-identity": 148705,
+          "binary-role": 148709,
+          "basis-identity": 141187,
+          "basis-role": 141191,
+          "count-identity": 141187,
+          "count-role": 141191,
+          "full-capped": 138939,
+          "full-expanded": 134468,
+          "implicit-scan": 134465,
+          "implicit-lazy": 134465,
+          "conventional-same": 134465
+        },
+        "best": "basis-identity",
+        "estimated_peak_bytes": {
+          "full-capped": 3812228,
+          "full-expanded": 6104220,
+          "implicit-scan": 36084,
+          "implicit-lazy": 113276
+        },
+        "estimate_source": "report",
+        "projection": {
+          "old_best_mode": "native-current-basis",
+          "old_best_whole_cpu_ns": 346537000,
+          "positive_only_proportional_arithmetic_ns": 13361597.160315495,
+          "actual_metadata_extra_ns": 9728000,
+          "old_binary_source_extra_ns": 14000,
+          "projected_positive_only_savings_ns": 3619597.160315495,
+          "projected_savings_ratio": 0.010445052506126316,
+          "smaller_than_old_ordinary_requests": 16,
+          "smaller_than_capped_requests": 7,
+          "fewer_nodes": 6732,
+          "prospective_gate": false,
+          "old_complete_cpu_ms": 346.537,
+          "opportunity_ms": 13.362,
+          "extra_metadata_ms": 9.728,
+          "source_surcharge_ms": 0.014,
+          "net_ms": 3.62,
+          "savings_pct": 1.045,
+          "free_overhead_pct": 3.86,
+          "positive_only_nodes": 6732,
+          "net_nodes": 6722,
+          "measured_numeric": false
+        },
+        "cost_increase_pct": 38.01,
+        "histories": 16,
+        "source_positions": 32,
+        "previously_declined_sources": 8,
+        "target_positions": 112,
+        "nontrivial_target_positions": 110,
+        "historical_pair_proofs": 71
+      }
+    },
+    "retrospective_metadata_only": true,
+    "new_numeric_execution": false,
+    "projected_gate_pct": 5,
+    "memory32": {
+      "development": {
+        "scope": "known-development",
+        "fixtures": 6,
+        "exhaustive_B2_rows": 36,
+        "marks_per_row": 80,
+        "literal_count_digest_identical": true,
+        "check_counts": {
+          "color_symmetry": 2880,
+          "conversions": 953,
+          "joint_probability_cells": 216,
+          "ordinary_outputs": 720,
+          "partner_contacts": 538,
+          "pulses": 3744,
+          "target_contacts": 3120
+        },
+        "task_only_timing": false
+      },
+      "stationary": {
+        "B2": {
+          "reactive_pct": 86.99421965,
+          "direct_pct": 82.0,
+          "difference_pp": 4.99421965,
+          "efficiency_ratio": 1.0240117782
+        },
+        "B8": {
+          "reactive_pct": 87.5639206,
+          "direct_pct": 82.0,
+          "difference_pp": 5.5639206,
+          "efficiency_ratio": 1.0328767017
+        }
+      },
+      "finite": {
+        "B2": {
+          "0": {
+            "16": {
+              "reactive_pct": 80.33126168,
+              "direct_pct": 78.00006104,
+              "difference_pp": 2.33120065,
+              "efficiency_ratio": 0.968016162,
+              "thin_initial_pct": 78.00006104,
+              "thin_stationary_pct": 72.28147498
+            },
+            "64": {
+              "reactive_pct": 85.29687022,
+              "direct_pct": 81.0,
+              "difference_pp": 4.29687022,
+              "efficiency_ratio": 1.0093936587,
+              "thin_initial_pct": 81.0,
+              "thin_stationary_pct": 79.50000157
+            },
+            "256": {
+              "reactive_pct": 86.56988205,
+              "direct_pct": 81.75,
+              "difference_pp": 4.81988205,
+              "efficiency_ratio": 1.0203488391,
+              "thin_initial_pct": 81.75,
+              "thin_stationary_pct": 81.375
+            }
+          },
+          "1/32": {
+            "16": {
+              "reactive_pct": 73.81357841,
+              "direct_pct": 74.91351286,
+              "difference_pp": -1.09993445,
+              "efficiency_ratio": 0.9054365479,
+              "thin_initial_pct": 74.91351286,
+              "thin_stationary_pct": 68.06013557
+            },
+            "64": {
+              "reactive_pct": 75.98184389,
+              "direct_pct": 77.40484429,
+              "difference_pp": -1.4230004,
+              "efficiency_ratio": 0.9090428256,
+              "thin_initial_pct": 77.40484429,
+              "thin_stationary_pct": 72.50000002
+            },
+            "256": {
+              "reactive_pct": 76.52327738,
+              "direct_pct": 78.02768166,
+              "difference_pp": -1.50440428,
+              "efficiency_ratio": 0.9100093369,
+              "thin_initial_pct": 78.02768166,
+              "thin_stationary_pct": 73.625
+            }
+          },
+          "1/2": {
+            "16": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8642284573,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            },
+            "64": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8649093904,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            },
+            "256": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8650821391,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            }
+          },
+          "3/4": {
+            "16": {
+              "reactive_pct": 47.50047733,
+              "direct_pct": 43.92,
+              "difference_pp": 3.58047733,
+              "efficiency_ratio": 0.9327762644,
+              "thin_initial_pct": 43.92,
+              "thin_stationary_pct": 47.81632649
+            },
+            "64": {
+              "reactive_pct": 47.67720659,
+              "direct_pct": 43.68,
+              "difference_pp": 3.99720659,
+              "efficiency_ratio": 0.9429550016,
+              "thin_initial_pct": 43.68,
+              "thin_stationary_pct": 47.73979592
+            },
+            "256": {
+              "reactive_pct": 47.72138867,
+              "direct_pct": 43.62,
+              "difference_pp": 4.10138867,
+              "efficiency_ratio": 0.9455250443,
+              "thin_initial_pct": 43.62,
+              "thin_stationary_pct": 47.72066327
+            }
+          }
+        },
+        "B8": {
+          "0": {
+            "16": {
+              "reactive_pct": 65.83609016,
+              "direct_pct": 67.88907339,
+              "difference_pp": -2.05298323,
+              "efficiency_ratio": 0.8681678452,
+              "thin_initial_pct": 64.13081319,
+              "thin_stationary_pct": 60.06722524
+            },
+            "64": {
+              "reactive_pct": 80.59914392,
+              "direct_pct": 78.00077728,
+              "difference_pp": 2.59836664,
+              "efficiency_ratio": 0.9719558274,
+              "thin_initial_pct": 76.12553244,
+              "thin_stationary_pct": 72.86980119
+            },
+            "256": {
+              "reactive_pct": 85.81982186,
+              "direct_pct": 81.0,
+              "difference_pp": 4.81982186,
+              "efficiency_ratio": 1.0174782188,
+              "thin_initial_pct": 80.52631579,
+              "thin_stationary_pct": 79.6457658
+            }
+          },
+          "1/32": {
+            "16": {
+              "reactive_pct": 61.57578206,
+              "direct_pct": 63.91575811,
+              "difference_pp": -2.33997605,
+              "efficiency_ratio": 0.8528540227,
+              "thin_initial_pct": 60.71227768,
+              "thin_stationary_pct": 57.46434802
+            },
+            "64": {
+              "reactive_pct": 66.12775501,
+              "direct_pct": 69.05482608,
+              "difference_pp": -2.92707108,
+              "efficiency_ratio": 0.8575193505,
+              "thin_initial_pct": 65.94631884,
+              "thin_stationary_pct": 62.21360583
+            },
+            "256": {
+              "reactive_pct": 67.00421936,
+              "direct_pct": 70.41587902,
+              "difference_pp": -3.41165966,
+              "efficiency_ratio": 0.8540031458,
+              "thin_initial_pct": 67.42466642,
+              "thin_stationary_pct": 63.69337895
+            }
+          },
+          "1/2": {
+            "16": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8620877156,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            },
+            "64": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8589217447,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            },
+            "256": {
+              "reactive_pct": 50.0,
+              "direct_pct": 50.0,
+              "difference_pp": 0.0,
+              "efficiency_ratio": 0.8583831537,
+              "thin_initial_pct": 50.0,
+              "thin_stationary_pct": 50.0
+            }
+          },
+          "3/4": {
+            "16": {
+              "reactive_pct": 49.17900284,
+              "direct_pct": 48.66918704,
+              "difference_pp": 0.50981581,
+              "efficiency_ratio": 0.8697964644,
+              "thin_initial_pct": 49.10883667,
+              "thin_stationary_pct": 49.44789675
+            },
+            "64": {
+              "reactive_pct": 49.21108754,
+              "direct_pct": 48.62381853,
+              "difference_pp": 0.58726901,
+              "efficiency_ratio": 0.8679422668,
+              "thin_initial_pct": 49.07889374,
+              "thin_stationary_pct": 49.4295548
+            },
+            "256": {
+              "reactive_pct": 49.2291643,
+              "direct_pct": 48.61247637,
+              "difference_pp": 0.61668793,
+              "efficiency_ratio": 0.8679540964,
+              "thin_initial_pct": 49.07140797,
+              "thin_stationary_pct": 49.42496927
+            }
+          }
+        }
+      },
+      "revision": {
+        "B2": {
+          "16": {
+            "reactive_pct": 59.75711617,
+            "direct_pct": 73.00013733,
+            "difference_pp": -13.24302116,
+            "efficiency_ratio": 0.7164900537
+          },
+          "64": {
+            "reactive_pct": 79.95005563,
+            "direct_pct": 79.75,
+            "difference_pp": 0.20005563,
+            "efficiency_ratio": 0.9420056311
+          },
+          "256": {
+            "reactive_pct": 85.23317685,
+            "direct_pct": 81.4375,
+            "difference_pp": 3.79567685,
+            "efficiency_ratio": 1.003351176
+          }
+        },
+        "B8": {
+          "16": {
+            "reactive_pct": 28.97104277,
+            "direct_pct": 50.25041513,
+            "difference_pp": -21.27937236,
+            "efficiency_ratio": 0.4673807612
+          },
+          "64": {
+            "reactive_pct": 65.53129786,
+            "direct_pct": 73.00174887,
+            "difference_pp": -7.47045102,
+            "efficiency_ratio": 0.8001924564
+          },
+          "256": {
+            "reactive_pct": 82.0360691,
+            "direct_pct": 79.75,
+            "difference_pp": 2.2860691,
+            "efficiency_ratio": 0.9737609391
+          }
+        }
+      },
+      "bayes": {
+        "B2": {
+          "0": {
+            "tick": 8,
+            "material_pct": 84.14397493,
+            "optimal_pct": 89.78176
+          },
+          "1/32": {
+            "tick": 8,
+            "material_pct": 76.74634079,
+            "optimal_pct": 83.76399628
+          },
+          "1/2": {
+            "tick": 8,
+            "material_pct": 50.0,
+            "optimal_pct": 50.0
+          },
+          "3/4": {
+            "tick": 8,
+            "material_pct": 47.69628532,
+            "optimal_pct": 66.0
+          }
+        },
+        "B8": {
+          "0": {
+            "tick": 8,
+            "material_pct": 66.27302778,
+            "optimal_pct": 89.78176
+          },
+          "1/32": {
+            "tick": 8,
+            "material_pct": 62.74545431,
+            "optimal_pct": 83.76399628
+          },
+          "1/2": {
+            "tick": 8,
+            "material_pct": 50.0,
+            "optimal_pct": 50.0
+          },
+          "3/4": {
+            "tick": 8,
+            "material_pct": 49.13620209,
+            "optimal_pct": 66.0
+          }
+        }
+      },
+      "analytic_panel": {
+        "stationary": 24,
+        "finite": 48,
+        "revision": 12,
+        "horizons": [
+          16,
+          64,
+          256
+        ],
+        "prefix_panels": 8,
+        "prefix_checks": 2040,
+        "analysis_wall_seconds": 11.73,
+        "analysis_rss_bytes": 21823488
+      },
+      "exact_expectations": true,
+      "slow_switch_gate": false,
+      "fresh_cohorts_run": 0,
+      "ordinary_count_equivalent": true,
+      "reversal_first_change_mean_ticks": {
+        "reactive": "40/9",
+        "direct": "10/9"
+      }
+    },
+    "response33": {
+      "counts": {
+        "finite_cases": 48,
+        "ticks_in_internal_grade": 12288,
+        "nested_horizon_totals": 144,
+        "horizons": [
+          16,
+          64,
+          256
+        ],
+        "stationary_cases": 32,
+        "matrix_cells_in_internal_grade": 16,
+        "eigenmodes": 3,
+        "fresh_cohorts": 0
+      },
+      "slow_switch": {
+        "B2": {
+          "reactive": {
+            "C": 0.6675938803894298,
+            "U": 0.04450625869262865,
+            "V": 0.09318497913769123,
+            "alignment": 0.47761194029850745,
+            "hit": 0.7670375521557719,
+            "minimum_with_base": 8.044506258692628,
+            "work": 8.850312934631432
+          },
+          "direct": {
+            "C": 0.7058823529411765,
+            "U": 0.047058823529411764,
+            "V": 0.21764705882352942,
+            "alignment": 0.21621621621621623,
+            "hit": 0.7823529411764706,
+            "minimum_with_base": 8.047058823529412,
+            "work": 8.217647058823529
+          }
+        },
+        "B8": {
+          "reactive": {
+            "C": 0.43242017331295085,
+            "U": 0.028828011554196724,
+            "V": 0.04211592312995928,
+            "alignment": 0.6844919786096256,
+            "hit": 0.6729680693251804,
+            "minimum_with_base": 8.115312046216786,
+            "work": 9.231317467213001
+          },
+          "direct": {
+            "C": 0.5217391304347826,
+            "U": 0.034782608695652174,
+            "V": 0.07282608695652174,
+            "alignment": 0.47761194029850745,
+            "hit": 0.7086956521739131,
+            "minimum_with_base": 8.139130434782608,
+            "work": 8.291304347826086
+          }
+        }
+      },
+      "tight": [
+        {
+          "rule": "delay",
+          "switch": "0",
+          "rho": "1",
+          "C": "1",
+          "U": "0",
+          "accuracy": "1",
+          "paid_work": "0"
+        },
+        {
+          "rule": "delay",
+          "switch": "1/4",
+          "rho": "1/2",
+          "C": "1/2",
+          "U": "1/2",
+          "accuracy": "3/4",
+          "paid_work": "1/4"
+        },
+        {
+          "rule": "delay",
+          "switch": "1/2",
+          "rho": "0",
+          "C": "0",
+          "U": "1",
+          "accuracy": "1/2",
+          "paid_work": "1/2"
+        },
+        {
+          "rule": "anti",
+          "switch": "3/4",
+          "rho": "-1/2",
+          "C": "1/2",
+          "U": "-3/2",
+          "accuracy": "3/4",
+          "paid_work": "3/4"
+        },
+        {
+          "rule": "anti",
+          "switch": "1",
+          "rho": "-1",
+          "C": "1",
+          "U": "-2",
+          "accuracy": "1",
+          "paid_work": "1"
+        }
+      ],
+      "counterexamples": {
+        "random": {
+          "ticks": 64,
+          "expected_paid_work": 32.0,
+          "average_accuracy": 0.5,
+          "total_correlation": 0.0
+        },
+        "hidden_buffer": {
+          "ticks": 64,
+          "expected_paid_work": 16.75,
+          "average_accuracy": 0.5,
+          "total_correlation": 0.0
+        },
+        "one_write": {
+          "ticks": 64,
+          "expected_paid_work": 0.9999999932728735,
+          "average_accuracy": 0.5156249997897773,
+          "total_correlation": 1.9999999730914937
+        }
+      },
+      "frontier": [
+        {
+          "rho": "1/2",
+          "beta": "4/5",
+          "sensitivity": "1/4",
+          "base": "1",
+          "marginal_lower_bound": "4",
+          "chance": "1/2",
+          "ceiling": "7/30"
+        },
+        {
+          "rho": "15/16",
+          "beta": "4/5",
+          "sensitivity": "1/4",
+          "base": "8",
+          "marginal_lower_bound": "4/15",
+          "chance": "1/16",
+          "ceiling": "7/66"
+        },
+        {
+          "rho": "-1/2",
+          "beta": "1",
+          "sensitivity": "2",
+          "base": "2",
+          "marginal_lower_bound": "3/2",
+          "chance": "1/4",
+          "ceiling": "3/11"
+        }
+      ],
+      "shared": {
+        "paid_changes": {
+          "shared": 0.25,
+          "disjoint": 0.5
+        },
+        "diagnostic_beta": 0.8,
+        "privileged_context_blind": {
+          "shared": 0.9,
+          "independent": 0.7
+        },
+        "privileged_context_specific": {
+          "shared": 0.9,
+          "independent": 0.9
+        }
+      },
+      "scope": {
+        "stationary_switch_probability": "1/32",
+        "stationary_beta": "4/5",
+        "stationary_sensitivity": "2/B",
+        "stationary_common_cost": 8,
+        "delay_beta": 1,
+        "necessary_condition": true,
+        "requires_disjoint_costs": true,
+        "privileged_context_diagnostic": true,
+        "analytic_only": true,
+        "independent_external_replication": false,
+        "empirical_learning": false,
+        "physical_energy_measured": false,
+        "software_change": false
+      }
+    }
+  },
+  "application": "These studies concern research prototypes. The released Engine and its interface are unchanged.",
+  "physical": "The CPU measurements cover plan management. The storage figures estimate the size of the retained structures. A separate Cycle 32 probability model found that reinforcing a common color helped under fixed conditions but hurt when the favored color switched. A Cycle 33 analysis of the same model found that the reactive rule changed more selectively but achieved lower long-run accuracy at higher modeled cost under slow switching. Neither calculation used fresh random trials.",
+  "evidence": [
+    {
+      "source": "Cycle 33 planning protocol",
+      "sha256": "d059d4a5aeae9f5272b1672aa63345c62984268ec2c5d46e7e3e7f4ce8d95dd6"
+    },
+    {
+      "source": "Cycle 33 elapsed time correction",
+      "sha256": "5130d6cedbc177ffb4244b97d0b9103b95c2286b23dad3511fc3cf106e4f21a7"
+    },
+    {
+      "source": "Cycle 33 original grade failure",
+      "sha256": "b44b99fae8b883fbb218cd460d29fc1c9bfaadae79de243135ec10982adf1d0f"
+    },
+    {
+      "source": "Cycle 33 internal grade",
+      "sha256": "fde08c962a8c6d22a0e12d71c48e07ed6826bbfcea8e00569f5260c3610fbbd5"
+    },
+    {
+      "source": "Cycle 33 plan management report",
+      "sha256": "6ac923e31175d3132c7a469c078a5393f8e57fbd645daf5f5191e1c8e8975d41"
+    },
+    {
+      "source": "Cycle 32 material protocol",
+      "sha256": "d590c2e84fc6dab5a5335b434648109c02af58459d1acf131ca9c3942d673d5e"
+    },
+    {
+      "source": "Cycle 32 development check",
+      "sha256": "eb4175fd24938636712f5f90f89aa5997151a731fe70d5ddd4bf1bade29c118f"
+    },
+    {
+      "source": "Cycle 32 probability tables",
+      "sha256": "2416c01e199f087504bf18e792287bdc6567a5b493824f2d6707d6e78e33a425"
+    },
+    {
+      "source": "Cycle 32 material report",
+      "sha256": "f9b567ffd5e0883d559013b7b222ea62db02f90ed49f8a7ba2a0ad680afe1900"
+    },
+    {
+      "source": "Cycle 33 response bound",
+      "sha256": "aa517b4449530987fa8e70c8082334871b112e7fbfbb625627467a15f51e7fe2"
+    },
+    {
+      "source": "Cycle 33 analytical protocol",
+      "sha256": "5891c8aab57c60c0683925f7e647a72f5e1deb04b4ad683ef6aa4ec98444b28d"
+    },
+    {
+      "source": "Cycle 33 internal theorem check",
+      "sha256": "3064a5af5b87cd10f564cdfc4c02b65b9c4c0ea3673cfa83b6c3990ffadad18b"
+    },
+    {
+      "source": "Cycle 33 analytical report",
+      "sha256": "4fcc0f60395f5578ff4d44dc31dc0d95a36ef34d2ecb0e69d8267c1a5919ef9e"
+    }
+  ]
+}

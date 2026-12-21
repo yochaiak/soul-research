@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 32** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 33** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -111,3 +111,9 @@ Every configuration missed some of its eleven tests. Changing only the connectio
 [Cycle 32](../cycle-32.html#controls) records per-request times and the cost of the entire run. The two comparisons answer different questions. The single fastest eligible method across each group planned from the current request alone. It used a supplied mapping of input roles in the first group and kept the original roles in the replication. Both beat selective reuse on total CPU time.
 
 An ordinary program given the same information and rules made the same choices in every history. Neither group met the required savings threshold. The test provides no evidence of an exclusive learning advantage.
+
+## What the planning result measures
+
+[Cycle 33](../cycle-33.html#controls) reports measured planning time and projected savings. The new plans did not run on fresh numerical inputs. An ordinary implementation given the same history and rules made identical choices. The fastest planner used only the current request. It used a supplied mapping of input roles in the first group and left those roles unchanged in the second.
+
+The savings on complete calculations were projections. They assumed arithmetic time fell in proportion to the number of steps removed and ignored increases. Even then, estimated savings of 0.602% and 1.045% missed the required 5% in both groups. Cycle 32’s measured result stands.
