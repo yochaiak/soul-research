@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Can this log tell us what to check next? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-93">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 93</p>
+    <h1 id="title">Can this log tell us what to check next?</h1>
+    <p class="intro-copy">Two reports can reuse one exact subtotal. The old policy checks A first and stops on a positive. It leaves a history that looks identical in two worlds where different checks are best.</p>
+  </section>
+  <section class="workbench" aria-label="Compare the two demand worlds">
+    <section class="source" aria-labelledby="history">
+      <h2 id="history">What the old log tells us</h2>
+      <table>
+        <thead><tr><th scope="col">Recorded outcome</th><th scope="col">Cases</th></tr></thead>
+        <tbody><tr><th scope="row">A positive, B unchecked</th><td>20</td></tr>
+        <tr><th scope="row">A negative, B positive</th><td>5</td></tr>
+        <tr><th scope="row">Both negative</th><td>15</td></tr></tbody>
+      </table>
+      <p class="hint">Either world reproduces this 40-case history. What happens to B when A is positive is absent from the log.</p>
+    </section>
+    <section class="work" aria-labelledby="world-title">
+      <h2 id="world-title">Reveal the overlap</h2>
+      <fieldset id="world-controls" disabled>
+        <legend class="visually-hidden">Underlying demand</legend>
+        <div class="buttons">
+          <button type="button" data-world="low" aria-pressed="true">Lower overlap</button>
+          <button type="button" data-world="high" aria-pressed="false">Higher overlap</button>
+        </div>
+      </fieldset>
+      <dl class="results">
+        <div><dt>Both reports arrive</dt><dd id="overlap">7 / 40</dd></div>
+        <div><dt>Check A only</dt><dd>72</dd></div>
+        <div><dt>Check B only</dt><dd id="b-cost">74</dd></div>
+      </dl>
+      <p class="result" role="status" id="choice">Check A. It saves 2 work units over checking B.</p>
+      <p class="hint">Rebuilding when anyone needs the subtotal costs 75 work units on average in both worlds.</p>
+    </section>
+  </section>
+  <section class="workbench costs" aria-label="Compare how to learn from one more observation">
+    <section class="source" aria-labelledby="horizon-title">
+      <h2 id="horizon-title">When does a paid check pay off?</h2>
+      <p>The two worlds start equally likely. One ordinary B check has the same expected immediate cost as A. A separate B check on a known A-positive case costs 11 units and provides a more informative observation.</p>
+      <fieldset id="horizon-controls" disabled>
+        <label for="horizon">Future comparable uses <output id="uses" for="horizon">55</output></label>
+        <input type="range" id="horizon" min="0" max="160" value="55">
+      </fieldset>
+    </section>
+    <section class="work" aria-labelledby="savings-title">
+      <h2 id="savings-title">Net savings over staying with A</h2>
+      <dl class="results" aria-live="polite">
+        <div><dt>Learn during one ordinary B check</dt><dd id="ordinary">5.5</dd></div>
+        <div><dt>Buy one additional B check</dt><dd id="paid">0.0</dd></div>
+      </dl>
+      <p class="hint">At 55 future uses the paid check breaks even. It takes more than 110 to beat one ordinary B check. These model thresholds assume unchanged demand and exclude any additional storage or verification overhead.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the comparison</h2>
+    <p>The SQLite replay independently checks 408 exact cent results across 480 policy-case trials. Joining a complete, already authorized delivery ledger recovers the missing overlap. A conventional planner with the same evidence makes the same decision. The work units are model parameters.</p>
+    <p>Download the <a href="proof.md" download>derivation</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.json" download>reference output</a>. Run <code>python3.14 -IBS replay.py</code> with the standard SQLite binding. The <a href="../latent-reports/index.html">previous study</a> solves the already calibrated problem.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

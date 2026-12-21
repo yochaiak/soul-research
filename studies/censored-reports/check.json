@@ -1,0 +1,115 @@
+{
+  "aligned_family_minimax_regret": "12/5",
+  "complete_delivery_join_positive_rates": [
+    "7/20",
+    "11/20"
+  ],
+  "fixed_log_counts": {
+    "00": 15,
+    "01": 5,
+    "1": 20
+  },
+  "future_cost_by_number_of_audits": [
+    "72",
+    "359/5",
+    "3589/50",
+    "71707/1000",
+    "143357/2000",
+    "28656817/400000",
+    "57286543/800000",
+    "1145464927/16000000",
+    "2289727401/32000000"
+  ],
+  "high_world": {
+    "A": {
+      "A_status_reads": 40,
+      "cold_input_rows": 600,
+      "cold_sums": 5,
+      "exported_amounts": 36,
+      "modeled_work": "72",
+      "proof_reads": 20
+    },
+    "AB": {
+      "A_status_reads": 40,
+      "B_status_reads": 20,
+      "exported_amounts": 36,
+      "modeled_work": "145/2",
+      "proof_reads": 25
+    },
+    "B": {
+      "B_status_reads": 40,
+      "cold_input_rows": 1080,
+      "cold_sums": 9,
+      "exported_amounts": 36,
+      "modeled_work": "70",
+      "proof_reads": 16
+    },
+    "BA": {
+      "A_status_reads": 24,
+      "B_status_reads": 40,
+      "exported_amounts": 36,
+      "modeled_work": "356/5",
+      "proof_reads": 25
+    },
+    "cold": {
+      "cold_input_rows": 3000,
+      "cold_sums": 25,
+      "exported_amounts": 36,
+      "modeled_work": "75"
+    },
+    "hold": {
+      "exported_amounts": 36,
+      "modeled_work": "80",
+      "proof_reads": 40
+    }
+  },
+  "low_world": {
+    "A": {
+      "A_status_reads": 40,
+      "cold_input_rows": 600,
+      "cold_sums": 5,
+      "exported_amounts": 32,
+      "modeled_work": "72",
+      "proof_reads": 20
+    },
+    "AB": {
+      "A_status_reads": 40,
+      "B_status_reads": 20,
+      "exported_amounts": 32,
+      "modeled_work": "145/2",
+      "proof_reads": 25
+    },
+    "B": {
+      "B_status_reads": 40,
+      "cold_input_rows": 1560,
+      "cold_sums": 13,
+      "exported_amounts": 32,
+      "modeled_work": "74",
+      "proof_reads": 12
+    },
+    "BA": {
+      "A_status_reads": 28,
+      "B_status_reads": 40,
+      "exported_amounts": 32,
+      "modeled_work": "729/10",
+      "proof_reads": 25
+    },
+    "cold": {
+      "cold_input_rows": 3000,
+      "cold_sums": 25,
+      "exported_amounts": 32,
+      "modeled_work": "75"
+    },
+    "hold": {
+      "exported_amounts": 32,
+      "modeled_work": "80",
+      "proof_reads": 40
+    }
+  },
+  "next_work_after_ordinary_B_probe": "719/10",
+  "one_audit_break_even_future_uses": 55,
+  "one_audit_work": 11,
+  "ordinary_B_probe_prior_average_work": "72",
+  "sqlite_policy_case_runs": 480,
+  "two_world_minimax_regret": "1"
+}

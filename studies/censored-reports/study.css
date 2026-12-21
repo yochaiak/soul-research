@@ -1,0 +1,8 @@
+.costs { margin-top: 1rem; }
+.costs fieldset { margin-top: .95rem; }
+.results { margin: .75rem 0 .85rem; }
+.results div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .7rem; border-bottom: 1px solid var(--line); padding: .45rem 0; }
+.results dd, output { font-variant-numeric: tabular-nums; }
+.results dd { color: var(--accent); font-weight: 650; margin: 0; }
+.result { margin: .85rem 0 .6rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }
+button[aria-pressed=true], button[aria-pressed=true]:not(:disabled):hover { color: white; background: var(--accent); border-color: var(--accent); }
