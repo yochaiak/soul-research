@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 37** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 38** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -141,3 +141,9 @@ Each input was repeated three times. The study covered bounded, verified text ta
 [Cycle 37](../cycle-37.html#controls) reports six pairs on only two tiny inputs. Two initial source checks still count toward total waiting time. Against the Cycle 36 method on the same inputs, the reductions of median elapsed times were 59.477% and 59.220%. The medians of the individual paired reductions were 59.119% and 60.604%.
 
 Only two small text inputs were timed, with three pairs per input. The calculation establishes value coverage in the current files. It cannot establish what the columns mean or predict performance on larger tables.
+
+## When should an answer be withdrawn?
+
+[Cycle 38](../cycle-38.html#controls) shows why a stored copy can still return a value after the search has lost its last candidate. An ordinary exact search can test the same choices. Sharing common first steps can reduce repeated work. The comparison gives no measured speed advantage.
+
+The host decides which rules to offer. Several positions can compute the same function. A unique position in this list cannot establish that the rule is true outside the task. Some fractions exceed the arithmetic range.

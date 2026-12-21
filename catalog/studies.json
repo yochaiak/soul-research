@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 37,
+  "latest_cycle": 38,
   "record": [
     {
       "cycle": 11,
@@ -509,6 +509,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "c095b3ed2633d26cce8a40160346bd27edeb7a66e05c438338d019b3d915914c"
+    },
+    {
+      "cycle": 38,
+      "source": "catalog/cycle38.json",
+      "page": "cycle-38.html",
+      "question": "Can a learned rule become a tool for another task?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "3c5d1bccd5d09432c842435c860bef583d5d7347a61919177c27e96fd34a14a6"
     }
   ]
 }
