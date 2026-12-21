@@ -1,0 +1,10 @@
+example: 5 records, certificate Ok(()), first typed refusal Some((2, Pole)), malformed comparisons 28
+  [Ok((-2, 1)), Ok((-1, 1)), Err(Pole), Ok((1, 1)), Ok((2, 1))]
+center-drift: 5 records, certificate Err(NonAffine), first typed refusal None, malformed comparisons 24
+  [Ok((-2, 1)), Ok((-1, 1)), Ok((9, 1)), Ok((1, 1)), Ok((2, 1))]
+invalid-input: 5 records, certificate Err(NonAffine), first typed refusal Some((2, InvalidCoordinate)), malformed comparisons 28
+  [Ok((-2, 1)), Ok((-1, 1)), Err(InvalidCoordinate), Ok((1, 1)), Ok((2, 1))]
+overflow: 3 records, certificate Err(Unproved), first typed refusal Some((1, Overflow)), malformed comparisons 28
+  [Ok((85070591730234615865843651857942052863, 1)), Err(Overflow), Err(Overflow)]
+long-affine: 8193 records, certificate Ok(()), first typed refusal Some((4096, Pole)), malformed comparisons 28
+late-drift: 8193 records, certificate Err(NonAffine), first typed refusal Some((4096, Pole)), malformed comparisons 28
