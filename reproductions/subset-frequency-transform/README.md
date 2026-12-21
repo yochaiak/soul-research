@@ -28,6 +28,8 @@ python3.11 -B fixtures.py /path/to/fixtures
 
 To add the real panel, pass `--bench` with the existing authorized benchmark directory and `--repo` with the local Desktop source checkout. The fixture inputs contain local posting ordinals and are intended for local replay. The published timing tables are aggregate measurements.
 
+A separate live replay pays for reading and decoding the postings, the Python-to-Rust boundary and the ordinary citation construction. The strongest measured eight-request path keeps exact SQL passage unions and transfers only document postings. [Live SQLite-to-receipt results](live-acquisition.md) · [Anonymous numeric pairs](live-pairs.json)
+
 ## Results on three different incidence patterns
 
 Two runs each used 16 balanced trial orders per panel. Each cell below shows the first run's median elapsed time in milliseconds. The two CSVs record all 1,920 arm runs. The compiled transform's break-even depends on the number of distinct requests and the realized shapes.

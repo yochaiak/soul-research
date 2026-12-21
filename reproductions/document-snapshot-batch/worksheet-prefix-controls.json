@@ -1,0 +1,47 @@
+{
+  "bilingual": {
+    "values": [
+      "11",
+      "28",
+      "45"
+    ],
+    "checkpointLengths": [
+      1,
+      2
+    ],
+    "memberVisibility": [
+      [],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "resume": {
+    "saved": 1,
+    "offset": 1,
+    "queries": 2
+  },
+  "cancelled": {
+    "authorizedMembers": 1,
+    "checkpoints": 1
+  },
+  "fallback": {
+    "sharedInitial": 1,
+    "ordinaryRemaining": 2
+  },
+  "changedBeforeNextMember": {
+    "authorizedMembers": 1,
+    "published": false
+  },
+  "changedBeforePublication": {
+    "authorizedMembers": 3,
+    "published": false
+  },
+  "outsideAdmission": {
+    "filteredOrdinaryQueries": 3
+  }
+}
