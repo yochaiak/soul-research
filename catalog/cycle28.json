@@ -1,0 +1,516 @@
+{
+  "id": 28,
+  "date": "2026-12-21",
+  "question": "Can an old proof survive a change in the equation?",
+  "status": "Recorded · a new proof from two earlier sets of measurements",
+  "scope": "Two designed polynomial histories, of degrees 12 and 24. A separate signed-digit study used two internal cohorts of 24 worlds each.",
+  "finding": "In the 12-root example, none of the old answers still worked. Two earlier batches of measurements helped SOUL prove where the new roots lay. A conventional solver with the same information finished faster.",
+  "example": "After a second edit, the sign at 1/64 flipped from negative to positive. The interval containing one root moved from (0, 1/64) to (1/64, 1/4). A larger edit left no real roots.",
+  "method": "The team supplied the mathematical bound and the algorithm for finding the most sensitive points. Each batch of earlier evaluations determined which points mattered for that version. SOUL checked each version against the current edit and recalculated values whenever the bound was inconclusive.",
+  "limitation": "The two batches were designed to complement each other. The same proof algorithm was available to a conventional solver. The cost test failed at both degrees and the study stopped before fresh trials.",
+  "next": "Can the solver identify the few points it needs before spending time checking the rest?",
+  "reproduction": "The local checker compares published signs, intervals, counts and timings. The original inputs and grading tools remain private. The team checked its own results independently. External reproduction remains open.",
+  "denominator": "Two histories with four targets each, ten methods and three repetitions produced 240 target result checks. Six shared source checks brought the total to 246. Separate checks covered 444 requested source evaluations and 10,284 current signs.",
+  "comparators": "Including the original work, the grouped proof took 1.800 and 4.919 ms of CPU. Starting over took 3.271 and 15.354 ms. Conventional reuse took 1.407 and 4.311 ms.",
+  "metrics": {
+    "example": {
+      "degree": 12,
+      "initial_roots": 12,
+      "first_edit_old_roots_remaining": 0,
+      "batches": [
+        {
+          "version": 0,
+          "samples": 25,
+          "alone_complete": false
+        },
+        {
+          "version": 1,
+          "samples": 25,
+          "alone_complete": false
+        }
+      ],
+      "shared_position": "0",
+      "points": [
+        [
+          "-17/4",
+          "-257/64",
+          "-255/64"
+        ],
+        [
+          "0",
+          "1/64",
+          "1/4"
+        ]
+      ],
+      "steps": [
+        {
+          "id": "first",
+          "roots": 12,
+          "disjoint_proof": true,
+          "group_queries": 2,
+          "certified": 49,
+          "refreshed": 1,
+          "valid_original_narrow_regions": 12,
+          "signs": [
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "returned_intervals": [
+            [
+              "-257/64",
+              "-255/64"
+            ],
+            [
+              "0",
+              "1/64"
+            ]
+          ]
+        },
+        {
+          "id": "revision",
+          "roots": 12,
+          "disjoint_proof": true,
+          "group_queries": 2,
+          "certified": 0,
+          "refreshed": 50,
+          "valid_original_narrow_regions": 10,
+          "signs": [
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ]
+          ],
+          "returned_intervals": [
+            [
+              "-17/4",
+              "-257/64"
+            ],
+            [
+              "1/64",
+              "1/4"
+            ]
+          ]
+        },
+        {
+          "id": "fallback",
+          "roots": 0,
+          "disjoint_proof": false,
+          "group_queries": 2,
+          "certified": 0,
+          "refreshed": 50,
+          "valid_original_narrow_regions": 0,
+          "signs": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "returned_intervals": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "isolation": {
+      "target_order": [
+        "first",
+        "revision",
+        "fallback",
+        "unrelated"
+      ],
+      "repeats": 3,
+      "methods": 10,
+      "width_limit": "1/2",
+      "checks": {
+        "targets": 240,
+        "shared": 6,
+        "total": 246,
+        "source_evaluations": 444,
+        "current_signs": 10284
+      },
+      "all_exact_checks_passed": true,
+      "cost_gate_passed": false,
+      "prospective_cohorts": 0,
+      "histories": [
+        {
+          "degree": 12,
+          "distinct_positions": 49,
+          "observations": 50,
+          "first_target_certified": 49,
+          "first_target_warm_points": 24,
+          "revised_narrow_regions": 2,
+          "unrelated_root_zero_multiplicity": 10,
+          "cpu_ms_targets_then_whole": {
+            "cold": [
+              2.527,
+              3.271
+            ],
+            "warm": [
+              0.606,
+              1.407
+            ],
+            "horner": [
+              2.842,
+              3.729
+            ],
+            "sparse_cache": [
+              0.801,
+              1.603
+            ],
+            "sparse_difference": [
+              1.021,
+              1.845
+            ],
+            "simple_margin": [
+              0.799,
+              1.733
+            ],
+            "margin_tree": [
+              1.188,
+              2.731
+            ],
+            "eager": [
+              0.769,
+              2.319
+            ],
+            "envelope": [
+              0.842,
+              1.8
+            ],
+            "disabled": [
+              2.515,
+              3.537
+            ]
+          },
+          "cpu_ms_each": {
+            "warm": [
+              0.131,
+              0.121,
+              0.295,
+              0.059
+            ],
+            "envelope": [
+              0.172,
+              0.195,
+              0.397,
+              0.064
+            ]
+          },
+          "cpu_ms_first_signs_then_intervals": {
+            "warm": [
+              0.086,
+              0.038
+            ],
+            "envelope": [
+              0.058,
+              0.106
+            ]
+          }
+        },
+        {
+          "degree": 24,
+          "distinct_positions": 97,
+          "observations": 98,
+          "first_target_certified": 97,
+          "first_target_warm_points": 48,
+          "revised_narrow_regions": 2,
+          "unrelated_root_zero_multiplicity": 22,
+          "cpu_ms_targets_then_whole": {
+            "cold": [
+              12.246,
+              15.354
+            ],
+            "warm": [
+              1.172,
+              4.311
+            ],
+            "horner": [
+              9.107,
+              12.291
+            ],
+            "sparse_cache": [
+              1.431,
+              4.626
+            ],
+            "sparse_difference": [
+              2.05,
+              5.246
+            ],
+            "simple_margin": [
+              1.474,
+              4.844
+            ],
+            "margin_tree": [
+              2.101,
+              6.803
+            ],
+            "eager": [
+              1.565,
+              8.032
+            ],
+            "envelope": [
+              1.368,
+              4.919
+            ],
+            "disabled": [
+              12.253,
+              15.852
+            ]
+          },
+          "cpu_ms_each": {
+            "warm": [
+              0.229,
+              0.247,
+              0.633,
+              0.063
+            ],
+            "envelope": [
+              0.277,
+              0.313,
+              0.693,
+              0.076
+            ]
+          },
+          "cpu_ms_first_signs_then_intervals": {
+            "warm": [
+              0.149,
+              0.074
+            ],
+            "envelope": [
+              0.096,
+              0.172
+            ]
+          }
+        }
+      ]
+    },
+    "arithmetic": {
+      "cohorts": 2,
+      "worlds_per_cohort": 24,
+      "worlds_per_panel": 12,
+      "widths": [
+        16,
+        64,
+        256,
+        1024
+      ],
+      "acknowledged_updates_per_episode": 320,
+      "reads_per_episode": {
+        "sparse": 10,
+        "dense": 320
+      },
+      "combined_checks": {
+        "updates_and_ledgers": 538880,
+        "sparse_reads": 16840,
+        "signed_potential": 467968,
+        "all_width_task_outputs": 1117440,
+        "native_subset_outputs": 744960,
+        "scaling_outputs": 279360
+      },
+      "paired_futures_per_cohort": 192,
+      "late_crossed_identical": [
+        192,
+        192
+      ],
+      "shuffled_still_distinct": [
+        4,
+        0
+      ],
+      "conditions_per_cohort": 8,
+      "criteria_per_condition": 11,
+      "qualified_conditions": [
+        0,
+        0
+      ],
+      "work_saving_percent_vs_binary_mean_95_low_high_by_cohort": {
+        "boundary_canonical_sparse": [
+          [
+            83.66,
+            79.166,
+            87.671
+          ],
+          [
+            84.089,
+            79.972,
+            87.73
+          ]
+        ],
+        "boundary_uniform_sparse": [
+          [
+            84.158,
+            79.537,
+            88.111
+          ],
+          [
+            84.414,
+            80.16,
+            88.008
+          ]
+        ],
+        "boundary_canonical_dense": [
+          [
+            -13.138,
+            -14.893,
+            -11.142
+          ],
+          [
+            -11.901,
+            -14.175,
+            -10.09
+          ]
+        ],
+        "boundary_uniform_dense": [
+          [
+            -13.057,
+            -14.817,
+            -11.063
+          ],
+          [
+            -11.869,
+            -14.007,
+            -10.049
+          ]
+        ],
+        "mixed_canonical_sparse": [
+          [
+            -29.316,
+            -43.406,
+            -14.605
+          ],
+          [
+            -28.012,
+            -42.732,
+            -12.623
+          ]
+        ],
+        "mixed_uniform_sparse": [
+          [
+            -34.558,
+            -51.847,
+            -17.459
+          ],
+          [
+            -33.854,
+            -52.066,
+            -16.106
+          ]
+        ],
+        "mixed_canonical_dense": [
+          [
+            -66.18,
+            -69.112,
+            -62.865
+          ],
+          [
+            -66.007,
+            -69.006,
+            -62.682
+          ]
+        ],
+        "mixed_uniform_dense": [
+          [
+            -75.328,
+            -80.227,
+            -69.676
+          ],
+          [
+            -75.121,
+            -79.821,
+            -69.654
+          ]
+        ]
+      },
+      "all_width_task_cpu_ms_by_cohort": {
+        "sparse": {
+          "direct": [
+            20.998,
+            21.145
+          ],
+          "signed_packed": [
+            41.044,
+            41.846
+          ],
+          "signed_scalar": [
+            35.388,
+            36.459
+          ]
+        },
+        "dense": {
+          "direct": [
+            50.384,
+            50.449
+          ],
+          "signed_packed": [
+            75.314,
+            78.806
+          ],
+          "signed_scalar": [
+            314.082,
+            314.377
+          ]
+        }
+      }
+    }
+  },
+  "application": "Direct integer arithmetic used less CPU than either signed-digit implementation on the tasks spanning all four widths. The model counts operations. It gives no measurement of hardware energy.",
+  "physical": "A separate arithmetic study found about 84% fewer modeled operations than binary carry propagation on a restricted workload with occasional reads. Reading every result reversed the advantage. Earlier experience produced no reliable lasting benefit.",
+  "evidence": [
+    {
+      "source": "Polynomial isolation report",
+      "sha256": "361871a3597a7d58fa5fd8109429a8581ceb9086f5a4f5daa6748c186be8eb3f"
+    },
+    {
+      "source": "Disclosed isolation protocol",
+      "sha256": "cd33a5e6ab5f77573b87b80f942bb931e790ff63e6fe52abaa0825ddb9f90f8c"
+    },
+    {
+      "source": "Signs, intervals and CPU measurements",
+      "sha256": "51385ddfc9e663cc2359224051c16074944bdfb0013b4c19e1ecec5e00299c3d"
+    },
+    {
+      "source": "Signed-digit study",
+      "sha256": "07bad0ca25fab48b8e2c6a190240b9d6e7214148a81933199e5e0af3ceeb89ef"
+    },
+    {
+      "source": "Signed-digit protocol",
+      "sha256": "693f8003eefbc2e47eebbffeee539b8fcf26f7297bdd85f9e9e5285efb556aba"
+    },
+    {
+      "source": "Arithmetic cohort commitments",
+      "sha256": "0061eb4abfbeef1e41a9fea0c98f806e22d760d3c4aae9501aff95588c656c31"
+    },
+    {
+      "source": "Arithmetic trace inventory",
+      "sha256": "abee33c92a9e579f35b14ae080d47e973fe78c010f3e973c33b6bc1c05fafd5d"
+    },
+    {
+      "source": "First internal arithmetic check",
+      "sha256": "f84e6ac9bdd2dcac59fdf3cae0f621d6769a9753834977f1592acb5144c232f8"
+    },
+    {
+      "source": "Second internal arithmetic check",
+      "sha256": "3c91d2646e5027c7515ba30a8c8324eb1c77e2f5898dcd09a6749f7c9659bd1c"
+    }
+  ]
+}

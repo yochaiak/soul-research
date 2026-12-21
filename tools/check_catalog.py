@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="d32f4951a77fdeb36095c6726067a4091f19a5bc1755ff971282053f12b4ca0a", "extended study record")
+    require(digest(CATALOG)=="508ddc5bc63cb83c686971963bad58664bd8dc3c1f9e4b8663409fe27c2b0c7d", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -85,6 +85,9 @@ def study_record():
             continue
         if r["cycle"] == 27:
             require(set(v["metrics"]) == {"assignment","example","full_trace_rotations","intervals","lookup_cpu_ms_first_then_second","material","material_example","task_rotations"}, "27 evidence groups")
+            continue
+        if r["cycle"] == 28:
+            require(sorted(v["metrics"]) == ['arithmetic', 'example', 'isolation'], "28 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -512,6 +515,85 @@ def study_record():
     clocks = study27["lookup_cpu_ms_first_then_second"]
     require(all(clocks["dictionary"][i] < clocks["transpose"][i] and clocks["full_explicit"][i] < clocks["full_indexed"][i]
                 for i in range(2)), "27 separate CPU scopes")
+    study28 = read("catalog/cycle28.json")["metrics"]
+    root28 = study28["example"]
+    require(root28["initial_roots"] == root28["degree"] == 12 and root28["first_edit_old_roots_remaining"] == 0,
+            "28 old root answers")
+    batches28 = root28["batches"]
+    require([v["version"] for v in batches28] == [0,1] and [v["samples"] for v in batches28] == [25,25]
+            and not any(v["alone_complete"] for v in batches28) and root28["shared_position"] == "0",
+            "28 partial evidence from two versions")
+    from fractions import Fraction
+    require(root28["points"] == [["-17/4","-257/64","-255/64"],["0","1/64","1/4"]]
+            and [s["id"] for s in root28["steps"]] == ["first","revision","fallback"],
+            "28 recorded positions and edits")
+    root_data28 = study28["isolation"]
+    require(root_data28["width_limit"] == "1/2", "28 requested width")
+    for i,s in enumerate(root28["steps"]):
+        require(s["group_queries"] == 2 and s["certified"]+s["refreshed"] == 50
+                and s["certified"] == [49,0,0][i] and s["roots"] == [12,12,0][i]
+                and s["valid_original_narrow_regions"] == [12,10,0][i] and s["disjoint_proof"] == (i<2),
+                "28 exact refresh and fallback")
+        require(s["signs"] == [[[-1,-1,1],[1,-1,-1]], [[-1,1,1],[1,1,-1]], [[1,1,1],[1,1,1]]][i]
+                and len(s["returned_intervals"]) == 2, "28 recorded signs")
+        for points, signs, answer in zip(root28["points"], s["signs"], s["returned_intervals"]):
+            pairs = [points[j:j+2] for j in (0,1) if signs[j]*signs[j+1] < 0]
+            require(pairs == ([answer] if i<2 else []) and (i<2 or answer is None), "28 interval witness")
+            if answer:
+                require(0 < Fraction(answer[1])-Fraction(answer[0]) <= Fraction(root_data28["width_limit"]),
+                        "28 interval width")
+    histories28 = root_data28["histories"]
+    counts28 = root_data28["checks"]
+    require([h["degree"] for h in histories28] == [12,24] and root_data28["repeats"] == 3
+            and root_data28["methods"] == 10 and root_data28["target_order"] == ["first","revision","fallback","unrelated"]
+            and len(histories28)*root_data28["repeats"] == counts28["shared"] == 6
+            and counts28["shared"]*root_data28["methods"]*len(root_data28["target_order"]) == counts28["targets"] == 240
+            and counts28["targets"]+counts28["shared"] == counts28["total"] == 246
+            and sum(h["observations"] for h in histories28)*root_data28["repeats"] == counts28["source_evaluations"] == 444
+            and counts28["current_signs"] == 10284 and root_data28["all_exact_checks_passed"],
+            "28 separate denominators")
+    for i,h in enumerate(histories28):
+        require(h["degree"]*4+2 == h["observations"] == h["distinct_positions"]+1
+                and h["first_target_certified"] == h["distinct_positions"] and h["first_target_warm_points"] == 2*h["degree"]
+                and h["revised_narrow_regions"] == 2 and h["unrelated_root_zero_multiplicity"] == h["degree"]-2,
+                "28 observation counts and distinct coordinates")
+        costs = h["cpu_ms_targets_then_whole"]
+        require(len(costs) == 10 and all(0 < current <= full for current,full in costs.values())
+                and all(costs["warm"][k] == min(v[k] for v in costs.values()) < costs["envelope"][k]
+                        < min(costs["cold"][k],costs["disabled"][k]) for k in (0,1)), "28 warm method")
+        require(round(100*(1-costs["envelope"][1]/costs["cold"][1]),2) == [44.97,67.96][i]
+                and round(100*(costs["envelope"][1]/costs["warm"][1]-1),2) == [27.93,14.10][i],
+                "28 complete cost relative to two baselines")
+        tasks = h["cpu_ms_each"]
+        phases = h["cpu_ms_first_signs_then_intervals"]
+        require(len(tasks["warm"]) == len(tasks["envelope"]) == 4
+                and all(0 < w < e for w,e in zip(tasks["warm"], tasks["envelope"]))
+                and phases["envelope"][0] < phases["warm"][0] and phases["envelope"][1] > phases["warm"][1]
+                and not root_data28["cost_gate_passed"] and root_data28["prospective_cohorts"] == 0,
+                "28 phase reversal and cost decision")
+    digits28 = study28["arithmetic"]
+    ledger28 = digits28["combined_checks"]
+    require(digits28["cohorts"] == 2 and digits28["worlds_per_cohort"] == 2*digits28["worlds_per_panel"] == 24
+            and digits28["reads_per_episode"]["sparse"]*32 == digits28["reads_per_episode"]["dense"]
+            == digits28["acknowledged_updates_per_episode"] == 320
+            and sum(digits28["late_crossed_identical"]) == digits28["paired_futures_per_cohort"]*2 == 384
+            and digits28["shuffled_still_distinct"] == [4,0] and digits28["qualified_conditions"] == [0,0]
+            and digits28["conditions_per_cohort"] == 8 and digits28["criteria_per_condition"] == 11,
+            "28 signed digit controls")
+    require(ledger28["updates_and_ledgers"] == 538880 and ledger28["sparse_reads"] == 16840
+            and ledger28["signed_potential"] == 467968 and ledger28["all_width_task_outputs"] == 1117440
+            and ledger28["native_subset_outputs"] == 744960 and ledger28["scaling_outputs"] == 279360,
+            "28 distinct arithmetic checks")
+    work28 = digits28["work_saving_percent_vs_binary_mean_95_low_high_by_cohort"]
+    require(len(work28) == 8 and all(len(values) == 2 for values in work28.values()), "28 arithmetic conditions")
+    for name,values in work28.items():
+        positive = name in ("boundary_canonical_sparse","boundary_uniform_sparse")
+        require(all(low < average < high and (low > 0 if positive else high < 0) for average,low,high in values),
+                "28 operation counts and intervals")
+    for contract in ("sparse","dense"):
+        t = digits28["all_width_task_cpu_ms_by_cohort"][contract]
+        require(all(0 < t["direct"][i] < min(t["signed_scalar"][i],t["signed_packed"][i]) for i in (0,1)),
+                "28 equal-output software CPU")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -746,6 +828,31 @@ def explain27():
     print("Recorded aggregates only. No solving or timing run.")
 
 
+def explain28():
+    """Inspect recorded signs and intervals without solving or timing any new polynomial."""
+    m = read("catalog/cycle28.json")["metrics"]
+    x = m["example"]
+    print("Cycle 28 · exact signs after a polynomial edit")
+    print("Degree 12 · two batches with 50 readings at 49 distinct positions")
+    for s in x["steps"]:
+        print(f'{s["id"]} · {s["certified"]} signs by group · {s["refreshed"]} refreshed · {s["roots"]} real roots')
+        for points,signs,interval in zip(x["points"],s["signs"],s["returned_intervals"]):
+            row = "   ".join(f'{p} ({v:+d})' for p,v in zip(points,signs))
+            text = "(" + ", ".join(interval) + ")" if interval else "no sign change"
+            print(f"  {row}   →   {text}")
+    print("No sign change alone cannot rule out real roots. Exact fallback verified the empty result.")
+    print("Median CPU ms for four current requests then complete history including sources")
+    for h in m["isolation"]["histories"]:
+        costs = h["cpu_ms_targets_then_whole"]
+        for name in ("cold","envelope","warm","disabled"):
+            current,total = costs[name]
+            print(f'Degree {h["degree"]} · {name} · {current:.3f} then {total:.3f}')
+    print("Separate signed-digit study · modeled work vs binary · positive means less work")
+    for name,groups in m["arithmetic"]["work_saving_percent_vs_binary_mean_95_low_high_by_cohort"].items():
+        print(name,"   ".join(f"{avg:+.3f}% [{lo:+.3f}, {hi:+.3f}]" for avg,lo,hi in groups))
+    print("No condition met every learning criterion. No new study or timing run.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -780,6 +887,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-25", action="store_true", help="compare early and late routing, CPU repeats and disclosed matrix costs for Cycle 25")
     parser.add_argument("--explain-26", action="store_true", help="add update, exchange and readout costs and compare proof timings for Cycle 26")
     parser.add_argument("--explain-27", action="store_true", help="compare assignment costs, retained edges and separate memory outcomes for Cycle 27")
+    parser.add_argument("--explain-28", action="store_true", help="inspect bracket changes, complete CPU costs and signed-digit controls for Cycle 28")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -800,5 +908,7 @@ if __name__ == "__main__":
         explain26()
     if args.explain_27:
         explain27()
+    if args.explain_28:
+        explain28()
     if args.regrade:
         regrade()
