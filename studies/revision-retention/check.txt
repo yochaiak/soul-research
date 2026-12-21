@@ -1,0 +1,6 @@
+1,350 uniform minimax cost panels match the closed form.
+256 varying-cost panels agree with exhaustive deterministic policy trees.
+Bounded-drift iteration: all-in cold 60, best fixed probe set 58, online minimax 56.
+An equally informed conventional memoizer reaches the same 56.
+Without a drift bound: cold is minimax at 60; trying every step can cost 66.
+Under an unverified same-support cap revision, the old +1 guarantee can become -2.

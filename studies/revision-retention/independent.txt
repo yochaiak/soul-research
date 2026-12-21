@@ -1,0 +1,3 @@
+Oblivious mixture gives exact -3/2 instead of deterministic -1.
+26 price panels: break-even surcharge is 4 on rejection only, 4/3 on every try.
+With no late cost, the original policy breaks even at breach probability 1/2.

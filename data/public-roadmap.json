@@ -116,6 +116,11 @@
               "number": 22,
               "title": "Verify the published Engine 0.3.0 source on native Windows",
               "state": "closed"
+            },
+            {
+              "number": 24,
+              "title": "Verify the published Engine 0.3.0 source on native Linux ARM64",
+              "state": "closed"
             }
           ],
           "summary": "Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence."

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When does it pay to keep a proof? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-85">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 85</p>
+    <h1 id="title">When does it pay to keep a proof?</h1>
+    <p class="intro-copy">Revising an old proof can save work, and checking one that can no longer be used has a cost. Compare three ways to handle three source revisions, with and without a verified limit on how many reuse attempts can fail.</p>
+  </section>
+
+  <section class="workbench" aria-label="Proof retention comparison">
+    <section class="source" aria-labelledby="controls-title">
+      <h2 id="controls-title">Set what the policy knows</h2>
+      <fieldset id="controls" disabled>
+        <label class="contract"><input id="contract" type="checkbox" checked><span>A verified contract permits at most one incompatible revision</span></label>
+        <label for="trace">Compatibility in the example sequence</label>
+        <select id="trace">
+          <option value="---">All three are compatible</option>
+          <option value="x--">The first is incompatible</option>
+          <option value="-x-">The second is incompatible</option>
+          <option value="--x">The third is incompatible</option>
+          <option value="xxx" disabled>All three are incompatible</option>
+        </select>
+      </fieldset>
+      <p class="hint">The policy knows the costs of the modeled operations. It learns compatibility only when it attempts verification. Storage and lookup cost two work units per attempt.</p>
+    </section>
+
+    <section class="work" aria-labelledby="results">
+      <h2 id="results">Total work</h2>
+      <div class="table-wrap" aria-live="polite">
+        <table>
+          <thead><tr><th scope="col">Policy</th><th scope="col">This sequence</th><th scope="col">Worst allowed</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Adaptive proof retention</th><td id="adaptive-cost">56</td><td id="adaptive-worst">56</td></tr>
+            <tr><th scope="row">Try reuse every time</th><td id="fixed-cost">52</td><td id="fixed-worst">58</td></tr>
+            <tr><th scope="row">Rebuild every time</th><td>60</td><td>60</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">Work units include the first proof, attempts, verification and any rebuilds.</p>
+      <h3>What the adaptive policy does</h3>
+      <ol id="actions" aria-live="polite">
+        <li>Verify and revise the proof <span>13 units</span></li>
+        <li>Verify and revise the proof <span>13 units</span></li>
+        <li>Rebuild without testing the old proof <span>15 units</span></li>
+      </ol>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="lesson-title">
+    <h2 id="lesson-title">Why the policy changes course</h2>
+    <p>With one verified possible incompatibility, the adaptive policy attempts reuse twice. If either check fails, it knows the remaining revision is compatible under the contract and tries the less expensive final repair. If both pass, rebuilding is the better worst-case choice for the last revision. Every returned result still requires current verification.</p>
+    <p>With no verified bound on how many attempts can fail, rebuilding minimizes worst-case work in the example. A previous success alone supplies no limit on the next change. Here the optimal deterministic policy has the same cost as an equally informed conventional memoizer.</p>
+  </section>
+
+  <section class="notes scope" aria-labelledby="scope-title">
+    <h2 id="scope-title">What has to be verified</h2>
+    <p>The cost comparison assumes known costs or independently supported bounds on them. The drift allowance covers actual rejected or inconclusive attempts, including a proof check that fails to establish enough evidence. The cost of those attempts includes any work spent before the failure became clear.</p>
+    <p>The recurrence in this model compares deterministic causal policies. An <a href="review.md" download>independent check</a> examines the different case of a randomized policy against a drift schedule fixed before its decisions.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the result</h2>
+    <p><a href="proof.md" download>Download the cost model and derivation</a>. Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>, then run <code>python3 -IBS replay.py | diff -u check.txt -</code>.</p>
+    <p>Download <a href="independent.py" download>independent.py</a> and <a href="independent.txt" download>independent.txt</a> to replay the independent checks.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

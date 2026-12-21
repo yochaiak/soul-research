@@ -1,0 +1,14 @@
+#controls { margin: .75rem 0 .95rem; }
+#controls .contract { justify-content: flex-start; align-items: flex-start; gap: .65rem; padding: .58rem .68rem; border: 1px solid var(--line); }
+.contract:has(:checked) { background: #ecf2e8; border-color: var(--accent); }
+.contract input { margin: .27rem 0 0; accent-color: var(--accent); }
+#controls label[for=trace] { margin-top: .85rem; }
+#trace { width: 100%; min-height: 2.65rem; margin-top: .25rem; padding: .32rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.work tbody tr:first-child { background: #ecf2e8; }
+.work table th:not([scope=row]), .work table td { text-align: center; }
+.work .hint { margin-top: .5rem; }
+#actions { padding-inline-start: 1.35rem; margin-block: .25rem 0; }
+#actions li { margin-block: .28rem; }
+#actions span { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 650; margin-inline-start: .35rem; white-space: nowrap; }
+.scope { padding: .8rem 1rem; border-left: 2px solid var(--accent); background: var(--paper); }
+.notes code { overflow-wrap: anywhere; }
