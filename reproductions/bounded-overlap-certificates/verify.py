@@ -88,6 +88,22 @@ def acquire_proof(edges, target, margins, bounds):
     return tuple(proof)
 
 
+def translate_proof(old_edges, new_edges, target, proof, correspondence):
+    """Recheck retained boundaries against a new complete authorized support."""
+    new_target = new_edges.index(tuple(correspondence[v] for v in old_edges[target]))
+    translated = []
+    for vertices, _, boundary in proof:
+        moved = make_cut(new_edges, new_target, {correspondence[v] for v in vertices})
+        previous = {
+            (tuple(correspondence[v] for v in old_edges[i]), sign) for i, sign in boundary
+        }
+        current = {(new_edges[i], sign) for i, sign in moved[2]}
+        if previous != current:
+            raise ValueError("retained proof crosses a changed boundary")
+        translated.append(moved)
+    return new_target, tuple(translated)
+
+
 def literal_panel(edges, target, size):
     cuts = small_cut_basis(edges, target, size)
     choices = ((0, 1), (0, 2), (1, 2), (1, 1))
@@ -137,6 +153,24 @@ def check_transfer():
             ):
                 raise ValueError("boundary witness does not fit the current evidence")
     print("Three held magnitudes identified on a cycle; six relaxed endpoints realized exactly")
+
+    # New category names, ordering and interior support. The receiver supplies
+    # the correspondence and an independently verified complete support.
+    correspondence = {0: 4, 1: 0, 2: 2, 3: 5}
+    receiver = ((1, 3), (0, 3), (0, 5), (4, 5), (1, 5), (0, 2), (4, 2))
+    counts = (11, 15, 27, 19, 35, 31, 701)
+    bounds = ((0, 100),) * 3 + ((19, 25), (0, 100), (25, 31), (0, 1000))
+    new_target, moved = translate_proof(edges, receiver, 0, cuts, correspondence)
+    if interval(new_target, moved, signed_margins(receiver, counts, 6), bounds) != (701, 701):
+        raise ValueError("boundary-preserving transfer should recover the current count")
+    try:
+        translate_proof(edges, (*receiver, (4, 3), (1, 2)), 0, cuts, correspondence)
+    except ValueError as error:
+        if str(error) != "retained proof crosses a changed boundary":
+            raise
+    else:
+        raise ValueError("boundary-changing support should invalidate the retained proof")
+    print("Recoded seven-edge receiver identified; crossing support change refused")
 
 
 def check_nonlocal_cuts():
