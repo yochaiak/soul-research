@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="c74383780a72ce3abd64efb5c44ccda12a104dd9e00fabed90d8469dcf84ee69", "extended study record")
+    require(digest(CATALOG)=="861e7dace464dcd35d06b6ca35d68851ea219f102f53798095fb7c5850bbe881", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -118,6 +118,9 @@ def study_record():
             continue
         if r["cycle"] == 38:
             require(sorted(v["metrics"]) == ['baseLaws', 'conflict', 'degrees', 'duplicate', 'guardedSteps', 'held', 'heldResults', 'material', 'nativeTests', 'observations', 'perLaw', 'records', 'scope', 'second', 'steps', 'third', 'words', 'workflowMs'], "38 evidence groups")
+            continue
+        if r["cycle"] == 39:
+            require(sorted(v["metrics"]) == ['cases', 'compiles', 'doubling', 'groupColumns', 'groups', 'nativeTests', 'perGroup', 'records', 'repeats', 'scope', 'searches', 'shifts', 'steps', 'visits', 'words'], "39 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1216,6 +1219,43 @@ def study_record():
     require(den38 == 2048 and uniform38*den38 == mat38["uniformLoss"] == 1023 and
             balanced38*den38 == mat38["matchedLoss"] == 960 and
             (uniform38-balanced38)*den38 == 63, "38 calculated overshoot at a shared stop")
+    # Recalculate the recorded group statistics, without timing new runs.
+    from statistics import median as median39
+    from fractions import Fraction as Ratio39
+    r39 = read("catalog/cycle39.json")
+    m39 = r39["metrics"]
+    require(r39["id"] == 39 and len(r39["evidence"]) == 7 and
+            all(m39["scope"][k] is False for k in
+                ("acquisitionTimed", "wasmTimed", "installed", "externalReplication", "defaultPlan")),
+            "39 interpretation")
+    require((m39["nativeTests"], m39["records"], m39["words"]) == (44, 97, 3648)
+            and m39["visits"] == 50 and m39["steps"] == [1341, 949], "39 recorded counts")
+    require(Ratio39(2,3)*2**8 == Ratio39(512,3) and
+            m39["doubling"] == [23+7*15, 8] and m39["shifts"] == [8*4+64*4]*2, "39 execution examples")
+    require([c["key"] for c in m39["cases"]] == ["doubling","shifts","acquired","tiny"] and
+            [c["prefixes"] for c in m39["cases"]] == [8,288,16,2] and
+            m39["groupColumns"] == ["direct","buildEach","planReady","buildOnly"], "39 comparison")
+    per39 = m39["perGroup"]
+    require(per39 == 128 and m39["groups"] == 4*5*4 and m39["repeats"] == 5 and
+            m39["searches"] == 4*5*3*per39 and m39["compiles"] == 4*5*per39, "39 operations")
+    for idx39, case39 in enumerate(m39["cases"]):
+        g39 = case39["groupNs"]
+        require(len(g39) == 5 and all(len(v)==4 and all(type(t) is int and t>0 for t in v) for v in g39),
+                "39 group totals")
+        direct39, each39, ready39, build39 = zip(*g39)
+        # Add one build to the 128-search total in each repeat before taking the median.
+        paid39 = [w + Ratio39(b, per39) for w,b in zip(ready39,build39)]
+        require(case39["us"] == [round(float(median39(v)/(1000*per39)),4)
+                for v in [direct39,each39,ready39,build39,paid39]], "39 time per operation")
+        for label39, run39 in [("cold",each39), ("warm",ready39)]:
+            pairs39 = sorted(Ratio39(100*(d-t), d) for d,t in zip(direct39,run39))
+            require(case39[label39] == [round(float(pairs39[i]),3) for i in (2,0,4)],
+                    "39 paired median and range")
+        wins39 = [1 + b // (per39*(d-w)) if d>w else None for d,_,w,b in g39]
+        require(wins39 == [case39["breakEven"]]*5 == ([1] if idx39==0 else [None])*5,
+                "39 first strict advantage")
+    require([v["warm"][0] for v in m39["cases"]] == [96.535,-6.590,-4.505,-2.089],
+            "39 preserve all three losses")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1659,6 +1699,25 @@ def explain38():
     print(f"Shared stop · loss difference {a['uniformLoss']-a['matchedLoss']}/{a['denominator']} from overshoot. No device measurement.")
 
 
+def explain39():
+    m = read("catalog/cycle39.json")["metrics"]
+    print("Cycle 39 · when does it pay to do a shared step only once?")
+    print("At 2/3, eight doublings yield 512/3. Five positions agree without identifying a unique program.")
+    print(f"Doubling · {m['doubling'][0]} → {m['doubling'][1]} law evaluations. Distinct shifts · {m['shifts'][0]} → {m['shifts'][1]}.")
+    print(f"{m['visits']} successful active visits · {m['steps'][0]} direct steps and {m['steps'][1]} shared steps. These counts are separate from timing.")
+    print(f"Native and WebAssembly · {m['records']} records and {m['words']} words each · {m['nativeTests']} native tests · internal comparison")
+    print(f"Recorded native wall time · {m['groups']} groups of {m['perGroup']} operations · {m['searches']} searches and {m['compiles']} compile-only calls.")
+    print("Times in microseconds per search. Compilation alone is per plan. Paired savings are negative when slower.")
+    for case in m["cases"]:
+        direct, each, ready, build, paid = case["us"]
+        print(f"{case['key']} · direct {direct:.4f}, compile each {each:.4f}, plan ready {ready:.4f}, compile alone {build:.4f}, paid across {m['perGroup']} searches {paid:.4f}")
+        for label in ("cold", "warm"):
+            mid, low, high = case[label]
+            print(f"  {label} · {mid:+.3f}% paired median savings ({low:+.3f}% to {high:+.3f}%)")
+        decision = "first search" if case["breakEven"] == 1 else "no positive break-even"
+        print(f"  Paid plan · {decision} in all {m['repeats']} paired repeats")
+    print("Common program acquisition excluded. A ready plan still lost in three workloads. Direct search remains the default.")
+    print("Affine composition and repeated-input caching were not timed. No claim of faster learning or deployment.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1704,6 +1763,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-36", action="store_true", help="inspect execution times and peak memory on two synthetic inputs for Cycle 36")
     parser.add_argument("--explain-37", action="store_true", help="inspect recorded grouped and streamed queries for Cycle 37")
     parser.add_argument("--explain-38", action="store_true", help="follow three recorded selections and inspect a contradiction for Cycle 38")
+    parser.add_argument("--explain-39", action="store_true", help="compare the cost of doing a repeated step once across four workloads for Cycle 39")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1746,5 +1806,7 @@ if __name__ == "__main__":
         explain37()
     if args.explain_38:
         explain38()
+    if args.explain_39:
+        explain39()
     if args.regrade:
         regrade()

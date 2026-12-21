@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 38,
+  "latest_cycle": 39,
   "record": [
     {
       "cycle": 11,
@@ -518,6 +518,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "3c5d1bccd5d09432c842435c860bef583d5d7347a61919177c27e96fd34a14a6"
+    },
+    {
+      "cycle": 39,
+      "source": "catalog/cycle39.json",
+      "page": "cycle-39.html",
+      "question": "When does it pay to do a shared step only once?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "4b8c1205521247d8cfd4ea2ac5eea6ecc24d2f0db7a5c9c1e8a362cb41f7e82d"
     }
   ]
 }
