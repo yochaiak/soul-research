@@ -1,0 +1,14 @@
+.setting { display: grid; gap: .25rem; margin-bottom: .8rem; }
+.setting select { width: 100%; min-height: 2.75rem; padding: .35rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.net { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+.net div { display: grid; gap: .3rem; min-width: 0; background: #e9eee4; padding: .65rem; }
+.net span { font-size: .82rem; color: var(--muted); }
+.net strong { font: 500 clamp(1.1rem, 2.3vw, 1.75rem)/1 Georgia, serif; color: var(--accent); font-variant-numeric: tabular-nums; }
+.comparison { margin-block: .55rem 0; }
+.readout { margin: .85rem 0; }
+.readout div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .4rem; border-bottom: 1px solid var(--line); }
+.readout dt { color: var(--muted); }
+.readout dd { margin: 0; color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 650; text-align: end; }
+.world-results { margin-top: 1.5rem; }
+.world-results .readout { margin-top: 0; }
+.notes code { overflow-wrap: anywhere; }

@@ -110,7 +110,7 @@
             {
               "number": 8,
               "title": "Reproduce a complete embedding with offline recovery",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "summary": "Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence."

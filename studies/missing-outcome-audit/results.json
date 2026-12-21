@@ -1,0 +1,1841 @@
+{
+  "panels": [
+    {
+      "channel": "absent_stratum",
+      "charge": "1/32",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "2260973844731/8695584276992",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-343133374285/8695584276992",
+            "reads": "16939792207/14301947824",
+            "issues": "40297959/67934252164"
+          },
+          {
+            "net": "10073295501779/8695584276992",
+            "reads": "45076798959/14301947824",
+            "issues": "62100878875/67934252164"
+          }
+        ]
+      },
+      "batch": {
+        "score": "303/1444",
+        "reads": 2,
+        "worlds": [
+          {
+            "net": "-1019/11552",
+            "reads": "2",
+            "issues": "9/1444"
+          },
+          {
+            "net": "12753/11552",
+            "reads": "2",
+            "issues": "1225/1444"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/32",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "5165954020187/8695584276992",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-896397608009/8695584276992",
+            "reads": "33416168393/14301947824",
+            "issues": "3961975887/543474017312"
+          },
+          {
+            "net": "11228305648383/8695584276992",
+            "reads": "33453212393/14301947824",
+            "issues": "539268940175/543474017312"
+          }
+        ]
+      },
+      "batch": {
+        "score": "119629/219488",
+        "reads": 3,
+        "worlds": [
+          {
+            "net": "-36615/219488",
+            "reads": "3",
+            "issues": "243/13718"
+          },
+          {
+            "net": "275873/219488",
+            "reads": "3",
+            "issues": "13475/13718"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/32",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "38946180470025/34782337107968",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-9853158546897/69564674215936",
+            "reads": "396829458969/114415582592",
+            "issues": "35051497371/4347792138496"
+          },
+          {
+            "net": "90427435152471/69564674215936",
+            "reads": "270445365241/114415582592",
+            "issues": "4343904413275/4347792138496"
+          }
+        ]
+      },
+      "batch": {
+        "score": "59203/54872",
+        "reads": 3,
+        "worlds": [
+          {
+            "net": "-36615/219488",
+            "reads": "3",
+            "issues": "243/13718"
+          },
+          {
+            "net": "275873/219488",
+            "reads": "3",
+            "issues": "13475/13718"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/8",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "1042272037869/8695584276992",
+        "first_action": "read",
+        "worst_path_debit": "37/4",
+        "worlds": [
+          {
+            "net": "-6023098536595/34782337107968",
+            "reads": "133125088949/114415582592",
+            "issues": "29222580501/4347792138496"
+          },
+          {
+            "net": "34745648215689/34782337107968",
+            "reads": "237027597397/114415582592",
+            "issues": "3977517901525/4347792138496"
+          }
+        ]
+      },
+      "batch": {
+        "score": "129/5776",
+        "reads": 2,
+        "worlds": [
+          {
+            "net": "-3185/11552",
+            "reads": "2",
+            "issues": "9/1444"
+          },
+          {
+            "net": "10587/11552",
+            "reads": "2",
+            "issues": "1225/1444"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/8",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "14361274839547/34782337107968",
+        "first_action": "read",
+        "worst_path_debit": "37/4",
+        "worlds": [
+          {
+            "net": "-6023098536595/34782337107968",
+            "reads": "133125088949/114415582592",
+            "issues": "29222580501/4347792138496"
+          },
+          {
+            "net": "34745648215689/34782337107968",
+            "reads": "237027597397/114415582592",
+            "issues": "3977517901525/4347792138496"
+          }
+        ]
+      },
+      "batch": {
+        "score": "105/304",
+        "reads": 1,
+        "worlds": [
+          {
+            "net": "-137/304",
+            "reads": "1",
+            "issues": "3/38"
+          },
+          {
+            "net": "347/304",
+            "reads": "1",
+            "issues": "35/38"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/8",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "68973120946013/69564674215936",
+        "first_action": "read",
+        "worst_path_debit": "37/4",
+        "worlds": [
+          {
+            "net": "-21226098521129/34782337107968",
+            "reads": "237027597397/114415582592",
+            "issues": "370274236971/4347792138496"
+          },
+          {
+            "net": "42445511757883/34782337107968",
+            "reads": "133125088949/114415582592",
+            "issues": "4318569557995/4347792138496"
+          }
+        ]
+      },
+      "batch": {
+        "score": "573/608",
+        "reads": 1,
+        "worlds": [
+          {
+            "net": "-137/304",
+            "reads": "1",
+            "issues": "3/38"
+          },
+          {
+            "net": "347/304",
+            "reads": "1",
+            "issues": "35/38"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/4",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/4",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "67/304",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-175/304",
+            "reads": "1",
+            "issues": "3/38"
+          },
+          {
+            "net": "309/304",
+            "reads": "1",
+            "issues": "35/38"
+          }
+        ]
+      },
+      "batch": {
+        "score": "67/304",
+        "reads": 1,
+        "worlds": [
+          {
+            "net": "-175/304",
+            "reads": "1",
+            "issues": "3/38"
+          },
+          {
+            "net": "309/304",
+            "reads": "1",
+            "issues": "35/38"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/4",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "57868540355633/69564674215936",
+        "first_action": "read",
+        "worst_path_debit": "41/4",
+        "worlds": [
+          {
+            "net": "-30233147222215/34782337107968",
+            "reads": "237027597397/114415582592",
+            "issues": "370274236971/4347792138496"
+          },
+          {
+            "net": "37386758377821/34782337107968",
+            "reads": "133125088949/114415582592",
+            "issues": "4318569557995/4347792138496"
+          }
+        ]
+      },
+      "batch": {
+        "score": "497/608",
+        "reads": 1,
+        "worlds": [
+          {
+            "net": "-175/304",
+            "reads": "1",
+            "issues": "3/38"
+          },
+          {
+            "net": "309/304",
+            "reads": "1",
+            "issues": "35/38"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "1/2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "absent_stratum",
+      "charge": "2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/32",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "8252773/67108864",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-12512197/134217728",
+            "reads": "4584137/2097152",
+            "issues": "101331/16777216"
+          },
+          {
+            "net": "103558775/134217728",
+            "reads": "12280493/2097152",
+            "issues": "11647251/16777216"
+          }
+        ]
+      },
+      "batch": {
+        "score": "251/16384",
+        "reads": 4,
+        "worlds": [
+          {
+            "net": "-6769/32768",
+            "reads": "4",
+            "issues": "81/4096"
+          },
+          {
+            "net": "22315/32768",
+            "reads": "4",
+            "issues": "2401/4096"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/32",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "54679915/134217728",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-34296623/134217728",
+            "reads": "7577635/2097152",
+            "issues": "580041/16777216"
+          },
+          {
+            "net": "143656453/134217728",
+            "reads": "12383247/2097152",
+            "issues": "15311177/16777216"
+          }
+        ]
+      },
+      "batch": {
+        "score": "676171/2097152",
+        "reads": 6,
+        "worlds": [
+          {
+            "net": "-657843/2097152",
+            "reads": "6",
+            "issues": "8019/262144"
+          },
+          {
+            "net": "2010185/2097152",
+            "reads": "6",
+            "issues": "218491/262144"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/32",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "131386763/134217728",
+        "first_action": "read",
+        "worst_path_debit": "17/2",
+        "worlds": [
+          {
+            "net": "-50725365/67108864",
+            "reads": "4812213/1048576",
+            "issues": "1245483/8388608"
+          },
+          {
+            "net": "82324631/67108864",
+            "reads": "4047657/1048576",
+            "issues": "8219995/8388608"
+          }
+        ]
+      },
+      "batch": {
+        "score": "59315/65536",
+        "reads": 4,
+        "worlds": [
+          {
+            "net": "-24589/32768",
+            "reads": "4",
+            "issues": "621/4096"
+          },
+          {
+            "net": "37407/32768",
+            "reads": "4",
+            "issues": "3773/4096"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/8",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/8",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "13862381/134217728",
+        "first_action": "read",
+        "worst_path_debit": "37/4",
+        "worlds": [
+          {
+            "net": "-60204841/134217728",
+            "reads": "3480131/2097152",
+            "issues": "980721/16777216"
+          },
+          {
+            "net": "87929603/134217728",
+            "reads": "6103791/2097152",
+            "issues": "12432721/16777216"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/8",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "206880709/268435456",
+        "first_action": "read",
+        "worst_path_debit": "37/4",
+        "worlds": [
+          {
+            "net": "-262619399/134217728",
+            "reads": "4268437/2097152",
+            "issues": "6923391/16777216"
+          },
+          {
+            "net": "155734605/134217728",
+            "reads": "2858025/2097152",
+            "issues": "16236255/16777216"
+          }
+        ]
+      },
+      "batch": {
+        "score": "47/64",
+        "reads": 1,
+        "worlds": [
+          {
+            "net": "-107/64",
+            "reads": "1",
+            "issues": "3/8"
+          },
+          {
+            "net": "69/64",
+            "reads": "1",
+            "issues": "7/8"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/4",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/4",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/4",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "1/2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "unstratified",
+      "charge": "2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/32",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/32",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/32",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/8",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/8",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/8",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/4",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/4",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/4",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "1/2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "2",
+      "prior_B": "1/4",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "2",
+      "prior_B": "1/2",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "0",
+        "first_action": "abstain",
+        "worst_path_debit": "0",
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      },
+      "batch": {
+        "score": "0",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          },
+          {
+            "net": "0",
+            "reads": "0",
+            "issues": "0"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "uninformative",
+      "charge": "2",
+      "prior_B": "7/8",
+      "reserve": "33/2",
+      "adaptive": {
+        "score": "11/16",
+        "first_action": "issue",
+        "worst_path_debit": "33/4",
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      },
+      "batch": {
+        "score": "11/16",
+        "reads": 0,
+        "worlds": [
+          {
+            "net": "-33/8",
+            "reads": "0",
+            "issues": "1"
+          },
+          {
+            "net": "11/8",
+            "reads": "0",
+            "issues": "1"
+          }
+        ]
+      }
+    }
+  ],
+  "no_audit_headroom": {
+    "channel": "absent_stratum",
+    "charge": "1/8",
+    "prior_B": "1/2",
+    "reserve": "33/4",
+    "adaptive": {
+      "score": "0",
+      "first_action": "abstain",
+      "worst_path_debit": "0",
+      "worlds": [
+        {
+          "net": "0",
+          "reads": "0",
+          "issues": "0"
+        },
+        {
+          "net": "0",
+          "reads": "0",
+          "issues": "0"
+        }
+      ]
+    },
+    "batch": {
+      "score": "0",
+      "reads": 0,
+      "worlds": [
+        {
+          "net": "0",
+          "reads": "0",
+          "issues": "0"
+        },
+        {
+          "net": "0",
+          "reads": "0",
+          "issues": "0"
+        }
+      ]
+    }
+  },
+  "swapped_channels_net": [
+    "-140265139451411/34782337107968",
+    "-4737304994551/34782337107968"
+  ],
+  "one_read_risk_budget_control": {
+    "audits_max": "1",
+    "charge": "1/8",
+    "low_loss_cap": "1/8",
+    "audit_then_conditionally_issue_probability": "38/137",
+    "optimal_net_high_given_cap": "347/1096",
+    "support_price": "347/137"
+  },
+  "one_read_minimax_regret": {
+    "audits_max": 1,
+    "no_audit": "33/32",
+    "rows": [
+      {
+        "charge": "1/8",
+        "mandatory_audit": "13/32",
+        "optional_audit": "137/352"
+      },
+      {
+        "charge": "3/4",
+        "mandatory_audit": "33/32",
+        "optional_audit": "327/352"
+      },
+      {
+        "charge": "4/5",
+        "mandatory_audit": "173/160",
+        "optional_audit": "1711/1760"
+      },
+      {
+        "charge": "33/38",
+        "mandatory_audit": "699/608",
+        "optional_audit": "33/32"
+      },
+      {
+        "charge": "1",
+        "mandatory_audit": "41/32",
+        "optional_audit": "33/32"
+      }
+    ]
+  }
+}

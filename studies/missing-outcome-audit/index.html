@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When is a missing result worth checking? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-75">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 75</p>
+    <h1 id="title">When is a missing result worth checking?</h1>
+    <p class="intro-copy">Two worlds produce the same visible record. Verifying the outcomes that went missing can tell them apart. Each verification costs something, and one world can still lose money on average.</p>
+  </section>
+
+  <section class="workbench" aria-label="Compare verification strategies">
+    <section class="source" aria-labelledby="settings-title">
+      <h2 id="settings-title">Set the cost of evidence</h2>
+      <fieldset id="settings" disabled>
+        <div class="setting"><label for="audit">What to verify</label>
+          <select id="audit">
+            <option value="absent_stratum">One previously missing outcome</option>
+            <option value="unstratified">One random outcome</option>
+            <option value="uninformative">A signal with no evidence</option>
+          </select>
+        </div>
+        <div class="setting"><label for="prior">Starting chance of World B</label>
+          <select id="prior">
+            <option value="1/4">25%</option>
+            <option value="1/2" selected>50%</option>
+            <option value="7/8">87.5%</option>
+          </select>
+        </div>
+        <div class="setting"><label for="cost">Charge per verification</label>
+          <select id="cost">
+            <option value="1/32">1/32 (0.03125)</option>
+            <option value="1/8" selected>1/8 (0.125)</option>
+            <option value="1/4">1/4 (0.25)</option>
+            <option value="1/2">1/2 (0.5)</option>
+            <option value="2">2</option>
+          </select>
+        </div>
+      </fieldset>
+      <p class="hint">Start with a reserve of 16.5 units. Either strategy may verify up to eight outcomes and use the evidence to decide whether to renew once.</p>
+      <div class="net" aria-live="polite">
+        <div><span>Decide after each read</span><strong id="adaptive">+0.412890</strong></div>
+        <div><span>Best fixed batch</span><strong id="batch">+0.345395</strong></div>
+      </div>
+      <p class="hint comparison">Expected net units after verification charges and the renewal outcome. The fixed plan uses <span id="batch-reads">1 read</span>.</p>
+      <noscript><p>With equal starting chances and a charge of 1/8, checking missing outcomes sequentially scores +0.412890. The best fixed batch scores +0.345395. The live controls require JavaScript.</p></noscript>
+    </section>
+    <section class="work" aria-labelledby="trace-title">
+      <h2 id="trace-title">Follow a possible decision</h2>
+      <p class="hint">Choose the outcome of each requested read. Your choices explore a path through the policy. The totals on the left average over all paths.</p>
+      <dl class="readout">
+        <div><dt>Estimated chance of World B</dt><dd id="belief">50.0%</dd></div>
+        <div><dt>Charges already paid</dt><dd id="spent">0 units</dd></div>
+      </dl>
+      <p id="decision" class="event" role="status">Verify one outcome before deciding.</p>
+      <p id="history" class="state">No outcomes checked yet.</p>
+      <div class="buttons">
+        <button id="match" class="primary" type="button" disabled>Compatible</button>
+        <button id="change" type="button" disabled>Incompatible</button>
+        <button id="undo" type="button" disabled>Undo read</button>
+      </div>
+      <div class="world-results">
+        <h3>What the overall strategy earns in each world</h3>
+        <dl class="readout">
+          <div><dt>World A</dt><dd id="world-a">−0.173165 units</dd></div>
+          <div><dt>World B</dt><dd id="world-b">+0.998945 units</dd></div>
+        </dl>
+      </div>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="evidence-title">
+    <h2 id="evidence-title">Why missing outcomes carry more information</h2>
+    <p>In both worlds, 21 of every 64 outcomes visibly match, five visibly change, and 38 are absent in expectation. A representative check of the absent group finds compatibility with probability 3/38 in World A and 35/38 in World B. This difference gives the planner more useful evidence than a random check in this model.</p>
+    <p>At equal starting chances, a verification charge of 143/304 units exhausts the expected gain from auditing for one future renewal. The gain relies on representative sampling, trustworthy labels, stable calibration, and the modeled all-in charge. Reversing the assumed calibration caused losses in both worlds. The observed advantage over a fixed batch is reproduced by conventional Bayesian sequential planning.</p>
+    <p>Cycle 74 explains why ordinary confirmations alone leave the two worlds indistinguishable. <a href="../funded-renewal/index.html">Try the reserve demonstration</a>.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact calculation</h2>
+    <p>Download <a href="check.py" download>check.py</a> and the <a href="results.json" download>45 exact result panels</a>. Run <code>python3 -I -B -S check.py</code> to generate the same JSON using Python’s standard library and rational arithmetic.</p>
+    <p>These are modeled units. Application latency, the cost of finding eligible records and performance on shifted production data remain unmeasured.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

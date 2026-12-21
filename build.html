@@ -57,6 +57,11 @@
 <p>Six exact evaluators agreed on every row in a synthetic calibration workload, including retained poles and overflow. Checked segments ran faster than general compiled recomputation on affine lists. Frequent corrections reversed the advantage, and a conventional specialization with exact reuse was fastest in all measured cases.</p>
 <div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/ab65686430783c81f95de6e4b21f42aec6f3bcd5/docs/PROJECTIVE-CALIBRATION.md">Read the results and reproduce the measurements ↗</a><a class="plainact" href="data/projective-calibration-results.json.gz" download>Download raw timings</a></div>
 </section>
+<section class="wrap new-record" id="scoped-host-recovery" aria-labelledby="scoped-host-title">
+<p class="kicker">Integration example</p><h2 id="scoped-host-title">Recover a Rust host offline.</h2>
+<p>The standalone example stages a replacement, exits, and recovers in another process. It checks that a malformed stage preserves the current record, a revoked generation is refused, and all 128 fixture predictions agree after restart. The source receiver ran it with locked offline Cargo from a Git-free archive.</p>
+<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/tree/850fb417df3109cb9d6850df9d625968e41b2bec/examples/scoped-host">Run the example from the current source tree ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/actions/runs/50799196561">See the Linux source check ↗</a></div>
+</section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">
   <div class="dv-introduction">
     <div><div class="kicker">Original v0.1.0 bundle</div><h2 id="dv-run">Make it <em>run.</em></h2></div>
