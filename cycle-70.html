@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Compare the exact costs of browsing a known local catalog with and without a warning about future changes.">
+  <title>When is a warning worth buying? · SOUL</title>
+  <link rel="stylesheet" href="cycle-67.css">
+  <link rel="stylesheet" href="cycle-70.css">
+  <script defer src="cycle-70.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="updates.html#cycle-70">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 70</p>
+    <h1 id="title">When is a warning worth buying?</h1>
+    <p class="intro-copy">A saved catalog can avoid a fresh inspection. Even when it misses, replacing it can make the next request cheaper. Adjust a warning about another source change and see when paying for that warning lowers the cost of two requests.</p>
+  </section>
+
+  <section class="workbench" aria-label="Compare catalog schedules">
+    <div class="source">
+      <h2>Advance warning</h2>
+      <fieldset id="controls" disabled>
+        <legend class="visually-hidden">Warning settings</legend>
+        <div class="control">
+          <label for="detection">Changes detected <output id="detection-value" for="detection">48 of 64</output></label>
+          <input type="range" id="detection" min="0" max="64" value="48">
+        </div>
+        <div class="control">
+          <label for="false-alarm">False alarms <output id="false-alarm-value" for="false-alarm">1 of 64</output></label>
+          <input type="range" id="false-alarm" min="0" max="64" value="1">
+        </div>
+        <div class="control">
+          <label for="fee">Warning price <output id="fee-value" for="fee">1/4 unit</output></label>
+          <input type="range" id="fee" min="0" max="16" value="4" aria-describedby="fee-note">
+          <p class="hint" id="fee-note">From 0 to 1 unit in steps of 1/16.</p>
+        </div>
+        <div class="buttons">
+          <button class="primary" id="perfect" type="button">Try a perfect warning</button>
+          <button id="reset" type="button">Reset study settings</button>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="work">
+      <h2>Expected cost of two requests</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Expected cost comparison">
+        <table>
+          <thead><tr><th scope="col">Schedule</th><th scope="col">Exact cost</th><th scope="col">Cost to 3 decimals</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Always try the catalog</th><td id="fixed-cost">313/16</td><td id="fixed-decimal">19.563</td></tr>
+            <tr><th scope="row">Best without warning</th><td id="baseline-cost">305/16</td><td id="baseline-decimal">19.063</td></tr>
+            <tr class="chosen"><th scope="row">Best with your warning</th><td id="cue-cost">19557/1024</td><td id="cue-decimal">19.099</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="verdict" class="event" role="status">The warning costs 37/1024 more than proceeding without it.</p>
+      <ul class="route" aria-label="First decision with each warning outcome">
+        <li id="alert-route">Warning received. Inspect directly.</li>
+        <li id="quiet-route">No warning. Try the catalog.</li>
+      </ul>
+      <p class="hint">Both requests return the same verified result under every schedule in this model.</p>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="limits">
+    <h2 id="limits">How the comparison works</h2>
+    <p>A verified hit costs 8 units. Ordinary inspection costs 19. A miss followed by inspection and issuance of a new proof costs 27. If the source changes again, the old proof cannot answer the new request. The scheduler sees the known source version before the second request.</p>
+    <p>The warning is optional and carries a charge even when the scheduler can ignore its signal. The comparison optimizes both conventional schedules with the information each can observe. This experiment computes exact expectations from synthetic costs, with no measurement of application speed or device energy.</p>
+    <details><summary>Inspect the modeled cases</summary>
+      <ul>
+        <li>Warm and unchanged (7/8). A current saved proof can answer both requests.</li>
+        <li>Known miss once inspected, then stable (1/16). A newly issued proof can answer the next request.</li>
+        <li>Known miss once inspected, then a new revision (1/16). A newly issued proof cannot answer the next request.</li>
+      </ul>
+      <p>After ordinary inspection the first two cases can still look alike. Trying the catalog distinguishes them. In the last two cases a policy cannot learn from the first-miss outcome which future it is facing before the first decision.</p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

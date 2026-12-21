@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Reproduce the retained-bond model · SOUL</title>
+  <link rel="stylesheet" href="../../cycle-67.css">
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-69">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 69</p>
+    <h1 id="title">Reproduce the retained-bond model.</h1>
+    <p class="intro-copy">Start with a fair class bit. The source parity agrees with it with probability 3/4. The initial thermal contact writes a retained sign that agrees with the parity with probability 2/3. Each later read agrees with the retained sign with probability 2/3 and uses an independent detector preparation.</p>
+  </section>
+  <section class="notes" aria-labelledby="reproduce">
+    <h2 id="reproduce">Run the independent calculation</h2>
+    <p>Save <a href="check.py" download>check.py</a> and <a href="model.json" download>model.json</a> in the same directory and run <code>python3 -I -B -S check.py</code>. The script checks every stopped transcript exactly with rational arithmetic, using only the Python standard library. It derives the class decision from the transcript probabilities.</p>
+    <p>Two agreeing reads fix the same majority decision as three reads. Taking the third only on disagreement preserves 175/324 accuracy and needs 22/9 reads on average. An equally informed conventional tally follows the same rule. A once-drawn fair replacement keeps the unlabeled transcript distribution and reduces class accuracy to 1/2.</p>
+  </section>
+  <section class="notes" aria-labelledby="control">
+    <h2 id="control">Why a preset length cannot match at that budget</h2>
+    <p>Let <var>B<sub>n</sub></var> be the probability that a majority of <var>n</var> reads recovers the retained sign, using a fair tie. Even lengths equal the preceding odd length. For <var>p</var> = 2/3 and <var>q</var> = 1/3, the increment from 2<var>k</var> − 1 to 2<var>k</var> + 1 is <code>C(2k−1,k−1)(pq)^k(p−q)</code>. Consecutive increments have ratio <code>4(2k+1)/(9(k+1))</code>, below one. The line through lengths one and three thus bounds every fixed-length accuracy, including zero. Mixing lengths one and three attains the bound of 1565/2916 at 22/9 expected reads.</p>
+    <p>Each initiated read includes one coupled refresh and two terminal resets. A final fair conformation reset closes the modeled hold interval. Stopping early saves 5/3 refresh opportunities and 5/27 of the coupling energy in modeled net quench work. Source preparation, apparatus, readout and controller costs are outside this ledger. No physical device measurement is claimed.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

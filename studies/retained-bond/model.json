@@ -1,0 +1,17 @@
+{
+  "source_parity_agrees_with_class": "3/4",
+  "gibbs_match_probability": "2/3",
+  "source_class_prior_positive": "1/2",
+  "expected": {
+    "fixed_three_accuracy": "175/324",
+    "adaptive_accuracy": "175/324",
+    "adaptive_reads": "22/9",
+    "independent_replacement_accuracy": "1/2",
+    "matched_prechosen_accuracy": "1565/2916",
+    "net_work_avoided_in_coupling_units": "5/27",
+    "refresh_opportunities_avoided": "5/3",
+    "adaptive_trace_law": {
+      "++": "5/18", "+-+": "1/9", "+--": "1/9", "-++": "1/9", "-+-": "1/9", "--": "5/18"
+    }
+  }
+}

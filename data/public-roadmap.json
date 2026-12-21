@@ -77,7 +77,7 @@
             {
               "number": 11,
               "title": "Replay portable knowledge after an interrupted host migration",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "summary": "Proposed minor. Define explicit knowledge format and version metadata, preserve previous supported state on refusal, and demonstrate transfer, revocation and rollback across independent instances. Delivery is after 0.2.0 plus format review and two migration fixtures, with medium confidence in scope."

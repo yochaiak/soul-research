@@ -1,0 +1,6 @@
+.control { margin-block: 0 .95rem; }
+.control output { font-variant-numeric: tabular-nums; font-weight: 500; color: var(--muted); }
+.chosen { background: #e9eee4; }
+.notes details { margin-top: 1.15rem; padding: .65rem 0; border-block: 1px solid var(--line); }
+.notes summary { cursor: pointer; color: var(--accent); }
+.notes details li { margin-block: .3rem; }
