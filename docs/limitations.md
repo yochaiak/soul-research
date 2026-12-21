@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 25** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 26** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -69,3 +69,9 @@ The adaptive system lost all 12 paired comparisons in each cohort against the fa
 [Cycle 25](../cycle-25.html#cost) stopped the matrix comparison after three disclosed histories. Its separate routing study concerns a supplied rule on a fixed network. For delivery alone, cached shortest paths used fewer hops and had lower median CPU time in both groups. The cache also had a slow repeat in each. Full pointer trajectories require a different comparison.
 
 One of nine tests passed in the first group and none passed in the second. The study found no replicated advantage from matching history. Other routing rules may behave differently.
+
+## What persistent memory establishes
+
+[Cycle 26](../cycle-26.html#cost) recorded a difference between internal states without finding a reliable advantage. The separate proof study used two disclosed histories only. For final answers alone, one register took 14.106 and 14.079 ms per group against 22.935 and 23.152 ms for the two-register rule. Reproducing complete paths is a different task.
+
+No qualification test passed in either group. Reversible memory alone did not produce a reliable benefit. The counts measure modeled work. No hardware energy measurement was made.

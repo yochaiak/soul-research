@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="c8efb2414472bc5396c476f2a7171a5effa53d7a3418eb71dc96db13d7de0d6f", "extended study record")
+    require(digest(CATALOG)=="67c4b9e3255214bdfb48a4d6a1519f210cee55b1d65af9dfa289459bf0fdc3ef", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -79,6 +79,9 @@ def study_record():
         require(v["id"] == r["cycle"] and v["question"] == r["question"], "study mismatch")
         if r["cycle"] == 25:
             require(set(v["metrics"]) == {"rotor","disclosed_matrix"}, "25 evidence groups")
+            continue
+        if r["cycle"] == 26:
+            require(set(v["metrics"]) == {"example","arithmetic","intervals","arithmetic_cpu_ms_first_then_second","full_trace_rotations","task_rotations","disclosed_proofs"}, "26 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -415,6 +418,45 @@ def study_record():
             savings = 100*(1-costs[k][i]/costs["ordinary"][i])
             require(0 < savings < matrix["threshold_pct"] == 5 and
                     abs(savings-matrix["reported_savings_pct"][k][i]) < .01, "25 disclosed diagnostic only")
+    study26 = read("catalog/cycle26.json")["metrics"]
+    example = study26["example"]
+    late,whole = example["final_96"],example["whole_320"]
+    for costs in (late,whole):
+        for r in costs.values():
+            require(r["update"]+r["exchange"]+r["readout"] == r["total"],"26 inclusive event count")
+    left,right = late["history_a"],late["history_b"]
+    require([left[k]-right[k] for k in ("update","exchange","readout","total")] == [-135,116,24,5],
+            "26 matched minus opposite")
+    require([late[k]["total"] for k in ("history_a","history_b","shuffled","paused")] == [7795,7790,7823,5612]
+            and [whole[k]["total"] for k in ("matched","no_swap","one_register")] == [25963,18970,13485],
+            "26 separate scopes")
+    groups = study26["arithmetic"]
+    require(len(groups)==2 and sum(g["pulse_checks"] for g in groups)==915456
+            and sum(g["fixed_input_inverse_checks"] for g in groups)==780288,"26 checks")
+    for g in groups:
+        require(g["worlds"] == 24 and g["passed"] == 0 and g["gates"] == 10
+                and g["distinct_pairs"] * example["common_inputs"] == g["common_input_checks"] == 55296
+                and g["exact_task_checks"] == 5*g["outputs_per_task_method"] == 307200, "26 worlds and tasks")
+        for comparison in ("crossed","shuffled"):
+            value,low,high = g["late_savings_percent"][comparison]
+            require(low < value < high and low < 0 < high, "26 intervals")
+    proofs = study26["disclosed_proofs"]
+    samples = proofs["histories"]
+    counts = proofs["counts"]
+    require(len(samples) * proofs["methods"] * proofs["repeats"] * proofs["requests_per_history"]
+            == counts["repeated_target_positions"] == 594 and counts["recorded_sat_models"]==330
+            and sum(h["verified_sources"] for h in samples) == counts["accepted_sources"] == 3
+            and counts["logged_source_solves"] == 4, "26 disclosed repeated decisions")
+    for i,h in enumerate(samples):
+        costs = h["cpu_ms_target_then_total"]
+        require(len(costs) == 11 and costs["exact-cache"][0] < costs["oracle-binding"][0] < costs["actual-acquired"][0]
+                and costs["exact-cache"][1] < costs["actual-acquired"][1], "26 complete costs")
+        require(h["actual_transferred_answers"] == 1-i and h["supplied_mapping_answers"] == 2*(1-i),
+                "26 actual and supplied matches")
+        base,estimated = h["version_sums_ms_cache_then_hindsight"]
+        require(abs(100*(1-estimated/base)-h["hindsight_saving_percent"]) < .01
+                and not h["free_mapping_passed"] and h["hindsight_saving_percent"] < proofs["target_saving_percent"],
+                "26 version sums and decision")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -606,6 +648,23 @@ def explain25():
     print("Recorded aggregates only. Both diagnostics stayed below 5%. No new solver was timed.")
 
 
+def explain26():
+    """Add measured categories without reconstructing hidden histories."""
+    study = read("catalog/cycle26.json")["metrics"]
+    ledger = study["example"]["final_96"]
+    print("Cycle 26 · final 96 inputs · matched minus opposite")
+    a = b = 0
+    for name in ("update","exchange","readout"):
+        a += ledger["history_a"][name]
+        b += ledger["history_b"][name]
+        print(f"Through {name} · {a:,} vs {b:,} modeled events · {a-b:+d}")
+    print("Separate proof histories · CPU ms for target work then complete work")
+    for n,history in enumerate(study["disclosed_proofs"]["histories"],1):
+        for method in ("exact-cache","oracle-binding","actual-acquired"):
+            print(n,method,*history["cpu_ms_target_then_total"][method])
+    print("Recorded aggregates only. No prediction or timing run.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -638,6 +697,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-23", action="store_true", help="show Cycle 23 arithmetic and interpreted checks")
     parser.add_argument("--explain-24", action="store_true", help="compare matched reuse, adaptive selection and cold costs for Cycle 24")
     parser.add_argument("--explain-25", action="store_true", help="compare early and late routing, CPU repeats and disclosed matrix costs for Cycle 25")
+    parser.add_argument("--explain-26", action="store_true", help="add update, exchange and readout costs and compare proof timings for Cycle 26")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -654,5 +714,7 @@ if __name__ == "__main__":
         explain24()
     if args.explain_25:
         explain25()
+    if args.explain_26:
+        explain26()
     if args.regrade:
         regrade()

@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 25** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 26** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -108,3 +108,11 @@ An internal checker compared sealed outputs with independently calculated exact 
 Two copies of a network took 284 and 355 hops to carry the same first 17 packets. By then every routing pointer agreed. The final 48 packets took 1,606 hops in each copy.
 
 The public check recomputes arithmetic from selected measurements. Full paths, private graders and test environments are unavailable. The independent groups belong to one project. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle25.json).
+
+## When different memories persist
+
+[Cycle 26](../cycle-26.html) changes the memory test from [Cycle 25](../cycle-25.html#walkthrough). A different rule now keeps different states distinct throughout the comparison. The researchers supplied a reversible arithmetic rule, two registers and the input patterns. The rule preserves different states under the same subsequent inputs. The experiment measured whether that distinction saved work.
+
+Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind.
+
+The public checker adds the recorded costs and checks the denominators. The internal checker graded sealed results. The original traces and full grading tools remain private. External reproduction is open. [Selected measurements and fingerprints](../catalog/cycle26.json).
