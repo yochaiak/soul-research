@@ -1,5 +1,5 @@
 use soul_runtime::{Context, STEPS};
-use std::collections::{BTreeMap, HashSet};
+use std::collections::{BTreeMap, BTreeSet, HashSet};
 
 type Int = i128;
 type Point = (Int, Int);
@@ -165,6 +165,92 @@ fn discover(source: &[Observation]) -> (Vec<Model>, usize) {
     }
     viable.sort_by_key(|m| (m.knots - m.covered, m.segments.len(), m.knots, m.projection));
     (viable, tested)
+}
+
+fn propose_from_equal_responses(source: &[Observation]) -> BTreeMap<Projection, usize> {
+    let mut levels: BTreeMap<Int, BTreeSet<Point>> = BTreeMap::new();
+    for row in source {
+        levels.entry(row.response).or_default().insert(row.input);
+    }
+    let mut support = BTreeMap::new();
+    for level in levels.values() {
+        let mut points = level.iter();
+        let Some(&(origin_a, origin_b)) = points.next() else {
+            continue;
+        };
+        let mut observed = BTreeSet::new();
+        for &(a, b) in points {
+            let mut direction = (b - origin_b, origin_a - a);
+            if direction.0 < 0 || direction.0 == 0 && direction.1 < 0 {
+                direction = (-direction.0, -direction.1);
+            }
+            let divisor = gcd(direction.0, direction.1);
+            observed.insert((direction.0 / divisor, direction.1 / divisor));
+        }
+        for projection in observed {
+            *support.entry(projection).or_default() += 1;
+        }
+    }
+    support
+}
+
+fn grade_induced_projection(
+    name: &str,
+    source: &[Observation],
+    held: &[Observation],
+) -> Option<Model> {
+    let proposals = propose_from_equal_responses(source);
+    let mut fits = proposals
+        .iter()
+        .filter(|(_, count)| **count >= 2)
+        .filter_map(|(&projection, &support)| {
+            train(projection, source).map(|model| (model, support))
+        })
+        .collect::<Vec<_>>();
+    fits.sort_by_key(|(m, support)| {
+        (
+            m.knots - m.covered,
+            m.segments.len(),
+            m.knots,
+            std::cmp::Reverse(*support),
+            m.projection,
+        )
+    });
+    println!(
+        "{name},induced-proposals,{},{},{},0,0,0,0",
+        proposals.len(),
+        fits.len(),
+        proposals.values().filter(|&&n| n >= 2).count()
+    );
+    if let Some((model, support)) = fits.into_iter().next() {
+        let known: HashSet<_> = source.iter().map(|row| row.input).collect();
+        let held_new = held
+            .iter()
+            .filter(|row| !known.contains(&row.input))
+            .count();
+        println!(
+            "{name},induced-support,{},{},{support},0,{held_new},0,0",
+            model.projection.0, model.projection.1
+        );
+        grade_model(name, source, held, &model);
+        Some(model)
+    } else {
+        None
+    }
+}
+
+fn alternate_grid(mut seed: u64, n: usize) -> Vec<Observation> {
+    (0..n)
+        .map(|_| {
+            let a = (Int::from(random(&mut seed) % 65) - 32) * (Context::SCALE / 16);
+            let b = (Int::from(random(&mut seed) % 65) - 32) * (Context::SCALE / 16);
+            let limit = 5 * Context::SCALE;
+            Observation {
+                input: (a, b),
+                response: (7 * a + 3 * b).clamp(-limit, limit),
+            }
+        })
+        .collect()
 }
 
 fn grade(name: &str, source: &[Observation], transfer: &[Observation]) {
@@ -458,6 +544,9 @@ fn main() {
     if std::env::args().skip(1).any(|arg| arg == "--contact-only") {
         return;
     }
+    let induced = grade_induced_projection("induced-weak-projection", &source, &transfer)
+        .expect("an exact one-coordinate model for source WEAK observations");
+    let model = &induced;
     let (facts, covered, rejected) = source_events(model, SOURCE_SEED, 256);
     let intervals = model.segments.len();
     let solutions = event_solutions(intervals, &facts);
@@ -526,4 +615,14 @@ fn main() {
             Some(*mask),
         );
     }
+    let grid_source = alternate_grid(SOURCE_SEED, 2048);
+    let grid_held = alternate_grid(HELD_SEED, 8192);
+    assert!(discover(&grid_source).0.is_empty());
+    assert!(grade_induced_projection("induced-alternate-grid", &grid_source, &grid_held).is_some());
+    assert!(grade_induced_projection(
+        "induced-drift-rejection",
+        &drift(&source),
+        &drift(&transfer),
+    )
+    .is_none());
 }
