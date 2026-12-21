@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="b432d668945be909e83b4e92d82e98f90fa7a80a721c486250c167dda06851a3", "extended study record")
+    require(digest(CATALOG)=="5d707b21e77e4abf79d1a2068afc093011c83e7a9284898cd6ac96398e74609e", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -103,6 +103,9 @@ def study_record():
             continue
         if r["cycle"] == 33:
             require(sorted(v["metrics"]) == ['cohorts', 'correction', 'counts', 'memory32', 'new_numeric_execution', 'projected_gate_pct', 'response33', 'retrospective_metadata_only'], "33 evidence groups")
+            continue
+        if r["cycle"] == 34:
+            require(sorted(v["metrics"]) == ['candidate', 'conventional_same_semantics', 'counts', 'cpu_ms', 'disclosed_only', 'economics', 'external_replication', 'modeled_scalar_work', 'numeric_execution', 'resources', 'sharing', 'structural_only', 'targets'], "34 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -877,6 +880,90 @@ def study_record():
                 point33["work"]>=point33["minimum_with_base"], "33 stationary check")
     require(stationary33["reactive"]["hit"] < stationary33["direct"]["hit"] and
             stationary33["reactive"]["work"] > stationary33["direct"]["work"], "33 cost tradeoff")
+    study34 = read("catalog/cycle34.json")
+    m34 = study34["metrics"]
+    c34, checks34, targets34 = m34["counts"], m34["counts"]["checks"], m34["targets"]
+    require(study34["id"] == 34 and m34["disclosed_only"] and m34["structural_only"]
+            and not m34["numeric_execution"] and not m34["external_replication"], "34 study scope")
+    require(c34["paired_prefixes"]*2 == c34["histories"] == 8 and
+            c34["sources"] == 16 and c34["targets"] == 24 and
+            c34["explicit_roles"] == c34["opaque"] == 20 and
+            c34["sources"] + c34["targets"] == c34["explicit_roles"] + c34["opaque"] and
+            c34["feasible_targets"] == len(targets34) == 22 and
+            c34["targets"]-len(targets34) == c34["required_refusal_targets"] == 2,
+            "34 positions in paired histories")
+    trials34 = c34["modes"] * c34["repeats"]
+    require(c34["modes"] == 11 and c34["repeats"] == 3 and
+            checks34["source_plans"] == c34["sources"] * trials34 == 528 and
+            checks34["plans"] - checks34["source_plans"] == len(targets34)*trials34 == 726 and
+            checks34["exact_refusals"] == c34["required_refusal_targets"]*trials34 == 66 and
+            checks34["cost_receipts"] == checks34["plans"] + checks34["exact_refusals"] == 1320 and
+            checks34["candidate_plans"] == 204 and checks34["mapped_subtrees"] == 348,
+            "34 plan checks versus alternatives and repeated refusals")
+    indexed34 = {(r["history"],r["id"]):r for r in targets34}
+    require(set(indexed34) == {("h0"+str(h),"t"+str(t)) for h in range(8) for t in range(3)}
+            - {("h06","t2"),("h07","t2")}, "34 feasible requests and two required refusals")
+    for (h34,t34), row34 in indexed34.items():
+        earlier34 = row34["prior_request_ids"]
+        require(len(earlier34) == len(set(earlier34)) and
+                set(earlier34) <= set(["s0","s1"] + ["t"+str(t) for t in range(int(t34[1]))])
+                and row34["selected_prior"] == bool(earlier34)
+                and (not earlier34 or row34["distinct_prior_traces"] == len(earlier34)),
+                "34 selected earlier blocks "+h34+" "+t34)
+        require(0 < row34["global_optimum"] <= min(row34["candidate_work"], row34["ordinary_portfolio_work"])
+                and row34["candidate_work"]-row34["ordinary_portfolio_work"] == row34["difference"],
+                "34 target work "+h34+" "+t34)
+    require(sum(r["selected_prior"] for r in targets34) == c34["selected_prior"] == 6 and
+            sum(len(r["prior_request_ids"]) >= 2 for r in targets34) == c34["selected_distinct_traces"] == 5,
+            "34 earlier plans actually selected")
+    differences34 = [r["difference"] for r in targets34]
+    require(sum(x < 0 for x in differences34) == c34["better_than_portfolio"] == 1 and
+            differences34.count(0) == c34["tied_with_portfolio"] == 15 and
+            sum(x > 0 for x in differences34) == c34["worse_than_portfolio"] == 6,
+            "34 target outcomes")
+    for key34, values34 in [(("h04","t1"),[1836,1881,1836,["s0","s1"]]),
+                            (("h00","t0"),[6151,6151,6151,["s0","s1"]]),
+                            (("h02","t1"),[3250,2869,2845,["s1"]])]:
+        require([indexed34[key34][k] for k in ("candidate_work","ordinary_portfolio_work","global_optimum",
+                 "prior_request_ids")] == values34, "34 worked example "+str(key34))
+    cpu34, work34 = m34["cpu_ms"], m34["modeled_scalar_work"]
+    candidate34 = m34["candidate"]
+    totals34 = {"prior-compose-lazy":(3.193,89573), "portfolio":(3.297,89089),
+                "weighted-minfill":(0.799,89844), "exact-dp":(104.261,85347),
+                "conventional-same":(3.149,89573), "greedy-cost":(1.188,283126),
+                "greedy-size":(1.217,181757), "separator-dp":(2.019,245218),
+                "prior-full-cache":(4.386,89089), "prior-compose-portfolio":(4.516,89044),
+                "conventional-eager":(3.724,89555)}
+    require(set(totals34) == set(cpu34) == set(work34) and
+            all((cpu34[k],work34[k]) == v for k,v in totals34.items()) and
+            min(cpu34,key=cpu34.get) == "weighted-minfill" and min(work34,key=work34.get) == "exact-dp" and
+            candidate34 == "prior-compose-lazy" and m34["conventional_same_semantics"] and
+            work34[candidate34] == work34["conventional-same"] and
+            work34[candidate34]-work34["portfolio"] == sum(differences34) == 484,
+            "34 planning time and modeled operations")
+    economics34 = m34["economics"]
+    frozen34, extra34 = economics34["frozen"], economics34["supplemental"]
+    require(not frozen34["passed"] and frozen34["status2_excluded"] and frozen34["eligible_modes"] == 0 and
+            not extra34["passed"] and extra34["refusal_planning_charged"] and extra34["refusal_work"] == 0 and
+            extra34["same_totals"] and extra34["common_ns_per_op_interval"] is None and
+            not economics34["hypothetical_only"]["executed"], "34 original and supplemental findings")
+    require(economics34["required_gain_pct"] == 5 and len(economics34["fixed_comparators"]) == 8 and
+            set(economics34["fixed_comparators"]) == set(totals34) -
+            {candidate34, "conventional-same", "prior-compose-portfolio"} and
+            100 * round(cpu34[candidate34]*1000) > 95 * round(cpu34["portfolio"]*1000) and
+            100 * work34[candidate34] > 95 * work34["portfolio"],
+            "34 five percent saving impossible against the current portfolio at a common nonnegative price")
+
+    shared34 = m34["sharing"]
+    require(shared34["finite_pairs"] == 75 and shared34["finite_wins"] == 0 and shared34["analytical_only"]
+            and not shared34["prospective_gate_passed"] and shared34["prospective_cohorts_opened"] == 0
+            and shared34["shift_windows"] == [16,64] and len(shared34["lifetime128"]) == 3
+            and all(r["correct_per_work"] < r["direct"] for r in shared34["lifetime128"]),
+            "34 modeled sharing scope and controls")
+    require([r["n"] for r in shared34["examples"]] == [16,64,256] and
+            all(r["accuracy"] > r["direct"] and r["relative_efficiency"] < 1 and
+                abs((r["accuracy"] * r["direct_work"]) / (r["direct"] * r["paid_work"]) - r["relative_efficiency"]) < 1e-10
+                for r in shared34["examples"]), "34 sharing accuracy and efficiency")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1233,6 +1320,25 @@ def explain33():
     print("No fresh random groups ran. The earlier numerical study stands.")
 
 
+def explain34():
+    """Separate measured planning time, modeled arithmetic and a two-input memory model."""
+    m = read("catalog/cycle34.json")["metrics"]
+    cpu, work = m["cpu_ms"], m["modeled_scalar_work"]
+    print("Cycle 34 · can two old plans make a better one?")
+    for item in m['targets']:
+        if item['history']=='h04' and item['id']=='t1':
+            print(f'Two earlier traces · {item["ordinary_portfolio_work"]:,} → {item["candidate_work"]:,} modeled operations. Dense optimum {item["global_optimum"]:,}.')
+    print("22 feasible targets · fewer operations once, equal 15 times, more six times. Two required refusals.")
+    for key in (m["candidate"],"portfolio","conventional-same","weighted-minfill","exact-dp"):
+        print(f'{key} · {cpu[key]:.3f} ms planning CPU · {work[key]:,} modeled operations')
+    print("All 11 methods excluded by the original coverage check. Charging refusals separately still missed 5%.")
+    b = m["sharing"]
+    print("Separate mathematical model · balanced requests, common signal, switch probability 1/32")
+    for r in b["examples"]:
+        print(f'{r["n"]} steps · accuracy {r["accuracy"]:.3%} vs {r["direct"]:.3%} · relative correct per unit work {r["relative_efficiency"]:.6f}')
+    print("No win through 256 steps under those conditions. No prospective cohorts.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1273,6 +1379,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-31", action="store_true", help="inspect physical controls and separate planning times for Cycle 31")
     parser.add_argument("--explain-32", action="store_true", help="compare two recorded plans and their measured execution costs for Cycle 32")
     parser.add_argument("--explain-33", action="store_true", help="compare planning costs and the projected benefit of reuse for Cycle 33")
+    parser.add_argument("--explain-34", action="store_true", help="compare three recorded choices and inspect all 22 feasible targets for Cycle 34")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1305,5 +1412,7 @@ if __name__ == "__main__":
         explain32()
     if args.explain_33:
         explain33()
+    if args.explain_34:
+        explain34()
     if args.regrade:
         regrade()

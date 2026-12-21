@@ -1,0 +1,527 @@
+{
+  "id": 34,
+  "date": "2026-12-21",
+  "question": "Can two old plans make a better one?",
+  "status": "Recorded · one shorter plan, no overall gain at the required threshold",
+  "scope": "Eight histories of dense calculations. The system chose an order for the arithmetic without evaluating the numbers. The researchers measured planning CPU time and counted how many additions and multiplications each plan would require.",
+  "finding": "On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total.",
+  "example": "A planner using the current request chose 1,881 operations. With access to two earlier plans, the system found a route requiring 1,836. An exhaustive planner reached the same count without the history.",
+  "method": "The researchers supplied the search rules, checks and storage policy. The system reused the order of steps in earlier calculations. It recalculated the cost and space needed for the current inputs. Earlier numerical answers were unavailable.",
+  "limitation": "The original scoring program excluded all 11 methods because it treated required refusals as incomplete coverage. A separate check credited correct refusals and charged their planning time. Reuse still missed the required 5% gain. Both outcomes are preserved.",
+  "next": "Can the system tell when to search earlier plans before paying for that search?",
+  "reproduction": "The local checker verifies the published counts, examples and cost comparison. A second checker within the project inspected the underlying plans. The input files, programs for the original study and detailed records remain private. There is no external replication.",
+  "denominator": "Four pairs of histories supplied 16 initial calculations and 24 later requests. Two later requests required refusal under the space limit. Across 11 methods and three repetitions, 1,320 checks covered 1,254 plans and 66 refusals.",
+  "comparators": "An ordinary implementation given the same information chose the same plans and kept the same records. It spent 3.149 ms planning, compared with 3.193 ms for the reuse strategy. The timing difference does not establish an advantage for SOUL.",
+  "metrics": {
+    "counts": {
+      "histories": 8,
+      "paired_prefixes": 4,
+      "sources": 16,
+      "targets": 24,
+      "feasible_targets": 22,
+      "required_refusal_targets": 2,
+      "explicit_roles": 20,
+      "opaque": 20,
+      "modes": 11,
+      "repeats": 3,
+      "selected_prior": 6,
+      "selected_distinct_traces": 5,
+      "better_than_portfolio": 1,
+      "tied_with_portfolio": 15,
+      "worse_than_portfolio": 6,
+      "checks": {
+        "plans": 1254,
+        "nodes": 11550,
+        "candidate_plans": 204,
+        "mapped_subtrees": 348,
+        "exact_refusals": 66,
+        "source_plans": 528,
+        "retention_snapshots": 1200,
+        "cost_receipts": 1320,
+        "paired_prefix_checks": 8,
+        "equal_information_checks": 40,
+        "unique_dp_checks": 31,
+        "dp_splits": 29612432
+      }
+    },
+    "targets": [
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 6151,
+        "candidate_work": 6151,
+        "selected_prior": true,
+        "distinct_prior_traces": 2,
+        "history": "h00",
+        "global_optimum": 6151,
+        "difference": 0,
+        "prior_request_ids": [
+          "s0",
+          "s1"
+        ]
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 876,
+        "candidate_work": 939,
+        "selected_prior": false,
+        "distinct_prior_traces": 2,
+        "history": "h00",
+        "global_optimum": 848,
+        "difference": 63,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 451,
+        "candidate_work": 451,
+        "selected_prior": true,
+        "distinct_prior_traces": 2,
+        "history": "h00",
+        "global_optimum": 451,
+        "difference": 0,
+        "prior_request_ids": [
+          "s1",
+          "t0"
+        ]
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 7968,
+        "candidate_work": 7968,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h01",
+        "global_optimum": 7756,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 485,
+        "candidate_work": 485,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h01",
+        "global_optimum": 485,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 668,
+        "candidate_work": 668,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h01",
+        "global_optimum": 650,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 3529,
+        "candidate_work": 3529,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h02",
+        "global_optimum": 3497,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 2869,
+        "candidate_work": 3250,
+        "selected_prior": true,
+        "distinct_prior_traces": 1,
+        "history": "h02",
+        "global_optimum": 2845,
+        "difference": 381,
+        "prior_request_ids": [
+          "s1"
+        ]
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 990,
+        "candidate_work": 990,
+        "selected_prior": true,
+        "distinct_prior_traces": 2,
+        "history": "h02",
+        "global_optimum": 990,
+        "difference": 0,
+        "prior_request_ids": [
+          "s0",
+          "s1"
+        ]
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 23508,
+        "candidate_work": 23508,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h03",
+        "global_optimum": 21528,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 7743,
+        "candidate_work": 7743,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h03",
+        "global_optimum": 7563,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 1816,
+        "candidate_work": 1844,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h03",
+        "global_optimum": 1728,
+        "difference": 28,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 3840,
+        "candidate_work": 3858,
+        "selected_prior": false,
+        "distinct_prior_traces": 2,
+        "history": "h04",
+        "global_optimum": 3813,
+        "difference": 18,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 1881,
+        "candidate_work": 1836,
+        "selected_prior": true,
+        "distinct_prior_traces": 2,
+        "history": "h04",
+        "global_optimum": 1836,
+        "difference": -45,
+        "prior_request_ids": [
+          "s0",
+          "s1"
+        ]
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 1496,
+        "candidate_work": 1496,
+        "selected_prior": true,
+        "distinct_prior_traces": 2,
+        "history": "h04",
+        "global_optimum": 1496,
+        "difference": 0,
+        "prior_request_ids": [
+          "s0",
+          "t1"
+        ]
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 6326,
+        "candidate_work": 6326,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h05",
+        "global_optimum": 5624,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 7516,
+        "candidate_work": 7516,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h05",
+        "global_optimum": 7171,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t2",
+        "ordinary_portfolio_work": 3058,
+        "candidate_work": 3058,
+        "selected_prior": false,
+        "distinct_prior_traces": 0,
+        "history": "h05",
+        "global_optimum": 3042,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 840,
+        "candidate_work": 840,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h06",
+        "global_optimum": 810,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 225,
+        "candidate_work": 225,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h06",
+        "global_optimum": 225,
+        "difference": 0,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t0",
+        "ordinary_portfolio_work": 734,
+        "candidate_work": 767,
+        "selected_prior": false,
+        "distinct_prior_traces": 2,
+        "history": "h07",
+        "global_optimum": 719,
+        "difference": 33,
+        "prior_request_ids": []
+      },
+      {
+        "id": "t1",
+        "ordinary_portfolio_work": 225,
+        "candidate_work": 231,
+        "selected_prior": false,
+        "distinct_prior_traces": 1,
+        "history": "h07",
+        "global_optimum": 225,
+        "difference": 6,
+        "prior_request_ids": []
+      }
+    ],
+    "cpu_ms": {
+      "greedy-cost": 1.188,
+      "greedy-size": 1.217,
+      "weighted-minfill": 0.799,
+      "separator-dp": 2.019,
+      "portfolio": 3.297,
+      "exact-dp": 104.261,
+      "prior-full-cache": 4.386,
+      "prior-compose-portfolio": 4.516,
+      "prior-compose-lazy": 3.193,
+      "conventional-same": 3.149,
+      "conventional-eager": 3.724
+    },
+    "modeled_scalar_work": {
+      "greedy-cost": 283126,
+      "greedy-size": 181757,
+      "weighted-minfill": 89844,
+      "separator-dp": 245218,
+      "portfolio": 89089,
+      "exact-dp": 85347,
+      "prior-full-cache": 89089,
+      "prior-compose-portfolio": 89044,
+      "prior-compose-lazy": 89573,
+      "conventional-same": 89573,
+      "conventional-eager": 89555
+    },
+    "economics": {
+      "required_gain_pct": 5,
+      "fixed_comparators": [
+        "greedy-cost",
+        "greedy-size",
+        "weighted-minfill",
+        "separator-dp",
+        "portfolio",
+        "exact-dp",
+        "prior-full-cache",
+        "conventional-eager"
+      ],
+      "frozen": {
+        "passed": false,
+        "status2_excluded": true,
+        "eligible_modes": 0,
+        "reason": "incomplete equivalent feasible planning coverage"
+      },
+      "supplemental": {
+        "passed": false,
+        "refusal_planning_charged": true,
+        "refusal_work": 0,
+        "same_totals": true,
+        "common_ns_per_op_interval": null
+      },
+      "hypothetical_only": {
+        "planning_floor_ms": 0.538,
+        "free_custody_and_target_solve": {
+          "low": [
+            0,
+            1
+          ],
+          "high": [
+            552625,
+            10553
+          ]
+        },
+        "free_with_global_dense_work": {
+          "low": [
+            0,
+            1
+          ],
+          "high": [
+            51883000,
+            14249
+          ]
+        },
+        "executed": false
+      }
+    },
+    "resources": {
+      "run_outer_wall_s": 2.06,
+      "outer_max_rss_bytes": 196984832,
+      "independent_grade_wall_s": 3.963,
+      "independent_grade_cpu_s": 3.849377
+    },
+    "candidate": "prior-compose-lazy",
+    "conventional_same_semantics": true,
+    "disclosed_only": true,
+    "structural_only": true,
+    "numeric_execution": false,
+    "external_replication": false,
+    "sharing": {
+      "analytical_only": true,
+      "external_replication": false,
+      "checker_reexecuted": false,
+      "checker_passed": true,
+      "prospective_gate_passed": false,
+      "prospective_cohorts_opened": 0,
+      "base_work": 7,
+      "common_setup": 4,
+      "shared_cases": 15,
+      "recorded_steps_each": 256,
+      "finite_pairs": 75,
+      "finite_wins": 0,
+      "proof_margin": "105746869/27776000000",
+      "stationary_cases": 4,
+      "stationary_max_gain_pct": "0.106000763",
+      "examples": [
+        {
+          "n": 16,
+          "accuracy": 0.8970432303706377,
+          "direct": 0.8892736384045007,
+          "paid_work": 123.06983950523637,
+          "direct_work": 117.77162178552798,
+          "relative_efficiency": 0.9653103799190174
+        },
+        {
+          "n": 64,
+          "accuracy": 0.9392515387677427,
+          "direct": 0.9282006920415224,
+          "paid_work": 466.8284156413457,
+          "direct_work": 456.5951557093426,
+          "relative_efficiency": 0.9897238670747932
+        },
+        {
+          "n": 256,
+          "accuracy": 0.950658180347297,
+          "direct": 0.9379325259515571,
+          "paid_work": 1840.0543325012143,
+          "direct_work": 1811.8892733564014,
+          "relative_efficiency": 0.9980534492657914
+        }
+      ],
+      "held_binding": {
+        "shared_nonowner_scission_work": 10,
+        "shared_owner_mismatch_work": 9,
+        "split_owner_mismatch_work": 11
+      },
+      "adverse_losses": 6,
+      "shift_windows": [
+        16,
+        64
+      ],
+      "lifetime128": [
+        {
+          "start": "shared",
+          "end": "independent",
+          "correct_per_work": 0.12727752410825038,
+          "direct": 0.13067636895066145
+        },
+        {
+          "start": "independent",
+          "end": "shared",
+          "correct_per_work": 0.1277395992001066,
+          "direct": 0.13067636895066145
+        },
+        {
+          "start": "shared",
+          "end": "aliased",
+          "correct_per_work": 0.12749781303466778,
+          "direct": 0.13067636895066145
+        }
+      ],
+      "known_group_only": {
+        "contexts": [
+          2,
+          8,
+          32
+        ],
+        "ratios": [
+          "31/30",
+          "341/285",
+          "23/15"
+        ],
+        "ordinary_shared_state": true
+      },
+      "historical_checker": {
+        "wall_seconds": 4.81,
+        "peak_rss_bytes": 18464768
+      }
+    }
+  },
+  "application": "This study measured a research planner. It provides no timing measurement for the desktop application. The public Engine and its interface are unchanged.",
+  "physical": "A separate model asked when sharing a memory between two inputs improves the number of correct predictions per unit of work. Under balanced requests and a shared deterministic signal, the rule could not beat separate registers through 256 requests. Its small theoretical advantage under some long-run conditions did not qualify it for new trials.",
+  "evidence": [
+    {
+      "source": "Cycle 34 planning protocol",
+      "sha256": "24d17ed105caa9a3cbafeccdaa11c90566301f671c227de8240553ca0a3733e4"
+    },
+    {
+      "source": "Cycle 34 disclosed requests",
+      "sha256": "c244c94b16897ecf427878123023c9826271d0b6e78cd55ebe917a85d6f3d458"
+    },
+    {
+      "source": "Cycle 34 original coverage failure",
+      "sha256": "baaea10f69c6053c25fe1a6e83310b36d3c3297b2075d6e68d1dc300a5470620"
+    },
+    {
+      "source": "Cycle 34 internal plan and cost checks",
+      "sha256": "52cb3f8a57c096d0f73a0d3c29d24f55eb363b81be8ebdf6362dc60f67e61e35"
+    },
+    {
+      "source": "Cycle 34 planning report",
+      "sha256": "6868dab74cc513185f0772b53091068e0f72b9d095abe8567f66db0ae6bc5596"
+    },
+    {
+      "source": "Cycle 34 shared memory proof",
+      "sha256": "2196e5bc7972516a29e7fe98f4fedae47b3c5f30039b878232466946923ad731"
+    },
+    {
+      "source": "Cycle 34 analytical protocol",
+      "sha256": "7eb247979b35543495ffa0af5ce8d7e9b2e6fb64c1df6ed5092d4a19b61bea14"
+    },
+    {
+      "source": "Cycle 34 internal analytical checks",
+      "sha256": "6f9a5df71aebc5b2fe5bf1ee25b3bc3731310633a6f7dcbeae50d6057a7df984"
+    },
+    {
+      "source": "Cycle 34 shared memory report",
+      "sha256": "992e66d72d3bc70fbedd75c4a1a983f93a046789f2e5fe760b7db4db45ccb8e7"
+    }
+  ]
+}
