@@ -1,0 +1,20 @@
+.experiment { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.experiment .eyebrow { margin-bottom: .42rem; }
+.experiment .buttons { margin-block: 1rem .65rem; gap: .5rem; }
+.experiment button { border-radius: 2px; }
+.experiment button[aria-pressed=true] { color: white; background: var(--accent); border-color: var(--accent); }
+.experiment .ledger { margin-block: .7rem 1rem; font-variant-numeric: tabular-nums; }
+.ledger :is(th, td) { padding-block: .66rem; }
+.ledger .margin { color: var(--accent); background: #edf2e8; font-weight: 650; }
+.ledger thead .margin { background: none; }
+.ledger .target { color: #633b18; background: #f7ead6; font-weight: 650; }
+.ledger .audit-value { color: var(--accent); font-weight: 650; text-decoration: underline; text-underline-offset: .25em; }
+.ledger .absent { color: var(--muted); background-color: #f4f1e8; }
+.answer { border-left: 2px solid var(--accent); padding: .8rem 1rem; background: #edf2e8; }
+.answer strong { color: var(--accent); font: 500 clamp(1.65rem, 4vw, 2.5rem)/1.12 Georgia, serif; font-variant-numeric: tabular-nums; }
+.answer p { margin-block: .45rem 0; }
+#explanation { margin-block: .9rem 1rem; }
+#audit-hint { margin-block: .45rem 0; }
+@media (max-width: 55rem) {
+  .experiment { grid-template-columns: minmax(0, 1fr); }
+}

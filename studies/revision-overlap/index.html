@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Check when current authorized margins determine an exact overlap in a synthetic finance model.">
+  <title>Can totals settle an overlap? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-94">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 94</p>
+    <h1 id="title">Can totals settle an overlap?</h1>
+    <p class="intro-copy">You already have the authorized totals by department and programme. See when they suffice to answer a request for one exact subtotal, and when an approved audit adds the missing evidence.</p>
+  </section>
+
+  <section class="workbench experiment" aria-label="Synthetic finance table">
+    <section class="source" aria-labelledby="ledger-title">
+      <p class="eyebrow">Synthetic ledger</p>
+      <h2 id="ledger-title">Current authorized totals</h2>
+      <fieldset id="layouts" disabled>
+        <legend class="visually-hidden">Permitted overlaps in this model</legend>
+        <div class="buttons">
+          <button type="button" data-layout="cycle" aria-pressed="true">Four overlaps</button>
+          <button type="button" data-layout="bridge" aria-pressed="false">Three overlaps</button>
+        </div>
+      </fieldset>
+      <table class="ledger">
+        <caption class="visually-hidden">Current department and programme totals in synthetic dollars</caption>
+        <thead><tr><th scope="col">Dept.</th><th scope="col">Repairs</th><th scope="col">Training</th><th class="margin" scope="col">Total</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Roads</th><td class="target">Requested</td><td id="audit-cell">Unread</td><td class="margin" id="road-total">$50.00</td></tr>
+          <tr><th scope="row">Parks</th><td id="park-repairs">Unread</td><td>Unread</td><td class="margin" id="park-total">$50.00</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td class="margin" id="repair-total">$46.00</td><td class="margin" id="training-total">$54.00</td><td class="margin" id="grand-total">$100.00</td></tr></tfoot>
+      </table>
+      <p class="hint">The request for Roads × Repairs and the two sets of totals are independently authorized in both fixtures.</p>
+    </section>
+    <section class="work" aria-labelledby="result-title">
+      <p class="eyebrow">Roads × Repairs</p>
+      <h2 id="result-title">What the evidence supports</h2>
+      <div class="answer" role="status" aria-atomic="true">
+        <strong id="answer">Undetermined</strong>
+        <p id="reading">Both $32.00 and $34.00 are compatible with the four exact margins.</p>
+      </div>
+      <p id="explanation">In a cycle, an increase in one cell can be offset by changes in the other three. The marginals then stay fixed.</p>
+      <button id="audit" type="button" aria-pressed="false" disabled>Read approved audit</button>
+      <p class="hint" id="audit-hint">The optional audit reads the Roads × Training subtotal in this synthetic example.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="mechanism">
+    <h2 id="mechanism">The boundary gives the answer</h2>
+    <p>Keep exact margins from the same revision. Treat each permitted overlap as an edge between its department and programme. Once the observed edges are removed, a bridge can isolate the requested subtotal. If some margins are absent, checking for a bridge requires joining their vertices first.</p>
+    <p>With separately priced evidence, an ordinary minimum-cut planner can pick the cheapest complete boundary. It can also choose a direct query when that costs less. A maintained ordinary target counter can win when requests recur often.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the comparison</h2>
+    <p>Two exact planners agreed in 10,240 allowed-input configurations. An in-memory SQLite replay checked 18 exact outputs across three committed revisions. In one dense request it aggregated 29 source rows with current receipts and approved audits, versus 4,096 for the indexed direct query. Acquiring the margins has its own cost.</p>
+    <p>Download the <a href="proof.md" download>derivation and baselines</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.json" download>reference output</a>. Run <code>python3.14 -IBS replay.py</code> with the standard SQLite binding. The <a href="../censored-reports/index.html">previous study</a> illustrates what an ordinary request log can leave unknown.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

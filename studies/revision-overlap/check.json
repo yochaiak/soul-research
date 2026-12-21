@@ -1,0 +1,746 @@
+{
+  "controls": {
+    "hidden_margin_bridge_cents": 101,
+    "incomplete_cut_and_revoked_operand_refused": true,
+    "indistinguishable_cycle_cents": 101,
+    "revoked_target_refused_before_sql": true,
+    "rolled_back_unchanged": true,
+    "stale_revision_refused": true
+  },
+  "conventional_index_acquisition": {
+    "late_activation_source_population_summed": 4096,
+    "late_activation_sqlite_vm_steps": 20526,
+    "retained_json_bytes": 29,
+    "retained_records": 1,
+    "setup_sqlite_vm_steps": 307
+  },
+  "conventional_writer_with_margins": [
+    {
+      "extra_maintenance_updates": 3,
+      "rolled_back": true,
+      "source_writes": 1,
+      "sqlite_vm_steps": 158,
+      "watermark_writes": 1
+    },
+    {
+      "extra_maintenance_updates": 3,
+      "rolled_back": false,
+      "source_writes": 1,
+      "sqlite_vm_steps": 157,
+      "watermark_writes": 1
+    },
+    {
+      "extra_maintenance_updates": 6,
+      "rolled_back": false,
+      "source_writes": 3,
+      "sqlite_vm_steps": 330,
+      "watermark_writes": 2
+    }
+  ],
+  "exact_plan_comparisons": 10240,
+  "fresh_margin_acquisition": {
+    "returned_json_bytes": 138,
+    "returned_rows": 8,
+    "source_populations_summed": 18694,
+    "sql_statements": 1,
+    "sqlite_vm_steps": 224482
+  },
+  "initial_maintenance_acquisition": {
+    "extra_maintenance_updates": 18694,
+    "metadata_records": 18,
+    "source_rows": 9347,
+    "sqlite_vm_steps_excluding_ddl": 841547
+  },
+  "panels": [
+    {
+      "cents": "9007199255806697",
+      "conventional_counter": {
+        "path": "ordinary materialized counter",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 56,
+        "transaction_statements": 2
+      },
+      "count": 4096,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "cost": 33,
+        "side": [
+          0,
+          5
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20543,
+        "transaction_statements": 2
+      },
+      "panel": "dense overlap",
+      "planner_acquisition": {
+        "augmentations": 18,
+        "residual_entries_read": 765
+      },
+      "revision": 1,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 152,
+        "returned_rows": 7,
+        "source_population_summed": 29,
+        "sql_statements": 6,
+        "sqlite_vm_steps": 258,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302860",
+      "conventional_counter": null,
+      "count": 5000,
+      "cut": {
+        "audits": [],
+        "cost": 2,
+        "side": [
+          3
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5000,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25059,
+        "transaction_statements": 2
+      },
+      "panel": "published bridge",
+      "planner_acquisition": {
+        "augmentations": 8,
+        "residual_entries_read": 333
+      },
+      "revision": 1,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 108,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 54,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302860",
+      "conventional_counter": null,
+      "count": 5000,
+      "cut": {
+        "audits": [
+          [
+            2,
+            7
+          ]
+        ],
+        "cost": 45,
+        "side": [
+          7
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5000,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25059,
+        "transaction_statements": 2
+      },
+      "panel": "bridge with withheld margins",
+      "planner_acquisition": {
+        "augmentations": 6,
+        "residual_entries_read": 162
+      },
+      "revision": 1,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 120,
+        "returned_rows": 5,
+        "source_population_summed": 43,
+        "sql_statements": 5,
+        "sqlite_vm_steps": 287,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "633",
+      "conventional_counter": null,
+      "count": 6,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cost": 27,
+        "side": [
+          6
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 6,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 90,
+        "transaction_statements": 2
+      },
+      "panel": "cheap cell",
+      "planner_acquisition": {
+        "augmentations": 18,
+        "residual_entries_read": 792
+      },
+      "revision": 1,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 6,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 90,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806697",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "target endpoints withheld",
+      "planner_acquisition": {
+        "augmentations": 18,
+        "residual_entries_read": 765
+      },
+      "revision": 1,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806697",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "no approved extra audit",
+      "planner_acquisition": {
+        "augmentations": 19,
+        "residual_entries_read": 927
+      },
+      "revision": 1,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": {
+        "path": "ordinary materialized counter",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 56,
+        "transaction_statements": 2
+      },
+      "count": 4096,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "cost": 33,
+        "side": [
+          0,
+          5
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "dense overlap",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 152,
+        "returned_rows": 7,
+        "source_population_summed": 29,
+        "sql_statements": 6,
+        "sqlite_vm_steps": 257,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302860",
+      "conventional_counter": null,
+      "count": 5000,
+      "cut": {
+        "audits": [],
+        "cost": 2,
+        "side": [
+          3
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5000,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25059,
+        "transaction_statements": 2
+      },
+      "panel": "published bridge",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 108,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 54,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302860",
+      "conventional_counter": null,
+      "count": 5000,
+      "cut": {
+        "audits": [
+          [
+            2,
+            7
+          ]
+        ],
+        "cost": 45,
+        "side": [
+          7
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5000,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25059,
+        "transaction_statements": 2
+      },
+      "panel": "bridge with withheld margins",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 120,
+        "returned_rows": 5,
+        "source_population_summed": 43,
+        "sql_statements": 5,
+        "sqlite_vm_steps": 287,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "633",
+      "conventional_counter": null,
+      "count": 6,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cost": 27,
+        "side": [
+          6
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 6,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 90,
+        "transaction_statements": 2
+      },
+      "panel": "cheap cell",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 6,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 90,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "target endpoints withheld",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "no approved extra audit",
+      "planner_acquisition": null,
+      "revision": 2,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": {
+        "path": "ordinary materialized counter",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 56,
+        "transaction_statements": 2
+      },
+      "count": 4096,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "cost": 33,
+        "side": [
+          0,
+          5
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "dense overlap",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 152,
+        "returned_rows": 7,
+        "source_population_summed": 29,
+        "sql_statements": 6,
+        "sqlite_vm_steps": 257,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302159",
+      "conventional_counter": null,
+      "count": 5001,
+      "cut": {
+        "audits": [],
+        "cost": 2,
+        "side": [
+          3
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5001,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25064,
+        "transaction_statements": 2
+      },
+      "panel": "published bridge",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 108,
+        "returned_rows": 4,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 54,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "1302159",
+      "conventional_counter": null,
+      "count": 5001,
+      "cut": {
+        "audits": [
+          [
+            2,
+            7
+          ]
+        ],
+        "cost": 45,
+        "side": [
+          7
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 106,
+        "returned_rows": 4,
+        "source_population_summed": 5001,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 25064,
+        "transaction_statements": 2
+      },
+      "panel": "bridge with withheld margins",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "cut",
+        "returned_json_bytes": 120,
+        "returned_rows": 5,
+        "source_population_summed": 43,
+        "sql_statements": 5,
+        "sqlite_vm_steps": 287,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "485",
+      "conventional_counter": null,
+      "count": 5,
+      "cut": {
+        "audits": [
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "cost": 27,
+        "side": [
+          6
+        ]
+      },
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 5,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 85,
+        "transaction_statements": 2
+      },
+      "panel": "cheap cell",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 99,
+        "returned_rows": 4,
+        "source_population_summed": 5,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 85,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "target endpoints withheld",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    },
+    {
+      "cents": "9007199255806716",
+      "conventional_counter": null,
+      "count": 4096,
+      "cut": null,
+      "direct": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      },
+      "panel": "no approved extra audit",
+      "planner_acquisition": null,
+      "revision": 3,
+      "selected": {
+        "path": "fresh indexed SQL",
+        "returned_json_bytes": 115,
+        "returned_rows": 4,
+        "source_population_summed": 4096,
+        "sql_statements": 4,
+        "sqlite_vm_steps": 20540,
+        "transaction_statements": 2
+      }
+    }
+  ],
+  "sqlite_version": "3.53.2",
+  "writer": [
+    {
+      "extra_maintenance_updates": 2,
+      "rolled_back": true,
+      "source_writes": 1,
+      "sqlite_vm_steps": 122,
+      "watermark_writes": 1
+    },
+    {
+      "extra_maintenance_updates": 2,
+      "rolled_back": false,
+      "source_writes": 1,
+      "sqlite_vm_steps": 121,
+      "watermark_writes": 1
+    },
+    {
+      "extra_maintenance_updates": 6,
+      "rolled_back": false,
+      "source_writes": 3,
+      "sqlite_vm_steps": 309,
+      "watermark_writes": 2
+    }
+  ]
+}
