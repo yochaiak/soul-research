@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 25 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 26 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 26 · If a machine remembers, does it work less? | Outside the portable API | [Recorded comparison](../cycle-26.html) · [Data](../catalog/cycle26.json) | No product claim |
 | Cycle 25 · Can two different pasts lead to exactly the same future? | Outside the portable API | [Recorded comparison](../cycle-25.html) · [Data](../catalog/cycle25.json) | No product claim |
 | Cycle 24 · Can a useful shortcut still cost more overall? | Outside the portable API | [Recorded comparison](../cycle-24.html) · [Data](../catalog/cycle24.json) | Separate private checks only |
 | Cycle 23 · Can fewer multiplications cost more time? | Outside the portable API | [Recorded comparison](../cycle-23.html) · [Data](../catalog/cycle23.json) | Separate private checks only |
@@ -36,6 +37,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 26
+
+**[If a machine remembers, does it work less?](../cycle-26.html)** Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind.
+
+For the last 96 inputs, the matched history used 7,795 modeled events and the opposite history used 7,790. Pausing exchanges used 5,612. All 320 outputs together cost 25,963 events with exchanges, 18,970 without them and 13,485 with one register.
+
+No qualification test passed in either group. Reversible memory alone did not produce a reliable benefit. The counts measure modeled work. No hardware energy measurement was made.
+
+A separate rule kept 576 pairs of different states distinct throughout 192 identical inputs per pair. Neither the opposite-history nor the shuffled-history comparison showed consistent savings.
+
+In the separate proof study, even supplying the mapping for free left the transfer method slower than the conventional cache. One source proof hit the preset checking limit. The study stopped before fresh trials. These findings do not change the software.
 
 ## Cycle 25
 

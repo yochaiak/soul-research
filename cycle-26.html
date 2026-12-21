@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 26 · If a machine remembers, does it work less? · SOUL</title><meta name="description" content="Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 26 · If a machine remembers, does it work less? · SOUL"><meta property="og:description" content="Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk26.css"><script defer src="walk26.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s26">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a aria-current="page" href="cycle-26.html">Cycle 26</a></nav>
+<header class="c26-top">
+<div class="kicker">Cycle 26 · 21 Dec 2026 · Recorded study</div>
+<h1>If a machine remembers, does it work less?</h1>
+<p class="rec-lead">Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Count the work ↓</a><a href="#controls">Change the comparison</a><a href="#cost">Explore proof reuse</a><a href="#evidence">Check the figures</a></nav>
+</header>
+<section id="walkthrough" aria-labelledby="c26-title">
+<div class="c26-cap"><h2 id="c26-title">Where did the extra five come from?</h2><span>First cohort · world index 0</span></div>
+<p class="c26-intro">Two copies of a machine kept a running sum in two 12-bit registers. One saw positive and negative changes in clusters (history A). The other saw them alternate (B). After 128 inputs they held the same sum, but 13 bits differed.</p>
+<p class="c26-intro">Both then received the same 192 inputs in pattern A. Their internal states stayed distinct and every answer agreed. Count the work for the <strong>last 96 inputs</strong>, one category at a time.</p>
+<div class="c26-controls" data-c26-controls role="group" aria-label="Include costs through this step" hidden><button type="button" aria-controls="c26-output" data-c26-view="update"><span>1</span> Updates</button><button type="button" aria-controls="c26-output" data-c26-view="exchange"><span>2</span> Exchanges</button><button type="button" aria-controls="c26-output" data-c26-view="readout"><span>3</span> Readout</button></div>
+<div id="c26-output" aria-live="polite" aria-atomic="true"><section data-c26-result="update" aria-labelledby="c26-update">
+<div class="c26-note">Step 1 of 3 · Updates</div>
+<h3 id="c26-update">A uses 135 fewer events to update the numbers</h3>
+<div class="c26-grid">
+<div><div class="c26-unit">Modeled events counted so far</div><div class="c26-arm">
+<div class="c26-line"><span>Matched A</span><strong class="c26-count">435</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:76.31579%"></i></div></div><div class="c26-arm">
+<div class="c26-line"><span>Crossed B</span><strong class="c26-count">570</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:100.00000%"></i></div></div></div>
+<div class="c26-change"><div class="c26-unit">Difference · A minus B</div><dl><div><dt><i aria-hidden="true" class="c26-update"></i>Updates</dt>
+<dd>−135</dd></div>
+<div><dt>Net events</dt><dd class="c26-delta">−135</dd></div>
+</dl></div></div>
+<p class="c26-take">Start with the work of changing the stored numbers. A has an early lead in this accounting. Both machines still have to move bits and report each answer.</p></section><section data-c26-result="exchange" aria-labelledby="c26-exchange">
+<div class="c26-note">Step 2 of 3 · Exchanges</div>
+<h3 id="c26-exchange">Moving bits uses up most of that lead</h3>
+<div class="c26-grid">
+<div><div class="c26-unit">Modeled events counted so far</div><div class="c26-arm">
+<div class="c26-line"><span>Matched A</span><strong class="c26-count">2,567</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:16.82135%"></i><i class="c26-exchange" style="width:82.44393%"></i></div><span class="c26-formula">435 + 2,132</span></div><div class="c26-arm">
+<div class="c26-line"><span>Crossed B</span><strong class="c26-count">2,586</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:22.04176%"></i><i class="c26-exchange" style="width:77.95824%"></i></div><span class="c26-formula">570 + 2,016</span></div></div>
+<div class="c26-change"><div class="c26-unit">Difference · A minus B</div><dl><div><dt><i aria-hidden="true" class="c26-update"></i>Updates</dt>
+<dd>−135</dd></div><div><dt><i aria-hidden="true" class="c26-exchange"></i>Exchanges</dt>
+<dd>+116</dd></div>
+<div><dt>Net events</dt><dd class="c26-delta">−19</dd></div>
+</dl></div></div>
+<p class="c26-take">The machine checks whether to exchange bits between its two registers. A spends 116 more events here than B. Only 19 events of its lead remain.</p></section><section data-c26-result="readout" aria-labelledby="c26-readout">
+<div class="c26-note">Step 3 of 3 · Readout</div>
+<h3 id="c26-readout">Reporting every answer puts A five events behind</h3>
+<div class="c26-grid">
+<div><div class="c26-unit">Modeled events counted so far</div><div class="c26-arm">
+<div class="c26-line"><span>Matched A</span><strong class="c26-count">7,795</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:5.58050%"></i><i class="c26-exchange" style="width:27.35087%"></i><i class="c26-readout" style="width:67.06863%"></i></div><span class="c26-formula">435 + 2,132 + 5,228</span></div><div class="c26-arm">
+<div class="c26-line"><span>Crossed B</span><strong class="c26-count">7,790</strong></div>
+<div class="c26-track" aria-hidden="true"><i class="c26-update" style="width:7.31238%"></i><i class="c26-exchange" style="width:25.86273%"></i><i class="c26-readout" style="width:66.76074%"></i></div><span class="c26-formula">570 + 2,016 + 5,204</span></div></div>
+<div class="c26-change"><div class="c26-unit">Difference · A minus B</div><dl><div><dt><i aria-hidden="true" class="c26-update"></i>Updates</dt>
+<dd>−135</dd></div><div><dt><i aria-hidden="true" class="c26-exchange"></i>Exchanges</dt>
+<dd>+116</dd></div><div><dt><i aria-hidden="true" class="c26-readout"></i>Readout</dt>
+<dd>+24</dd></div>
+<div><dt>Net events</dt><dd class="c26-delta">+5</dd></div>
+</dl></div></div>
+<p class="c26-take">Reading both registers and writing the answers costs A another 24 events more than B. The two histories produced identical sums throughout.</p></section></div>
+<p class="c26-guide">Each step adds a cost for those same 96 inputs. The two bars start at zero and share a scale within each step. These counts describe simulated work, with no measurement of hardware energy.</p>
+</section>
+<section id="controls" class="rec-pair">
+<div><div class="kicker">Same inputs · same exact answers</div>
+<h2>What if we pause the exchanges?</h2>
+<p>Starting from the very same A state, the machine could stop swapping bits and still deliver all 96 answers. It used 5,612 events. Shuffling the earlier inputs and keeping the swaps active took 7,823.</p>
+<table><caption>World 0 · final 96 inputs</caption><thead><tr><th scope="col">Starting history</th><th scope="col">Exchanges</th><th scope="col">Events</th></tr></thead><tbody><tr><th scope="row">A · matched</th><td>Active</td><td>7,795</td></tr><tr><th scope="row">B · crossed</th><td>Active</td><td>7,790</td></tr><tr><th scope="row">S · shuffled</th><td>Active</td><td>7,823</td></tr><tr><th scope="row">A · matched</th><td>Paused</td><td>5,612</td></tr></tbody></table>
+<p class="c26-small">A and B name two histories. Each machine has both registers. The researchers supplied the arithmetic, the exchange rule and the input patterns. The machine had no reward or advance view of later inputs.</p></div>
+<div><h3>What about the entire episode?</h3>
+<p>Count all <strong>320 outputs</strong> in this example, including the first 128. The matched machine took <strong>25,963 events</strong>. Leaving exchanges off from the beginning took 18,970. Keeping the sum in just one register took 13,485.</p>
+<details open><summary>See the full cost of the matched machine</summary>
+<p>Updating used 1,818 events, exchanges used 6,906 and readout used 17,239. The last 96 inputs are already included in this total.</p></details>
+<details><summary>Why could it remember?</summary><p>In <a href="cycle-25.html#walkthrough">Cycle 25</a>, different internal states eventually became identical. The researchers chose a reversible rule here. With the same input and clock, different starting states must stay different. This preserves a trace of the past without guaranteeing that it helps.</p></details></div>
+</section>
+<section class="rec-pair" id="cohorts">
+<div><div class="kicker">Two independent cohorts · 24 worlds each</div>
+<h2>Memory persisted in every pair</h2>
+<p>All 576 pairs retained their differences. To qualify, matching had to save at least 5% on average against both the opposite and the shuffled histories, with a positive lower confidence bound. Every interval below crosses zero.</p>
+<table><caption>Mean saving in the last 96 inputs · 95% intervals</caption><thead><tr><th scope="col">Control</th><th scope="col">First cohort</th><th scope="col">Repeat</th></tr></thead><tbody><tr><th scope="row">Crossed</th><td>−0.098%</td><td>+0.149%</td></tr><tr><th scope="row">Interval</th><td>−1.015 to +0.822%</td><td>−0.646 to +0.920%</td></tr><tr><th scope="row">Shuffled</th><td>−0.341%</td><td>−0.802%</td></tr><tr><th scope="row">Interval</th><td>−1.787 to +0.832%</td><td>−1.996 to +0.394%</td></tr></tbody></table>
+<p class="c26-small">Positive means less work than the named control. The study averaged the two comparisons within each world and resampled whole worlds 20,000 times. Both tables use the prescribed start with the entire sum in one of the two registers.</p>
+<details><summary>What changed with randomized starting states?</summary>
+<p>With a uniformly random encoding of the same sum, the expected signed work difference is zero. This also holds with a fixed divisor. A percentage using a varying control cost can behave differently. The researchers clarified this before looking at results.</p>
+<p>With a fixed divisor, the shuffled comparison showed +0.049 and +0.067 events saved per bit per input. Only the second interval excluded zero. The prescribed start did worse than the randomized start in both estimates. Changing the input positions also showed no reliable transfer.</p></details></div>
+<div><h3>Three simpler alternatives won in every world</h3>
+<p>Over the full episode, avoiding swaps, choosing the shorter update after paying to inspect both options, and using a single register each cost less in every world. All ten predeclared criteria failed in both cohorts.</p>
+<table><caption>Full episode · mean saving against each control</caption><thead><tr><th scope="col">Control</th><th scope="col">First cohort</th><th scope="col">Repeat</th></tr></thead><tbody><tr><th scope="row">No exchanges</th><td>−35.360%</td><td>−36.003%</td></tr><tr><th scope="row">Greedy choice</th><td>−37.812%</td><td>−38.013%</td></tr><tr><th scope="row">One register</th><td>−94.134%</td><td>−94.439%</td></tr><tr><th scope="row">Unconditional exchanges</th><td>+3.905%</td><td>+3.452%</td></tr></tbody></table>
+<p>The machine did beat one weaker alternative. Its supplied exchange rule avoided some work that unconditional swaps required. That comparison cannot establish a benefit from matching a history.</p>
+<details><summary>Did the CPU measurements agree?</summary>
+<p>For the task of returning 61,440 tagged sums per method in each cohort, direct arithmetic took 14.106 and 14.079 ms of CPU time. The two-register candidate took 22.935 and 23.152 ms. The greedy method used fewer modeled events but cost more CPU.</p>
+<p>Producing every internal state and cost record was a separate task. Ordinary packed operations were fastest there at 1,219.022 and 1,184.159 ms. These timings cover different outputs.</p></details></div>
+</section>
+<section class="rec-pair" id="cost">
+<div><div class="kicker">Separate proof study · two disclosed histories</div>
+<h2>Did reusing a proof pay for itself?</h2>
+<p>Three of four source proofs passed independent internal checks. The fourth hit a fixed verification limit and was excluded. On the smaller history, the system reused one result under new names. It could combine two results only when the matching was supplied. The actual matcher admitted none on the larger history.</p>
+<p>Even with matching supplied free, the target work took longer than the strongest conventional exact cache. The proposed 10% saving failed on both histories. This stage ended before fresh independent trials.</p></div>
+<div><table><caption>Median target CPU in milliseconds</caption><thead><tr><th scope="col">Method</th><th scope="col">Smaller</th><th scope="col">Larger</th></tr></thead><tbody><tr><th scope="row">Conventional exact cache</th><td>2.432</td><td>9.054</td></tr><tr><th scope="row">Matching supplied free</th><td>4.492</td><td>23.444</td></tr><tr><th scope="row">Actual proof reuse</th><td>11.629</td><td>28.283</td></tr></tbody></table>
+<p>Acquiring the source results took an additional 17.457 and 213.243 ms. Including acquisition, actual proof reuse took 29.086 and 241.526 ms against 3.653 and 13.917 ms for the cache.</p>
+<details><summary>What did the checks cover?</summary>
+<p>Eleven methods, three repeats, nine targets and two histories gave 594 repeated exact checks, including 330 complete satisfying assignments. The study also counted 72 earlier ordinary queries and four source solves with proofs.</p>
+<p>In a separate hindsight estimate, choosing freely among measured routes for each version and excluding acquisition projected only 2.60% and 2.44% lower cost. These estimates describe this set of routes.</p></details></div>
+</section>
+<section class="rec-pair" id="evidence">
+<div><div class="kicker">What you can check</div><h2>48 worlds, many checks</h2>
+<p>Across both cohorts, the arithmetic audit checked 915,456 input positions and 780,288 fixed-input reversals. The 110,592 comparisons of distinct states came from 576 pairs receiving 192 common inputs each. The independent units were the 48 worlds.</p>
+<p>The public checker adds the recorded costs and checks the denominators. The internal checker graded sealed results. The original traces and full grading tools remain private. External reproduction is open.</p>
+<nav class="rec-more"><a href="catalog/cycle26.json">Recorded measurements ↗</a><a href="docs/reproduction.md.html">Check locally</a></nav></div>
+<div><details open><summary>How were outputs checked?</summary>
+<p>Each cohort included 7,323,648 checks on the value preserved across bit columns and as many on reading the result. A separate task comparison checked 307,200 tagged answers per cohort across five methods. No answer was missing or incorrect.</p></details>
+<details><summary>Internal evidence · SHA-256</summary><p>These fingerprints identify the checked sources. Verifying the originals requires access to the private records.</p><ul class="c26-hashes"><li>Disclosed proof study<code>81b2c474148be3072a141436b59e1fc64fc3401b9f335747629731dde97eba5b</code></li><li>Disclosed decision rule<code>5ee41593ebd6ae6385173b357e8581da4a5d6ef541e7be67568adfe662fcc02a</code></li><li>Measured comparison across both histories<code>4ac6a0cb19949396bb2c793f314f4575176847d60573fbc9c31eda9f7201191a</code></li><li>Reversible arithmetic study<code>6085a738086eba694d3559ed9366e2f16ce1c06a0b621f168184fa5cc2faffa0</code></li><li>Arithmetic protocol<code>b1d783919083b2f26e04113752425aab4d53fcf047be6103c42083877efda6df</code></li><li>Pre-grading commitments<code>d4679208547836d2dfaadaccda63a4686389561cf07cf1562a4260aee0fb0e88</code></li><li>Clarification of the reference distribution<code>5dc70630876c8e685b13c1e9602b604969dbe4d3e6c4cd2ff23d3b5f50b5443c</code></li><li>First internal grade<code>a18f05bad97d1feb83a0fcbc4db8d39a0526e7bd54e7a4e2ac82fdeb2fa1f8bd</code></li><li>Second internal grade<code>ed588c37005e059c3df128c683ad982d0fb9e1ead6613e9d680637526057e273</code></li><li>First fixed-denominator comparison<code>e7392863ddf24df437bcc81cd0278011e6e49987db6c9e052eaa77b47288a65c</code></li><li>Second fixed-denominator comparison<code>6969ca3570015e5ae0f3693e6a6ea9f0c149a60d10ec6e4d0b0f8c89c1ac9b96</code></li></ul></details></div>
+</section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Which costs would have to fall for a useful memory to pay for itself?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-25.html#walkthrough">← Cycle 25 · When the past disappears</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/site-record.md.html">Verify this edition</a><a href="updates.html#cycle-26">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-26.1</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

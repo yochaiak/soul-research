@@ -1,0 +1,476 @@
+{
+  "id": 26,
+  "date": "2026-12-21",
+  "question": "If a machine remembers, does it work less?",
+  "status": "Recorded · memory persisted without a reliable saving",
+  "scope": "Two internal cohorts of reversible arithmetic and two separate disclosed proof histories.",
+  "finding": "Two machines kept different memories and gave the same answers. In one recorded example the machine with the matching history saved 135 updates. Swapping bits and reading the answers cost it 140 more events. It finished five events behind.",
+  "example": "For the last 96 inputs, the matched history used 7,795 modeled events and the opposite history used 7,790. Pausing exchanges used 5,612. All 320 outputs together cost 25,963 events with exchanges, 18,970 without them and 13,485 with one register.",
+  "method": "The researchers supplied a reversible arithmetic rule, two registers and the input patterns. The rule preserves different states under the same subsequent inputs. The experiment measured whether that distinction saved work.",
+  "limitation": "No qualification test passed in either group. Reversible memory alone did not produce a reliable benefit. The counts measure modeled work. No hardware energy measurement was made.",
+  "next": "Which costs would have to fall for a useful memory to pay for itself?",
+  "reproduction": "The public checker adds the recorded costs and checks the denominators. The internal checker graded sealed results. The original traces and full grading tools remain private. External reproduction is open.",
+  "denominator": "Two groups of 24 worlds. The 915,456 pulse checks and 110,592 comparisons along 576 pairs of trajectories reuse those worlds. The separate proof comparison used 594 repeated target checks.",
+  "comparators": "For final answers alone, one register took 14.106 and 14.079 ms per group against 22.935 and 23.152 ms for the two-register rule. Reproducing complete paths is a different task.",
+  "metrics": {
+    "example": {
+      "width": 12,
+      "first_cohort_world": 0,
+      "initial_bit_differences": 13,
+      "prior_inputs": 128,
+      "common_inputs": 192,
+      "final_96": {
+        "history_a": {
+          "exchange": 2132,
+          "readout": 5228,
+          "total": 7795,
+          "update": 435
+        },
+        "history_b": {
+          "exchange": 2016,
+          "readout": 5204,
+          "total": 7790,
+          "update": 570
+        },
+        "shuffled": {
+          "exchange": 2072,
+          "readout": 5207,
+          "total": 7823,
+          "update": 544
+        },
+        "paused": {
+          "exchange": 0,
+          "readout": 5072,
+          "total": 5612,
+          "update": 540
+        }
+      },
+      "whole_320": {
+        "matched": {
+          "exchange": 6906,
+          "readout": 17239,
+          "total": 25963,
+          "update": 1818
+        },
+        "no_swap": {
+          "exchange": 0,
+          "readout": 16765,
+          "total": 18970,
+          "update": 2205
+        },
+        "one_register": {
+          "exchange": 0,
+          "readout": 11520,
+          "total": 13485,
+          "update": 1965
+        },
+        "blind": {
+          "exchange": 7468,
+          "readout": 17346,
+          "total": 26904,
+          "update": 2090
+        },
+        "greedy": {
+          "exchange": 0,
+          "readout": 16710,
+          "total": 19040,
+          "update": 2330
+        }
+      }
+    },
+    "arithmetic": [
+      {
+        "cohort": "primary",
+        "worlds": 24,
+        "pulse_checks": 457728,
+        "fixed_input_inverse_checks": 390144,
+        "distinct_pairs": 288,
+        "common_input_checks": 55296,
+        "outputs_per_task_method": 61440,
+        "exact_task_checks": 307200,
+        "gates": 10,
+        "passed": 0,
+        "late_savings_percent": {
+          "crossed": [
+            -0.097993,
+            -1.014725,
+            0.821945
+          ],
+          "paused": [
+            -36.18963,
+            -37.061792,
+            -35.291902
+          ],
+          "shuffled": [
+            -0.341303,
+            -1.787001,
+            0.831645
+          ]
+        },
+        "whole_savings_percent": {
+          "blind": [
+            3.905034,
+            2.947206,
+            4.835869
+          ],
+          "direct": [
+            -94.133785,
+            -96.085353,
+            -92.356259
+          ],
+          "greedy": [
+            -37.811691,
+            -39.289618,
+            -36.469203
+          ],
+          "none": [
+            -35.359815,
+            -36.927195,
+            -33.677362
+          ]
+        },
+        "supplementary_fixed_divisor": {
+          "crossed": {
+            "canonical": [
+              0.001169,
+              -0.058312,
+              0.061579
+            ],
+            "canonicalMinusUniform": [
+              -0.005178,
+              -0.091782,
+              0.091858
+            ],
+            "uniform": [
+              0.006347,
+              -0.065441,
+              0.077924
+            ]
+          },
+          "shuffled": {
+            "canonical": [
+              -0.015068,
+              -0.103812,
+              0.060011
+            ],
+            "canonicalMinusUniform": [
+              -0.063665,
+              -0.156456,
+              0.019321
+            ],
+            "uniform": [
+              0.048597,
+              -0.01294,
+              0.115602
+            ]
+          }
+        }
+      },
+      {
+        "cohort": "replication",
+        "worlds": 24,
+        "pulse_checks": 457728,
+        "fixed_input_inverse_checks": 390144,
+        "distinct_pairs": 288,
+        "common_input_checks": 55296,
+        "outputs_per_task_method": 61440,
+        "exact_task_checks": 307200,
+        "gates": 10,
+        "passed": 0,
+        "late_savings_percent": {
+          "crossed": [
+            0.148765,
+            -0.646216,
+            0.920072
+          ],
+          "paused": [
+            -36.121441,
+            -37.089436,
+            -35.148394
+          ],
+          "shuffled": [
+            -0.801725,
+            -1.996252,
+            0.394489
+          ]
+        },
+        "whole_savings_percent": {
+          "blind": [
+            3.451743,
+            2.480297,
+            4.427408
+          ],
+          "direct": [
+            -94.438945,
+            -97.014221,
+            -91.999982
+          ],
+          "greedy": [
+            -38.012924,
+            -39.824116,
+            -36.26764
+          ],
+          "none": [
+            -36.003067,
+            -37.896958,
+            -34.138822
+          ]
+        },
+        "supplementary_fixed_divisor": {
+          "crossed": {
+            "canonical": [
+              0.015551,
+              -0.03624,
+              0.068202
+            ],
+            "canonicalMinusUniform": [
+              -0.032169,
+              -0.115089,
+              0.047217
+            ],
+            "uniform": [
+              0.04772,
+              -0.022857,
+              0.122501
+            ]
+          },
+          "shuffled": {
+            "canonical": [
+              -0.048667,
+              -0.128228,
+              0.029591
+            ],
+            "canonicalMinusUniform": [
+              -0.116092,
+              -0.218802,
+              -0.017117
+            ],
+            "uniform": [
+              0.067424,
+              0.009454,
+              0.130508
+            ]
+          }
+        }
+      }
+    ],
+    "intervals": "Estimate and lower and upper 95% bounds across worlds. Positive savings favor the matched method.",
+    "arithmetic_cpu_ms_first_then_second": {
+      "Full physical exact memoized packed trace": [
+        1479.498,
+        1487.556
+      ],
+      "Full physical ordinary packed trace": [
+        1219.022,
+        1184.159
+      ],
+      "Full physical scalar trace": [
+        2338.064,
+        2359.934
+      ],
+      "Task-only blind exchange": [
+        19.977,
+        20.113
+      ],
+      "Task-only direct modular accumulator": [
+        14.106,
+        14.079
+      ],
+      "Task-only greedy choice": [
+        47.107,
+        45.943
+      ],
+      "Task-only no-swap": [
+        17.059,
+        16.647
+      ],
+      "Task-only two-register controlled exchange": [
+        22.935,
+        23.152
+      ]
+    },
+    "full_trace_rotations": 3,
+    "task_rotations": 5,
+    "disclosed_proofs": {
+      "histories": [
+        {
+          "acquisition_ms": 17.457,
+          "cpu_ms_target_then_total": {
+            "acquire-disabled": [
+              3.345,
+              20.802
+            ],
+            "actual-acquired": [
+              11.629,
+              29.086
+            ],
+            "cold-context": [
+              6.887,
+              8.665
+            ],
+            "current-z3": [
+              2.647,
+              3.99
+            ],
+            "exact-cache": [
+              2.432,
+              3.653
+            ],
+            "native-incremental": [
+              3.116,
+              4.661
+            ],
+            "native-sat": [
+              4.328,
+              6.059
+            ],
+            "oracle-binding": [
+              4.492,
+              21.949
+            ],
+            "ordinary-import": [
+              11.05,
+              28.507
+            ],
+            "ordinary-reuse": [
+              11.299,
+              28.756
+            ],
+            "up-first": [
+              2.787,
+              4.113
+            ]
+          },
+          "verified_sources": 2,
+          "actual_transferred_answers": 1,
+          "supplied_mapping_answers": 2,
+          "version_sums_ms_cache_then_hindsight": [
+            2.272,
+            2.213
+          ],
+          "hindsight_saving_percent": 2.597,
+          "free_mapping_passed": false
+        },
+        {
+          "acquisition_ms": 213.243,
+          "cpu_ms_target_then_total": {
+            "acquire-disabled": [
+              22.763,
+              236.006
+            ],
+            "actual-acquired": [
+              28.283,
+              241.526
+            ],
+            "cold-context": [
+              15.116,
+              20.433
+            ],
+            "current-z3": [
+              9.107,
+              15.051
+            ],
+            "exact-cache": [
+              9.054,
+              13.917
+            ],
+            "native-incremental": [
+              30.028,
+              35.903
+            ],
+            "native-sat": [
+              9.812,
+              13.961
+            ],
+            "oracle-binding": [
+              23.444,
+              236.687
+            ],
+            "ordinary-import": [
+              28.139,
+              241.382
+            ],
+            "ordinary-reuse": [
+              28.666,
+              241.909
+            ],
+            "up-first": [
+              9.468,
+              14.397
+            ]
+          },
+          "verified_sources": 1,
+          "actual_transferred_answers": 0,
+          "supplied_mapping_answers": 0,
+          "version_sums_ms_cache_then_hindsight": [
+            8.483,
+            8.276
+          ],
+          "hindsight_saving_percent": 2.44,
+          "free_mapping_passed": false
+        }
+      ],
+      "methods": 11,
+      "repeats": 3,
+      "requests_per_history": 9,
+      "target_saving_percent": 10,
+      "counts": {
+        "accepted_sources": 3,
+        "logged_source_solves": 4,
+        "ordinary_prefix_queries": 72,
+        "recorded_sat_models": 330,
+        "repeated_target_positions": 594
+      },
+      "verification_limit": 2000000,
+      "verified_additions_before_stop": 820
+    }
+  },
+  "application": "In the separate proof study, even supplying the mapping for free left the transfer method slower than the conventional cache. One source proof hit the preset checking limit. The study stopped before fresh trials. These findings do not change the software.",
+  "physical": "A separate rule kept 576 pairs of different states distinct throughout 192 identical inputs per pair. Neither the opposite-history nor the shuffled-history comparison showed consistent savings.",
+  "evidence": [
+    {
+      "source": "Disclosed proof study",
+      "sha256": "81b2c474148be3072a141436b59e1fc64fc3401b9f335747629731dde97eba5b"
+    },
+    {
+      "source": "Disclosed decision rule",
+      "sha256": "5ee41593ebd6ae6385173b357e8581da4a5d6ef541e7be67568adfe662fcc02a"
+    },
+    {
+      "source": "Measured comparison across both histories",
+      "sha256": "4ac6a0cb19949396bb2c793f314f4575176847d60573fbc9c31eda9f7201191a"
+    },
+    {
+      "source": "Reversible arithmetic study",
+      "sha256": "6085a738086eba694d3559ed9366e2f16ce1c06a0b621f168184fa5cc2faffa0"
+    },
+    {
+      "source": "Arithmetic protocol",
+      "sha256": "b1d783919083b2f26e04113752425aab4d53fcf047be6103c42083877efda6df"
+    },
+    {
+      "source": "Pre-grading commitments",
+      "sha256": "d4679208547836d2dfaadaccda63a4686389561cf07cf1562a4260aee0fb0e88"
+    },
+    {
+      "source": "Clarification of the reference distribution",
+      "sha256": "5dc70630876c8e685b13c1e9602b604969dbe4d3e6c4cd2ff23d3b5f50b5443c"
+    },
+    {
+      "source": "First internal grade",
+      "sha256": "a18f05bad97d1feb83a0fcbc4db8d39a0526e7bd54e7a4e2ac82fdeb2fa1f8bd"
+    },
+    {
+      "source": "Second internal grade",
+      "sha256": "ed588c37005e059c3df128c683ad982d0fb9e1ead6613e9d680637526057e273"
+    },
+    {
+      "source": "First fixed-denominator comparison",
+      "sha256": "e7392863ddf24df437bcc81cd0278011e6e49987db6c9e052eaa77b47288a65c"
+    },
+    {
+      "source": "Second fixed-denominator comparison",
+      "sha256": "6969ca3570015e5ae0f3693e6a6ea9f0c149a60d10ec6e4d0b0f8c89c1ac9b96"
+    }
+  ]
+}

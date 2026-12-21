@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 25,
+  "latest_cycle": 26,
   "record": [
     {
       "cycle": 11,
@@ -401,6 +401,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "8eaa06efad718c51ba9a799dc10a3c4ced9f76de2aa942b18e21294f7922c4b2"
+    },
+    {
+      "cycle": 26,
+      "source": "catalog/cycle26.json",
+      "page": "cycle-26.html",
+      "question": "If a machine remembers, does it work less?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "8dec98b90be3836fcc0b8be4ce40adabfbb008763243f4ae2de4507fb1fa24e8"
     }
   ]
 }
