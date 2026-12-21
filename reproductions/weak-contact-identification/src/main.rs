@@ -88,6 +88,7 @@ impl Segment {
     }
 }
 
+#[derive(Clone)]
 struct Model {
     projection: Projection,
     knots: usize,
@@ -247,11 +248,17 @@ fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize, flag
         let mut accepted = 0;
         for pulse in word(&mut seed) {
             let drive = Int::from(pulse) * (Context::SCALE / 8);
+            if flags.is_some() && (drive - first) % 4 != 0 {
+                break;
+            }
             let Some((first_interval, first_delta)) = model.interval_response((drive, first))
             else {
                 break;
             };
             let carrier = drive - first_delta;
+            if flags.is_some() && (carrier - second) % 4 != 0 {
+                break;
+            }
             let Some((second_interval, second_delta)) = model.interval_response((carrier, second))
             else {
                 break;
@@ -352,6 +359,56 @@ fn source_events(
     (constraints, covered, rejected)
 }
 
+fn certify_weak(model: &Model, flags: usize) -> Option<Int> {
+    // Independent certification after fitting. In lattice coordinates
+    // x = 4k, the known WEAK contact thresholds are k = Q/3, 3Q/7 and Q/2.
+    // Engine convexity bounds |x| by 4Q for legal Context channels.
+    if model.projection != (1, -1) || model.segments.is_empty() {
+        return None;
+    }
+    let q = Context::SCALE;
+    let linear = q / 3;
+    let curved = 3 * q / 7;
+    let saturated = q / 2;
+    let reference = [
+        (-q, -saturated, 0, -q, 1),
+        (1 - saturated, -curved - 1, 4, q, 1),
+        (-curved, -linear - 1, -3, -2 * q, 1),
+        (-linear, linear, 3, 0, 0),
+        (linear + 1, curved, -3, 2 * q, 1),
+        (curved + 1, saturated - 1, 4, -q, 1),
+        (saturated, q, 0, q, 1),
+    ];
+    let mut covered = 0;
+    let mut last_counted = -q - 1;
+    for (i, segment) in model.segments.iter().enumerate() {
+        let low = -(-segment.first.0).div_euclid(4);
+        let high = segment.last.0.div_euclid(4);
+        if low < -q || high > q || low > high {
+            return None;
+        }
+        for (lo, hi, slope, offset, event) in reference {
+            let left = lo.max(low);
+            let right = hi.min(high);
+            if left > right {
+                continue;
+            }
+            // Both forms are affine throughout this intersection. Two
+            // equal endpoints certify every lattice point in between.
+            if flag(flags, i) != event
+                || [left, right]
+                    .into_iter()
+                    .any(|k| segment.value(4 * k) != Some(slope * k + offset))
+            {
+                return None;
+            }
+            covered += (right - left.max(last_counted + 1) + 1).max(0);
+            last_counted = last_counted.max(right);
+        }
+    }
+    Some(covered)
+}
+
 fn alternate(data: &[Observation]) -> Vec<Observation> {
     data.iter()
         .map(|row| {
@@ -436,6 +493,17 @@ fn main() {
     }
     if let ([mask], 0) = (&solutions[..], rejected) {
         println!("unlabeled-source-events,flag-mask,0,0,{mask},0,0,0,0");
+        let grid = certify_weak(model, *mask).expect("learned intervals match stock WEAK");
+        let mut altered = model.clone();
+        altered.segments[0].last.1 += 1;
+        let wrong_line = certify_weak(&altered, *mask).is_some();
+        let wrong_flag = certify_weak(model, mask ^ 1).is_some();
+        assert!(!wrong_line && !wrong_flag);
+        println!(
+            "unlabeled-source-events,certified-grid,0,0,{grid},{},{},0,0",
+            2 * Context::SCALE + 1,
+            usize::from(wrong_line || wrong_flag)
+        );
         grade_rollout(
             "all-fields-primary-seed",
             model,

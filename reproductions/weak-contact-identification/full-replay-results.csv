@@ -24,6 +24,7 @@ unlabeled-source-events,identification,7,17,4094,0,1,128,0
 unlabeled-source-events,ablations,0,0,2,1,0,0,0
 unlabeled-source-events,separate-position-mask,0,0,15351,0,0,0,0
 unlabeled-source-events,flag-mask,0,0,119,0,0,0,0
+unlabeled-source-events,certified-grid,0,0,263590324997,274877906945,0,0,0
 all-fields-primary-seed,rollout,0,0,768,754,12288,12189,0
 all-fields-second-seed,rollout,0,0,768,749,12288,12155,0
 all-fields-third-seed,rollout,0,0,768,752,12288,12169,0

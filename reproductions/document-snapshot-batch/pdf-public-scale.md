@@ -12,7 +12,7 @@ Synthetic tests found that the current document-level OCR policy can omit an ima
 
 ## Larger and partial collections
 
-A real 8,192-document selection below or at 2 MiB per PDF built a committed index with 140,818 passages and 15 OCR documents. One empty PDF left 8,191 readable documents. The original complete-coverage batch route declined the group with the typed fallback. A separate authorization of the full 17,948-document directory reached the explicit 8,192-document limit and allocated no worker cache.
+A real 8,192-document selection below or at 2 MiB per PDF built a committed index with 140,818 passages and 15 OCR documents. One PDF returned the stock reader’s `data_empty` exclusion, leaving 8,191 readable documents. The original complete-coverage batch route declined the group with the typed fallback. A separate authorization of the full 17,948-document directory reached the explicit 8,192-document limit and allocated no worker cache.
 
 The partial-coverage candidate keeps the same warm snapshot, source, epoch and grant checks. When a committed index records explicit exclusions it preserves the ordinary readable denominator, exclusion warnings and citations. In the verified four-document controls, the candidate preserved the single readable document and all exclusions in both fresh and cached outputs. Missing or stale snapshot markers, no-readable-text collections, mismatching cached receipts and revoked access stayed ineligible. [Committed exclusion controls](pdf-committed-exclusions.json)
 
