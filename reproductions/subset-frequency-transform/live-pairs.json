@@ -1,0 +1,2143 @@
+{
+  "documents": 17948,
+  "panels": {
+    "reordered_set_4": {
+      "requests": 4,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 213.841,
+        "shared_postings": 166.281,
+        "shared_postings_and_union": 114.104,
+        "rust_bitplanes": 144.421,
+        "rust_transform": 145.004,
+        "rust_document_transform": 74.423
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 273902750
+          },
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 166379667
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 129770333
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 104352584,
+            "rustKernelNs": 662125,
+            "rustBoundaryNs": 24991208,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27964750,
+            "wallNs": 166050750
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 98409833,
+            "rustKernelNs": 702000,
+            "rustBoundaryNs": 16700000,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27013958,
+            "wallNs": 148121667
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20668917,
+            "rustKernelNs": 531250,
+            "rustBoundaryNs": 6081666,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 16878250,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 26927500,
+            "wallNs": 76467791
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 165032666
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 115920625
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 95883916,
+            "rustKernelNs": 661375,
+            "rustBoundaryNs": 16082333,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27091625,
+            "wallNs": 144982084
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 95899708,
+            "rustKernelNs": 754958,
+            "rustBoundaryNs": 15898917,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 29067708,
+            "wallNs": 146688167
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20165417,
+            "rustKernelNs": 752208,
+            "rustBoundaryNs": 5955500,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 15793375,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 27364500,
+            "wallNs": 75276875
+          },
+          "ordinary": {
+            "wallNs": 212325333
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 110939709
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 93464458,
+            "rustKernelNs": 659667,
+            "rustBoundaryNs": 15969375,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27559542,
+            "wallNs": 142591708
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 96064292,
+            "rustKernelNs": 693750,
+            "rustBoundaryNs": 15366708,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 26262792,
+            "wallNs": 143456416
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 19149834,
+            "rustKernelNs": 704084,
+            "rustBoundaryNs": 5917083,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 16194083,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 26575375,
+            "wallNs": 73443166
+          },
+          "ordinary": {
+            "wallNs": 214779833
+          },
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 162835708
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 94758083,
+            "rustKernelNs": 637750,
+            "rustBoundaryNs": 15360833,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27988708,
+            "wallNs": 143803125
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 96315875,
+            "rustKernelNs": 658333,
+            "rustBoundaryNs": 16049541,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27430417,
+            "wallNs": 145987250
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 19742250,
+            "rustKernelNs": 628125,
+            "rustBoundaryNs": 5737541,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 16133334,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 26835583,
+            "wallNs": 74206000
+          },
+          "ordinary": {
+            "wallNs": 217664208
+          },
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 166182916
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 114238417
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 94909417,
+            "rustKernelNs": 698833,
+            "rustBoundaryNs": 15876959,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27496209,
+            "wallNs": 144019875
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 19743000,
+            "rustKernelNs": 716750,
+            "rustBoundaryNs": 6036458,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 16318042,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 26636875,
+            "wallNs": 74526625
+          },
+          "ordinary": {
+            "wallNs": 211779584
+          },
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 166852500
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 113970166
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 95779000,
+            "rustKernelNs": 668792,
+            "rustBoundaryNs": 15844584,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 26249583,
+            "wallNs": 143859333
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 19173625,
+            "rustKernelNs": 762458,
+            "rustBoundaryNs": 6278167,
+            "rustInputBytes": 239048,
+            "liveUnionNs": 16150000,
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "citationAndReceiptNs": 27060625,
+            "wallNs": 74319959
+          },
+          "ordinary": {
+            "wallNs": 212901709
+          },
+          "shared_postings": {
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 166406875
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 3,
+            "hits": 18,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 113288625
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 97548833,
+            "rustKernelNs": 665833,
+            "rustBoundaryNs": 15832542,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 27342750,
+            "wallNs": 146435042
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 94656583,
+            "rustKernelNs": 590292,
+            "rustBoundaryNs": 15870084,
+            "rustInputBytes": 1579428,
+            "citationAndReceiptNs": 26496042,
+            "wallNs": 142867708
+          }
+        }
+      ]
+    },
+    "overlap_4": {
+      "requests": 4,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 202.425,
+        "shared_postings": 153.65,
+        "shared_postings_and_union": 148.305,
+        "rust_bitplanes": 174.447,
+        "rust_transform": 176.417,
+        "rust_document_transform": 114.909
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 203372834
+          },
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 142447166
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 143775208
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 126330583,
+            "rustKernelNs": 812792,
+            "rustBoundaryNs": 19471584,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 21996417,
+            "wallNs": 173473125
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 116779125,
+            "rustKernelNs": 732833,
+            "rustBoundaryNs": 17478208,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 22706958,
+            "wallNs": 162595542
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 26645916,
+            "rustKernelNs": 718083,
+            "rustBoundaryNs": 6440000,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 54440958,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22417208,
+            "wallNs": 115773875
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 145100541
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 143299000
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 119071417,
+            "rustKernelNs": 780959,
+            "rustBoundaryNs": 17641625,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 22918333,
+            "wallNs": 165504834
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 119277583,
+            "rustKernelNs": 726500,
+            "rustBoundaryNs": 18152958,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 21858250,
+            "wallNs": 165358667
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 25355166,
+            "rustKernelNs": 661583,
+            "rustBoundaryNs": 6187291,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 52728084,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22654167,
+            "wallNs": 112630250
+          },
+          "ordinary": {
+            "wallNs": 175593000
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 141585958
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 120257500,
+            "rustKernelNs": 793750,
+            "rustBoundaryNs": 17793000,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 21832459,
+            "wallNs": 165524625
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 126325000,
+            "rustKernelNs": 742958,
+            "rustBoundaryNs": 18716041,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 22461208,
+            "wallNs": 173293542
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 25282791,
+            "rustKernelNs": 748792,
+            "rustBoundaryNs": 7437959,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 52977583,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21677500,
+            "wallNs": 113132875
+          },
+          "ordinary": {
+            "wallNs": 174923333
+          },
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 143097833
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 124540208,
+            "rustKernelNs": 931708,
+            "rustBoundaryNs": 20169875,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 24952000,
+            "wallNs": 175421250
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 123903917,
+            "rustKernelNs": 851959,
+            "rustBoundaryNs": 20233792,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 29139833,
+            "wallNs": 179541125
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 25528625,
+            "rustKernelNs": 673208,
+            "rustBoundaryNs": 7493042,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 86778291,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 163893875,
+            "wallNs": 297570625
+          },
+          "ordinary": {
+            "wallNs": 312492125
+          },
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 162199000
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 152833917
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 127898584,
+            "rustKernelNs": 756708,
+            "rustBoundaryNs": 20352250,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 26223959,
+            "wallNs": 180330625
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 25411875,
+            "rustKernelNs": 671167,
+            "rustBoundaryNs": 6348417,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 53570708,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22892708,
+            "wallNs": 114043209
+          },
+          "ordinary": {
+            "wallNs": 201476583
+          },
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 270569833
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 240799500
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 184249000,
+            "rustKernelNs": 1006333,
+            "rustBoundaryNs": 21082500,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 39238750,
+            "wallNs": 257112583
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 32634500,
+            "rustKernelNs": 3378291,
+            "rustBoundaryNs": 20312667,
+            "rustInputBytes": 317132,
+            "liveUnionNs": 60845750,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 25652667,
+            "wallNs": 146760042
+          },
+          "ordinary": {
+            "wallNs": 375940250
+          },
+          "shared_postings": {
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 579213750
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "hits": 9,
+            "sqliteReads": 11,
+            "capacitySkips": 0,
+            "peakPostingBytes": 187948,
+            "invalidations": 0,
+            "wallNs": 190152625
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 137762209,
+            "rustKernelNs": 906709,
+            "rustBoundaryNs": 21246625,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 23959834,
+            "wallNs": 189113292
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 158320958,
+            "rustKernelNs": 894167,
+            "rustBoundaryNs": 22536209,
+            "rustInputBytes": 1946400,
+            "citationAndReceiptNs": 24253041,
+            "wallNs": 211260792
+          }
+        }
+      ]
+    },
+    "low_reuse_4": {
+      "requests": 4,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 85.558,
+        "shared_postings": 84.789,
+        "shared_postings_and_union": 85.301,
+        "rust_bitplanes": 178.993,
+        "rust_transform": 178.249,
+        "rust_document_transform": 80.804
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 89948084
+          },
+          "shared_postings": {
+            "wallNs": 84366583
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 99626833
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 136843625,
+            "rustKernelNs": 1379916,
+            "rustBoundaryNs": 20825333,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 20736417,
+            "wallNs": 184176709
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 132654791,
+            "rustKernelNs": 683541,
+            "rustBoundaryNs": 19199667,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 18520333,
+            "wallNs": 176122958
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 30181292,
+            "rustKernelNs": 636958,
+            "rustBoundaryNs": 7737584,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 25706917,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17376459,
+            "wallNs": 88351042
+          }
+        },
+        {
+          "shared_postings": {
+            "wallNs": 88811750
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 116162166
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 164839125,
+            "rustKernelNs": 922708,
+            "rustBoundaryNs": 26645000,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 26183333,
+            "wallNs": 224180500
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 138598541,
+            "rustKernelNs": 854084,
+            "rustBoundaryNs": 21825958,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 40959416,
+            "wallNs": 208824125
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 29027250,
+            "rustKernelNs": 646041,
+            "rustBoundaryNs": 7192541,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21020750,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17563500,
+            "wallNs": 81760541
+          },
+          "ordinary": {
+            "wallNs": 85050542
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 85000708
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 131253667,
+            "rustKernelNs": 817792,
+            "rustBoundaryNs": 20318750,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17756334,
+            "wallNs": 175321291
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 134124167,
+            "rustKernelNs": 819334,
+            "rustBoundaryNs": 19331500,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17139542,
+            "wallNs": 176920667
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28523625,
+            "rustKernelNs": 731792,
+            "rustBoundaryNs": 7161333,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21369917,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17336083,
+            "wallNs": 80713750
+          },
+          "ordinary": {
+            "wallNs": 84317542
+          },
+          "shared_postings": {
+            "wallNs": 87168583
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 132908792,
+            "rustKernelNs": 847042,
+            "rustBoundaryNs": 19119250,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17212791,
+            "wallNs": 174925125
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 131583000,
+            "rustKernelNs": 957750,
+            "rustBoundaryNs": 22531917,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 18204334,
+            "wallNs": 178612041
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28321541,
+            "rustKernelNs": 669750,
+            "rustBoundaryNs": 7134416,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21440292,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17749458,
+            "wallNs": 80895000
+          },
+          "ordinary": {
+            "wallNs": 85942625
+          },
+          "shared_postings": {
+            "wallNs": 84630791
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 84407333
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 133821583,
+            "rustKernelNs": 799958,
+            "rustBoundaryNs": 20712958,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17617250,
+            "wallNs": 177886542
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27993292,
+            "rustKernelNs": 735667,
+            "rustBoundaryNs": 7020459,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21171375,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17610334,
+            "wallNs": 79864000
+          },
+          "ordinary": {
+            "wallNs": 85857333
+          },
+          "shared_postings": {
+            "wallNs": 84508000
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 84925334
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 133286083,
+            "rustKernelNs": 804917,
+            "rustBoundaryNs": 22027125,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17710750,
+            "wallNs": 178830917
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27490916,
+            "rustKernelNs": 833667,
+            "rustBoundaryNs": 7444542,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21423458,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 16668333,
+            "wallNs": 79108958
+          },
+          "ordinary": {
+            "wallNs": 85258208
+          },
+          "shared_postings": {
+            "wallNs": 84947375
+          },
+          "shared_postings_and_union": {
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "wallNs": 85601458
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 134642709,
+            "rustKernelNs": 932083,
+            "rustBoundaryNs": 20252000,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 17916333,
+            "wallNs": 179155750
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 136222917,
+            "rustKernelNs": 864625,
+            "rustBoundaryNs": 19706750,
+            "rustInputBytes": 2031920,
+            "citationAndReceiptNs": 16626417,
+            "wallNs": 178683792
+          }
+        }
+      ]
+    },
+    "reordered_set_8": {
+      "requests": 8,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 437.052,
+        "shared_postings": 317.83,
+        "shared_postings_and_union": 199.252,
+        "rust_bitplanes": 176.691,
+        "rust_transform": 176.521,
+        "rust_document_transform": 106.651
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 444054208
+          },
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 316463209
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 198088208
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 96091417,
+            "rustKernelNs": 668125,
+            "rustBoundaryNs": 15499917,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 52773958,
+            "wallNs": 170136334
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 98274916,
+            "rustKernelNs": 767375,
+            "rustBoundaryNs": 16311834,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 57929500,
+            "wallNs": 178505208
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20490500,
+            "rustKernelNs": 726250,
+            "rustBoundaryNs": 5942875,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16094334,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 54495583,
+            "wallNs": 102947417
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 324822958
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 198419708
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 97535167,
+            "rustKernelNs": 647209,
+            "rustBoundaryNs": 16420667,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 56500917,
+            "wallNs": 176480208
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 98397958,
+            "rustKernelNs": 692542,
+            "rustBoundaryNs": 16822000,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 55616500,
+            "wallNs": 176854667
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20891292,
+            "rustKernelNs": 721958,
+            "rustBoundaryNs": 5955709,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16795166,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 57180625,
+            "wallNs": 107086208
+          },
+          "ordinary": {
+            "wallNs": 435365459
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 199292625
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 99694667,
+            "rustKernelNs": 637708,
+            "rustBoundaryNs": 16849333,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 55679959,
+            "wallNs": 178298500
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 100576500,
+            "rustKernelNs": 698916,
+            "rustBoundaryNs": 15870000,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 57746041,
+            "wallNs": 180214209
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 21201166,
+            "rustKernelNs": 739292,
+            "rustBoundaryNs": 6409000,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16858125,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 55796833,
+            "wallNs": 106439375
+          },
+          "ordinary": {
+            "wallNs": 438737875
+          },
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 312830416
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 97602958,
+            "rustKernelNs": 653125,
+            "rustBoundaryNs": 17198625,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 56006709,
+            "wallNs": 176909792
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 98370000,
+            "rustKernelNs": 691292,
+            "rustBoundaryNs": 15293833,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 54453916,
+            "wallNs": 174076208
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20332541,
+            "rustKernelNs": 749541,
+            "rustBoundaryNs": 6230625,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16643708,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 56645000,
+            "wallNs": 106861709
+          },
+          "ordinary": {
+            "wallNs": 433504791
+          },
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 314881667
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 199211792
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 98311166,
+            "rustKernelNs": 724375,
+            "rustBoundaryNs": 16119209,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 55867167,
+            "wallNs": 176187083
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 22020542,
+            "rustKernelNs": 735417,
+            "rustBoundaryNs": 6525833,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16562375,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 56003834,
+            "wallNs": 107145625
+          },
+          "ordinary": {
+            "wallNs": 438777125
+          },
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 319572958
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 200378209
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 99261667,
+            "rustKernelNs": 656542,
+            "rustBoundaryNs": 15870041,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 53582333,
+            "wallNs": 174945958
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 20194125,
+            "rustKernelNs": 741875,
+            "rustBoundaryNs": 6466500,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 15722042,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 53115542,
+            "wallNs": 101432667
+          },
+          "ordinary": {
+            "wallNs": 433953250
+          },
+          "shared_postings": {
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 319196042
+          },
+          "shared_postings_and_union": {
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "hits": 42,
+            "sqliteReads": 6,
+            "capacitySkips": 0,
+            "peakPostingBytes": 239348,
+            "invalidations": 0,
+            "wallNs": 201015084
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 99210209,
+            "rustKernelNs": 632416,
+            "rustBoundaryNs": 16119958,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 55388583,
+            "wallNs": 176901250
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 98575958,
+            "rustKernelNs": 691458,
+            "rustBoundaryNs": 16303708,
+            "rustInputBytes": 1579540,
+            "citationAndReceiptNs": 54301791,
+            "wallNs": 175120292
+          }
+        }
+      ]
+    },
+    "overlap_8": {
+      "requests": 8,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 362.083,
+        "shared_postings": 273.028,
+        "shared_postings_and_union": 272.016,
+        "rust_bitplanes": 204.495,
+        "rust_transform": 205.922,
+        "rust_document_transform": 195.344
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 384782667
+          },
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 273053625
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 270915167
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 130812375,
+            "rustKernelNs": 904292,
+            "rustBoundaryNs": 18951917,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 45413000,
+            "wallNs": 201145083
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130077291,
+            "rustKernelNs": 822041,
+            "rustBoundaryNs": 19409000,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 45511375,
+            "wallNs": 202774542
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 26846125,
+            "rustKernelNs": 807792,
+            "rustBoundaryNs": 6778083,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 109276166,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 46692625,
+            "wallNs": 195445208
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 328949000
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 270930167
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 132417333,
+            "rustKernelNs": 998750,
+            "rustBoundaryNs": 21063958,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 46191125,
+            "wallNs": 205397666
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 131474417,
+            "rustKernelNs": 736708,
+            "rustBoundaryNs": 20383291,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 71523416,
+            "wallNs": 229400292
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27686917,
+            "rustKernelNs": 839667,
+            "rustBoundaryNs": 8007708,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 110586625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 46199500,
+            "wallNs": 198877042
+          },
+          "ordinary": {
+            "wallNs": 363116208
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 289719167
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 137768083,
+            "rustKernelNs": 1065334,
+            "rustBoundaryNs": 24293375,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 52440542,
+            "wallNs": 220698250
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 133672250,
+            "rustKernelNs": 850166,
+            "rustBoundaryNs": 19643500,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 47129417,
+            "wallNs": 206407792
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27536625,
+            "rustKernelNs": 845375,
+            "rustBoundaryNs": 7237375,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107562458,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 46494625,
+            "wallNs": 195242250
+          },
+          "ordinary": {
+            "wallNs": 360529000
+          },
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 273002166
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 132281000,
+            "rustKernelNs": 932959,
+            "rustBoundaryNs": 18965667,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 46628125,
+            "wallNs": 203768416
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 129555083,
+            "rustKernelNs": 831792,
+            "rustBoundaryNs": 19031833,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 45930458,
+            "wallNs": 200450292
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27494292,
+            "rustKernelNs": 846042,
+            "rustBoundaryNs": 8092625,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 115413875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 47910125,
+            "wallNs": 206915584
+          },
+          "ordinary": {
+            "wallNs": 362623375
+          },
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 272527083
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 272257041
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 134328208,
+            "rustKernelNs": 795459,
+            "rustBoundaryNs": 18811667,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 46378250,
+            "wallNs": 205525083
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28275625,
+            "rustKernelNs": 868000,
+            "rustBoundaryNs": 7770833,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 106940125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 45440292,
+            "wallNs": 194826500
+          },
+          "ordinary": {
+            "wallNs": 361543459
+          },
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 275602541
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 271774750
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 129908041,
+            "rustKernelNs": 878167,
+            "rustBoundaryNs": 21870916,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 46404667,
+            "wallNs": 204257250
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27063209,
+            "rustKernelNs": 677041,
+            "rustBoundaryNs": 6890750,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 106201833,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 44482042,
+            "wallNs": 190798584
+          },
+          "ordinary": {
+            "wallNs": 360524417
+          },
+          "shared_postings": {
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 272701333
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 28,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 308604,
+            "invalidations": 0,
+            "wallNs": 272555417
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 131420666,
+            "rustKernelNs": 904917,
+            "rustBoundaryNs": 19772500,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 47613000,
+            "wallNs": 204733416
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130754541,
+            "rustKernelNs": 814792,
+            "rustBoundaryNs": 21021125,
+            "rustInputBytes": 2032048,
+            "citationAndReceiptNs": 48566084,
+            "wallNs": 206319875
+          }
+        }
+      ]
+    },
+    "low_reuse_8": {
+      "requests": 8,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 167.377,
+        "shared_postings": 145.511,
+        "shared_postings_and_union": 144.574,
+        "rust_bitplanes": 187.863,
+        "rust_transform": 187.483,
+        "rust_document_transform": 115.749
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 168687416
+          },
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 148091208
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 144427167
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 130851417,
+            "rustKernelNs": 834750,
+            "rustBoundaryNs": 18970584,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 31312542,
+            "wallNs": 187111167
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 131520083,
+            "rustKernelNs": 806083,
+            "rustBoundaryNs": 20041958,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 32693750,
+            "wallNs": 190656750
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28392375,
+            "rustKernelNs": 748125,
+            "rustBoundaryNs": 7243666,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 43238584,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31901334,
+            "wallNs": 116667791
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 148180833
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 147201250
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 154057417,
+            "rustKernelNs": 863583,
+            "rustBoundaryNs": 20286666,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 31652958,
+            "wallNs": 212218834
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130848792,
+            "rustKernelNs": 774042,
+            "rustBoundaryNs": 19202625,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 30881916,
+            "wallNs": 186728167
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28021166,
+            "rustKernelNs": 669542,
+            "rustBoundaryNs": 7542917,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42307167,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31134541,
+            "wallNs": 114830000
+          },
+          "ordinary": {
+            "wallNs": 164945833
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 143146583
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 127445833,
+            "rustKernelNs": 843083,
+            "rustBoundaryNs": 19098667,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 30510583,
+            "wallNs": 183253042
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130359083,
+            "rustKernelNs": 805792,
+            "rustBoundaryNs": 19088542,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 30841750,
+            "wallNs": 186180167
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 26904542,
+            "rustKernelNs": 686500,
+            "rustBoundaryNs": 6716708,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 41995208,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31115375,
+            "wallNs": 112614542
+          },
+          "ordinary": {
+            "wallNs": 164103000
+          },
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 145925000
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 125495583,
+            "rustKernelNs": 879084,
+            "rustBoundaryNs": 18683750,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 30691792,
+            "wallNs": 180437625
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130086459,
+            "rustKernelNs": 806459,
+            "rustBoundaryNs": 19610333,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 31271583,
+            "wallNs": 187011250
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28769625,
+            "rustKernelNs": 632334,
+            "rustBoundaryNs": 7738625,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42762958,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31449125,
+            "wallNs": 116721291
+          },
+          "ordinary": {
+            "wallNs": 166728583
+          },
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 144754541
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 144382917
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 140742166,
+            "rustKernelNs": 804375,
+            "rustBoundaryNs": 19706458,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 31142834,
+            "wallNs": 197576375
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27655333,
+            "rustKernelNs": 678750,
+            "rustBoundaryNs": 7235916,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42093041,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31075709,
+            "wallNs": 114031584
+          },
+          "ordinary": {
+            "wallNs": 168798625
+          },
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 145096042
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 145524250
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 129491375,
+            "rustKernelNs": 880500,
+            "rustBoundaryNs": 19188500,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 101069500,
+            "wallNs": 255613750
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 39742917,
+            "rustKernelNs": 810917,
+            "rustBoundaryNs": 8103792,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42559000,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 30748083,
+            "wallNs": 127320166
+          },
+          "ordinary": {
+            "wallNs": 168025750
+          },
+          "shared_postings": {
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 144506833
+          },
+          "shared_postings_and_union": {
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "hits": 12,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 144721750
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 131587708,
+            "rustKernelNs": 907625,
+            "rustBoundaryNs": 20672625,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 30333458,
+            "wallNs": 188615416
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 131807791,
+            "rustKernelNs": 790084,
+            "rustBoundaryNs": 19187042,
+            "rustInputBytes": 2031984,
+            "citationAndReceiptNs": 31237875,
+            "wallNs": 187954917
+          }
+        }
+      ]
+    },
+    "fixed_snapshot_32": {
+      "requests": 32,
+      "pairedExactRuns": 6,
+      "medianWallMs": {
+        "ordinary": 1253.151,
+        "shared_postings": 929.571,
+        "shared_postings_and_union": 922.466,
+        "rust_bitplanes": 373.707,
+        "rust_transform": 373.776,
+        "rust_document_transform": 617.033
+      },
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 1244542791
+          },
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 923537459
+          },
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 915348459
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 130050333,
+            "rustKernelNs": 1686750,
+            "rustBoundaryNs": 21407041,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 214275666,
+            "wallNs": 371781875
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 148638667,
+            "rustKernelNs": 933167,
+            "rustBoundaryNs": 21150000,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 326406167,
+            "wallNs": 502160000
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 35701292,
+            "rustKernelNs": 720458,
+            "rustBoundaryNs": 6946458,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 382096000,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 215337583,
+            "wallNs": 646311750
+          }
+        },
+        {
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 925320583
+          },
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 918657000
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 134348083,
+            "rustKernelNs": 1845708,
+            "rustBoundaryNs": 22437208,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 212895959,
+            "wallNs": 375632875
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 129337417,
+            "rustKernelNs": 812458,
+            "rustBoundaryNs": 23005000,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 211454125,
+            "wallNs": 369932125
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27119791,
+            "rustKernelNs": 875250,
+            "rustBoundaryNs": 6846750,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 361274209,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 218676250,
+            "wallNs": 622502584
+          },
+          "ordinary": {
+            "wallNs": 1284449416
+          }
+        },
+        {
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 931732750
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 141356292,
+            "rustKernelNs": 1772042,
+            "rustBoundaryNs": 24460375,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 270833667,
+            "wallNs": 445276083
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 135247416,
+            "rustKernelNs": 824791,
+            "rustBoundaryNs": 19433083,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 212938583,
+            "wallNs": 373705500
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 27651500,
+            "rustKernelNs": 737333,
+            "rustBoundaryNs": 6820584,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 349166125,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 212765708,
+            "wallNs": 602768625
+          },
+          "ordinary": {
+            "wallNs": 1248772000
+          },
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 936540042
+          }
+        },
+        {
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 139081958,
+            "rustKernelNs": 1720084,
+            "rustBoundaryNs": 21550917,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 214563042,
+            "wallNs": 381468666
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 127604875,
+            "rustKernelNs": 826458,
+            "rustBoundaryNs": 20028750,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 216756875,
+            "wallNs": 370679917
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28680958,
+            "rustKernelNs": 861083,
+            "rustBoundaryNs": 7336500,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 354224167,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 215036584,
+            "wallNs": 611562958
+          },
+          "ordinary": {
+            "wallNs": 1253932375
+          },
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 962932625
+          },
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 942765875
+          }
+        },
+        {
+          "rust_transform": {
+            "completeAcquisitionNs": 133765541,
+            "rustKernelNs": 804791,
+            "rustBoundaryNs": 21235833,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 314104583,
+            "wallNs": 476431167
+          },
+          "rust_document_transform": {
+            "completeAcquisitionNs": 28510583,
+            "rustKernelNs": 722459,
+            "rustBoundaryNs": 7381959,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 369431125,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 244825875,
+            "wallNs": 656183209
+          },
+          "ordinary": {
+            "wallNs": 1286491333
+          },
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 931044584
+          },
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 923343750
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 128835000,
+            "rustKernelNs": 1601125,
+            "rustBoundaryNs": 19576500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 209443667,
+            "wallNs": 364168459
+          }
+        },
+        {
+          "rust_document_transform": {
+            "completeAcquisitionNs": 26338041,
+            "rustKernelNs": 824292,
+            "rustBoundaryNs": 6593334,
+            "rustInputBytes": 338768,
+            "liveUnionNs": 346755917,
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 213208791,
+            "wallNs": 598937750
+          },
+          "ordinary": {
+            "wallNs": 1252368750
+          },
+          "shared_postings": {
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 928097834
+          },
+          "shared_postings_and_union": {
+            "unionReads": 32,
+            "unionCacheHits": 0,
+            "hits": 178,
+            "sqliteReads": 12,
+            "capacitySkips": 0,
+            "peakPostingBytes": 338724,
+            "invalidations": 0,
+            "wallNs": 921588000
+          },
+          "rust_bitplanes": {
+            "completeAcquisitionNs": 130988875,
+            "rustKernelNs": 1640667,
+            "rustBoundaryNs": 20356500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 214042208,
+            "wallNs": 371497334
+          },
+          "rust_transform": {
+            "completeAcquisitionNs": 130283292,
+            "rustKernelNs": 803250,
+            "rustBoundaryNs": 19502458,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 217611125,
+            "wallNs": 373846125
+          }
+        }
+      ]
+    }
+  }
+}
