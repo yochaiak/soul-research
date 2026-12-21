@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 33** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 34** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -172,3 +172,11 @@ The local checker compares the published counts and costs. The nine individual t
 A compact record kept all 16 plans that the old storage limit had excluded. It roughly halved the CPU time spent managing plans compared with storing full graphs under that limit. Planning from the current request alone still took less time in both groups.
 
 The local checker compares the published totals, costs and projections. The original histories, execution logs and grading tools remain private. A separate checker within the project verified the recorded results. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle33.json).
+
+## Combining earlier plans
+
+[Cycle 34](../cycle-34.html) follows [Cycle 33](../cycle-33.html#walkthrough) by testing whether combining two earlier plans could reduce the work of a new request. The [shared memory study](../cycle-34.html#sharing34) addresses a different question. The researchers supplied the search rules, checks and storage policy. The system reused the order of steps in earlier calculations. It recalculated the cost and space needed for the current inputs. Earlier numerical answers were unavailable.
+
+On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total.
+
+The local checker verifies the published counts, examples and cost comparison. A second checker within the project inspected the underlying plans. The input files, programs for the original study and detailed records remain private. There is no external replication. [Selected measurements and fingerprints](../catalog/cycle34.json).

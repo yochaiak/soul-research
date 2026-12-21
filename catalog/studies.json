@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 33,
+  "latest_cycle": 34,
   "record": [
     {
       "cycle": 11,
@@ -473,6 +473,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "19d993a40c7288a446a373021d78da4c3dea8e2d6fc5d02bf9fab7e912b6ad76"
+    },
+    {
+      "cycle": 34,
+      "source": "catalog/cycle34.json",
+      "page": "cycle-34.html",
+      "question": "Can two old plans make a better one?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "78e314cb257486bcfd2e2b7035eacf56d16c64e58b6792b0d4f436730bcc3270"
     }
   ]
 }

@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 34 · Can two old plans make a better one? · SOUL</title><meta name="description" content="On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 34 · Can two old plans make a better one? · SOUL"><meta property="og:description" content="On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk34.css"><script defer src="walk34.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="docs/ARCHITECTURE.md">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="README.md">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="README.md" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s34">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a href="cycle-32.html">Cycle 32</a><a href="cycle-33.html">Cycle 33</a><a aria-current="page" href="cycle-34.html">Cycle 34</a></nav>
+<header class="c34-top">
+<div class="kicker">Cycle 34 · 21 Dec 2026 · Recorded study</div>
+<h1>Can two old plans make a better one?</h1>
+<p class="rec-lead">On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Compare three plans ↓</a><a href="#cost">Count the cost</a><a href="#controls">Check every target</a><a href="#sharing34">Separate memory study</a><a href="#evidence">Inspect the evidence</a></nav>
+</header>
+<section id="walkthrough" aria-labelledby="c34-title">
+<div class="c34-cap"><h2 id="c34-title">Which plan took fewer steps?</h2><span>Recorded replay</span></div>
+<p class="c34-intro">Changing the order of a calculation can change how many additions and multiplications it takes. A planner tried fitting parts of earlier plans into a new calculation. The current portfolio chose among methods that could see only the new request.</p>
+<p class="c34-intro">Compare one example from each outcome. For each request, the dense optimum gives the lowest count the model allows.</p>
+<div class="c34-controls" data-c34-controls role="group" aria-label="Operations compared with the current portfolio" hidden><button type="button" data-c34-view="win" aria-controls="c34-output">Fewer <span>(1)</span></button><button type="button" data-c34-view="tie" aria-controls="c34-output">Equal <span>(15)</span></button><button type="button" data-c34-view="loss" aria-controls="c34-output">More <span>(6)</span></button></div>
+<div class="c34-sr" role="status" aria-atomic="true" id="c34-announcement"></div>
+<div id="c34-output"><section data-c34-result="win" aria-labelledby="c34-win">
+<div><div class="c34-tag">Recorded target · h04 · t1</div>
+<h3 id="c34-win" data-c34-summary><strong>45 fewer</strong> planned operations</h3>
+<p class="c34-explanation">The new plan took pieces from two earlier plans. That combination reached the lowest possible count under the dense model.</p>
+<div class="c34-path">Earlier plans used <b>s0 + s1</b></div></div>
+<div class="c34-chart">
+<div class="c34-bar" data-c34-method="reuse" data-ops="1836">
+<span>Reuse strategy</span><strong>1,836</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="1836" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="portfolio" data-ops="1881">
+<span>Current portfolio</span><strong>1,881</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="1881" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="optimum" data-ops="1836">
+<span>Dense optimum</span><strong>1,836</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="1836" height="10"/></svg></div>
+<p class="c34-axis">Operations · 0 to 6,500 · lower is better</p></div></section><section data-c34-result="tie" aria-labelledby="c34-tie">
+<div><div class="c34-tag">Recorded target · h00 · t0</div>
+<h3 id="c34-tie" data-c34-summary><strong>No change</strong> in the operation count</h3>
+<p class="c34-explanation">The new plan again combined two earlier plans. This time the current portfolio already found an order with the lowest possible count.</p>
+<div class="c34-path">Earlier plans used <b>s0 + s1</b></div></div>
+<div class="c34-chart">
+<div class="c34-bar" data-c34-method="reuse" data-ops="6151">
+<span>Reuse strategy</span><strong>6,151</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="6151" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="portfolio" data-ops="6151">
+<span>Current portfolio</span><strong>6,151</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="6151" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="optimum" data-ops="6151">
+<span>Dense optimum</span><strong>6,151</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="6151" height="10"/></svg></div>
+<p class="c34-axis">Operations · 0 to 6,500 · lower is better</p></div></section><section data-c34-result="loss" aria-labelledby="c34-loss">
+<div><div class="c34-tag">Recorded target · h02 · t1</div>
+<h3 id="c34-loss" data-c34-summary><strong>381 more</strong> planned operations</h3>
+<p class="c34-explanation">The selected plan used one earlier plan. Even the current portfolio missed the minimum, but it came closer. This case falls outside the five combinations of multiple earlier plans.</p>
+<div class="c34-path">Earlier plans used <b>s1</b></div></div>
+<div class="c34-chart">
+<div class="c34-bar" data-c34-method="reuse" data-ops="3250">
+<span>Reuse strategy</span><strong>3,250</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="3250" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="portfolio" data-ops="2869">
+<span>Current portfolio</span><strong>2,869</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="2869" height="10"/></svg></div>
+<div class="c34-bar" data-c34-method="optimum" data-ops="2845">
+<span>Dense optimum</span><strong>2,845</strong>
+<svg aria-hidden="true" focusable="false" data-unit="operations" viewBox="0 0 6500 10" preserveAspectRatio="none"><rect width="2845" height="10"/></svg></div>
+<p class="c34-axis">Operations · 0 to 6,500 · lower is better</p></div></section></div>
+<p class="c34-guide">Each example shows a recorded choice. The study measured planning time and counted the operations each plan would require. It did not execute the numerical calculations.</p>
+</section>
+<section id="cost" class="rec-pair">
+<div><div class="kicker">Planning time and arithmetic</div>
+<h2>Was the search worth it?</h2>
+<p>Across all eight histories the reuse strategy took <strong>3.193 ms</strong> of planning CPU. The current portfolio took <strong>3.297 ms</strong>. Reuse spent a little less time planning but called for <strong>484 more operations</strong> overall.</p>
+<p>Weighted minimum fill took the least time to plan. Searching for the exact dense optimum gave the lowest operation count. These answer two different questions.</p>
+<aside>An ordinary implementation given the same history and rules made identical decisions about plans and what to keep. It took 3.149 ms. The small timing gap gives no evidence for a distinct mechanism.</aside>
+</div><div><h3>Compare the same workload</h3>
+<table><caption>Eight histories · all methods · lower is better</caption><thead><tr><th scope="col">Method</th><th scope="col">CPU (ms)</th><th scope="col">Operations</th></tr></thead><tbody><tr class="accent"><th scope="row">Reuse strategy</th><td>3.193</td><td>89,573</td></tr><tr><th scope="row">Current portfolio</th><td>3.297</td><td>89,089</td></tr><tr><th scope="row">Weighted minimum fill</th><td>0.799</td><td>89,844</td></tr><tr><th scope="row">Dense optimum</th><td>104.261</td><td>85,347</td></tr><tr><th scope="row">Same rules and history</th><td>3.149</td><td>89,573</td></tr><tr><th scope="row">Greedy by cost</th><td>1.188</td><td>283,126</td></tr><tr><th scope="row">Greedy by size</th><td>1.217</td><td>181,757</td></tr><tr><th scope="row">Separator search</th><td>2.019</td><td>245,218</td></tr><tr><th scope="row">Whole plan cache</th><td>4.386</td><td>89,089</td></tr><tr><th scope="row">Portfolio with reuse</th><td>4.516</td><td>89,044</td></tr><tr><th scope="row">Eager reuse</th><td>3.724</td><td>89,555</td></tr></tbody></table>
+<p class="c34-note">CPU adds the median of three runs for each history, including setup, initial plans, storage, later requests and cleanup. Operations count one pass per history. Each addition or multiplication counts once.</p>
+<details><summary>Why did the cost test fail twice?</summary>
+<p>The original test rejected all 11 methods. Each returned status 2 when the space limit required a refusal. The test counted that response as missing coverage. The original failure stands.</p>
+<p>A supplemental comparison accepted those refusals and charged their full planning time and zero arithmetic. The totals stayed the same. The reuse strategy still missed the required 5% saving.</p>
+<p>To check this, give every operation the same nonnegative cost. Even against the current portfolio alone, 3.193 ms is more than 95% of 3.297 ms, and 89,573 operations exceed 95% of 89,089. Adding those costs cannot produce a 5% saving.</p>
+<p>The fixed comparisons included six methods using the current input alone, a whole plan cache and eager conventional reuse. The implementation with identical rules was a separate control.</p></details></div></section>
+<section id="controls" class="rec-pair">
+<div><div class="kicker">Anatomy of the choice</div><h2>What did the planner carry forward?</h2>
+<p>The researchers supplied the search rules, checks and storage policy. The system reused the order of steps in earlier calculations. It recalculated the cost and space needed for the current inputs. Earlier numerical answers were unavailable.</p>
+<p>To reuse a block of steps, the factors had to match and each variable needed later had to remain available.</p>
+<p>Only 6 of the 22 chosen plans used earlier structure. Of those, 5 combined pieces of distinct earlier plans. The comparison also counts the requests where the planner chose no earlier block.</p></div>
+<div><h3>Follow the requests</h3>
+<p>The eight histories form four pairs. The two histories in each pair begin with the same two requests, s0 and s1. The next three requests are t0, t1 and t2. A later request can draw on an earlier target as well as the initial plans.</p>
+<details><summary>Inspect all 22 feasible requests</summary>
+<p>Compare the reuse strategy with the current portfolio and the best possible dense order. “None” means the chosen plan used no earlier block.</p>
+<table id="c34-targets">
+<caption>Modeled operations for each feasible request. Earlier plans used appear under the request ID.</caption>
+<thead><tr><th scope="col">Target</th><th scope="col">Reuse</th><th scope="col">Current</th><th scope="col">Best</th></tr></thead>
+<tbody><tr data-c34-target="h00 t0"><th scope="row">h00 t0<small>s0 + s1</small></th>
+<td>6,151</td><td>6,151</td><td>6,151</td></tr><tr data-c34-target="h00 t1"><th scope="row">h00 t1<small>None</small></th>
+<td>939</td><td>876</td><td>848</td></tr><tr data-c34-target="h00 t2"><th scope="row">h00 t2<small>s1 + t0</small></th>
+<td>451</td><td>451</td><td>451</td></tr><tr data-c34-target="h01 t0"><th scope="row">h01 t0<small>None</small></th>
+<td>7,968</td><td>7,968</td><td>7,756</td></tr><tr data-c34-target="h01 t1"><th scope="row">h01 t1<small>None</small></th>
+<td>485</td><td>485</td><td>485</td></tr><tr data-c34-target="h01 t2"><th scope="row">h01 t2<small>None</small></th>
+<td>668</td><td>668</td><td>650</td></tr><tr data-c34-target="h02 t0"><th scope="row">h02 t0<small>None</small></th>
+<td>3,529</td><td>3,529</td><td>3,497</td></tr><tr data-c34-target="h02 t1"><th scope="row">h02 t1<small>s1</small></th>
+<td>3,250</td><td>2,869</td><td>2,845</td></tr><tr data-c34-target="h02 t2"><th scope="row">h02 t2<small>s0 + s1</small></th>
+<td>990</td><td>990</td><td>990</td></tr><tr data-c34-target="h03 t0"><th scope="row">h03 t0<small>None</small></th>
+<td>23,508</td><td>23,508</td><td>21,528</td></tr><tr data-c34-target="h03 t1"><th scope="row">h03 t1<small>None</small></th>
+<td>7,743</td><td>7,743</td><td>7,563</td></tr><tr data-c34-target="h03 t2"><th scope="row">h03 t2<small>None</small></th>
+<td>1,844</td><td>1,816</td><td>1,728</td></tr><tr data-c34-target="h04 t0"><th scope="row">h04 t0<small>None</small></th>
+<td>3,858</td><td>3,840</td><td>3,813</td></tr><tr data-c34-target="h04 t1"><th scope="row">h04 t1<small>s0 + s1</small></th>
+<td>1,836</td><td>1,881</td><td>1,836</td></tr><tr data-c34-target="h04 t2"><th scope="row">h04 t2<small>s0 + t1</small></th>
+<td>1,496</td><td>1,496</td><td>1,496</td></tr><tr data-c34-target="h05 t0"><th scope="row">h05 t0<small>None</small></th>
+<td>6,326</td><td>6,326</td><td>5,624</td></tr><tr data-c34-target="h05 t1"><th scope="row">h05 t1<small>None</small></th>
+<td>7,516</td><td>7,516</td><td>7,171</td></tr><tr data-c34-target="h05 t2"><th scope="row">h05 t2<small>None</small></th>
+<td>3,058</td><td>3,058</td><td>3,042</td></tr><tr data-c34-target="h06 t0"><th scope="row">h06 t0<small>None</small></th>
+<td>840</td><td>840</td><td>810</td></tr><tr data-c34-target="h06 t1"><th scope="row">h06 t1<small>None</small></th>
+<td>225</td><td>225</td><td>225</td></tr><tr data-c34-target="h07 t0"><th scope="row">h07 t0<small>None</small></th>
+<td>767</td><td>734</td><td>719</td></tr><tr data-c34-target="h07 t1"><th scope="row">h07 t1<small>None</small></th>
+<td>231</td><td>225</td><td>225</td></tr></tbody></table></details>
+<details><summary>Why did two requests have no plan?</summary>
+<p>The final requests in h06 and h07 both imposed a nine-cell space limit. They represent the same tight case in two paired histories. A valid dense plan could not fit. Refusing both requests was required.</p>
+<table><caption>Required refusals</caption><thead><tr><th scope="col">Target</th><th scope="col">Outcome</th></tr></thead><tbody><tr class="accent"><th scope="row">h06 t2</th><td>Refused</td></tr><tr><th scope="row">h07 t2</th><td>Refused</td></tr></tbody></table></details>
+<p class="c34-note">Half the 40 positions supplied explicit role identities. The controls matched factor dimensions, degree profiles, output sizes and space limits.</p></div></section>
+<section id="sharing34" aria-labelledby="memory34-title">
+<div class="kicker">Separate mathematical study · two inputs</div>
+<h2 id="memory34-title">Is a more accurate memory worth the extra work?</h2>
+<p>Imagine two sensors that usually show the same color. Keeping the last color separately for each sensor can leave one reading out of date. Sharing a memory lets a change at one sensor update both predictions. But deciding when to share, and when to separate the readings again, takes work.</p>
+<p>In this model each sensor is equally likely to be read. Both report the same underlying color without noise. It switches with probability 1/32 per step in the example below. Each method predicts before observing the next reading. Both pay four units at setup, seven per request and any applicable update costs.</p>
+<table><caption>Expected accuracy and efficiency · a ratio of 1 means a tie</caption><thead><tr><th scope="col">Requests</th><th scope="col">Sharing</th><th scope="col">Separate</th><th scope="col">Efficiency ratio</th></tr></thead><tbody><tr class="accent"><th scope="row">16</th><td>89.704%</td><td>88.927%</td><td>0.965310</td></tr><tr><th scope="row">64</th><td>93.925%</td><td>92.820%</td><td>0.989724</td></tr><tr><th scope="row">256</th><td>95.066%</td><td>93.793%</td><td>0.998053</td></tr></tbody></table>
+<p>At 256 requests the sharing rule predicts more accurately. It still falls short on correct predictions per unit of work. The last column compares expected correct answers divided by expected paid work for sharing with the same measure for separate registers.</p>
+<details><summary>Where the mathematical result applies</summary>
+<p>The internal checker evaluated 15 settings at five horizons, giving 75 paired totals. The proof covers every integer horizon from 1 through 256 for balanced requests, a shared deterministic signal, switch probabilities from zero to one half and separate initial memories independent of that signal.</p>
+<p>In the stationary model a gain is possible only when the switch probability lies strictly between zero and 1/16. The largest theoretical relative gain is about 0.106000763%. No finite run achieved that limit. The proposed test on new groups did not proceed.</p>
+<p>The rule also lost under independent or opposite signals and over all three changes of regime. After 64 initial requests the recorded follow-ups cover 16 and 64 further requests. A separate ideal calculation for larger groups assumes the grouping is already known. An ordinary shared register can exploit that information too. Finding the groups remains open.</p>
+<p>The researchers supplied the rules. An ordinary twelve-state machine can implement them. This calculation uses modeled work units. It supplies no CPU or energy measurement.</p></details></section>
+<section id="evidence" class="rec-pair">
+<div><div class="kicker">Evidence and scope</div><h2>What does one check count?</h2>
+<p>The 16 initial and 24 later requests give 40 positions. Running 11 methods three times produced <strong>1,320 checks</strong>. Repeating a request adds a check without adding a new history.</p>
+<table><caption>Recorded checks including repeats</caption><thead><tr><th scope="col">Outcome</th><th scope="col">Count</th></tr></thead><tbody><tr class="accent"><th scope="row">Initial plans</th><td>528</td></tr><tr><th scope="row">Later plans</th><td>726</td></tr><tr><th scope="row">Required refusals</th><td>66</td></tr></tbody></table>
+<p>The project also inspected 204 alternative plans and checked 348 mappings of earlier blocks. The independent checks ran inside the project on disclosed inputs. External replication remains open.</p></div>
+<div><h3>Check the record</h3><p>The local checker verifies the published counts, examples and cost comparison. A second checker within the project inspected the underlying plans. The input files, programs for the original study and detailed records remain private. There is no external replication.</p>
+<nav class="rec-more" aria-label="Evidence"><a href="catalog/cycle34.json">Selected data ↗</a><a href="docs/reproduction.md">Check locally</a></nav>
+<details open><summary>Internal evidence · SHA-256</summary>
+<p>The fingerprints identify the records used for the internal checks. Verifying the original records requires access to those files.</p><ul class="c34-hashes"><li>Cycle 34 planning protocol<code>24d17ed105caa9a3cbafeccdaa11c90566301f671c227de8240553ca0a3733e4</code></li><li>Cycle 34 disclosed requests<code>c244c94b16897ecf427878123023c9826271d0b6e78cd55ebe917a85d6f3d458</code></li><li>Cycle 34 original coverage failure<code>baaea10f69c6053c25fe1a6e83310b36d3c3297b2075d6e68d1dc300a5470620</code></li><li>Cycle 34 internal plan and cost checks<code>52cb3f8a57c096d0f73a0d3c29d24f55eb363b81be8ebdf6362dc60f67e61e35</code></li><li>Cycle 34 planning report<code>6868dab74cc513185f0772b53091068e0f72b9d095abe8567f66db0ae6bc5596</code></li><li>Cycle 34 shared memory proof<code>2196e5bc7972516a29e7fe98f4fedae47b3c5f30039b878232466946923ad731</code></li><li>Cycle 34 analytical protocol<code>7eb247979b35543495ffa0af5ce8d7e9b2e6fb64c1df6ed5092d4a19b61bea14</code></li><li>Cycle 34 internal analytical checks<code>6f9a5df71aebc5b2fe5bf1ee25b3bc3731310633a6f7dcbeae50d6057a7df984</code></li><li>Cycle 34 shared memory report<code>992e66d72d3bc70fbedd75c4a1a983f93a046789f2e5fe760b7db4db45ccb8e7</code></li></ul></details>
+<p class="c34-note">This study measured a research planner. It provides no timing measurement for the desktop application. The public Engine and its interface are unchanged.</p></div></section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Can the system tell when to search earlier plans before paying for that search?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-33.html#walkthrough">← Cycle 33 · Storage costs</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/site-record.md">Verify this edition</a><a href="updates.html#cycle-34">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
+<div><b>Participate</b><a href="README.md">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-34.1</span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

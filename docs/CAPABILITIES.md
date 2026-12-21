@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 33 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 34 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 34 · Can two old plans make a better one? | Outside the portable API | [Recorded comparison](../cycle-34.html) · [Data](../catalog/cycle34.json) | No product claim |
 | Cycle 33 · How much does it cost to remember a calculation? | Outside the portable API | [Recorded comparison](../cycle-33.html) · [Data](../catalog/cycle33.json) | No product claim |
 | Cycle 32 · Can fewer steps take more time? | Outside the portable API | [Recorded comparison](../cycle-32.html) · [Data](../catalog/cycle32.json) | No product claim |
 | Cycle 31 · Can a changing material predict what comes next? | Outside the portable API | [Recorded comparison](../cycle-31.html) · [Data](../catalog/cycle31.json) | No product claim |
@@ -44,6 +45,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 34
+
+**[Can two old plans make a better one?](../cycle-34.html)** On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total.
+
+A planner using the current request chose 1,881 operations. With access to two earlier plans, the system found a route requiring 1,836. An exhaustive planner reached the same count without the history.
+
+The original scoring program excluded all 11 methods because it treated required refusals as incomplete coverage. A separate check credited correct refusals and charged their planning time. Reuse still missed the required 5% gain. Both outcomes are preserved.
+
+A separate model asked when sharing a memory between two inputs improves the number of correct predictions per unit of work. Under balanced requests and a shared deterministic signal, the rule could not beat separate registers through 256 requests. Its small theoretical advantage under some long-run conditions did not qualify it for new trials.
+
+This study measured a research planner. It provides no timing measurement for the desktop application. The public Engine and its interface are unchanged.
 
 ## Cycle 33
 
