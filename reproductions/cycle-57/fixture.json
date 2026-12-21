@@ -1,0 +1,46 @@
+{
+  "source": {
+    "revision": "082f297a7c85487b8f709f20df37948de50a52a2",
+    "sha256": "c94bdeada3dcdbc12b4b78e341ac82a7a9ad790b5dede13fdb599a3644c2b0df"
+  },
+  "commands": ["a", "b"],
+  "reset_words": ["aaaa", "ba"],
+  "expected_prefix_outputs": ["0011", "00"],
+  "extension": "a",
+  "cached_prefix": "aaa",
+  "models": {
+    "three": {
+      "reset": "reset",
+      "state_bound": 3,
+      "transitions": {
+        "reset": {"a": ["U", 0], "b": ["U", 0]},
+        "U":     {"a": ["V", 0], "b": ["U", 0]},
+        "V":     {"a": ["T", 1], "b": ["V", 0]},
+        "T":     {"a": ["T", 1], "b": ["T", 1]}
+      },
+      "expected_seventh": 1,
+      "expected_distinguishing_suffix": null
+    },
+    "four": {
+      "reset": "reset",
+      "state_bound": 4,
+      "transitions": {
+        "reset": {"a": ["U", 0], "b": ["extra", 0]},
+        "U":     {"a": ["V", 0], "b": ["U", 0]},
+        "V":     {"a": ["T", 1], "b": ["V", 0]},
+        "T":     {"a": ["T", 1], "b": ["T", 1]},
+        "extra": {"a": ["extra", 0], "b": ["extra", 0]}
+      },
+      "expected_seventh": 0,
+      "expected_distinguishing_suffix": "aa"
+    }
+  },
+  "malformed_control": {
+    "reset": "reset",
+    "state_bound": 1,
+    "transitions": {
+      "reset":  {"a": ["steady", 0], "b": ["steady", 0]},
+      "steady": {"a": ["steady", 0]}
+    }
+  }
+}
