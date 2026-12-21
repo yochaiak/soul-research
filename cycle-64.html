@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Explore a reversible four-spin memory model with an exact, energy-matched control.">
+  <title>Follow a signal through reset · SOUL</title>
+  <link rel="stylesheet" href="cycle-64.css">
+  <script defer src="cycle-64.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="updates.html#cycle-64">SOUL · Study timeline</a></header>
+  <p class="eyebrow">Research · Cycle 64</p>
+  <h1>Follow a signal through reset.</h1>
+  <p class="lead">Two histories agree on every single pulse and pair of pulses. The hub of a four-spin model gives a slightly different response to each history. Try an equal-energy swap or add field-free refreshes to see how the response changes.</p>
+
+  <section class="experiment" aria-label="Interactive four-spin model">
+    <div>
+      <h2>Change the intervention</h2>
+      <fieldset disabled id="condition-controls">
+        <legend>Before the first hub read</legend>
+        <label><input type="radio" name="condition" value="retained" checked> Keep the driven state</label>
+        <label><input type="radio" name="condition" value="swapped"> Apply the matched-energy donor swap</label>
+      </fieldset>
+      <label class="range-label" for="refreshes">Additional refreshes <output id="step-label" for="refreshes">0</output></label>
+      <input type="range" id="refreshes" min="0" max="32" value="0" step="1" disabled>
+      <div class="scale" aria-hidden="true"><span>0</span><span>32</span></div>
+      <p class="hint">The first read uses a thermal refresh of the hub. Each additional refresh selects any of the four spins uniformly and redraws it from its local, zero-field distribution.</p>
+    </div>
+    <div class="result">
+      <h2>What the hub reads</h2>
+      <table>
+        <caption>Mean spin by source history</caption>
+        <thead><tr><th scope="col">History</th><th scope="col">Exact mean</th><th scope="col">Decimal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Group −1</th><td id="minus-exact">125/13122</td><td id="minus-decimal">0.009526</td></tr>
+          <tr><th scope="row">Group +1</th><td id="plus-exact">−125/13122</td><td id="plus-decimal">−0.009526</td></tr>
+        </tbody>
+      </table>
+      <dl>
+        <div><dt>Difference between means</dt><dd id="difference">−0.019052</dd></div>
+        <div><dt>Best balanced accuracy using the hub alone</dt><dd id="accuracy">50.48%</dd></div>
+      </dl>
+      <p id="reading" class="reading" role="status">The driven state contains a small hub signal.</p>
+      <noscript><p>The table shows the initial driven result. The matched donor swap makes both means zero. After 32 field-free refreshes the retained contrast is about −0.000241.</p></noscript>
+    </div>
+  </section>
+
+  <details><summary>What does the donor swap control?</summary>
+    <p>For each history, the verifier considered 128 donor pairs with matching original hub signs. Swapping one leaf between the two states preserves their combined energy. Applying the same swap twice restores both states. The post-swap groups have identical hub means in this model.</p>
+  </details>
+  <details><summary>What can an ordinary observer do?</summary>
+    <p>An ordinary fixed decision rule given the same hub bit attains the same balanced accuracy. With access to all three leaves after the drive, the ordinary rule can reach 58.57%. Those additional reads have their own access cost.</p>
+  </details>
+  <details><summary>What is included in the work calculation?</summary>
+    <p>The exact verifier charged field pulses, thermal refreshes and the modeled return to equilibrium. Net field work is 10/3 times the interaction-energy unit in both groups. The counts describe the specified mathematical model. Detector latency, physical clock control and conditioned donor preparation have no device measurement here.</p>
+  </details>
+</main>
+</body>
+</html>
