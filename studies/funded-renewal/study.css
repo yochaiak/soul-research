@@ -1,0 +1,50 @@
+.reserve-total {
+  margin: .75rem 0 0;
+  color: var(--muted);
+}
+
+.reserve-total strong {
+  color: var(--accent);
+  font: 500 clamp(2.4rem, 5vw, 3.5rem)/1 Georgia, serif;
+  letter-spacing: -.06em;
+  font-variant-numeric: tabular-nums;
+}
+
+.source progress {
+  width: 100%;
+  height: .6rem;
+  margin: .45rem 0 .65rem;
+  accent-color: var(--accent);
+}
+
+.reserve-details { margin: .1rem 0 .65rem; }
+
+.reserve-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: .7rem;
+  border-bottom: 1px solid var(--line);
+  padding: .3rem 0;
+}
+
+.reserve-details dt { font-size: .9rem; }
+
+.reserve-details dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.step-copy { min-height: 3.2rem; max-width: 44ch; }
+
+.pair-state {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .45rem;
+  margin: .8rem 0 1.1rem;
+}
+
+.pair-state div { background: #e9eee4; padding: .55rem; }
+.pair-state dt { color: var(--accent); font-weight: 650; }
+.pair-state dd { margin: .15rem 0 0; color: var(--muted); font-size: .82rem; }
+.study-notes .table-wrap { margin-block: .75rem; }

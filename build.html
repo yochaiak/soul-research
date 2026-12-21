@@ -52,6 +52,11 @@
 <div class="actions03"><a class="action" href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.2">Download and verify 0.2.0-rc.2 ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/v0.2.0-rc.2/docs/PROJECTIVE-SEGMENTS.md">Build the segment example ↗</a></div>
 <p>The published source builds offline with Rust 1.97.1 and reproduces the stable 0.1.0 WebAssembly module byte for byte. All 55 Rust workspace tests passed on macOS ARM64 and in isolated Linux environments. The Linux x86-64 run used emulation.</p><p>Two projective examples matched native and WebAssembly results across 12,900 words. The optional segment example passed in Node, Chromium and WebKit. <a href="lab/calibrated.html">Try the calibrated inquiry demonstration</a>.</p>
 </section>
+<section class="wrap new-record" id="calibration-measurement" aria-labelledby="calibration-title">
+<p class="kicker">Engine measurement</p><h2 id="calibration-title">Measure a revised grid.</h2>
+<p>Six exact evaluators agreed on every row in a synthetic calibration workload, including retained poles and overflow. Checked segments ran faster than general compiled recomputation on affine lists. Frequent corrections reversed the advantage, and a conventional specialization with exact reuse was fastest in all measured cases.</p>
+<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/ab65686430783c81f95de6e4b21f42aec6f3bcd5/docs/PROJECTIVE-CALIBRATION.md">Read the results and reproduce the measurements ↗</a><a class="plainact" href="data/projective-calibration-results.json.gz" download>Download raw timings</a></div>
+</section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">
   <div class="dv-introduction">
     <div><div class="kicker">Original v0.1.0 bundle</div><h2 id="dv-run">Make it <em>run.</em></h2></div>

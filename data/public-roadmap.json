@@ -85,21 +85,21 @@
         {
           "number": 4,
           "title": "0.4.0 \u00b7 Measured computation reuse",
-          "state": "open",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
               "number": 7,
               "title": "Measure exact reuse against conventional computation in one real workload",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 12,
               "title": "Measure checked projective segments on revision-prone calibration grids",
-              "state": "open"
+              "state": "closed"
             }
           ],
-          "summary": "Proposed minor. Qualify one application-relevant workload with identical exact outcomes against optimized conventional computation and a lifetime ledger. An optional API or optimization ships only after parity and value are verified. Investigation follows 0.3.0 and a representative workload, with low delivery confidence."
+          "summary": "Measurement gate completed. The checked segment was faster than general compiled recomputation on affine lists, with a reversal under frequent interior edits. Exact delta reuse and the equally informed caller specialization won the comparison. Results cover the synthetic calibration workload."
         },
         {
           "number": 5,
