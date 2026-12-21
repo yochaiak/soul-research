@@ -1,0 +1,6 @@
+Same marginal rates: overlap 0 implies union 1 and overlap 1/2 implies union 1/2.
+Independent demand case: cold 6, best single 11/2, optimal sequential 21/4, joint OR 103/20.
+Unknown overlap: minimax regret 13/24 using OR 5/6 and blind keep 1/6.
+Unknown overlap: minimax absolute work 6 from blind keep; the regret mix is a different objective.
+Exact whole-plan cost enumeration matched the conditional rules across 1800 joint models.
+All finite pairings recover the exact unpaired intersection bounds in 203 cohort profiles.

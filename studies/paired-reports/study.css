@@ -1,0 +1,7 @@
+#fee-value,#overlap-value,.values dd,.costs dd { font-variant-numeric: tabular-nums; }
+#controls label:not(:first-child) { margin-top: .65rem; }
+.values,.costs { margin: 0; }
+.values div,.costs div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; align-items: baseline; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+.values dd,.costs dd { margin: 0; color: var(--accent); font-weight: 650; }
+.costs dd { font-size: 1.27rem; }
+.result { margin: .9rem 0 .65rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }

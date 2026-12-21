@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When do two requests justify one shared check? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-90">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 90</p>
+    <h1 id="title">When do two requests justify one shared check?</h1>
+    <p class="intro-copy">Two authorized tasks each need the same subtotal half the time. If both return, a fresh result can serve both. How often the tasks return together changes whether the writer should maintain that subtotal or pay to check demand.</p>
+  </section>
+  <section class="workbench" aria-label="Joint demand and exact expected work">
+    <section class="source" aria-labelledby="setup">
+      <h2 id="setup">Choose how the tasks overlap</h2>
+      <fieldset id="controls" disabled>
+        <label for="overlap">Both requests return <output id="overlap-value" for="overlap">25%</output></label>
+        <input type="range" id="overlap" min="0" max="50" step="5" value="25">
+        <label for="fee">Fee for the shared check <output id="fee-value" for="fee">0.65</output></label>
+        <input type="range" id="fee" min="0" max="2" step=".05" value=".65">
+      </fieldset>
+      <p class="hint">Each task returns in 50% of the cases. Maintaining the subtotal costs 6 work units. Rebuilding costs 8. An individual check costs 0.50.</p>
+      <dl class="values">
+        <div><dt>At least one request returns</dt><dd id="union-value">75%</dd></div>
+        <div><dt>Second returns after a negative first report</dt><dd id="conditional-value">50%</dd></div>
+      </dl>
+    </section>
+    <section class="work" aria-labelledby="outcome">
+      <h2 id="outcome">Work for the same exact answer</h2>
+      <dl class="costs">
+        <div><dt>Rebuild on demand</dt><dd id="cold">6.00</dd></div>
+        <div><dt>Maintain without checking</dt><dd id="warm">6.00</dd></div>
+        <div><dt>Check one request</dt><dd id="single">5.50</dd></div>
+        <div><dt>Check sequentially and stop when enough is known</dt><dd id="sequential">5.25</dd></div>
+        <div><dt>Check whether either request returns</dt><dd id="paired">5.15</dd></div>
+      </dl>
+      <p id="choice" class="result" role="status">The shared check has the lowest expected work.</p>
+      <p class="hint">The comparison gives the same cold rebuild and proof reuse to every policy. Each check is assumed to resolve its authorized demand bit exactly.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="unknown">
+    <h2 id="unknown">What the two rates leave unknown</h2>
+    <p>Combined demand can be 50% if the tasks always return together, or 100% if exactly one returns. Both worlds give the same individual 50% rates. The best blind decision changes from rebuilding to keeping the subtotal.</p>
+    <p>With the default fees and overlap unmeasured, minimizing worst regret calls for choosing the shared check with probability 5/6 and keeping without a check otherwise. Minimizing worst total work instead favors blind upkeep. These two policies optimize different costs.</p>
+  </section>
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the comparison</h2>
+    <p>Two tasks can share one rebuild only if the same exact scope, source revision and permission checks allow it. The <a href="../missing-reports/index.html">previous cycle</a> studies unobserved outcomes from one queue. This study varies the dependence between two queues with the same observed marginal rates.</p>
+    <p>Download the <a href="proof.md" download>proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3.11 -IBS replay.py</code> or use a newer Python release.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>
