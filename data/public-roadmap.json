@@ -10,7 +10,7 @@
           "kind": "stable"
         },
         {
-          "tag": "v0.2.0-rc.1",
+          "tag": "v0.2.0-rc.2",
           "kind": "prerelease"
         }
       ],
@@ -18,24 +18,24 @@
         {
           "number": 1,
           "title": "0.2.0-rc.2 \u00b7 Exact projective workflows",
-          "state": "open",
+          "state": "closed",
           "due_on": null,
           "summary": "Proposed candidate. Verify clean offline source installation on macOS ARM64 and Linux ARM64, record x86-64 scope separately and demonstrate exact Rust and optional WebAssembly workflows. Retain the 0.1.0 transfer ABI. Entry gate is a reproducible package and two independently inspectable checked examples. Delivery window is the next qualification round after these gates, with medium confidence for the candidate scope.",
           "issues": [
             {
               "number": 2,
               "title": "Qualify offline installation of the next Engine candidate from source",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3,
               "title": "Specify prefix poles and fallback for exact projective grids",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 4,
               "title": "Add an offline JavaScript example for exact projective results",
-              "state": "open"
+              "state": "closed"
             }
           ]
         },
