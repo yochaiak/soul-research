@@ -2,7 +2,7 @@
 
 Work from the Research root. Use Python 3.11 or later on Unix for the panel tools. The native studies used CPython 3.14.6 on arm64 macOS. Preserve recorded files, original line endings and Python assertions. The checks use the standard library.
 
-**Studies through Cycle 35** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 36** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Choose your source
 
@@ -11,6 +11,14 @@ For the current studies, [download the Research main branch](https://github.com/
 The [signed v0.1.0 source](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) preserves the earlier studies through Cycle 14. Its checker predates the Cycle 19 option. If the command below reports an unknown option, check which copy you opened. Keep the release unchanged in its own folder.
 
 ## Inspect the later research record
+
+In [Cycle 36](../cycle-36.html#walkthrough), check the three pairs for each input. Compare the median elapsed times and peak memory separately. The difference in time to first result uses unrounded values. The [selected measurements](../catalog/cycle36.json) include [conventional controls and limits](../cycle-36.html#controls). Use the current Research source checkout.
+
+~~~sh
+python3.11 -B tools/check_catalog.py --explain-36
+~~~
+
+The check uses recorded measurements. The original test systems and grading programs remain private.
 
 In [Cycle 35](../cycle-35.html#walkthrough), compare the two routes in each pair. Check the six elapsed times before calculating the ratio of medians. The [selected measurements](../catalog/cycle35.json) include [conventional controls and limits](../cycle-35.html#controls). Use the current Research source checkout.
 

@@ -1,0 +1,259 @@
+{
+  "id": 36,
+  "date": "2026-12-21",
+  "question": "Can one count replace many searches?",
+  "status": "Recorded · fewer queries, higher peak memory",
+  "scope": "The task was to find possible links between two tables. Both procedures counted exact values in the same two synthetic inputs for each comparison.",
+  "finding": "Grouping candidate columns reduced the number of queries from 34 to 11 per request. The median wait fell from about 4.59 to 1.57 seconds on one input and from 4.58 to 1.57 on the other. Peak memory rose by 19.042% and 16.287%.",
+  "example": "In the first pair, the earlier method took 4575.475 ms. Grouped queries took 1567.959 ms. Both found the same 128 complete matches. On the second input only 16 of 128 directions matched completely.",
+  "method": "Each method checked both sources first. The earlier route issued 32 further queries. The new route counted exact values across small groups of columns in nine queries. Each field kept its own count. The researchers supplied this conventional SQL procedure.",
+  "limitation": "Each input was repeated three times. The study covered bounded, verified text tables. A match between values cannot tell us what the columns mean. Larger files and other data sources remain open questions.",
+  "next": "Would the shorter wait still be worth the extra memory on larger inputs?",
+  "reproduction": "The checker reads the recorded pairs and verifies the medians, costs and denominators. Application code, private input records and execution traces are outside this extract. Independent external replication remains open.",
+  "denominator": "Six pairs produced 12 timed requests. Each request checked 128 candidate directions. The 1536 positions include repeats on two authored inputs. Two focused checks and 11 control requests are separate.",
+  "comparators": "Both methods used current values. Neither used learned knowledge. Reductions of 65.818% and 65.698% compare the median elapsed time of each method within one input.",
+  "metrics": {
+    "historical": {
+      "pairedTurns": 12,
+      "pairedCandidatePositions": 1536,
+      "pairedCompleteMatches": 864,
+      "pairedQueries": 270,
+      "focusedTurns": 2,
+      "focusedCandidatePositions": 256,
+      "focusedCompleteMatches": 144,
+      "controlTurns": 11,
+      "controlAcceptedProofs": 7,
+      "controlCandidatePositions": 332,
+      "controlCompleteMatches": 44,
+      "allFourTestGroupsPass": true
+    },
+    "medians": {
+      "aliases": {
+        "trials": [
+          {
+            "firstMethod": "legacy",
+            "wallMs": [
+              4575.475,
+              1567.959
+            ]
+          },
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              4587.121,
+              1596.959
+            ]
+          },
+          {
+            "firstMethod": "legacy",
+            "wallMs": [
+              4593.445,
+              1562.27
+            ]
+          }
+        ],
+        "fullMatchesPerTurn": 128,
+        "wallMs": [
+          4587.121,
+          1567.959
+        ],
+        "wallReductionPct": 65.818,
+        "pairedMedianPct": 65.731,
+        "rangePct": [
+          65.186,
+          65.989
+        ],
+        "nativeWallMs": [
+          4435,
+          1436
+        ],
+        "nativeWallReductionPct": 67.621,
+        "rendererUs": [
+          20605,
+          9458
+        ],
+        "rendererReductionPct": 54.1,
+        "peakBytes": [
+          91291648,
+          108675072
+        ],
+        "peakIncreasePct": 19.042,
+        "firstResultMs": [
+          255.935,
+          258.589
+        ],
+        "firstDelayMs": 2.655,
+        "firstUnroundedMs": [
+          "255.93470800000068",
+          "258.58929200000057"
+        ]
+      },
+      "near-alias": {
+        "trials": [
+          {
+            "firstMethod": "legacy",
+            "wallMs": [
+              4582.092,
+              1618.136
+            ]
+          },
+          {
+            "firstMethod": "pool",
+            "wallMs": [
+              4528.42,
+              1571.568
+            ]
+          },
+          {
+            "firstMethod": "legacy",
+            "wallMs": [
+              4581.572,
+              1527.988
+            ]
+          }
+        ],
+        "fullMatchesPerTurn": 16,
+        "wallMs": [
+          4581.572,
+          1571.568
+        ],
+        "wallReductionPct": 65.698,
+        "pairedMedianPct": 65.295,
+        "rangePct": [
+          64.686,
+          66.649
+        ],
+        "nativeWallMs": [
+          4430,
+          1437
+        ],
+        "nativeWallReductionPct": 67.562,
+        "rendererUs": [
+          14054,
+          8795
+        ],
+        "rendererReductionPct": 37.42,
+        "peakBytes": [
+          91340800,
+          106217472
+        ],
+        "peakIncreasePct": 16.287,
+        "firstResultMs": [
+          246.664,
+          252.451
+        ],
+        "firstDelayMs": 5.788,
+        "firstUnroundedMs": [
+          "246.6638750000002",
+          "252.4514589999999"
+        ]
+      }
+    },
+    "queries": [
+      34,
+      11
+    ],
+    "profiles": 2,
+    "directOrPacked": [
+      32,
+      9
+    ],
+    "withheldInitial": "data_duplicate_join",
+    "assignment": {
+      "clients": 6,
+      "repeatProbability": "3/4",
+      "retained": 13,
+      "reset": 25,
+      "shortest": "5/2",
+      "switchMean": 49,
+      "switchShortest": 7,
+      "switchWithinSeven": "1/64",
+      "cases": 24,
+      "mixtures": 30,
+      "states": 95,
+      "checks": 190
+    },
+    "signedPairs35": {
+      "supplied": true,
+      "accuracyRatioLimit": "9/8",
+      "base": 7,
+      "strictExtraLimit": 1
+    },
+    "scope": {
+      "syntheticInputs": 2,
+      "pairedRepeats": 3,
+      "positionsPerRequest": 128,
+      "priorKnowledge": false,
+      "engineRun": false,
+      "modelCalls": 0,
+      "totalCPU": false,
+      "energy": false,
+      "installed": false,
+      "externalReplication": false,
+      "withheldControls": 4
+    },
+    "followUp": {
+      "positions": 22,
+      "matches": 3,
+      "restored": true,
+      "rechecked": 3,
+      "queries": 3,
+      "actual": 31,
+      "expected": 30,
+      "unused": 1,
+      "timed": false
+    }
+  },
+  "application": "The first implementation refused a query that violated a guard. A revised procedure preserved the source checks. A later request rechecked a saved link on two other files and found 31 paid against 30 expected. A separate assignment model counts handoffs under supplied rules. Neither study changes the public Engine.",
+  "physical": "The first internal result took 2.655 ms and 5.788 ms longer. Those differences use unrounded medians. Renderer CPU excludes the native worker. The study measured no total CPU or energy.",
+  "evidence": [
+    {
+      "source": "Original measurement protocol",
+      "sha256": "86a53b4ec37622443ad752a1fbc4ec451a397f7de230de392715d6b5fd608831"
+    },
+    {
+      "source": "Earlier method and cost",
+      "sha256": "6667ebbaaef930f27998ffc6ab62cd3847ae6f8b5fdbac52663e9a605b30892e"
+    },
+    {
+      "source": "Revised grouping protocol",
+      "sha256": "1b9a500d3fe4561eb81da410432d8cb2ea4cb82c0195aacc70a4642cbf6bc290"
+    },
+    {
+      "source": "Measured comparison fixture",
+      "sha256": "c36216bc8d6c36125c6b55690410afa1d53ca5ae8f0df63c2927e8c8f79559a4"
+    },
+    {
+      "source": "Recorded timing pairs and controls",
+      "sha256": "038caa4ba20439940a435d58c70e0056fe3e5e53363b19922f2ddc7cedea2ee2"
+    },
+    {
+      "source": "Assignment check conditions",
+      "sha256": "d63f7c65d5203a30015f876e84e997013bc2935f48ec9f1e907186b298c10d46"
+    },
+    {
+      "source": "Assignment enumeration",
+      "sha256": "1d39fcee470b31d8731c7d304b8bd86c7d51ca06f5137ddff8a55cb8c430e28f"
+    },
+    {
+      "source": "Internal assignment grade",
+      "sha256": "fda95872fd700059c35b190ff6f4fcd23819e38123b6539818dac83381b3b223"
+    },
+    {
+      "source": "Cycle 35 signed pair bound",
+      "sha256": "3cb078ceb6ae53a4a96057fd3bd54aeb6b66339eaada6f80e54ee3ad55d5ae94"
+    },
+    {
+      "source": "Revised report with unrounded differences",
+      "sha256": "0c9f0adb04ad4b13b56020386a3a516a54b39a9275c62dc26a0b649ab7626f64"
+    },
+    {
+      "source": "Restored link follow-up",
+      "sha256": "64b0c1a999fb6087c90f0c24aea38e0554859e594f6bd30059846df7182f9bba"
+    },
+    {
+      "source": "Recorded grouped result",
+      "sha256": "c996751d4feb70cb79acf775d44c5810f4df7f3227eb7abc6dc9aa3b4923bc8b"
+    }
+  ]
+}

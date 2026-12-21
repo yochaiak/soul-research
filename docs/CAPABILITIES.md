@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 35 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 36 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 36 · Can one count replace many searches? | Outside the portable API | [Recorded comparison](../cycle-36.html) · [Data](../catalog/cycle36.json) | No product claim |
 | Cycle 35 · Can two answers share one calculation? | Outside the portable API | [Recorded comparison](../cycle-35.html) · [Data](../catalog/cycle35.json) | No product claim |
 | Cycle 34 · Can two old plans make a better one? | Outside the portable API | [Recorded comparison](../cycle-34.html) · [Data](../catalog/cycle34.json) | No product claim |
 | Cycle 33 · How much does it cost to remember a calculation? | Outside the portable API | [Recorded comparison](../cycle-33.html) · [Data](../catalog/cycle33.json) | No product claim |
@@ -46,6 +47,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 36
+
+**[Can one count replace many searches?](../cycle-36.html)** Grouping candidate columns reduced the number of queries from 34 to 11 per request. The median wait fell from about 4.59 to 1.57 seconds on one input and from 4.58 to 1.57 on the other. Peak memory rose by 19.042% and 16.287%.
+
+In the first pair, the earlier method took 4575.475 ms. Grouped queries took 1567.959 ms. Both found the same 128 complete matches. On the second input only 16 of 128 directions matched completely.
+
+Each input was repeated three times. The study covered bounded, verified text tables. A match between values cannot tell us what the columns mean. Larger files and other data sources remain open questions.
+
+The first internal result took 2.655 ms and 5.788 ms longer. Those differences use unrounded medians. Renderer CPU excludes the native worker. The study measured no total CPU or energy.
+
+The first implementation refused a query that violated a guard. A revised procedure preserved the source checks. A later request rechecked a saved link on two other files and found 31 paid against 30 expected. A separate assignment model counts handoffs under supplied rules. Neither study changes the public Engine.
 
 ## Cycle 35
 

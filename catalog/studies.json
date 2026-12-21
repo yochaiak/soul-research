@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 35,
+  "latest_cycle": 36,
   "record": [
     {
       "cycle": 11,
@@ -491,6 +491,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "1d1c27ca000c16db3856528d1eff3852872b715b6d50634b360a6e820849ab87"
+    },
+    {
+      "cycle": 36,
+      "source": "catalog/cycle36.json",
+      "page": "cycle-36.html",
+      "question": "Can one count replace many searches?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "8774cb5df07fd73f28223b784eb07e9039f0358086f5e018c7cdcc37455b7ed4"
     }
   ]
 }

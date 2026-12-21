@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 35** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 36** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -188,3 +188,11 @@ The local checker verifies the published counts, examples and cost comparison. A
 A request for both the total difference and a list of exceptions used to group the same payments twice. Sharing the grouped rows cut the query count from four to three. The median wait fell from 548.082 ms to 413.173 ms across three pairs.
 
 The local checker verifies the paired times, medians and percentage reductions from the selected record. The raw traces, application source and test service remain private. External replication is open. [Selected measurements and fingerprints](../catalog/cycle35.json).
+
+## Counting candidate links
+
+[Cycle 36](../cycle-36.html) follows [Cycle 35](../cycle-35.html#walkthrough) by examining the earlier step of finding a possible link between files. The [assignment calculation](../cycle-36.html#assignment36) and [earlier signed-pair bound](../cycle-36.html#signed35) are independent of the database measurements. Each method checked both sources first. The earlier route issued 32 further queries. The new route counted exact values across small groups of columns in nine queries. Each field kept its own count. The researchers supplied this conventional SQL procedure.
+
+Grouping candidate columns reduced the number of queries from 34 to 11 per request. The median wait fell from about 4.59 to 1.57 seconds on one input and from 4.58 to 1.57 on the other. Peak memory rose by 19.042% and 16.287%.
+
+The checker reads the recorded pairs and verifies the medians, costs and denominators. Application code, private input records and execution traces are outside this extract. Independent external replication remains open. [Selected measurements and fingerprints](../catalog/cycle36.json).
