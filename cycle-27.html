@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 27 · Can an old assignment help solve a new one? · SOUL</title><meta name="description" content="The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 27 · Can an old assignment help solve a new one? · SOUL"><meta property="og:description" content="The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk27.css"><script defer src="walk27.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s27">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a aria-current="page" href="cycle-27.html">Cycle 27</a></nav>
+<header class="c27-top">
+<div class="kicker">Cycle 27 · 21 Dec 2026 · Recorded study</div>
+<h1>Can an old assignment help solve a new one?</h1>
+<p class="rec-lead">The old answers were wrong for the new assignment. Constraints from those earlier jobs still helped prove a new optimum. A conventional solver found it faster.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Try the 96-pair example ↓</a><a href="#cost">Compare all three sizes</a><a href="#controls">Explore record movement</a><a href="#evidence">Check the figures</a></nav>
+</header>
+<section id="walkthrough" aria-labelledby="c27-title">
+<div class="c27-cap"><h2 id="c27-title">96 jobs, 96 places, new prices</h2><span>Recorded example · 96 × 96</span></div>
+<p class="c27-intro">Imagine assigning each job to a different place. Every possible pairing has a price. The goal is the lowest total. When prices changed, SOUL could draw on relationships it had recorded while solving two earlier assignments.</p>
+<div class="c27-controls" data-c27-controls role="group" aria-label="Inspect the recorded assignment" hidden><button type="button" aria-controls="c27-output" data-c27-view="costs"><span>1</span> Compare costs</button><button type="button" aria-controls="c27-output" data-c27-view="pairs"><span>2</span> Count pairs</button><button type="button" aria-controls="c27-output" data-c27-view="time"><span>3</span> Check CPU</button></div>
+<div id="c27-output" aria-live="polite" aria-atomic="true"><section data-c27-result="costs" aria-labelledby="c27-costs">
+<div class="c27-note">Step 1 of 3 · Total assignment cost · lower is better</div>
+<h3 id="c27-costs">The old plans are expensive now</h3>
+<div class="c27-arm c27-gold">
+<div class="c27-line"><span>Either old assignment at today’s costs</span><strong class="c27-count">186,447</strong></div>
+<div class="c27-track" aria-hidden="true"><i style="width:100.0000%"></i></div></div><div class="c27-arm c27-mint">
+<div class="c27-line"><span>New verified minimum</span><strong class="c27-count">31,196</strong></div>
+<div class="c27-track" aria-hidden="true"><i style="width:16.7318%"></i></div></div>
+<p class="c27-take">Both previous assignments still pair every row with a different column. Apply the new prices to either one and the total is 186,447. The system found a different assignment and proved that no legal pairing costs less than 31,196.</p>
+</section>
+<section data-c27-result="pairs" aria-labelledby="c27-pairs">
+<div class="c27-note">Step 2 of 3 · Two different counts</div>
+<h3 id="c27-pairs">The retained links could never fill all 96 places</h3>
+<div class="c27-grid"><div class="c27-arm c27-blue"><span>Most pairs possible using only retained links</span>
+<div class="c27-number"><strong class="c27-count">14</strong> of 96</div>
+<div class="c27-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="c27-arm c27-mint"><span>Pairs outside the retained links in the new optimum</span>
+<div class="c27-number"><strong class="c27-count">92</strong> of 96</div>
+<div class="c27-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div></div>
+<p class="c27-take">Using only the retained links, at most 14 rows could take different columns. The new optimum used just four of those links. The other 92 pairs came from outside the retained set. Each dot represents one count, grouped for readability. Positions carry no row or column identity.</p>
+</section>
+<section data-c27-result="time" aria-labelledby="c27-time">
+<div class="c27-note">Step 3 of 3 · Median CPU for this target · milliseconds</div>
+<h3 id="c27-time">The conventional solver finished first</h3>
+<div class="c27-arm c27-gold">
+<div class="c27-line"><span>Combine both histories</span><strong class="c27-count">0.205</strong></div>
+<div class="c27-track" aria-hidden="true"><i style="width:100.0000%"></i></div></div><div class="c27-arm c27-mint">
+<div class="c27-line"><span>Conventional exact solver</span><strong class="c27-count">0.078</strong></div>
+<div class="c27-track" aria-hidden="true"><i style="width:38.0488%"></i></div></div><div class="c27-arm c27-blue">
+<div class="c27-line"><span>Latest history with roles supplied</span><strong class="c27-count">0.084</strong></div>
+<div class="c27-track" aria-hidden="true"><i style="width:40.9756%"></i></div></div>
+<p class="c27-take">Combining both histories took 0.205 ms. The latest history alone also certified an optimum when the researchers supplied the row and column correspondence for free. Even that shortcut took 0.084 ms against 0.078 ms for ordinary solving.</p>
+</section></div>
+<p class="c27-guide">Assignment cost measures the quality of the plan. CPU time measures the work of finding and checking it. Each bar chart starts at zero and uses its own units. These are recorded comparisons.</p>
+</section>
+<section class="rec-pair" id="example">
+<div><div class="kicker">What carried over</div><h2>A way to prove the minimum</h2>
+<p>The researchers supplied the representation, the rules for identifying roles and the mathematical checks. SOUL recorded specific row and column links where the earlier cost bound held exactly. It kept those links without saving the old prices, totals or explicit assignments.</p>
+<p>Each set of links formed four disconnected groups. Together they formed one connected group. The latest set alone also worked when the researchers supplied the roles. This case does not show that both histories were necessary.</p></div>
+<div><h3>Why trust the new price?</h3>
+<p>Each row and column received a value. For every possible pair, their sum had to stay at or below its current price. Because each row and column appears once, the sum of all values sets a lower bound on every assignment.</p>
+<p>Every selected pair reached equality. This proves the assignment reached the minimum. The entire current price table still required checking. If the retained constraints failed, the system used ordinary exact solving.</p></div>
+</section>
+<section class="rec-pair" id="cost">
+<div><div class="kicker">Three disclosed histories · no fresh trial</div>
+<h2>Did the shortcut repay its cost?</h2>
+<p>Reusing the recorded structure took more CPU in all three histories. Each total includes the source work and three new targets. Even with the roles supplied, the genuinely new matches at sizes 48 and 96 took longer than conventional solving.</p>
+<table><caption>Whole history · median CPU in milliseconds</caption><thead><tr><th scope="col">Size</th><th scope="col">Reuse</th><th scope="col">Best fixed ordinary</th></tr></thead><tbody><tr><th scope="row">48 × 48</th><td>0.736</td><td>0.056</td></tr><tr><th scope="row">96 × 96</th><td>3.117</td><td>0.323</td></tr><tr><th scope="row">192 × 192</th><td>7.130</td><td>1.472</td></tr></tbody></table>
+<p class="c27-small">Warm process medians over three rotations. Compilation, loading and separate grading are outside these times.</p></div>
+<div><h3>The exception at size 192</h3>
+<p>With the correspondence supplied free, the three targets took 0.937 ms against 1.067 ms for the best fixed conventional method. The advantage came from a relabeling with row and column price changes. The previous assignment was already optimal after relabeling.</p>
+<p>On that target alone, identifying the roles and checking the answer took 1.600 ms against 0.566 ms for the best ordinary route. Even with free correspondence, the full history took 1.520 ms against 1.472 ms. The study stopped before fresh trials.</p></div>
+</section>
+<section id="controls" class="rec-pair">
+<div><div class="kicker">Separate study · moving records</div>
+<h2>Can earlier requests put records in better places?</h2>
+<p>Requests arrived at either end of a line. After a hit, the record moved one place toward that end when possible. The researchers supplied this rule and charged the work of moving entire records.</p>
+<p>Each of two cohorts had 12 worlds testing which end requested each record and 12 testing order alone. In the order test, the same requests arrived in different sequences. Researchers compared a matching history with an opposing one (crossed) and with a shuffle.</p>
+<table><caption>Late mean work saved relative to the named control</caption><thead><tr><th scope="col">Panel and control</th><th scope="col">First cohort</th><th scope="col">Repeat</th></tr></thead><tbody><tr><th scope="row">Direction vs crossed</th><td>−0.080%</td><td>+0.132%</td></tr><tr><th scope="row">Direction vs shuffled</th><td>+0.012%</td><td>+0.001%</td></tr><tr><th scope="row">Order vs crossed</th><td>+0.0004%</td><td>−0.031%</td></tr><tr><th scope="row">Order vs shuffled</th><td>+0.163%</td><td>−0.196%</td></tr></tbody></table>
+<p class="c27-small">Positive values mean less modeled work. All eight late 95% intervals across worlds include zero. The early directional saving against the opposing history was +5.542% and +4.939%. It faded.</p>
+<details><summary>Could different pasts still be distinguished?</summary>
+<p>Of 192 paired futures per cohort, 32 and 44 began with identical layouts. Of the 160 and 148 distinct starts, 118 and 112 became identical under common requests. That left 42 and 36 distinct pairs.</p>
+<p>In the first cohort’s order example, world 5, the layouts stayed distinct. The last 204 answers took 5,078 events after matching, 5,050 after the opposing history and 4,964 after shuffling. Freezing movement from the same state took 3,940.</p></details></div>
+<div><h3>Which alternatives cost less?</h3>
+<p>Only two of twelve criteria passed in each panel of each cohort. Over the full order experiment, adjacent moves saved 19.15% and 19.19% against moving a hit all the way to the requesting end, and 7.01% and 6.60% against continually reordering by frequency.</p>
+<p>They cost 33.60% and 32.41% more than leaving the records in place, 11.26% and 12.20% more than freezing the frequency order, and 48.38% and 46.83% more than a directory. The changed-request tests also failed to establish transfer.</p>
+<details><summary>CPU and modeled events measure different work</summary>
+<p>For exact answers alone, direct dictionary lookup took 15.090 and 14.851 ms of CPU time against 25.149 and 24.627 ms for adjacent movement. For the separate full trace, a local scan took 2,513.876 and 2,499.058 ms against 2,953.714 and 3,150.257 ms for the indexed version.</p>
+<p>The modeled events do not measure hardware energy. The temporary organization did not establish learned behavior.</p></details></div>
+</section>
+<section class="rec-pair" id="evidence">
+<div><div class="kicker">What you can check</div><h2>Count each matrix once</h2>
+<p>The assignment study checked certificates for four source and nine target matrices. Eight methods and three rotations produced 264 repeated timed checks, including 216 target checks, 36 ordinary source checks and 12 shared source checks. All passed.</p>
+<p>The public checker compares recorded costs and counts. The original inputs and full internal grading tools remain private. Independent external reproduction remains open.</p>
+<nav class="rec-more"><a href="catalog/cycle27.json">Recorded measurements ↗</a><a href="docs/reproduction.md.html">Check locally</a></nav></div>
+<div><details open><summary>Record movement had a different denominator</summary>
+<p>Each cohort contained 24 worlds. The team checked the recorded outcomes internally. Across both cohorts, the audit checked 1,083,264 request outcomes and work records, including 63,687 misses. It counted 3,715,674 hops and 496,192 exchanges. A separate comparison checked 783,360 answer outputs across six methods.</p></details>
+<details><summary>Internal evidence · SHA-256</summary><p>These fingerprints identify the checked sources. Verifying the originals requires access to the private records.</p><ul class="c27-hashes"><li>Assignment study<code>343e651b6c13e492d34874c2a33c8b63b302bcd35eb35e1eb72c877039692b25</code></li><li>Assignment decision rule<code>dc661fdf9812736d8e88b14c3c0cf35b1d90f37bdb281c66cb6136b3a32a5acd</code></li><li>Three disclosed assignment histories<code>9aa0627d3325836721bde496446ab2116f728d3fdf434fd5eb6e1ad93cab3ef2</code></li><li>Record lookup study<code>9addbfb6a8cf3aa5fbb0a35a181d27e96a791d35bc1efe19304ef656ba67e670</code></li><li>Record lookup protocol<code>94079a42d0a86a24b24af6a5b95e47379a67c9d5edb6e95c70131142e1d7d929</code></li><li>Cohort commitments<code>f4c015621c3a0b1b9547f9dd4f62fea49acc38fa65f37c5cf0a21b5f03a7cf20</code></li><li>First internal lookup grade<code>12893185380481d808f036b04f84a9727eab25f8f8cc1a33acff562635d37fc3</code></li><li>Second internal lookup grade<code>b357dbba1ea6f1a3ca05290f738084a58042ae4659fd35a94042a9c9a482be30</code></li></ul></details></div>
+</section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>When can the cost of checking an old constraint fall below the cost of solving from scratch?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-26.html#walkthrough">← Cycle 26 · The cost of memory</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/site-record.md.html">Verify this edition</a><a href="updates.html#cycle-27">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-27.1</span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

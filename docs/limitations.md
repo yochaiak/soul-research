@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 26** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 27** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -75,3 +75,9 @@ One of nine tests passed in the first group and none passed in the second. The s
 [Cycle 26](../cycle-26.html#cost) recorded a difference between internal states without finding a reliable advantage. The separate proof study used two disclosed histories only. For final answers alone, one register took 14.106 and 14.079 ms per group against 22.935 and 23.152 ms for the two-register rule. Reproducing complete paths is a different task.
 
 No qualification test passed in either group. Reversible memory alone did not produce a reliable benefit. The counts measure modeled work. No hardware energy measurement was made.
+
+## The limits of reusing a proof
+
+[Cycle 27](../cycle-27.html#controls) found no consistent advantage from the earlier arrangement of records. A separate assignment study used three disclosed histories. The 96-pair target took 0.205 ms of CPU with both histories and 0.078 ms with a conventional solver. With the mapping supplied for free, one history took 0.084 ms.
+
+All three full histories cost more than the strongest conventional alternatives. The one large saving with a supplied mapping came on a target where an old answer remained optimal. The assignment study stopped before fresh trials.

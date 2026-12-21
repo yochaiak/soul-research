@@ -130,7 +130,7 @@ stages.forEach((b,i)=>b.onclick=()=>{if(!i)lesson=7;go(i)})
 $('#restart').onclick=()=>{lesson=7;go(0)}
 draw()
 const entries=[
- ['Study record · Cycle 26','Test what a machine can learn.','Read the latest memory study or try the original transfer experiment. The evidence guide separates runnable work from recorded results.','science.html','Explore the research'],
+ ['Study record · Cycle 27','Test what a machine can learn.','Read the latest assignment study or try the original transfer experiment. The evidence guide separates runnable work from recorded results.','science.html','Explore the research'],
  ['First release · Portable Rust','Build with the same core.','Engine exposes exact calculations and the transfer interface. The lab runs this code as WebAssembly. Certificate policies and inquiry programs remain in Research.','build.html','Build your first client'],
  ['Later release · Local AI workspace','Go from a question to a source.','SOULDEX uses the pinned numerical core alongside application tools. See why a document field can go straight to its source, without a model or a learned certificate.','retrieval.html','Inspect four real requests']
 ]
