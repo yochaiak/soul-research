@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="3a370ccc94addd9bfc261fa2d4d22e114fb623259e630576bfd5ffa63b9fc276", "extended study record")
+    require(digest(CATALOG)=="0b9708b9be13422463fab19adf96db3876b0ff296a505280812c5e3cbd5b4c7c", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -133,6 +133,9 @@ def study_record():
             continue
         if r["cycle"] == 43:
             require(sorted(v["metrics"]) == ['available', 'evaluation', 'holes', 'minimum', 'primitive', 'program', 'refusals', 'routes', 'scope', 'sequential', 'unavailable'], "43 evidence groups")
+            continue
+        if r["cycle"] == 44:
+            require(sorted(v["metrics"]) == ['dimensions', 'extreme', 'firstStageOnly', 'moderate', 'scope'], "44 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1379,6 +1382,25 @@ def study_record():
             "43 reciprocal denominator exceeds signed range")
     require(m43["scope"]["measuredSpeed"] is False and m43["scope"]["newPublicAPI"] is False
             and m43["scope"]["conventionalParity"] is True,"43 interpretation")
+    # The dimensions are separate categories of exact checks, not independent samples.
+    from fractions import Fraction as F44
+    r44=read("catalog/cycle44.json")
+    m44=r44["metrics"]
+    require(r44["id"]==44 and len(r44["evidence"])==2, "44 internal sources")
+    require(m44["dimensions"]==[5,48,10,48,2,12,8,1792] and
+            m44["firstStageOnly"]==m44["dimensions"][5]==12, "44 comparable completed tasks")
+    require(m44["moderate"]["time"]==["25/8","121/64","119/128"] and
+            m44["moderate"]["flips"]==["23/3","503/48","193/24"], "44 moderate rows")
+    require(m44["extreme"]["time"]==["1771/250","25069/23125","4961/200000"] and
+            m44["extreme"]["flips"]==["6077/250","71672/625","2551/500"], "44 extreme rows")
+    base44,one44,pair44=map(F44,m44["moderate"]["time"])
+    normal44,single44,both44=map(F44,m44["moderate"]["flips"])
+    require(base44-one44==F44(79,64) and single44-normal44==F44(45,16) and
+            pair44<one44<base44 and both44-normal44==F44(3,8) and normal44<both44<single44, "44 moderate time gain and both adverse counts")
+    # Each time counts attempts only. The bond counts include failed resets.
+    base44,one44,pair44=map(F44,m44["extreme"]["time"])
+    normal44,single44,both44=map(F44,m44["extreme"]["flips"])
+    require(pair44<one44<base44 and both44<normal44<single44, "44 conditional improvement and single-ready penalty")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1901,6 +1923,20 @@ def explain43():
     print(f"{shortcut} certified, {fallback} fallback, {invalid} rejected on input. All {sum(m['available'])} matched the original steps, including errors.")
     print(f"{unavailable} had no plan. The original steps gave 15 values, one pole and 11 overflows.")
     print("Conventional methods given the same information matched. No speed measurement. No change to the public API.")
+def explain44():
+    m=read("catalog/cycle44.json")["metrics"]
+    print("Cycle 44 · can an early advantage survive the next task?")
+    print("Conditional model only. Each baseline starts with no ready catalyst. Compare one collected product in every case.")
+    print("The interruption rate, capture rate and ready factor are 1/s, 12/s and 4 for moderate, then 10/s, 1000/s and 100 for extreme.")
+    print("Time counts attempts only. Bond changes include resets after failed attempts. Reset time is excluded.")
+    print(f"Moderate, baseline → one → two ready · {' → '.join(m['moderate']['time'])} modeled seconds.")
+    print(f"Moderate, baseline → one → two ready · {' → '.join(m['moderate']['flips'])} bond changes.")
+    print("One ready saved 79/64 of a second but added 45/16 changes. Two ready still exceeded the baseline count by 3/8.")
+    print(f"Extreme, baseline → one → two ready · {' → '.join(m['extreme']['time'])} modeled seconds.")
+    print(f"Extreme, baseline → one → two ready · {' → '.join(m['extreme']['flips'])} bond changes.")
+    print("One ready reduced time spent in attempts, yet required many more bond changes including resets.")
+    print(f"Both measures fell with two ready in this case. All {m['firstStageOnly']} lifetime gaps came from the first stage.")
+    print("An ordinary graph in the same state matched. No physical trial, energy measurement or full preparation cost.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1951,6 +1987,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-41", action="store_true", help="compare the cost of two settings when the load stays the same or changes for Cycle 41")
     parser.add_argument("--explain-42", action="store_true", help="compare the time to capture a product and the work required in an exact model for Cycle 42")
     parser.add_argument("--explain-43", action="store_true", help="check when two reciprocals can safely be replaced by the original input for Cycle 43")
+    parser.add_argument("--explain-44", action="store_true", help="check how much of a modeled advantage survives after both starting states complete the first task for Cycle 44")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -2003,5 +2040,7 @@ if __name__ == "__main__":
         explain42()
     if args.explain_43:
         explain43()
+    if args.explain_44:
+        explain44()
     if args.regrade:
         regrade()

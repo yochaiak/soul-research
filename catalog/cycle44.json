@@ -1,0 +1,70 @@
+{
+  "id": 44,
+  "date": "2026-12-21",
+  "question": "Can an early advantage survive the next task?",
+  "status": "Analytical result · equal completed output",
+  "scope": "A mathematical model compares different starting states while requiring the same completed product. All times and bond counts are expectations from equations. No physical experiment or random sampling took place.",
+  "finding": "In all 12 comparisons in this model, the two histories finished the first task with the same intermediate. A head start still affected the total, but the entire difference came from that first stage.",
+  "example": "In the moderate example, one ready catalyst saved 79/64 of a modeled second per collected product and added 45/16 expected bond changes. Even two ready catalysts left the bond count above the baseline.",
+  "method": "The calculation tracks which paired structures are available, removes an intermediate to check its later role and compares completed tasks. It counts time spent in attempts separately from changes to bonds, including resets after failure.",
+  "limitation": "The model leaves preparation, access, retention, binding, release and reset time unpriced. Bond changes cannot establish an energy saving. A conventional starting state with the same structures gives the same conditional behavior.",
+  "next": "What would the first-stage saving be worth once the cost of preparing and keeping both structures was included?",
+  "reproduction": "A separate checker within the project evaluated the model using exact arithmetic. The published fractions and counts cover selected comparisons. The internal calculation has no external replication here.",
+  "denominator": "The 12 comparisons require equal completed output. Separate checks cover five new two-part identities within the model, 48 first-completion and capture cases, 10 finite or boundary cases, 48 chain cases and two regimes with two parents. The 1,792 directed edge checks across eight closed graphs include reverse directions.",
+  "comparators": "An ordinary preparation with the same present state and allowed transitions gives identical results. The model establishes no overall advantage over conventional preparation.",
+  "metrics": {
+    "dimensions": [
+      5,
+      48,
+      10,
+      48,
+      2,
+      12,
+      8,
+      1792
+    ],
+    "firstStageOnly": 12,
+    "moderate": {
+      "time": [
+        "25/8",
+        "121/64",
+        "119/128"
+      ],
+      "flips": [
+        "23/3",
+        "503/48",
+        "193/24"
+      ]
+    },
+    "extreme": {
+      "time": [
+        "1771/250",
+        "25069/23125",
+        "4961/200000"
+      ],
+      "flips": [
+        "6077/250",
+        "71672/625",
+        "2551/500"
+      ]
+    },
+    "scope": {
+      "measuredEnergy": false,
+      "physicalTrial": false,
+      "externalReplication": false,
+      "conventionalParity": true
+    }
+  },
+  "application": "This analytical study changes no product or public software. Public software remains at version 0.1.0.",
+  "physical": "The extreme case improves both counted measures only with both compatible catalysts ready. No physical material, energy benefit or autonomous discovery of new rules was demonstrated.",
+  "evidence": [
+    {
+      "source": "Internal evidence brief and scope of the model",
+      "sha256": "d8bdea01679fe60ddb58ce65b2fe65f42071a7182d347d11f14e1624c81d03a4"
+    },
+    {
+      "source": "Independent calculation within the project",
+      "sha256": "ffef3aac26544290374a9844334d4dcf1efe6713654af4cac2068b0785f1a0ef"
+    }
+  ]
+}
