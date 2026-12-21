@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 32** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 33** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -164,3 +164,11 @@ The catalog checks the recorded counts and comparisons. The team sealed both gro
 Reusing a calculation plan sometimes cut the number of arithmetic steps. Only three of nine shorter examples also saved CPU time. Over the full histories, the fastest conventional alternative finished ahead in both groups.
 
 The local checker compares the published counts and costs. The nine individual timings come from the study report. The original traces and grading tools remain private. Both groups were checked within the project. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle32.json).
+
+## What it costs to keep a plan
+
+[Cycle 33](../cycle-33.html) follows [Cycle 32](../cycle-32.html#walkthrough) by examining the cost of planning over the earlier requests. The [Cycle 32 memory supplement](../cycle-33.html#memory32) studies an unrelated probability model. The researchers supplied the arithmetic rules and ways to reconstruct steps. Earlier calculations supplied the successful plans and verified pairs of steps. The compact method kept enough information to reconstruct a needed step on demand. It had no access to previous numerical answers or timings.
+
+A compact record kept all 16 plans that the old storage limit had excluded. It roughly halved the CPU time spent managing plans compared with storing full graphs under that limit. Planning from the current request alone still took less time in both groups.
+
+The local checker compares the published totals, costs and projections. The original histories, execution logs and grading tools remain private. A separate checker within the project verified the recorded results. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle33.json).

@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 32,
+  "latest_cycle": 33,
   "record": [
     {
       "cycle": 11,
@@ -464,6 +464,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "74b0a9b59e63fcf60d07232779e946a441d12ff225594a06807af7b4d7edbbde"
+    },
+    {
+      "cycle": 33,
+      "source": "catalog/cycle33.json",
+      "page": "cycle-33.html",
+      "question": "How much does it cost to remember a calculation?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "19d993a40c7288a446a373021d78da4c3dea8e2d6fc5d02bf9fab7e912b6ad76"
     }
   ]
 }

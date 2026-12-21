@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="c26009915f6f09a2f05c1b5feb34dd7343ede72754191db9792a1cfbc041cb7f", "extended study record")
+    require(digest(CATALOG)=="b432d668945be909e83b4e92d82e98f90fa7a80a721c486250c167dda06851a3", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -100,6 +100,9 @@ def study_record():
             continue
         if r["cycle"] == 32:
             require(sorted(v["metrics"]) == ['cohorts', 'counts', 'report_only'], "32 evidence groups")
+            continue
+        if r["cycle"] == 33:
+            require(sorted(v["metrics"]) == ['cohorts', 'correction', 'counts', 'memory32', 'new_numeric_execution', 'projected_gate_pct', 'response33', 'retrospective_metadata_only'], "33 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -770,6 +773,110 @@ def study_record():
                 group["cost_increase_pct"] == [6.777,8.057][i] and
                 group["paired_saving_interval_pct"] == [[-9.971,-5.675],[-11.043,-6.424]][i] and
                 group["gate"] is False, "32 negative paired intervals and decision")
+    study33 = read("catalog/cycle33.json")
+    m33 = study33["metrics"]
+    c33 = m33["counts"]
+    require(study33["id"] == 33 and m33["retrospective_metadata_only"] and
+            not m33["new_numeric_execution"] and m33["projected_gate_pct"] == 5, "33 scope")
+    require(c33["histories"] == 32 and c33["request_positions"] == c33["source_positions"] +
+            c33["target_positions"] == 288 and c33["source_positions"] == c33["source_certificates"] == 64
+            and c33["target_positions"] == 224 and c33["nontrivial_target_positions"] == 220,
+            "33 historical positions")
+    require(c33["modes"] == 11 and c33["repeats"] == 3 and c33["current_plan_checks"] ==
+            c33["nontrivial_target_positions"] * c33["modes"] * c33["repeats"] == 7260 and
+            c33["current_nodes"] == 9256452, "33 repeated structural checks")
+    require(c33["historical_target_programs"] == 23 and c33["historical_pair_proofs"] == 127 and
+            c33["implicit_pair_admissions"] == 3 * c33["repeats"] * c33["historical_pair_proofs"] == 1143 and
+            c33["capacity_recovered"] == 3 * c33["repeats"] * c33["previously_declined_sources"] == 144,
+            "33 unique inputs versus repeated positions")
+    correction33 = m33["correction"]
+    require(correction33["initial_failure"] == "AssertionError" and
+            correction33["corrected_receipts"] == c33["modes"] * c33["repeats"] * c33["histories"] == 1056 and
+            set(correction33["changed_in_memory_only"]) == {"source.wall_ns","current.wall_ns","whole.wall_ns"} and
+            correction33["reconstructed_from_individual_receipts"] and not correction33["retimed"] and
+            not correction33["cpu_or_semantic_fields_changed"], "33 elapsed time correction only")
+    groups33 = [m33["cohorts"][k] for k in ("primary","replication")]
+    for k33 in ("histories","source_positions","target_positions","nontrivial_target_positions",
+                "historical_pair_proofs","previously_declined_sources"):
+        require(sum(g33[k33] for g33 in groups33) == c33[k33], "33 combined "+k33)
+    for i33, g33 in enumerate(groups33):
+        cpu33, best33, p33 = g33["cpu_ms"], g33["best"], g33["projection"]
+        require(g33["histories"] == 16 and g33["previously_declined_sources"] == 8 and
+                g33["nontrivial_target_positions"] == 110 and len(cpu33) == 11 and
+                min(cpu33,key=cpu33.get) == best33 == ["basis-role","basis-identity"][i33], "33 comparison")
+        require([cpu33[k] for k in ("full-capped","full-expanded","implicit-lazy","conventional-same",
+                best33,"implicit-scan")] == [[72.651,70.424,35.635,35.221,25.660,37.772],
+                [71.685,69.634,35.319,35.502,25.591,37.686]][i33] and
+                round(100*(cpu33["implicit-lazy"]/cpu33[best33]-1),2) == g33["cost_increase_pct"] and
+                round(g33["corrected_wall_ms"]["implicit-lazy"],3) == [35.638,35.312][i33],
+                "33 total CPU and corrected wall time")
+        require([g33["estimated_peak_bytes"][k] for k in ("implicit-lazy","implicit-scan","full-capped",
+                "full-expanded")] == [[114360,35808,3815680,6101044],[113276,36084,3812228,6104220]][i33],
+                "33 estimated storage")
+        nodes33 = g33["planned_nodes"]
+        require(nodes33["implicit-lazy"] == nodes33["conventional-same"] and
+                nodes33["full-expanded"]-nodes33["implicit-lazy"] == [5,3][i33] and
+                nodes33[best33]-nodes33["implicit-lazy"] == p33["net_nodes"] == [6653,6722][i33] and
+                p33["positive_only_nodes"] == [6653,6732][i33] and
+                p33["smaller_than_capped_requests"] == [9,7][i33] and
+                p33["smaller_than_old_ordinary_requests"] == 16, "33 changes in planned steps")
+        old33 = read("catalog/cycle32.json")["metrics"]["cohorts"][("primary","replication")[i33]]
+        require(old33["best"] == p33["old_best_mode"] and old33["complete_cpu_ms"][old33["best"]] ==
+                p33["old_complete_cpu_ms"] == p33["old_best_whole_cpu_ns"]/1e6,
+                "33 earlier execution baseline")
+        gain33 = p33["positive_only_proportional_arithmetic_ns"]
+        extra33 = p33["actual_metadata_extra_ns"]
+        initial33 = p33["old_binary_source_extra_ns"]
+        net33 = gain33-extra33-initial33
+        require(round((cpu33["implicit-lazy"]-cpu33[best33])*1e6) == extra33 and
+                abs(net33-p33["projected_positive_only_savings_ns"]) < 0.01 and
+                [round(v/1e6,3) for v in (gain33,extra33,initial33,net33)] ==
+                [p33[k] for k in ("opportunity_ms","extra_metadata_ms","source_surcharge_ms","net_ms")],
+                "33 projection accounting")
+        require(round(100*net33/p33["old_best_whole_cpu_ns"],3) == p33["savings_pct"] == [0.602,1.045][i33] and
+                round(100*gain33/p33["old_best_whole_cpu_ns"],2) == p33["free_overhead_pct"] == [3.65,3.86][i33] and
+                p33["savings_pct"] < p33["free_overhead_pct"] < m33["projected_gate_pct"] and
+                not p33["prospective_gate"] and not p33["measured_numeric"], "33 failed projection threshold")
+    mem33 = m33["memory32"]
+    dev33, panel33 = mem33["development"], mem33["analytic_panel"]
+    require(mem33["exact_expectations"] and mem33["ordinary_count_equivalent"] and
+            not mem33["slow_switch_gate"] and mem33["fresh_cohorts_run"] == 0 and
+            dev33["fixtures"] == 6 and dev33["literal_count_digest_identical"] and
+            dev33["exhaustive_B2_rows"]*dev33["marks_per_row"] == dev33["check_counts"]["color_symmetry"] == 2880 and
+            dev33["check_counts"]["pulses"] == 3744 and dev33["check_counts"]["ordinary_outputs"] == 720,
+            "32 supplement, fixed checks and trial limits")
+    require(panel33["horizons"] == [16,64,256] and panel33["prefix_checks"] == panel33["prefix_panels"]*255 == 2040
+            and [panel33[k] for k in ("stationary","finite","revision")] == [24,48,12] and
+            mem33["reversal_first_change_mean_ticks"] == {"reactive":"40/9","direct":"10/9"},
+            "32 supplement, model expectations")
+    for i33, b33 in enumerate(("B2","B8")):
+        data33 = mem33["finite"][b33]
+        for h33 in panel33["horizons"]:
+            stable33 = data33["0"][str(h33)]
+            slow33 = data33["1/32"][str(h33)]
+            require(all(abs(r["reactive_pct"]-r["direct_pct"]-r["difference_pp"]) < 1e-6 for r in
+                        (stable33,slow33)) and slow33["difference_pp"] < 0 and slow33["efficiency_ratio"] < 1 and
+                    (stable33["efficiency_ratio"] > 1) == (h33 >= [64,256][i33]),
+                    "32 supplement, observed windows of calculated work")
+        forecast33 = mem33["bayes"][b33]["1/32"]
+        require(round(data33["0"]["256"]["difference_pp"],3) == 4.820 and
+                round(data33["1/32"]["256"]["difference_pp"],3) == [-1.504,-3.412][i33] and
+                forecast33["tick"] == 8 and round(forecast33["optimal_pct"],2) == 83.76 and
+                round(forecast33["material_pct"],2) == [76.75,62.75][i33], "32 supplement, two comparisons")
+
+    response33=m33["response33"]
+    stationary33=response33["slow_switch"]["B8"]
+    rc33=response33["counts"]
+    require(rc33["finite_cases"]*256 == rc33["ticks_in_internal_grade"] == 12288 and
+            rc33["nested_horizon_totals"] == 144 and rc33["stationary_cases"] == 32 and
+            rc33["fresh_cohorts"] == 0, "33 analytical scope")
+    for k33 in ("reactive","direct"):
+        point33=stationary33[k33]
+        require(abs(point33["hit"]-(1+0.8*point33["C"])/2) < 1e-12 and
+                abs(point33["alignment"]-point33["U"]/point33["V"]) < 1e-12 and
+                point33["work"]>=point33["minimum_with_base"], "33 stationary check")
+    require(stationary33["reactive"]["hit"] < stationary33["direct"]["hit"] and
+            stationary33["reactive"]["work"] > stationary33["direct"]["work"], "33 cost tradeoff")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1108,6 +1215,24 @@ def explain32():
     print("Equivalent conventional choices in all 32 histories. No new timings or external reproduction.")
 
 
+def explain33():
+    """Read recorded plan-management costs and identify the separate model expectations."""
+    m = read("catalog/cycle33.json")["metrics"]
+    print("Cycle 33 · how much does it cost to remember a calculation?")
+    print("Historical workload · 7,260 plan checks including repeats · no fresh numerical execution")
+    for key in ("primary","replication"):
+        g = m["cohorts"][key]
+        cpu, best, p = g["cpu_ms"], g["best"], g["projection"]
+        print(f'{key} · CPU in ms · capped {cpu["full-capped"]:.3f} · compact {cpu["implicit-lazy"]:.3f} · same rules {cpu["conventional-same"]:.3f} · current only {cpu[best]:.3f}')
+        print(f'Projected saving · {p["opportunity_ms"]:.3f} − {p["extra_metadata_ms"]:.3f} − {p["source_surcharge_ms"]:.3f} = {p["net_ms"]:.3f} ms out of {p["old_complete_cpu_ms"]:.3f} ms')
+        print(f'{p["savings_pct"]:.3f}% · both costs waived {p["free_overhead_pct"]:.2f}% · below the required {m["projected_gate_pct"]}%')
+    print("Only elapsed times were reconstructed. CPU times and decisions were unchanged.")
+    print("Cycle 32 supplement · calculated 256-step expectations, reactive minus direct")
+    for size, panel in m["memory32"]["finite"].items():
+        print(f'{size} · fixed {panel["0"]["256"]["difference_pp"]:+.3f} points · switching {panel["1/32"]["256"]["difference_pp"]:+.3f} points')
+    print("No fresh random groups ran. The earlier numerical study stands.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1147,6 +1272,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-30", action="store_true", help="compare two recorded change rates with direct and adaptive methods for Cycle 30")
     parser.add_argument("--explain-31", action="store_true", help="inspect physical controls and separate planning times for Cycle 31")
     parser.add_argument("--explain-32", action="store_true", help="compare two recorded plans and their measured execution costs for Cycle 32")
+    parser.add_argument("--explain-33", action="store_true", help="compare planning costs and the projected benefit of reuse for Cycle 33")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1177,5 +1303,7 @@ if __name__ == "__main__":
         explain31()
     if args.explain_32:
         explain32()
+    if args.explain_33:
+        explain33()
     if args.regrade:
         regrade()
