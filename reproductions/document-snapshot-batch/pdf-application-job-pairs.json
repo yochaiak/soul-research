@@ -1,0 +1,158 @@
+[
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 84806,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 0,
+    "serialUs": 567703,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 88732,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 1,
+    "serialUs": 586533,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 83961,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 2,
+    "serialUs": 602118,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 81666,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 3,
+    "serialUs": 572372,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 82010,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 4,
+    "serialUs": 595852,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 64,
+    "exact": true,
+    "groupUs": 85154,
+    "pages": 8,
+    "receiptCount": 8,
+    "repeat": 5,
+    "serialUs": 567115,
+    "setupUs": [
+      169780,
+      161707
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 105624,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 0,
+    "serialUs": 805596,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 107856,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 1,
+    "serialUs": 807482,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 110538,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 2,
+    "serialUs": 814345,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 98523,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 3,
+    "serialUs": 802443,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 104344,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 4,
+    "serialUs": 786322,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  },
+  {
+    "documents": 384,
+    "exact": true,
+    "groupUs": 104198,
+    "pages": 12,
+    "receiptCount": 8,
+    "repeat": 5,
+    "serialUs": 800130,
+    "setupUs": [
+      602651,
+      495738
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "syntheticDocuments": 4,
+  "indexedPages": 8,
+  "signedHiddenMacOSWebViewLaunches": 2,
+  "cold": {
+    "selectedCounts": [
+      3,
+      2
+    ],
+    "unionRows": [
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "totalCitations": 2,
+    "matchedDocuments": [
+      3,
+      2
+    ],
+    "transport": [
+      {
+        "op": "pdf_frequency_batch",
+        "ok": false,
+        "error": "data_index_unready"
+      },
+      {
+        "op": "query",
+        "ok": true
+      },
+      {
+        "op": "query",
+        "ok": true
+      },
+      {
+        "op": "list",
+        "ok": true
+      }
+    ]
+  },
+  "warm": {
+    "selectedCounts": [
+      3,
+      2
+    ],
+    "unionRows": [
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ]
+    ],
+    "totalCitations": 4,
+    "matchedDocuments": [
+      3,
+      2
+    ],
+    "transport": [
+      {
+        "op": "pdf_frequency_batch",
+        "ok": true
+      },
+      {
+        "op": "list",
+        "ok": true
+      }
+    ]
+  },
+  "freshProcessReopenedBothFinalReplies": true,
+  "revocation": {
+    "transport": [
+      {
+        "op": "pdf_frequency_batch",
+        "ok": true
+      },
+      {
+        "op": "revoke",
+        "ok": true
+      },
+      {
+        "op": "list",
+        "ok": false,
+        "error": "data_expired"
+      }
+    ],
+    "publicReceipt": false,
+    "persistedReceipt": false
+  },
+  "earlyStop": {
+    "transport": [
+      {
+        "op": "stop",
+        "afterRegistration": false,
+        "ok": true
+      },
+      {
+        "op": "pdf_frequency_batch",
+        "ok": false,
+        "error": "data_cancelled"
+      },
+      {
+        "op": "pdf_frequency_registered",
+        "ok": true
+      },
+      {
+        "op": "stop",
+        "afterRegistration": true,
+        "ok": true
+      }
+    ],
+    "publicReceipt": false,
+    "persistedReceipt": false
+  },
+  "alteredStoredDisplayRebuilt": true,
+  "corruptedStoredMemberWithheld": true,
+  "malformedStoredMarkerWithheld": true
+}
