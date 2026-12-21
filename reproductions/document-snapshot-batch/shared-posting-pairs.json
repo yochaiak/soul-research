@@ -1,0 +1,578 @@
+[
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 119788,
+    "ordinaryWorkerBytes": 28704768,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 0,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 121715,
+    "sharedWorkerBytes": 28803072
+  },
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 114722,
+    "ordinaryWorkerBytes": 29065216,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 1,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 120762,
+    "sharedWorkerBytes": 28852224
+  },
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 119014,
+    "ordinaryWorkerBytes": 28704768,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 2,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 117311,
+    "sharedWorkerBytes": 28868608
+  },
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 113297,
+    "ordinaryWorkerBytes": 28360704,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 3,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 115436,
+    "sharedWorkerBytes": 28803072
+  },
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 117170,
+    "ordinaryWorkerBytes": 28950528,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 4,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 110485,
+    "sharedWorkerBytes": 28803072
+  },
+  {
+    "documents": 512,
+    "layout": "chain",
+    "ordinaryUs": 119360,
+    "ordinaryWorkerBytes": 28770304,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 5,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 5920,
+      "sqliteReads": 17
+    },
+    "sharedUs": 113138,
+    "sharedWorkerBytes": 28770304
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 118849,
+    "ordinaryWorkerBytes": 28934144,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 0,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 117597,
+    "sharedWorkerBytes": 28852224
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 118870,
+    "ordinaryWorkerBytes": 28770304,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 1,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 121424,
+    "sharedWorkerBytes": 28803072
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 119688,
+    "ordinaryWorkerBytes": 29048832,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 2,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 119212,
+    "sharedWorkerBytes": 29048832
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 120235,
+    "ordinaryWorkerBytes": 29261824,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 3,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 119279,
+    "sharedWorkerBytes": 28655616
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 123901,
+    "ordinaryWorkerBytes": 28704768,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 4,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 119932,
+    "sharedWorkerBytes": 29065216
+  },
+  {
+    "documents": 512,
+    "layout": "rotated",
+    "ordinaryUs": 123285,
+    "ordinaryWorkerBytes": 29065216,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 5,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 5460,
+      "sqliteReads": 14
+    },
+    "sharedUs": 122037,
+    "sharedWorkerBytes": 29163520
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 117370,
+    "ordinaryWorkerBytes": 29179904,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 0,
+    "shared": null,
+    "sharedUs": 120326,
+    "sharedWorkerBytes": 28508160
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 115232,
+    "ordinaryWorkerBytes": 28884992,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 1,
+    "shared": null,
+    "sharedUs": 117138,
+    "sharedWorkerBytes": 28737536
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 114890,
+    "ordinaryWorkerBytes": 28917760,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 2,
+    "shared": null,
+    "sharedUs": 116326,
+    "sharedWorkerBytes": 28590080
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 114341,
+    "ordinaryWorkerBytes": 28835840,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 3,
+    "shared": null,
+    "sharedUs": 119606,
+    "sharedWorkerBytes": 28672000
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 118902,
+    "ordinaryWorkerBytes": 28868608,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 4,
+    "shared": null,
+    "sharedUs": 117368,
+    "sharedWorkerBytes": 28344320
+  },
+  {
+    "documents": 512,
+    "layout": "disjoint",
+    "ordinaryUs": 121591,
+    "ordinaryWorkerBytes": 28655616,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 1,
+    "repeat": 5,
+    "shared": null,
+    "sharedUs": 119122,
+    "sharedWorkerBytes": 28966912
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 159914,
+    "ordinaryWorkerBytes": 29491200,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 0,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 157503,
+    "sharedWorkerBytes": 29409280
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 158015,
+    "ordinaryWorkerBytes": 29671424,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 1,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 151793,
+    "sharedWorkerBytes": 29458432
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 162035,
+    "ordinaryWorkerBytes": 29802496,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 2,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 139794,
+    "sharedWorkerBytes": 29261824
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 164164,
+    "ordinaryWorkerBytes": 29147136,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 3,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 155631,
+    "sharedWorkerBytes": 29409280
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 161275,
+    "ordinaryWorkerBytes": 29605888,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 4,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 156568,
+    "sharedWorkerBytes": 29982720
+  },
+  {
+    "documents": 768,
+    "layout": "chain",
+    "ordinaryUs": 148814,
+    "ordinaryWorkerBytes": 29540352,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 5,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 7,
+      "invalidations": 0,
+      "peakPostingBytes": 8596,
+      "sqliteReads": 17
+    },
+    "sharedUs": 153872,
+    "sharedWorkerBytes": 29474816
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 217773,
+    "ordinaryWorkerBytes": 30097408,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 0,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 180265,
+    "sharedWorkerBytes": 30146560
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 220764,
+    "ordinaryWorkerBytes": 30703616,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 1,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 182326,
+    "sharedWorkerBytes": 29999104
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 217233,
+    "ordinaryWorkerBytes": 30146560,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 2,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 184380,
+    "sharedWorkerBytes": 30212096
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 214508,
+    "ordinaryWorkerBytes": 29999104,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 3,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 178812,
+    "sharedWorkerBytes": 30064640
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 218282,
+    "ordinaryWorkerBytes": 30081024,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 4,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 181074,
+    "sharedWorkerBytes": 29818880
+  },
+  {
+    "documents": 768,
+    "layout": "rotated",
+    "ordinaryUs": 219947,
+    "ordinaryWorkerBytes": 30326784,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 5,
+    "shared": {
+      "capacitySkips": 0,
+      "hits": 42,
+      "invalidations": 0,
+      "peakPostingBytes": 7936,
+      "sqliteReads": 14
+    },
+    "sharedUs": 177515,
+    "sharedWorkerBytes": 29802496
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 145091,
+    "ordinaryWorkerBytes": 29474816,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 0,
+    "shared": null,
+    "sharedUs": 144401,
+    "sharedWorkerBytes": 29147136
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 145907,
+    "ordinaryWorkerBytes": 29229056,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 1,
+    "shared": null,
+    "sharedUs": 135172,
+    "sharedWorkerBytes": 29245440
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 150906,
+    "ordinaryWorkerBytes": 29458432,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 2,
+    "shared": null,
+    "sharedUs": 144735,
+    "sharedWorkerBytes": 29179904
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 149296,
+    "ordinaryWorkerBytes": 28966912,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 3,
+    "shared": null,
+    "sharedUs": 146346,
+    "sharedWorkerBytes": 28884992
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 145886,
+    "ordinaryWorkerBytes": 29212672,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 4,
+    "shared": null,
+    "sharedUs": 153899,
+    "sharedWorkerBytes": 29523968
+  },
+  {
+    "documents": 768,
+    "layout": "disjoint",
+    "ordinaryUs": 149584,
+    "ordinaryWorkerBytes": 29310976,
+    "parallelAnswers": 0,
+    "passagesPerDocument": 96,
+    "repeat": 5,
+    "shared": null,
+    "sharedUs": 146359,
+    "sharedWorkerBytes": 28884992
+  }
+]

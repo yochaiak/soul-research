@@ -1,0 +1,7 @@
+{
+  "documents": 17948,
+  "passages": 361703,
+  "external_worker_checks": 12,
+  "postings_sql_ms": 107.87,
+  "ordered_document_sql_ms": 22.088
+}
