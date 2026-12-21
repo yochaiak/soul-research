@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="5d707b21e77e4abf79d1a2068afc093011c83e7a9284898cd6ac96398e74609e", "extended study record")
+    require(digest(CATALOG)=="dbada617b47f6a18ff5510ad78d915b1075e285c5d3e2a244b2c31c10e643429", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -106,6 +106,9 @@ def study_record():
             continue
         if r["cycle"] == 34:
             require(sorted(v["metrics"]) == ['candidate', 'conventional_same_semantics', 'counts', 'cpu_ms', 'disclosed_only', 'economics', 'external_replication', 'modeled_scalar_work', 'numeric_execution', 'resources', 'sharing', 'structural_only', 'targets'], "34 evidence groups")
+            continue
+        if r["cycle"] == 35:
+            require(sorted(v["metrics"]) == ['compatibility', 'core_tests', 'cpu_measured', 'detail_limit', 'external_replication', 'full_export_v2_qualified', 'installed_app_tested', 'loose_native_or_raw_logs_opened', 'model_calls', 'office_export_timed', 'prior_key_discovery_timed', 'proof_formats', 'queries_uncached', 'rerun', 'source_package', 'supplemental_tests', 'supplied_sql', 'timing', 'typed_cases', 'warm_comparison'], "35 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -964,6 +967,64 @@ def study_record():
             all(r["accuracy"] > r["direct"] and r["relative_efficiency"] < 1 and
                 abs((r["accuracy"] * r["direct_work"]) / (r["direct"] * r["paid_work"]) - r["relative_efficiency"]) < 1e-10
                 for r in shared34["examples"]), "34 sharing accuracy and efficiency")
+    study35 = read("catalog/cycle35.json")
+    m35 = study35["metrics"]
+    t35 = m35["timing"]
+    pairs35 = t35["cold_pairs"]
+    require(study35["id"] == 35 and m35["source_package"] == "0.73.0" and
+            m35["proof_formats"] == [1, 2] and m35["supplied_sql"] is True and
+            m35["detail_limit"] == 32 and m35["model_calls"] == 0 and
+            m35["core_tests"] == 3 and m35["supplemental_tests"] == 1 and m35["typed_cases"] == 3,
+            "35 supplied SQL and scope of the core checks")
+    require(all(m35[k] is False for k in ("prior_key_discovery_timed", "office_export_timed",
+            "cpu_measured", "warm_comparison", "full_export_v2_qualified", "installed_app_tested",
+            "external_replication", "rerun", "loose_native_or_raw_logs_opened")),
+            "35 timing study limits")
+    require(t35["one_synthetic_fixture"] is True and t35["measured_followups"] == 2*len(pairs35) == 6 and
+            t35["order_for_values"] == ["split", "fused"] and m35["queries_uncached"] is True and
+            t35["queries"] == {"split":4, "fused":3},
+            "35 three uncached pairs on one fixture")
+    from decimal import Decimal as D35
+
+    def reduced35(split, fused, reported, tolerance):
+        # The source calculated percentages before rounding the elapsed times.
+        pct, half = D35(reported), D35("0.0005")
+        low = 100 * (1 - (fused + tolerance) / (split - tolerance))
+        high = 100 * (1 - (fused - tolerance) / (split + tolerance))
+        return low <= pct + half and high >= pct - half
+
+    observed35 = [
+        (["545.463", "421.302"], [491, 360], "22.763"),
+        (["549.368", "410.244"], [497, 359], "25.324"),
+        (["548.082", "413.173"], [484, 362], "24.615"),
+    ]
+    half35 = D35("0.0005")
+    for i35, pair35 in enumerate(pairs35):
+        order35 = ["fused", "split"] if i35 == 1 else ["split", "fused"]
+        require(pair35["order"] == order35 and
+                (pair35["turn_ms"], pair35["query_ms"], pair35["turn_pct"]) == observed35[i35],
+                "35 run order, follow-up and query times in pair " + str(i35+1))
+        split35, fused35 = map(D35, pair35["turn_ms"])
+        require(0 < pair35["query_ms"][0] <= split35 <= 600 and
+                0 < pair35["query_ms"][1] <= fused35 < split35 and
+                reduced35(split35, fused35, pair35["turn_pct"], half35),
+                "35 query time within each elapsed time and split baseline")
+    for key35, field35, saved35, pct35, tol35 in (
+            ("wallMs", "turn_ms", "134.909", "24.615", half35),
+            ("nativeQueryMs", "query_ms", "131", "26.680", D35(0))):
+        a35, b35 = (sorted(D35(pair[field35][col]) for pair in pairs35)[1] for col in (0, 1))
+        med35 = t35["route_medians"][key35]
+        require(med35 == {"split_ms":str(a35), "fused_ms":str(b35), "saved_ms":saved35, "lower_pct":pct35}
+                and a35-b35 == D35(saved35) and reduced35(a35,b35,pct35,tol35),
+                "35 separate route medians and savings for " + key35)
+
+    later35 = m35["compatibility"]
+    require(not m35["full_export_v2_qualified"] and later35["migrated_v1"] and
+            later35["historical_cases"] == 19 and later35["grouped_cases"] == 20 and
+            later35["v1_recoveries"] == 1 and later35["v1_repeat_writes"] == later35["v1_resume_queries"] == 0
+            and later35["alternate_retained_after_deletion"] and later35["final_version_substitution_refused"]
+            and not any(later35[k] for k in ("installed_app_tested","power_loss_tested","concurrent_render_revocation_tested")),
+            "35 later document controls are separate from elapsed timing")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1339,6 +1400,19 @@ def explain34():
     print("No win through 256 steps under those conditions. No prospective cohorts.")
 
 
+def explain35():
+    """Read six historical times on one synthetic input and a separate compatibility record."""
+    m = read("catalog/cycle35.json")["metrics"]
+    print("Cycle 35 · can two answers share one calculation?")
+    print("One synthetic follow-up · split then fused columns in ms")
+    for i, row in enumerate(m['timing']['cold_pairs'], 1):
+        print(f"Pair {i} · {row['turn_ms'][0]} → {row['turn_ms'][1]} · queries {row['query_ms'][0]} → {row['query_ms'][1]} · order {' then '.join(row['order'])}")
+    for key, row in m['timing']['route_medians'].items():
+        print(f"{key} · {row['split_ms']} → {row['fused_ms']} · {row['saved_ms']} ms · {row['lower_pct']}%")
+    print("Elapsed time only. The initial search and document export were outside the timer.")
+    print("Later integration · one earlier document resumed without a new query or write.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1380,6 +1454,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-32", action="store_true", help="compare two recorded plans and their measured execution costs for Cycle 32")
     parser.add_argument("--explain-33", action="store_true", help="compare planning costs and the projected benefit of reuse for Cycle 33")
     parser.add_argument("--explain-34", action="store_true", help="compare three recorded choices and inspect all 22 feasible targets for Cycle 34")
+    parser.add_argument("--explain-35", action="store_true", help="inspect three paired follow-ups on one synthetic request for Cycle 35")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1414,5 +1489,7 @@ if __name__ == "__main__":
         explain33()
     if args.explain_34:
         explain34()
+    if args.explain_35:
+        explain35()
     if args.regrade:
         regrade()

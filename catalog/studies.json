@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 34,
+  "latest_cycle": 35,
   "record": [
     {
       "cycle": 11,
@@ -482,6 +482,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "78e314cb257486bcfd2e2b7035eacf56d16c64e58b6792b0d4f436730bcc3270"
+    },
+    {
+      "cycle": 35,
+      "source": "catalog/cycle35.json",
+      "page": "cycle-35.html",
+      "question": "Can two answers share one calculation?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "1d1c27ca000c16db3856528d1eff3852872b715b6d50634b360a6e820849ab87"
     }
   ]
 }

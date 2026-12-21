@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 34 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 35 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 35 · Can two answers share one calculation? | Outside the portable API | [Recorded comparison](../cycle-35.html) · [Data](../catalog/cycle35.json) | No product claim |
 | Cycle 34 · Can two old plans make a better one? | Outside the portable API | [Recorded comparison](../cycle-34.html) · [Data](../catalog/cycle34.json) | No product claim |
 | Cycle 33 · How much does it cost to remember a calculation? | Outside the portable API | [Recorded comparison](../cycle-33.html) · [Data](../catalog/cycle33.json) | No product claim |
 | Cycle 32 · Can fewer steps take more time? | Outside the portable API | [Recorded comparison](../cycle-32.html) · [Data](../catalog/cycle32.json) | No product claim |
@@ -45,6 +46,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 35
+
+**[Can two answers share one calculation?](../cycle-35.html)** A request for both the total difference and a list of exceptions used to group the same payments twice. Sharing the grouped rows cut the query count from four to three. The median wait fell from 548.082 ms to 413.173 ms across three pairs.
+
+In the first pair, two separate calculations took 545.463 ms. Reusing the rows within the request took 421.302 ms. Both returned the same total and the same ordered list.
+
+The timer excluded the initial search for a relationship and later document export. Only one synthetic workload was timed. There is no measurement of CPU savings, warm runs or performance on unfamiliar files.
+
+The median elapsed time inside the queries changed from 491 ms to 360 ms. That time is part of the follow-up. Adding it to the total would count it twice.
+
+A separate follow-up checked document recovery across two calculation record formats. The original timing comparison did not include that work. No installed update or change to the public Engine is claimed.
 
 ## Cycle 34
 

@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 34** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 35** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -180,3 +180,11 @@ The local checker compares the published totals, costs and projections. The orig
 On one request, combining pieces of two earlier plans cut 45 operations. Across all 22 feasible requests the reuse strategy saved work once, tied 15 times and used more work six times. It added 484 operations in total.
 
 The local checker verifies the published counts, examples and cost comparison. A second checker within the project inspected the underlying plans. The input files, programs for the original study and detailed records remain private. There is no external replication. [Selected measurements and fingerprints](../catalog/cycle34.json).
+
+## Sharing work in a single request
+
+[Cycle 35](../cycle-35.html) follows [Cycle 34](../cycle-34.html#walkthrough) with a different question about an application. Could one query supply both a total and a list of exceptions? The [later document check](../cycle-35.html#compatibility35) was separate from the timing study. The researchers supplied an ordinary SQL query that uses one set of joined rows for both outputs. The system still checked the source totals and the relationship between the files. It reused no saved answer.
+
+A request for both the total difference and a list of exceptions used to group the same payments twice. Sharing the grouped rows cut the query count from four to three. The median wait fell from 548.082 ms to 413.173 ms across three pairs.
+
+The local checker verifies the paired times, medians and percentage reductions from the selected record. The raw traces, application source and test service remain private. External replication is open. [Selected measurements and fingerprints](../catalog/cycle35.json).
