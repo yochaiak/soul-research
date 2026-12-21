@@ -1,0 +1,5 @@
+The cap table gives exact optimal values 5/4096 and zero with both margins fixed.
+All four original mismatch thresholds have feasible break-even witnesses.
+Minimum iid zero-mismatch counts: 1551, 6134, 3067, 7361.
+With drift at most 1/4096, the sharp threshold is 9/20480 and the iid count is 6816.
+A shared regime leaves zero-mismatch probability above 1/2 after 3067 pairs.

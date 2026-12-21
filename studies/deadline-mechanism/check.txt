@@ -1,0 +1,6 @@
+8,192 finite tapes certify readiness factorization and policy payoff 5/4096.
+A 2-by-2 transport switch preserves both marginals and changes the exact optimum to zero.
+Matched-mass sharp disagreement thresholds: targeted 1/518, global 1/2048, both margins 1/1024.
+With unknown ready-mass drift the sharp global threshold is 5/12288 in this example.
+Zero-disagreement 5% fixed-sample audits: 1,551 targeted; 6,134 global with raw counts;
+3,067 global with both margins; 7,361 global without exact ready-mass agreement.

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When do matching totals hide a broken rule? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-82">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 82</p>
+    <h1 id="title">When do matching totals hide a broken rule?</h1>
+    <p class="intro-copy">An independent ticket makes a paid read worthwhile in this model. Alter four entries in the deadline table and the payoff disappears. Even complete totals by hidden state and by raw reading stay the same.</p>
+  </section>
+
+  <section class="workbench" aria-label="Readiness mechanism comparison">
+    <section class="source" aria-labelledby="mechanism-title">
+      <h2 id="mechanism-title">Change how a read becomes timely</h2>
+      <fieldset id="mechanism" disabled>
+        <legend class="visually-hidden">Deadline mechanism</legend>
+        <label class="option"><input type="radio" name="mechanism" value="reference" checked><span><strong>Independent ticket</strong><small>Each hidden and raw pair has half its mass ready.</small></span></label>
+        <label class="option"><input type="radio" name="mechanism" value="switch"><span><strong>Selection with matching totals</strong><small>Four cells change by 1/4096 each.</small></span></label>
+      </fieldset>
+      <dl class="results" aria-live="polite">
+        <div><dt>Best expected net payoff with the selected law</dt><dd id="payoff">5/4096</dd></div>
+        <div><dt>Latest negative and timely in raw group −−</dt><dd id="target">315/4096</dd></div>
+      </dl>
+      <p class="hint">Reward units and probabilities are per offered episode. Buying costs 1/128 on each attempt.</p>
+    </section>
+    <section class="work" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">Timely read counts</h2>
+      <p class="hint" id="table-note">Table entries give exact mass in units of 1/8192. A pair lists the first and then the latest sign.</p>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="Readiness probability matrix">
+        <table aria-describedby="table-note">
+          <thead><tr><th scope="col">Hidden ↓ · Raw →</th><th scope="col">−−</th><th scope="col">−+</th><th scope="col">+−</th><th scope="col">++</th><th scope="col" class="total">Total</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">−−</th><td data-cell="0">567</td><td data-cell="1">441</td><td data-cell="2">441</td><td data-cell="3">343</td><td class="total" data-row="0">1792</td></tr>
+            <tr><th scope="row">−+</th><td data-cell="4">63</td><td data-cell="5">81</td><td data-cell="6">49</td><td data-cell="7">63</td><td class="total" data-row="1">256</td></tr>
+            <tr><th scope="row">+−</th><td data-cell="8">63</td><td data-cell="9">49</td><td data-cell="10">81</td><td data-cell="11">63</td><td class="total" data-row="2">256</td></tr>
+            <tr><th scope="row">++</th><td data-cell="12">343</td><td data-cell="13">441</td><td data-cell="14">441</td><td data-cell="15">567</td><td class="total" data-row="3">1792</td></tr>
+          </tbody>
+          <tfoot><tr class="total"><th scope="row">Total</th><td data-column="0">1036</td><td data-column="1">1012</td><td data-column="2">1012</td><td data-column="3">1036</td><td id="total">4096</td></tr></tfoot>
+        </table>
+      </div>
+      <p id="change-summary" role="status">Each cell has half its unconditional mass ready.</p>
+    </section>
+  </section>
+
+  <section class="notes audit" aria-labelledby="audit-title">
+    <h2 id="audit-title">Check actual readiness against the ticket</h2>
+    <p>Compare both readiness bits for the same episode. The required sample depends on which counts you can verify exactly and which episodes you can observe.</p>
+    <fieldset id="audit-controls" disabled>
+      <label for="audit">Evidence available to the audit</label>
+      <select id="audit">
+        <option value="drift">All episodes, counts may change</option>
+        <option value="raw">All episodes, matching raw totals</option>
+        <option value="both">All episodes, matching raw and hidden totals</option>
+        <option value="target">Only raw −− episodes, matching ready count</option>
+      </select>
+    </fieldset>
+    <dl class="results" aria-live="polite">
+      <div><dt>Strict mismatch limit for a positive payoff</dt><dd id="limit">5/12288</dd></div>
+      <div><dt>Independent pairs required when none disagree</dt><dd id="samples">7,361</dd></div>
+    </dl>
+    <p class="hint" id="audit-detail">This comparison needs paired readiness bits for each episode. It can include episodes where no second observation was delivered.</p>
+    <p class="hint">These are fixed-sample certificates with a 5% one-sided error bound. In the control with a shared scheduler regime, observing no disagreements has probability above 50% at 3,067 pairs, despite a 5% bound under independence. Fresh source tickets alone do not make disagreements independent.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="findings">
+    <h2 id="findings">What has to transfer</h2>
+    <p>Exact enumeration certifies a payoff of 5/4096 across 8,192 possible inputs to the synthetic mechanism. The argument needs a qualified source law, a ticket independent of the full source, and evidence that the service honors the ticket on the same episode.</p>
+    <p>On a readiness table with room to move mass along its edges, row and column totals identify a linear payoff exactly when its coefficients have zero alternating sum around every supported cycle. The four highlighted cells form a cycle with a nonzero alternating sum while preserving both sets of totals.</p>
+    <p>The equally informed conventional rule can use the same evidence. A real audit would incur the cost of qualifying the mechanism, recording paired outcomes and rechecking changes. This study establishes exact payoffs and sample requirements for the synthetic model.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the result</h2>
+    <p><a href="proof.md" download>Download the derivation and applicability conditions</a>.</p>
+    <p>Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS replay.py | diff -u check.txt -</code>.</p>
+    <p>Download the <a href="review.md" download>independent review</a>, <a href="independent.py" download>independent replay</a> and its <a href="independent.txt" download>expected output</a> for a separate calculation and the correlated-audit control.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

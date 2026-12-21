@@ -189,6 +189,11 @@
               "number": 11,
               "title": "Record equal observation access and a matched idle ledger for local cue studies",
               "state": "open"
+            },
+            {
+              "number": 13,
+              "title": "Independently reproduce the Cycle 81 deadline-audit bound",
+              "state": "open"
             }
           ],
           "summary": "Proposed minor. Compare a bounded physical or computational model against equal information controls with declared observation and maintenance work. Publish reproducible model evidence and limits after independent checks. The scientific outcome and delivery timing remain low confidence."
