@@ -1,0 +1,10 @@
+{
+  "conditional_joint_distributions": 784,
+  "max_slots": 4,
+  "max_age": 6,
+  "current_states": [
+    -1,
+    1
+  ],
+  "exact": true
+}

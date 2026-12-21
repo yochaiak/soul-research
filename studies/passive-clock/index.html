@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>How long does a passive memory help? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-76">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 76</p>
+    <h1 id="title">How long does a passive memory help?</h1>
+    <p class="intro-copy">A single stochastic clock produces two decay rates in a two-site material model. The bond carries part of a brief signal into the second site. An ordinary register still sees the present more clearly in the tested changing environments.</p>
+  </section>
+
+  <section class="workbench" aria-label="Two-site passive memory experiment">
+    <section class="source" aria-labelledby="impulse-title">
+      <h2 id="impulse-title">Follow a single impulse</h2>
+      <fieldset id="impulse-settings" disabled>
+        <label for="condition">Intervention</label>
+        <select id="condition">
+          <option value="coupled">Allow the bond and the stimulus</option>
+          <option value="no-bond">Block the bond</option>
+          <option value="no-stimulus">Block the stimulus</option>
+        </select>
+        <label for="lag">Opportunities after the impulse <output id="lag-value" for="lag">1</output></label>
+        <input id="lag" type="range" min="0" max="20" step="1" value="1">
+      </fieldset>
+      <div class="signal" aria-live="polite">
+        <span id="site-x-label">Driven site</span><strong id="site-x-value">0.1111</strong>
+        <meter id="site-x" aria-labelledby="site-x-label" min="0" max="0.3333333333333333" value="0.1111111111111111">0.1111</meter>
+        <span id="site-y-label">Second site</span><strong id="site-y-value">0.1111</strong>
+        <meter id="site-y" aria-labelledby="site-y-label" min="0" max="0.3333333333333333" value="0.1111111111111111">0.1111</meter>
+      </div>
+      <p class="hint">Each bar shows the expected correlation with the assigned impulse, on a common scale from zero to one third.</p>
+    </section>
+
+    <section class="work" aria-labelledby="decode-title">
+      <h2 id="decode-title">Infer a changing source</h2>
+      <fieldset id="hazard-settings" disabled>
+        <label for="hazard">Source reversal probability per opportunity</label>
+        <select id="hazard">
+          <option value="0">Never</option>
+          <option value="1/256">1 in 256</option>
+          <option value="1/32" selected>1 in 32</option>
+          <option value="1/8">1 in 8</option>
+          <option value="1/2">1 in 2</option>
+        </select>
+      </fieldset>
+      <div class="table-wrap" role="region" aria-label="Stationary inference comparison" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Two-bit memory</th><th scope="col">Accuracy</th><th scope="col">Mean squared posterior bias</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Coupled material</th><td id="material-accuracy">54.88%</td><td id="material-confidence">0.01598</td></tr>
+            <tr><th scope="row">Ordinary register, same write opportunities</th><td id="gated-accuracy">55.56%</td><td id="gated-confidence">0.02065</td></tr>
+            <tr><th scope="row">Ordinary register, every raw sign</th><td id="fresh-accuracy">56.25%</td><td id="fresh-confidence">0.02893</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="inference-summary" class="hint" role="status">At 1 in 32, the same-write register leads the material by 0.68 percentage points.</p>
+      <p class="hint">Each row uses the best decoder for its stored signs. The source test always uses the coupled material. The impulse controls affect only the impulse experiment.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="mechanism-title">
+    <h2 id="mechanism-title">A slow mode and a fast mode</h2>
+    <p>At each opportunity, the clock writes a fresh sign to the driven site, exchanges the two signs, or leaves both sites alone. These three events are equally likely. In the coupled system, an impulse excites two decay factors, approximately <b>0.872678</b> and <b>0.127322</b> each opportunity.</p>
+    <p>Blocking the stimulus removes correlation with the assigned impulse while leaving the distribution of raw trajectories unchanged. Blocking the bond keeps the second site uncorrelated. Both controls use the same clock.</p>
+    <p>Two decay rates preserve a trace on different time scales. At a reversal probability of 1 in 32, a two-bit register fed at the same write times retains a better signal about the source’s current state.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="scope-title">
+    <h2 id="scope-title">What recent observations can preserve</h2>
+    <p>For a symmetric binary Markov source, the freshest consecutive raw signs can reproduce the conditional distribution of copied signs whose distinct ages are chosen independently of the observations. A common random flip accounts for the initial delay. Independent random flips applied to successive suffixes account for the gaps.</p>
+    <p>For this two-site model, a second result compares the stationary states at the same write opportunities. At any reversal probability from zero to one half and any independent read correlation from zero to one, the ordinary two-bit register can simulate the conditional law of the material’s untagged two-bit state. It can therefore match or exceed its value for any decision about the current sign.</p>
+    <details><summary>How the same-write bound works</summary><p>Sort the two-bit state into agreement and disagreement branches. Under the uniform sign prior, the ordinary register has a larger or equal posterior magnitude in each branch. It also puts more weight on agreement, the branch with the larger magnitude. Randomly relabel enough agreements as disagreements to match the material’s branch masses. Then damp the stored sign by a random flip so its posterior magnitude matches the material’s. Both operations use only the register’s output. Exact checks covered 425 parameter pairs, including endpoints.</p></details>
+    <p>Selection based on observed values changes the result. A stationary one-bit selector resets to the incoming sign half the time and otherwise retains a positive sign if either its old value or the incoming sign is positive. At reversal probability 1/8, a stored negative can support a decision that the freshest sign alone cannot justify. An ordinary adaptive one-bit register can use the same update.</p>
+    <p>The study concerns a discrete stochastic model with fixed local interactions. It measures no thermal cost, physical prototype or application latency. The current-regime bound assumes the observation ages are chosen independently of the source and the observed signs.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact checks</h2>
+    <p>Download <a href="check.py" download>check.py</a> and <a href="results.json" download>results.json</a>. Run <code>python3 -IBS check.py | diff -u results.json -</code> to check the causal controls, stationary cases and the finite-horizon comparison.</p>
+    <p>Download <a href="check-ages.py" download>check-ages.py</a> and <a href="ages.json" download>ages.json</a>. Run <code>python3 -IBS check-ages.py | diff -u ages.json -</code> to repeat the separate check of 784 exact conditional laws.</p>
+    <p>Download <a href="check-gated.py" download>check-gated.py</a> and <a href="gated.txt" download>gated.txt</a> to check the same-write information bound. Download <a href="check-selector.py" download>check-selector.py</a> and <a href="selector.json" download>selector.json</a> for the stationary value-dependent boundary. Run each Python file with <code>python3 -IBS</code> and compare against its paired output.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

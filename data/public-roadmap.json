@@ -202,7 +202,7 @@
             {
               "number": 6,
               "title": "Provide a reproducible template for independent replication reports",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "summary": "Proposed minor. Package multiple narrowly scoped results for external review and ingest exact or divergent reports without losing context. Ship an independently exercised intake process and one documented end-to-end reproduction. Follows earlier reproducibility rounds, with low timing confidence."

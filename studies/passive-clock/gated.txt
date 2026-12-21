@@ -1,0 +1,8 @@
+425 exact untagged stationary model pairs and garbling kernels reproduced.
+Both intervention controls and the two-root recurrence matched over 11 lags.
+h=0: same-write 9/16, material 9/16
+h=1/256: same-write 73/130, material 19361/34562
+h=1/32: same-write 5/9, material 45/82
+h=1/8: same-write 13/24, material 8/15
+h=1/2: same-write 25/48, material 25/48
+Value-dependent age witness: fresh 0, adaptive 21/2048.

@@ -1,0 +1,9 @@
+{
+  "reversal_hazard": "1/8",
+  "read_reliability": "1/8",
+  "reset_probability": "1/2",
+  "negative_posterior": "963/1670",
+  "fresh_negative_posterior": "9/16",
+  "selector_value": "61/4986",
+  "fresh_value": "0"
+}

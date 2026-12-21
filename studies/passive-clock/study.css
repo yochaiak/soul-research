@@ -1,0 +1,9 @@
+fieldset select { width: 100%; min-height: 2.75rem; margin: .25rem 0 .85rem; padding: .35rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.signal { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: .15rem .7rem; margin-block: .8rem .6rem; }
+.signal meter { width: 100%; grid-column: 1 / -1; margin: 0 0 .35rem; accent-color: var(--accent); }
+.signal strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+.signal span { color: var(--muted); }
+#site-y::-webkit-meter-optimum-value { background: #76884d; }
+#site-y::-moz-meter-bar { background: #76884d; }
+#inference-summary { margin-block: .75rem .45rem; font-weight: 650; }
+.notes code { overflow-wrap: anywhere; }
