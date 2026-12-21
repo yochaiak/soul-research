@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 40** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 41** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Cycle 41](../cycle-41.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -228,3 +228,11 @@ The public check covers the published arithmetic and recorded summaries. The pro
 After 12 observations, SOUL had nine distinct inputs. That was enough to prove that two different programs give the same mathematical answer for every rational input. A later observation ruled both out as explanations of the target.
 
 The public check covers selected data and arithmetic. The project compared native and WebAssembly results with a separately written exact checker on one computer. The original execution records remain internal. External replication remains open. [Selected measurements and fingerprints](../catalog/cycle40.json).
+
+## Energy after a change of load
+
+[Cycle 41](../cycle-41.html) follows [Cycle 40](../cycle-40.html#walkthrough) with an ideal model of reflection. Compare [two futures](../cycle-41.html#walkthrough) after equal numbers of high and low loads. Two pulses deliver the same required energy. After each delivery, the sign of the reflection tells the switch which way to move by one step. The analysis counts energy that returns without being recovered and tracks the moves separately.
+
+Two different orders of the same four loads leave the switch in different positions. One position wastes less energy if the last load stays and more if it changes back. Recover all reflected energy and that difference disappears.
+
+The public check covers the tap positions, distances and exact fractions in the model. Two internal documents describe the same analysis. There are no measurements or simulation results to reproduce. [Selected measurements and fingerprints](../catalog/cycle41.json).

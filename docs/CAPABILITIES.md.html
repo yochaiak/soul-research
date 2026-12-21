@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="What can you run, and what has only been reported? · Research record through Cycle 40."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="What can you run, and what has only been reported? · Research record through Cycle 40."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>What can you run, and what has only been reported? · SOUL</title><meta name="description" content="What can you run, and what has only been reported? · Research record through Cycle 41."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="What can you run, and what has only been reported? · SOUL"><meta property="og:description" content="What can you run, and what has only been reported? · Research record through Cycle 41."><meta property="og:image" content="../art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../site/mark.svg"><link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="../reading.css"><script defer src="../common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="../index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="../index.html#experiment">Experiment</a><a href="../science.html">Research</a><a href="../build.html">Developers</a><a href="../index.html#story">Story</a><a href="../updates.html">Updates</a><a class="mobile-source" href="../projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="../projects.html" class="sourcelink">Source ↗</a><a class="give" href="../support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main"><article class="reader03"><div class="kicker">SOUL &nbsp; / &nbsp; Research library</div><h1 id="what-can-you-run-and-what-has-only-been-reported">What can you run, and what has only been reported?</h1>
-<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX remains private. The studies through Cycle 40 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.</p>
+<p><strong>SOUL Research and SOUL Engine ship the controlled transfer experiment.</strong> SOULDEX remains private. The studies through Cycle 41 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.</p>
 <p><a href="../soul-demo.html">Open the lab</a> · <a href="../studies/learning/explore.html">Explore the learning audit</a> · <a href="reproduction.md.html">Check local evidence</a> · <a href="lineage.md.html">Earlier studies</a> · <a href="../catalog/cycle11.json">Cycle 11 report catalog</a></p>
 <h2 id="capability-matrix">Capability matrix</h2>
 <table>
@@ -18,6 +18,12 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Cycle 41 · Can yesterday’s setting save energy today?</td>
+<td>Outside the portable API</td>
+<td><a href="../cycle-41.html">Recorded comparison</a> · <a href="../catalog/cycle41.json">Data</a></td>
+<td>No product claim</td>
+</tr>
 <tr>
 <td>Cycle 40 · Can two different rules give the same answer every time?</td>
 <td>Outside the portable API</td>
@@ -267,6 +273,12 @@
 </tbody>
 </table>
 <p>A <strong>replay</strong> lets a reader run supplied inputs locally. A <strong>report</strong> summarizes observations from a separate archive. The <a href="../catalog/cycle11.json">report catalog</a> names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.</p>
+<h2 id="cycle-41">Cycle 41</h2>
+<p><strong><a href="../cycle-41.html">Can yesterday’s setting save energy today?</a></strong> Two different orders of the same four loads leave the switch in different positions. One position wastes less energy if the last load stays and more if it changes back. Recover all reflected energy and that difference disappears.</p>
+<p>Start at setting 1. Loads 0, 0, 4, 4 leave the switch at 2. Loads 0, 4, 0, 4 leave it at 1. Both sequences end on load 4. Which position helps depends on the next load.</p>
+<p>The future comparison excludes earlier costs. Moving the switch, sensing, waiting and recovering energy also have costs. The setting alone explains the memory effect. No advantage over an equally informed conventional controller was established.</p>
+<p>The example bounds one part of an ideal energy budget. Actual losses, timing and the cost of sensing and actuation remain unmeasured. A real transformer ratio alone cannot generally match a reactive load.</p>
+<p>This is a calculation about energy transfer. It introduces no software feature or change to the public 0.1.0 release.</p>
 <h2 id="cycle-40">Cycle 40</h2>
 <p><strong><a href="../cycle-40.html">Can two different rules give the same answer every time?</a></strong> After 12 observations, SOUL had nine distinct inputs. That was enough to prove that two different programs give the same mathematical answer for every rational input. A later observation ruled both out as explanations of the target.</p>
 <p>Start with 2. One program goes through 5 and 26 to reach 677. The other goes through 11 and 26 to reach 677. Their saved proof still holds after both fail to explain the answer at 9.</p>
@@ -714,4 +726,4 @@
 <div><b>Explore</b><a href="../index.html#experiment">Transfer a lesson</a><a href="../questions.html">Ask better questions</a><a href="../payback.html">The cost of learning</a><a href="../retrieval.html">SOULDEX in practice</a><a href="../films.html">Films &amp; transcripts</a></div>
 <div><b>Verify</b><a href="../science.html">Research guide</a><a href="../studies/learning/explore.html">Learning audit</a><a href="../docs/CAPABILITIES.md.html">Capabilities</a><a href="../docs/corrections.md.html">Corrections</a></div>
 <div><b>Participate</b><a href="../projects.html">Source &amp; repositories</a><a href="../index.html#participate">Contribute</a><a href="../updates.html#roadmap">Roadmap</a><a href="../support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
-<div class="colophon"><span>Engine v0.1.0 · record-40.1</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span>Engine v0.1.0 · record-41.1</span><a href="../RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

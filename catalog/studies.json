@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 40,
+  "latest_cycle": 41,
   "record": [
     {
       "cycle": 11,
@@ -536,6 +536,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "dbf933057e88ac67b940a6a81ad539fc0e844be91dd42bbac083c0bdb824163f"
+    },
+    {
+      "cycle": 41,
+      "source": "catalog/cycle41.json",
+      "page": "cycle-41.html",
+      "question": "Can yesterday’s setting save energy today?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "ddf2a88dfcbb4581db2b167b7b6f332fed6f66da916ae0c0742637e9968c350d"
     }
   ]
 }

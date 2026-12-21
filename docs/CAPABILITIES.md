@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 40 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 41 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 41 · Can yesterday’s setting save energy today? | Outside the portable API | [Recorded comparison](../cycle-41.html) · [Data](../catalog/cycle41.json) | No product claim |
 | Cycle 40 · Can two different rules give the same answer every time? | Outside the portable API | [Recorded comparison](../cycle-40.html) · [Data](../catalog/cycle40.json) | No product claim |
 | Cycle 39 · When does it pay to do a shared step only once? | Outside the portable API | [Recorded comparison](../cycle-39.html) · [Data](../catalog/cycle39.json) | No product claim |
 | Cycle 38 · Can a learned rule become a tool for another task? | Outside the portable API | [Recorded comparison](../cycle-38.html) · [Data](../catalog/cycle38.json) | No product claim |
@@ -51,6 +52,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 41
+
+**[Can yesterday’s setting save energy today?](../cycle-41.html)** Two different orders of the same four loads leave the switch in different positions. One position wastes less energy if the last load stays and more if it changes back. Recover all reflected energy and that difference disappears.
+
+Start at setting 1. Loads 0, 0, 4, 4 leave the switch at 2. Loads 0, 4, 0, 4 leave it at 1. Both sequences end on load 4. Which position helps depends on the next load.
+
+The future comparison excludes earlier costs. Moving the switch, sensing, waiting and recovering energy also have costs. The setting alone explains the memory effect. No advantage over an equally informed conventional controller was established.
+
+The example bounds one part of an ideal energy budget. Actual losses, timing and the cost of sensing and actuation remain unmeasured. A real transformer ratio alone cannot generally match a reactive load.
+
+This is a calculation about energy transfer. It introduces no software feature or change to the public 0.1.0 release.
 
 ## Cycle 40
 

@@ -2,7 +2,7 @@
 
 **A correct prior can help. Choosing it remains the unresolved step.** Each trial uses seven binary switches and a light. The experimenter supplies a restricted family of wiring rules, completed practice panels and a choice of donor. The imported four bytes identify interaction sizes. They can communicate the entire distinction that matters for this test.
 
-**Studies through Cycle 40** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 41** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Cycle 30](../cycle-30.html) · [Cycle 31](../cycle-31.html) · [Cycle 32](../cycle-32.html) · [Cycle 33](../cycle-33.html) · [Cycle 34](../cycle-34.html) · [Cycle 35](../cycle-35.html) · [Cycle 36](../cycle-36.html) · [Cycle 37](../cycle-37.html) · [Cycle 38](../cycle-38.html) · [Cycle 39](../cycle-39.html) · [Cycle 40](../cycle-40.html) · [Cycle 41](../cycle-41.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Where the proof evidence stops
 
@@ -159,3 +159,9 @@ This comparison measures native elapsed time for a search. It leaves out earlier
 [Cycle 40](../cycle-40.html#controls) uses a polynomial degree bound to turn nine distinct agreements into a proof. The proof survives a later observation that rules both programs out. An ordinary solver with the same information can count distinct agreements or compose the formulas symbolically. Direct substitution proves this example without waiting for observations. The study did not time the alternatives.
 
 An identity cannot show which rule a target follows. Equal formulas can also behave differently when an intermediate value exceeds the machine’s range. No timing or cost advantage was established.
+
+## When does the setting help?
+
+[Cycle 41](../cycle-41.html#controls) compares two histories that end at different settings. Holding the load fixed helps one, while changing it favors the other. This is a calculation under ideal assumptions. With the same signed reflection and one move per turn, an ordinary controller can follow the same path. If faster movement is allowed, it can match a steady load sooner.
+
+The future comparison excludes earlier costs. Moving the switch, sensing, waiting and recovering energy also have costs. The setting alone explains the memory effect. No advantage over an equally informed conventional controller was established.

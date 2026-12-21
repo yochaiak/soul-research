@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="f36ddb96b9173cee79e9101f5d904caf70413f8708583c44bf9475a230dcc87e", "extended study record")
+    require(digest(CATALOG)=="a61b53370efec4d91b068a714f87e69e3445c40d2b07efd69778e831f67a81cc", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -124,6 +124,9 @@ def study_record():
             continue
         if r["cycle"] == 40:
             require(sorted(v["metrics"]) == ['baseDegree', 'collision', 'conflict', 'derivedDegree', 'first', 'nativeSizes', 'nativeTests', 'receipts', 'records', 'refused', 'saturation', 'saved', 'scope', 'snapshots', 'story', 'wasmSizes', 'words'], "40 evidence groups")
+            continue
+        if r["cycle"] == 41:
+            require(sorted(v["metrics"]) == ['A', 'B', 'fullRecovery', 'g', 'history', 'pilot', 'rates', 'scope', 'start', 'stay', 'switch'], "41 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1291,6 +1294,39 @@ def study_record():
     require(m40["collision"] == dict(inputs=[29,50,0],buckets=[137,137,364])
             and m40["saturation"] == dict(accepted=513,distinct=513,lower=512), "40 counter limits")
     require(all(not -(2**127) <= x*2 < 2**127 for x in (-(2**127),2**127-1)), "40 intermediate overflow")
+    # Arithmetic for the published idealized example. No device experiment.
+    from fractions import Fraction as F41
+    r41 = read("catalog/cycle41.json")
+    m41 = r41["metrics"]
+    require(r41["id"] == 41 and len(r41["evidence"]) == 2 and
+            all(m41["scope"][k] is False for k in ("physicalRun","simulation","timed","advantage")),
+            "41 analytical scope")
+    require((m41["start"],m41["g"],m41["pilot"]) == (1,2,[1,4]),"41 settings")
+    rates41 = [(F41(2)**i+F41(2)**(-i)-2)/4 for i in range(5)]
+    require(m41["rates"]==list(map(str,rates41)) and m41["fullRecovery"]==0, "41 unrecovered energy")
+    def path41(start,targets):
+        taps,gaps=[start],[]
+        for target in targets:
+            diff=target-taps[-1]
+            gaps.append(abs(diff))
+            taps.append(taps[-1]+(diff>0)-(diff<0))
+        return taps,gaps
+    def delta41(a,b):
+        return str(sum(rates41[i] for i in a)-sum(rates41[i] for i in b)),sum(map(bool,a))-sum(map(bool,b))
+    for label41,orders41 in zip(("A","B"),([0,0,4,4],[0,4,0,4])):
+        h41=m41[label41]
+        taps41,gaps41=path41(1,orders41)
+        require(h41 == dict(targets=orders41,taps=taps41,distances=gaps41,moves=sum(map(bool,gaps41))),
+                "41 initial paths")
+    require(delta41(m41["A"]["distances"],m41["B"]["distances"])==
+            (m41["history"]["delta"],m41["history"]["moves"])==("-135/64",-1),"41 unequal histories")
+    for name41,load41,count41,sign41 in (("stay",4,3,("-49/32",-1)),("switch",0,2,("9/16",1))):
+        case41=m41[name41]
+        for side41 in ("A","B"):
+            taps41,gaps41=path41(m41[side41]["taps"][-1],[load41]*count41)
+            require(case41[side41]==gaps41 and case41["target"]==taps41[-1]==load41,"41 coalescence")
+        require(delta41(case41["A"],case41["B"])==(case41["delta"],case41["moves"])==sign41,
+                "41 future difference")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1770,6 +1806,23 @@ def explain40():
     print("The grammar, arithmetic, counter and root theorem were supplied. Ordinary substitution proves V(U(x)) = A(A(x)) directly.")
     print("Separate earlier shift workload · 396 rule evaluations versus at most 76 with ordinary symbolic grouping, by calculation. Grouping costs excluded.")
     print("No timing or deployment advantage established. A separate passive-motion analysis ran no experiment.")
+def explain41():
+    m = read("catalog/cycle41.json")["metrics"]
+    print("Cycle 41 · can yesterday’s setting save energy today?")
+    print("Analytical example only. No device or simulation ran.")
+    print("Every turn delivers E. The pilot sends E/4. The same setting delivers the balance before any move.")
+    for label in ("A", "B"):
+        case = m[label]
+        print(f"{label} · loads {case['targets']} · settings {case['taps']} · distances {case['distances']} · {case['moves']} moves")
+    print("Extra unrecovered energy at distances 0 through 4, in units of (1−χ)E · " + ", ".join(m["rates"]))
+    print("Differences are A minus B. Negative means A costs less. Count moves separately.")
+    print(f"First four deliveries · {m['history']['delta']} times (1−χ)E · moves {m['history']['moves']:+d}")
+    for name in ("stay", "switch"):
+        case = m[name]
+        print(f"Future load {case['target']} · {len(case['A'])} deliveries · {case['delta']} times (1−χ)E · moves {case['moves']:+d}")
+    print("The futures are alternatives. Neither includes the cost of reaching the starting settings.")
+    print(f"Full recovery · χ = 1 · reflection energy difference {m['fullRecovery']}. Peak power, movement and delay can still differ.")
+    print("An ordinary controller can match the same steps with the same signed measurement. No overall advantage established.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1817,6 +1870,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-38", action="store_true", help="follow three recorded selections and inspect a contradiction for Cycle 38")
     parser.add_argument("--explain-39", action="store_true", help="compare the cost of doing a repeated step once across four workloads for Cycle 39")
     parser.add_argument("--explain-40", action="store_true", help="follow two programs from repeated inputs to a proof and then a failed prediction for Cycle 40")
+    parser.add_argument("--explain-41", action="store_true", help="compare the cost of two settings when the load stays the same or changes for Cycle 41")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1863,5 +1917,7 @@ if __name__ == "__main__":
         explain39()
     if args.explain_40:
         explain40()
+    if args.explain_41:
+        explain41()
     if args.regrade:
         regrade()
