@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What does it cost to prove a data change? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="measurements.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-86">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 86</p>
+    <h1 id="title">What does it cost to prove a data change?</h1>
+    <p class="intro-copy">A controlled SQLite writer records changes and advances its revision marker in the same transaction. We tested how much data exact reconciliation returns when that evidence is available, and how much it takes to acquire the evidence from two snapshots.</p>
+  </section>
+
+  <section class="workbench" aria-label="SQLite revision measurements">
+    <section class="source" aria-labelledby="setup-title">
+      <h2 id="setup-title">Choose a measured case</h2>
+      <fieldset id="controls" disabled>
+        <label for="revision">Committed change</label>
+        <select id="revision">
+          <option value="three">Three events</option>
+          <option value="one">One event</option>
+        </select>
+        <label for="measure">Measure</label>
+        <select id="measure">
+          <option value="json_bytes">Bytes in compact JSON</option>
+          <option value="rows">Rows returned by SQLite</option>
+          <option value="vm_callbacks">SQLite VM progress callbacks</option>
+        </select>
+      </fieldset>
+      <p class="hint">All three paths returned the same exact totals on the 8,192-row fixture. Bytes measure compact JSON return values. VM callbacks count only SQLite work on the tested build.</p>
+    </section>
+
+    <section class="work" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Work for the same answer</h2>
+      <dl class="measurements" aria-live="polite">
+        <div><dt>Fresh SQL aggregate</dt><dd id="fresh-value">78</dd><meter id="fresh-meter" min="0" max="115" value="78" aria-hidden="true"></meter></div>
+        <div><dt>Replay the checked event rows</dt><dd id="replay-value">115</dd><meter id="replay-meter" min="0" max="115" value="115" aria-hidden="true"></meter></div>
+        <div><dt>Ordinary SQL aggregates the checked interval</dt><dd id="ordinary-value">56</dd><meter id="ordinary-meter" min="0" max="115" value="56" aria-hidden="true"></meter></div>
+      </dl>
+      <p id="meter-note" class="hint">Aggregate SQL returns fewer bytes for the checked interval. Row-wise replay does part of its accounting in the host language.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="provenance-title">
+    <h2 id="provenance-title">Where the evidence comes from</h2>
+    <p>The fixture records a before-and-after event for every committed row change. The event trail and the terminal sequence commit together. A rolled-back transaction changes neither the evidence nor the totals. The verifier refused both a missing event and an edit outside the claimed keys. Replaying only the claimed edit would have given the wrong answer.</p>
+    <p>The producer contract matters. Every relevant writer needs to participate, retained events need to cover the full interval, and the reader needs to bind it to the current source and authorization. A file-version change tells the reader to invalidate old evidence. It does not identify the changed rows.</p>
+  </section>
+
+  <section class="notes scope" aria-labelledby="cost-title">
+    <h2 id="cost-title">When the change evidence is unavailable</h2>
+    <p>Sending both complete snapshots to the host to derive the same manifest returned 16,384 rows and 307,824 logical bytes. A fresh subtotal in SQL returned one row and 78 bytes.</p>
+    <p id="snapshot-note">An ordinary SQL query can keep both snapshots inside SQLite and return the same delta in one 21-byte row. In this fixture that query required 205,027 VM callbacks, versus 90,208 for the fresh subtotal. A controlled writer instead pays for one extra event row per edit and one revision update per commit.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the experiment</h2>
+    <p>Download the <a href="proof.md" download>method and scope</a>, the <a href="replay.py" download>standalone replay</a> and the <a href="receipt.json" download>reference output</a>. The replay creates and removes its own synthetic SQLite source. It uses the Python standard library.</p>
+    <p>Run <code>python3 -IBS replay.py</code> and compare the exact totals, returned rows and logical bytes with the reference output. The SQLite version can change its VM callback counts.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

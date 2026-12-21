@@ -1,0 +1,107 @@
+{
+  "sqlite": "3.53.2",
+  "reader": "standalone Python sqlite3 mode=ro with query_only=ON and trusted_schema=OFF",
+  "fixture_only": true,
+  "source_rows_initial": 8192,
+  "rolled_back_edits_leave_head_and_totals_unchanged": true,
+  "first_real_commit_changes_closed_file_stamp": true,
+  "requested_write_refused": true,
+  "initial_cold_acquisition": {
+    "calls": 1,
+    "rows": 1,
+    "json_bytes": 78,
+    "vm_callbacks": 90208
+  },
+  "revision_1": {
+    "trigger_rows_written": 1,
+    "watermark_rows_written": 1,
+    "receipt_replay": {
+      "calls": 2,
+      "rows": 2,
+      "json_bytes": 80,
+      "vm_callbacks": 90
+    },
+    "ordinary_incremental": {
+      "calls": 1,
+      "rows": 1,
+      "json_bytes": 49,
+      "vm_callbacks": 182
+    },
+    "fresh": {
+      "calls": 1,
+      "rows": 1,
+      "json_bytes": 78,
+      "vm_callbacks": 90208
+    },
+    "exact_minor_unit_result": {
+      "row_count": 8192,
+      "invoiced": "9007199555178739",
+      "paid": "234967040",
+      "absolute_difference": "9007199320231103"
+    }
+  },
+  "revision_2": {
+    "trigger_rows_written": 3,
+    "watermark_rows_written": 1,
+    "receipt_replay": {
+      "calls": 2,
+      "rows": 4,
+      "json_bytes": 115,
+      "vm_callbacks": 110
+    },
+    "ordinary_incremental": {
+      "calls": 1,
+      "rows": 1,
+      "json_bytes": 56,
+      "vm_callbacks": 334
+    },
+    "fresh": {
+      "calls": 1,
+      "rows": 1,
+      "json_bytes": 78,
+      "vm_callbacks": 90208
+    },
+    "exact_minor_unit_result": {
+      "row_count": 8192,
+      "invoiced": "9007199555187648",
+      "paid": "234975730",
+      "absolute_difference": "9007199320230984"
+    }
+  },
+  "revision_3": {
+    "manifest_rejects_unclaimed_edit": true,
+    "partial_repair_incorrect": true,
+    "unclaimed_key": 8192,
+    "repaired_complete_interval": {
+      "calls": 2,
+      "rows": 3,
+      "json_bytes": 113,
+      "vm_callbacks": 100
+    },
+    "fresh": {
+      "calls": 1,
+      "rows": 1,
+      "json_bytes": 78,
+      "vm_callbacks": 90208
+    },
+    "exact_minor_unit_result": {
+      "row_count": 8192,
+      "invoiced": "9007199555187656",
+      "paid": "234976729",
+      "absolute_difference": "9007199320229993"
+    }
+  },
+  "two_snapshot_manifest_acquisition": {
+    "calls": 2,
+    "rows": 16384,
+    "json_bytes": 307824,
+    "vm_callbacks": 82046
+  },
+  "ordinary_sql_two_snapshot_delta": {
+    "calls": 1,
+    "rows": 1,
+    "json_bytes": 21,
+    "vm_callbacks": 205027
+  },
+  "scratch_removed": true
+}
