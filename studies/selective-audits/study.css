@@ -1,0 +1,27 @@
+fieldset legend { padding: 0; font-size: .86rem; font-weight: 650; color: var(--muted); }
+.option {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: .65rem;
+  margin: .42rem 0;
+  padding: .58rem .7rem;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.option:has(input:checked) { background: #ecf2e8; border-color: var(--accent); }
+.option input { margin: 0; accent-color: var(--accent); }
+.option small { color: var(--muted); font-weight: 400; white-space: nowrap; }
+#scope-controls { margin-top: .9rem; }
+#scope-controls select { width: 100%; min-height: 2.75rem; margin: .25rem 0 .75rem; padding: .32rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.proof-status { display: grid; gap: .3rem; background: #ecf2e8; padding: .8rem 1rem; border-left: 3px solid var(--accent); }
+.proof-status strong { font: 1.6rem/1.25 Georgia, serif; color: var(--accent); }
+.proof-status span { font-size: .88rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .3rem .75rem; }
+.proof-status b, .saving strong, output { font-variant-numeric: tabular-nums; color: var(--accent); white-space: nowrap; }
+.work table { margin: .35rem 0 .65rem; }
+.retention { padding: .9rem 1rem; border-left: 2px solid var(--accent); background: var(--paper); }
+.retention label { gap: .75rem; }
+.retention input[type=range] { margin-bottom: .85rem; }
+.saving { display: flex; gap: .6rem; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-block: .5rem; }
+.saving strong { font: 1.4rem/1.25 Georgia, serif; }
+.notes code { overflow-wrap: anywhere; }

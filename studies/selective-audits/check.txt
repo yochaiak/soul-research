@@ -1,0 +1,6 @@
+103,680 exact cover calculations matched exhaustive audited subsets.
+Auditing A and B certifies payoff at least +1 while C remains unknown.
+All-in stated costs: 12 for the selective run; 15 to identify all three components.
+With the same scope and two verified records, the next decision costs 6 instead of 15 from scratch.
+Uniform-panel expected all-in costs: conventional optimum 115/9; fixed B-A-C priority 41/3. Minimax cost is 15.
+A support expansion preserves the measured cells and every margin but changes payoff from +6 to -4.

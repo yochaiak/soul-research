@@ -1,0 +1,5 @@
+Oracle all-in cost 34/3; best online 115/9; gap 13/9; minimax 15.
+24 causal policies give an exact prior-mix switch at 2/29 without changing admissibility.
+125 expanded-support bounds matched feasible tables.
+Sharp break-even bound with exact audits: total new-edge mass 2/5.
+With failed scope lookup charged 1, reuse pays iff survival > (1 + 2*storage)/10.

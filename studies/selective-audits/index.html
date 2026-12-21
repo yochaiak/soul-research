@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>How much do you need to check? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-83">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 83</p>
+    <h1 id="title">How much do you need to check?</h1>
+    <p class="intro-copy">A decision can be certain while its payoff is still unknown. Audit the synthetic table until every feasible outcome supports the same action. Then change which cells are possible and see what the old evidence still proves.</p>
+  </section>
+
+  <section class="workbench" aria-label="Selective audit experiment">
+    <section class="source" aria-labelledby="controls-title">
+      <h2 id="controls-title">Choose the evidence you verify</h2>
+      <fieldset id="audits" disabled>
+        <legend>Exact cell audits</legend>
+        <label class="option"><input type="checkbox" value="A"><span>Audit component A</span><small>5 units</small></label>
+        <label class="option"><input type="checkbox" value="B"><span>Audit component B</span><small>4 units</small></label>
+        <label class="option"><input type="checkbox" value="C"><span>Audit component C</span><small>3 units</small></label>
+      </fieldset>
+      <fieldset id="scope-controls" disabled>
+        <label for="scope">Allowed cells</label>
+        <select id="scope">
+          <option value="original">Three independent components</option>
+          <option value="expanded">Two new cells connect components A and B</option>
+        </select>
+      </fieldset>
+      <p class="hint">The example charges 3 work units to qualify the constraints. Each audit cost includes acquisition and verification. Controls compare sets of evidence on the same synthetic observation.</p>
+    </section>
+    <section class="work" aria-labelledby="decision-title">
+      <h2 id="decision-title">What the evidence proves</h2>
+      <div class="proof-status" role="status">
+        <strong id="decision">Decision unresolved</strong>
+        <span>Feasible net payoff <b id="interval">[−19, 11]</b></span>
+        <span>Audit and qualification cost <b id="cost">3 units</b></span>
+      </div>
+      <table>
+        <thead><tr><th scope="col">Audited mass</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead>
+        <tbody><tr><th scope="row">Verified value</th><td id="audit-a">Unknown</td><td id="audit-b">Unknown</td><td id="audit-c">Unknown</td></tr></tbody>
+      </table>
+      <p class="hint" id="scope-note">With independent components, one exact edge measurement determines that component. The interval covers every table allowed by the current evidence.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="order-title">
+    <h2 id="order-title">The order matters before you know the values</h2>
+    <p>In the displayed case, audits A and B cost 12 units all-in and certify a positive decision. Auditing all three costs 15 units and identifies its exact payoff. With the two new cells allowed, the same two measurements leave a lower bound of −9 even though every row and column total is preserved.</p>
+    <p>Across 27 equally likely inputs in the test model, the cheapest certificate found after seeing the results costs <b>34/3</b> units on average. The best causal conventional algorithm costs <b>115/9</b>, and the fixed order B, A, C costs <b>41/3</b>. The conventional worst-case optimum is <b>15</b>. A calibrated prior can change which audit is worth doing first. The proof to act still comes from the measured evidence.</p>
+  </section>
+
+  <section class="notes retention" aria-labelledby="retention-title">
+    <h2 id="retention-title">When is it cheaper to keep the evidence?</h2>
+    <p>A second request on a compatible snapshot costs 6 work units with the two retained values and 15 from scratch. A rejected lookup costs one extra unit. Change the assumptions for this one subsequent request.</p>
+    <fieldset id="retention" disabled>
+      <label for="survival">Compatible snapshot probability <output id="survival-number" for="survival">100%</output></label>
+      <input id="survival" type="range" min="0" max="100" step="1" value="100">
+      <label for="storage">Storage cost per retained value <output id="storage-number" for="storage">0 units</output></label>
+      <input id="storage" type="range" min="0" max="6" step="0.5" value="0">
+    </fieldset>
+    <div class="saving" role="status">Expected saving <strong id="saving">9 units</strong></div>
+    <p class="hint">A negative value means retaining the receipts costs more. Compatibility must still be checked on each request. The example uses declared work units.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the result</h2>
+    <p><a href="proof.md" download>Download the derivation and model</a>.</p>
+    <p>Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS replay.py | diff -u check.txt -</code> for the certificate comparisons.</p>
+    <p>Download the <a href="review.md" download>independent derivation</a>, <a href="independent.py" download>independent replay</a> and its <a href="independent.txt" download>expected output</a> for the optimal conventional rule and bounded support-change checks.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>
