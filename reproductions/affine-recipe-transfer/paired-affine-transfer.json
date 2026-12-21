@@ -1,0 +1,2627 @@
+{
+  "width": 6,
+  "bound": 5,
+  "probe_limit": 12,
+  "traces": [
+    {
+      "regime": "composition",
+      "seed": 29,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 102,
+          "probe_rounds": 49,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 61132,
+          "mitm_terms": 86606,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2760
+        },
+        "bounded": {
+          "probe_rows": 98,
+          "probe_rounds": 45,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 86606,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 131510,
+          "mitm_terms": 77292,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 2,
+          "composed_hits": 2,
+          "peak_candidates": 14460
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense",
+          "composed"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "composed",
+          "history",
+          "bounded"
+        ],
+        [
+          "dense",
+          "composed",
+          "integer_dense",
+          "bounded",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6397833,
+        "integer_dense": 2372791,
+        "bounded": 99620458,
+        "history": 143448458,
+        "composed": 195125500
+      },
+      "raw": {
+        "dense": [
+          6422167,
+          6397833,
+          6289459
+        ],
+        "integer_dense": [
+          2379666,
+          2336042,
+          2372791
+        ],
+        "bounded": [
+          99620458,
+          100614250,
+          98588584
+        ],
+        "history": [
+          144502000,
+          143448458,
+          142880000
+        ],
+        "composed": [
+          191729583,
+          195125500,
+          195218666
+        ]
+      }
+    },
+    {
+      "regime": "composition",
+      "seed": 30,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "bounded": {
+          "probe_rows": 94,
+          "probe_rounds": 41,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 76930,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 138004,
+          "mitm_terms": 68944,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 14460
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 77438,
+          "mitm_terms": 76930,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 3600
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "dense",
+          "bounded",
+          "composed",
+          "history"
+        ],
+        [
+          "composed",
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense"
+        ],
+        [
+          "integer_dense",
+          "history",
+          "composed",
+          "dense",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6556625,
+        "integer_dense": 2421416,
+        "bounded": 85055708,
+        "history": 141162209,
+        "composed": 189146250
+      },
+      "raw": {
+        "dense": [
+          6556625,
+          6620583,
+          6537292
+        ],
+        "integer_dense": [
+          2421416,
+          2370500,
+          2468959
+        ],
+        "bounded": [
+          87099875,
+          85002042,
+          85055708
+        ],
+        "history": [
+          141162209,
+          141327917,
+          140831167
+        ],
+        "composed": [
+          191672875,
+          186793166,
+          189146250
+        ]
+      }
+    },
+    {
+      "regime": "composition",
+      "seed": 31,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "history": {
+          "probe_rows": 101,
+          "probe_rounds": 48,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 69226,
+          "mitm_terms": 86843,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2700
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 99,
+          "probe_rounds": 46,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 138566,
+          "mitm_terms": 79270,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 2,
+          "composed_hits": 2,
+          "peak_candidates": 15540
+        },
+        "bounded": {
+          "probe_rows": 98,
+          "probe_rounds": 45,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 86843,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        }
+      },
+      "orders": [
+        [
+          "history",
+          "dense",
+          "composed",
+          "bounded",
+          "integer_dense"
+        ],
+        [
+          "bounded",
+          "dense",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "history",
+          "composed",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6461041,
+        "integer_dense": 2302959,
+        "bounded": 99686584,
+        "history": 151301042,
+        "composed": 201096458
+      },
+      "raw": {
+        "dense": [
+          6461041,
+          6609791,
+          6449584
+        ],
+        "integer_dense": [
+          2441709,
+          2302959,
+          2301458
+        ],
+        "bounded": [
+          99686584,
+          100265625,
+          99536667
+        ],
+        "history": [
+          153972708,
+          151301042,
+          149954166
+        ],
+        "composed": [
+          201081500,
+          202155750,
+          201096458
+        ]
+      }
+    },
+    {
+      "regime": "composition",
+      "seed": 32,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "bounded": {
+          "probe_rows": 94,
+          "probe_rounds": 41,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 78755,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 121730,
+          "mitm_terms": 66292,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 12420
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 64658,
+          "mitm_terms": 78755,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2880
+        }
+      },
+      "orders": [
+        [
+          "bounded",
+          "integer_dense",
+          "composed",
+          "dense",
+          "history"
+        ],
+        [
+          "dense",
+          "bounded",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "composed",
+          "bounded",
+          "dense",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6656959,
+        "integer_dense": 2405708,
+        "bounded": 87998167,
+        "history": 136604709,
+        "composed": 173775000
+      },
+      "raw": {
+        "dense": [
+          6656959,
+          6911375,
+          6565791
+        ],
+        "integer_dense": [
+          2453125,
+          2405708,
+          2328917
+        ],
+        "bounded": [
+          91363583,
+          87919917,
+          87998167
+        ],
+        "history": [
+          137841375,
+          136604709,
+          133229250
+        ],
+        "composed": [
+          176027917,
+          171910833,
+          173775000
+        ]
+      }
+    },
+    {
+      "regime": "familiar",
+      "seed": 29,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 87,
+          "probe_rounds": 34,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 10014,
+          "mitm_terms": 25270,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 540
+        },
+        "bounded": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 89787,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 87,
+          "probe_rounds": 34,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 185808,
+          "mitm_terms": 25270,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 10140
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense",
+          "composed"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "composed",
+          "history",
+          "bounded"
+        ],
+        [
+          "dense",
+          "composed",
+          "integer_dense",
+          "bounded",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6400041,
+        "integer_dense": 2433125,
+        "bounded": 103248750,
+        "history": 36331833,
+        "composed": 135370625
+      },
+      "raw": {
+        "dense": [
+          6790458,
+          6292666,
+          6400041
+        ],
+        "integer_dense": [
+          2379834,
+          2433125,
+          2529125
+        ],
+        "bounded": [
+          104428167,
+          102748500,
+          103248750
+        ],
+        "history": [
+          36543458,
+          35965459,
+          36331833
+        ],
+        "composed": [
+          135370625,
+          134571750,
+          148704417
+        ]
+      }
+    },
+    {
+      "regime": "familiar",
+      "seed": 30,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "bounded": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 82998,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 85,
+          "probe_rounds": 32,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 204750,
+          "mitm_terms": 20802,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 11580
+        },
+        "history": {
+          "probe_rows": 85,
+          "probe_rounds": 32,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 13452,
+          "mitm_terms": 20802,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 780
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "dense",
+          "bounded",
+          "composed",
+          "history"
+        ],
+        [
+          "composed",
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense"
+        ],
+        [
+          "integer_dense",
+          "history",
+          "composed",
+          "dense",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6486250,
+        "integer_dense": 2449875,
+        "bounded": 95267000,
+        "history": 32287167,
+        "composed": 139553666
+      },
+      "raw": {
+        "dense": [
+          6336167,
+          6604875,
+          6486250
+        ],
+        "integer_dense": [
+          2411250,
+          2449875,
+          2747458
+        ],
+        "bounded": [
+          95267000,
+          95665708,
+          94917167
+        ],
+        "history": [
+          32287167,
+          32097834,
+          32970250
+        ],
+        "composed": [
+          137881917,
+          139553666,
+          142315167
+        ]
+      }
+    },
+    {
+      "regime": "familiar",
+      "seed": 31,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "history": {
+          "probe_rows": 86,
+          "probe_rounds": 33,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 9862,
+          "mitm_terms": 22572,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 540
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 87,
+          "probe_rounds": 34,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 193128,
+          "mitm_terms": 22572,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 10500
+        },
+        "bounded": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 93033,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        }
+      },
+      "orders": [
+        [
+          "history",
+          "dense",
+          "composed",
+          "bounded",
+          "integer_dense"
+        ],
+        [
+          "bounded",
+          "dense",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "history",
+          "composed",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6562167,
+        "integer_dense": 2369084,
+        "bounded": 107672417,
+        "history": 33252917,
+        "composed": 137214542
+      },
+      "raw": {
+        "dense": [
+          6562167,
+          6967334,
+          6449500
+        ],
+        "integer_dense": [
+          2369084,
+          2369625,
+          2287041
+        ],
+        "bounded": [
+          108725000,
+          107672417,
+          106663708
+        ],
+        "history": [
+          32939583,
+          33252917,
+          33945750
+        ],
+        "composed": [
+          140653500,
+          137214542,
+          136871041
+        ]
+      }
+    },
+    {
+      "regime": "familiar",
+      "seed": 32,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "bounded": {
+          "probe_rows": 96,
+          "probe_rounds": 43,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 84033,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 85,
+          "probe_rounds": 32,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 189252,
+          "mitm_terms": 21192,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 10260
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 85,
+          "probe_rounds": 32,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 10210,
+          "mitm_terms": 21192,
+          "fits": 6,
+          "catalog_updates": 4,
+          "hits": 15,
+          "composed_hits": 0,
+          "peak_candidates": 540
+        }
+      },
+      "orders": [
+        [
+          "bounded",
+          "integer_dense",
+          "composed",
+          "dense",
+          "history"
+        ],
+        [
+          "dense",
+          "bounded",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "composed",
+          "bounded",
+          "dense",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6605292,
+        "integer_dense": 2420458,
+        "bounded": 95102459,
+        "history": 31241250,
+        "composed": 131357083
+      },
+      "raw": {
+        "dense": [
+          6605292,
+          6673166,
+          6329708
+        ],
+        "integer_dense": [
+          2644417,
+          2420458,
+          2328708
+        ],
+        "bounded": [
+          95870375,
+          94390083,
+          95102459
+        ],
+        "history": [
+          31433333,
+          30446167,
+          31241250
+        ],
+        "composed": [
+          130425625,
+          131357083,
+          137918875
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 29,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 102,
+          "probe_rounds": 49,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 62180,
+          "mitm_terms": 84403,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 3060
+        },
+        "bounded": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 84403,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 143358,
+          "mitm_terms": 75089,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 2,
+          "composed_hits": 2,
+          "peak_candidates": 14460
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense",
+          "composed"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "composed",
+          "history",
+          "bounded"
+        ],
+        [
+          "dense",
+          "composed",
+          "integer_dense",
+          "bounded",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6533125,
+        "integer_dense": 2438875,
+        "bounded": 97541791,
+        "history": 142581667,
+        "composed": 201682583
+      },
+      "raw": {
+        "dense": [
+          6688958,
+          6533125,
+          6477583
+        ],
+        "integer_dense": [
+          2370750,
+          2439209,
+          2438875
+        ],
+        "bounded": [
+          97071292,
+          98710417,
+          97541791
+        ],
+        "history": [
+          143746708,
+          141216709,
+          142581667
+        ],
+        "composed": [
+          200293667,
+          201682583,
+          201705625
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 30,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "bounded": {
+          "probe_rows": 90,
+          "probe_rounds": 37,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 69062,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 147326,
+          "mitm_terms": 61076,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 14460
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 77040,
+          "mitm_terms": 69062,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 3240
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "dense",
+          "bounded",
+          "composed",
+          "history"
+        ],
+        [
+          "composed",
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense"
+        ],
+        [
+          "integer_dense",
+          "history",
+          "composed",
+          "dense",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6668791,
+        "integer_dense": 2546084,
+        "bounded": 76297333,
+        "history": 132899459,
+        "composed": 187659750
+      },
+      "raw": {
+        "dense": [
+          6185500,
+          9933583,
+          6668791
+        ],
+        "integer_dense": [
+          2336000,
+          2546084,
+          3129167
+        ],
+        "bounded": [
+          76297333,
+          76630042,
+          75947708
+        ],
+        "history": [
+          131155292,
+          132899459,
+          137370666
+        ],
+        "composed": [
+          187832333,
+          187659750,
+          187200084
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 31,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "history": {
+          "probe_rows": 101,
+          "probe_rounds": 48,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 82560,
+          "mitm_terms": 82893,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 3240
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 99,
+          "probe_rounds": 46,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 151900,
+          "mitm_terms": 75320,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 2,
+          "composed_hits": 2,
+          "peak_candidates": 15540
+        },
+        "bounded": {
+          "probe_rows": 96,
+          "probe_rounds": 43,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 82893,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        }
+      },
+      "orders": [
+        [
+          "history",
+          "dense",
+          "composed",
+          "bounded",
+          "integer_dense"
+        ],
+        [
+          "bounded",
+          "dense",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "history",
+          "composed",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6543792,
+        "integer_dense": 2376500,
+        "bounded": 95821500,
+        "history": 152736375,
+        "composed": 205331042
+      },
+      "raw": {
+        "dense": [
+          6612208,
+          6543792,
+          6288334
+        ],
+        "integer_dense": [
+          2376500,
+          2420375,
+          2286041
+        ],
+        "bounded": [
+          95055125,
+          95821500,
+          96365833
+        ],
+        "history": [
+          156462333,
+          151537167,
+          152736375
+        ],
+        "composed": [
+          203827292,
+          206707292,
+          205331042
+        ]
+      }
+    },
+    {
+      "regime": "shift",
+      "seed": 32,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "bounded": {
+          "probe_rows": 95,
+          "probe_rounds": 42,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 81793,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 116592,
+          "mitm_terms": 69330,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 12420
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 59520,
+          "mitm_terms": 81793,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2820
+        }
+      },
+      "orders": [
+        [
+          "bounded",
+          "integer_dense",
+          "composed",
+          "dense",
+          "history"
+        ],
+        [
+          "dense",
+          "bounded",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "composed",
+          "bounded",
+          "dense",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6545209,
+        "integer_dense": 2441834,
+        "bounded": 93379209,
+        "history": 135359667,
+        "composed": 172419500
+      },
+      "raw": {
+        "dense": [
+          6545209,
+          6658583,
+          6455708
+        ],
+        "integer_dense": [
+          2393750,
+          2603541,
+          2441834
+        ],
+        "bounded": [
+          93379209,
+          94926875,
+          91586292
+        ],
+        "history": [
+          135495667,
+          135359667,
+          134444584
+        ],
+        "composed": [
+          171005333,
+          172419500,
+          172868833
+        ]
+      }
+    },
+    {
+      "regime": "unrelated",
+      "seed": 29,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 102,
+          "probe_rounds": 49,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 88440,
+          "mitm_terms": 85303,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 3240
+        },
+        "bounded": {
+          "probe_rows": 97,
+          "probe_rounds": 44,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 85303,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 102,
+          "probe_rounds": 49,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 170760,
+          "mitm_terms": 85303,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 11580
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense",
+          "composed"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "composed",
+          "history",
+          "bounded"
+        ],
+        [
+          "dense",
+          "composed",
+          "integer_dense",
+          "bounded",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6487000,
+        "integer_dense": 2472417,
+        "bounded": 99565167,
+        "history": 160315125,
+        "composed": 227015916
+      },
+      "raw": {
+        "dense": [
+          6794334,
+          6415209,
+          6487000
+        ],
+        "integer_dense": [
+          2568250,
+          2460000,
+          2472417
+        ],
+        "bounded": [
+          99565167,
+          100400833,
+          98237459
+        ],
+        "history": [
+          160931583,
+          160315125,
+          159791667
+        ],
+        "composed": [
+          227910000,
+          227015916,
+          226596584
+        ]
+      }
+    },
+    {
+      "regime": "unrelated",
+      "seed": 30,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "bounded": {
+          "probe_rows": 93,
+          "probe_rounds": 40,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 76750,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 160328,
+          "mitm_terms": 76750,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 13560
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 66360,
+          "mitm_terms": 76750,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2700
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "dense",
+          "bounded",
+          "composed",
+          "history"
+        ],
+        [
+          "composed",
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense"
+        ],
+        [
+          "integer_dense",
+          "history",
+          "composed",
+          "dense",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6556750,
+        "integer_dense": 2444041,
+        "bounded": 86137125,
+        "history": 133277625,
+        "composed": 208063791
+      },
+      "raw": {
+        "dense": [
+          6760750,
+          6556750,
+          6490250
+        ],
+        "integer_dense": [
+          2455541,
+          2444041,
+          2374917
+        ],
+        "bounded": [
+          86137125,
+          86265667,
+          84878833
+        ],
+        "history": [
+          131856375,
+          134912333,
+          133277625
+        ],
+        "composed": [
+          206398875,
+          208063791,
+          208782583
+        ]
+      }
+    },
+    {
+      "regime": "unrelated",
+      "seed": 31,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "history": {
+          "probe_rows": 101,
+          "probe_rounds": 48,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 71572,
+          "mitm_terms": 82624,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2880
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 101,
+          "probe_rounds": 48,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 145158,
+          "mitm_terms": 82624,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 11940
+        },
+        "bounded": {
+          "probe_rows": 96,
+          "probe_rounds": 43,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 82624,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        }
+      },
+      "orders": [
+        [
+          "history",
+          "dense",
+          "composed",
+          "bounded",
+          "integer_dense"
+        ],
+        [
+          "bounded",
+          "dense",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "history",
+          "composed",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6481875,
+        "integer_dense": 2408083,
+        "bounded": 93678125,
+        "history": 144492042,
+        "composed": 205703041
+      },
+      "raw": {
+        "dense": [
+          6476375,
+          6502209,
+          6481875
+        ],
+        "integer_dense": [
+          2488250,
+          2408083,
+          2352542
+        ],
+        "bounded": [
+          93444833,
+          93678125,
+          95203209
+        ],
+        "history": [
+          145449166,
+          144492042,
+          143109208
+        ],
+        "composed": [
+          205703041,
+          206372959,
+          202948500
+        ]
+      }
+    },
+    {
+      "regime": "unrelated",
+      "seed": 32,
+      "held": 18,
+      "rows": 192,
+      "answers": 18,
+      "costs": {
+        "bounded": {
+          "probe_rows": 94,
+          "probe_rounds": 41,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 79675,
+          "fits": 6,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 134454,
+          "mitm_terms": 79675,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 11910
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 100,
+          "probe_rounds": 47,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 43784,
+          "mitm_terms": 79675,
+          "fits": 6,
+          "catalog_updates": 22,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 1710
+        }
+      },
+      "orders": [
+        [
+          "bounded",
+          "integer_dense",
+          "composed",
+          "dense",
+          "history"
+        ],
+        [
+          "dense",
+          "bounded",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "composed",
+          "bounded",
+          "dense",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6661750,
+        "integer_dense": 2418000,
+        "bounded": 90138916,
+        "history": 124743541,
+        "composed": 192143875
+      },
+      "raw": {
+        "dense": [
+          6596459,
+          6661750,
+          6816958
+        ],
+        "integer_dense": [
+          2449959,
+          2418000,
+          2257625
+        ],
+        "bounded": [
+          91389791,
+          89133458,
+          90138916
+        ],
+        "history": [
+          127675875,
+          122619875,
+          124743541
+        ],
+        "composed": [
+          192018625,
+          192143875,
+          192841625
+        ]
+      }
+    },
+    {
+      "regime": "broken",
+      "seed": 29,
+      "held": 18,
+      "rows": 192,
+      "answers": 6,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 132,
+          "probe_rounds": 59,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 41526,
+          "mitm_terms": 86606,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2100
+        },
+        "bounded": {
+          "probe_rows": 131,
+          "probe_rounds": 55,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 86606,
+          "fits": 16,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 129,
+          "probe_rounds": 53,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 184896,
+          "mitm_terms": 75161,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 14460
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense",
+          "composed"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "composed",
+          "history",
+          "bounded"
+        ],
+        [
+          "dense",
+          "composed",
+          "integer_dense",
+          "bounded",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6679833,
+        "integer_dense": 2494750,
+        "bounded": 102357958,
+        "history": 126471125,
+        "composed": 213672875
+      },
+      "raw": {
+        "dense": [
+          6679833,
+          6228958,
+          6681292
+        ],
+        "integer_dense": [
+          2443583,
+          2494750,
+          2617083
+        ],
+        "bounded": [
+          102357958,
+          101261083,
+          103237125
+        ],
+        "history": [
+          129804166,
+          124506375,
+          126471125
+        ],
+        "composed": [
+          213995000,
+          213672875,
+          210047667
+        ]
+      }
+    },
+    {
+      "regime": "broken",
+      "seed": 30,
+      "held": 18,
+      "rows": 192,
+      "answers": 6,
+      "costs": {
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "bounded": {
+          "probe_rows": 127,
+          "probe_rounds": 51,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 76930,
+          "fits": 16,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 127,
+          "probe_rounds": 52,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 188106,
+          "mitm_terms": 68944,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 3,
+          "composed_hits": 3,
+          "peak_candidates": 13020
+        },
+        "history": {
+          "probe_rows": 130,
+          "probe_rounds": 57,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 60600,
+          "mitm_terms": 76930,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2340
+        }
+      },
+      "orders": [
+        [
+          "integer_dense",
+          "dense",
+          "bounded",
+          "composed",
+          "history"
+        ],
+        [
+          "composed",
+          "integer_dense",
+          "history",
+          "bounded",
+          "dense"
+        ],
+        [
+          "integer_dense",
+          "history",
+          "composed",
+          "dense",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6569542,
+        "integer_dense": 2391708,
+        "bounded": 86819834,
+        "history": 124380458,
+        "composed": 203632125
+      },
+      "raw": {
+        "dense": [
+          6569542,
+          6486042,
+          6632375
+        ],
+        "integer_dense": [
+          2391708,
+          2425834,
+          2322000
+        ],
+        "bounded": [
+          87351041,
+          86819834,
+          86581250
+        ],
+        "history": [
+          124244417,
+          124380458,
+          129065541
+        ],
+        "composed": [
+          203105542,
+          204081000,
+          203632125
+        ]
+      }
+    },
+    {
+      "regime": "broken",
+      "seed": 31,
+      "held": 18,
+      "rows": 192,
+      "answers": 6,
+      "costs": {
+        "history": {
+          "probe_rows": 131,
+          "probe_rounds": 58,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 53520,
+          "mitm_terms": 86843,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2400
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 126,
+          "probe_rounds": 51,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 217086,
+          "mitm_terms": 63028,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 5,
+          "composed_hits": 5,
+          "peak_candidates": 14820
+        },
+        "bounded": {
+          "probe_rows": 131,
+          "probe_rounds": 55,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 86843,
+          "fits": 16,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        }
+      },
+      "orders": [
+        [
+          "history",
+          "dense",
+          "composed",
+          "bounded",
+          "integer_dense"
+        ],
+        [
+          "bounded",
+          "dense",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "dense",
+          "history",
+          "composed",
+          "bounded"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6534583,
+        "integer_dense": 2524041,
+        "bounded": 100224083,
+        "history": 133345792,
+        "composed": 220116458
+      },
+      "raw": {
+        "dense": [
+          6534583,
+          6671209,
+          6317833
+        ],
+        "integer_dense": [
+          2524041,
+          2552875,
+          2496334
+        ],
+        "bounded": [
+          100224083,
+          100852500,
+          99668708
+        ],
+        "history": [
+          132686125,
+          133345792,
+          134236917
+        ],
+        "composed": [
+          220116458,
+          220334792,
+          216705083
+        ]
+      }
+    },
+    {
+      "regime": "broken",
+      "seed": 32,
+      "held": 18,
+      "rows": 192,
+      "answers": 6,
+      "costs": {
+        "bounded": {
+          "probe_rows": 127,
+          "probe_rounds": 51,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 78755,
+          "fits": 16,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "integer_dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "composed": {
+          "probe_rows": 126,
+          "probe_rounds": 51,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 191994,
+          "mitm_terms": 64053,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 4,
+          "composed_hits": 4,
+          "peak_candidates": 12420
+        },
+        "dense": {
+          "probe_rows": 160,
+          "probe_rounds": 25,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 0,
+          "mitm_terms": 0,
+          "fits": 25,
+          "catalog_updates": 0,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 0
+        },
+        "history": {
+          "probe_rows": 130,
+          "probe_rounds": 57,
+          "verify_passes": 22,
+          "verify_rows": 4224,
+          "orbit_tests": 42360,
+          "mitm_terms": 78755,
+          "fits": 16,
+          "catalog_updates": 10,
+          "hits": 0,
+          "composed_hits": 0,
+          "peak_candidates": 2040
+        }
+      },
+      "orders": [
+        [
+          "bounded",
+          "integer_dense",
+          "composed",
+          "dense",
+          "history"
+        ],
+        [
+          "dense",
+          "bounded",
+          "history",
+          "composed",
+          "integer_dense"
+        ],
+        [
+          "integer_dense",
+          "composed",
+          "bounded",
+          "dense",
+          "history"
+        ]
+      ],
+      "medians_ns": {
+        "dense": 6516583,
+        "integer_dense": 2385250,
+        "bounded": 89730708,
+        "history": 114161958,
+        "composed": 201261291
+      },
+      "raw": {
+        "dense": [
+          6527083,
+          6516583,
+          6491833
+        ],
+        "integer_dense": [
+          2385250,
+          2484000,
+          2306291
+        ],
+        "bounded": [
+          89730708,
+          88003583,
+          90063583
+        ],
+        "history": [
+          114161958,
+          113908834,
+          116381000
+        ],
+        "composed": [
+          201885000,
+          201261291,
+          200141459
+        ]
+      }
+    }
+  ]
+}
