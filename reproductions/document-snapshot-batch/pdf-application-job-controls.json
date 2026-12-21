@@ -1,0 +1,11 @@
+{
+  "coldFallback": true,
+  "editDuringWorker": true,
+  "exactOrderAndCounts": true,
+  "framedDocuments": 260,
+  "inlineDocuments": 20,
+  "ocrEpochBeforeCache": true,
+  "pagesPerDocument": 3,
+  "revokeDuringWorker": true,
+  "stopDuringWorker": true
+}

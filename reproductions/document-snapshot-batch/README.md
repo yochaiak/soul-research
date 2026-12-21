@@ -32,6 +32,8 @@ The active-job candidate connects those credits to ordinary native cancellation 
 
 Two packaged WKWebView launches verify actual worksheet IPC and journal resume. A separate warm-index PDF proof preserves ordered citations and checks the cold-index fallback and authority fences. [Packaged worksheet qualification](worksheet-webview.md) · [Warm PDF frequency groups](warm-pdf-frequency.md) · [Paired PDF measurements](warm-pdf-frequency-pairs.json)
 
+A Desktop application job now batches explicit PDF frequency clauses on a complete authorized warm snapshot. The candidate uses the original scalar receipts and a typed fallback to ordinary queries. [Application job timings and controls](pdf-application-job.md)
+
 ## Replay
 
 Use macOS, Python 3.11 and the currently installed worker dependencies. The runner generates a new fixture under your chosen private work directory. It uses the passed Desktop source, runs each child with network access denied and publishes only aggregate timings.
