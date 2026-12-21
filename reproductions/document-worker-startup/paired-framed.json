@@ -1,0 +1,293 @@
+{
+  "documents": 17388,
+  "pairs": [
+    {
+      "candidate": {
+        "fresh": {
+          "request_ms": 74.437958,
+          "manifest_ms": 84.488833,
+          "query_ms": 123.625541,
+          "elapsed_ms": 229.545791,
+          "worker_ms": 176,
+          "peak_bytes": 47251456,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 49.233959,
+          "worker_ms": 0,
+          "peak_bytes": 24707072,
+          "manifest_received": false
+        }
+      },
+      "baseline": {
+        "fresh": {
+          "request_ms": 104.558916,
+          "manifest_ms": 115.095375,
+          "query_ms": 129.640833,
+          "elapsed_ms": 205.762916,
+          "worker_ms": 157,
+          "peak_bytes": 51970048,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 68.615542,
+          "worker_ms": 0,
+          "peak_bytes": 31981568,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "baseline": {
+        "fresh": {
+          "request_ms": 63.206208,
+          "manifest_ms": 73.676417,
+          "query_ms": 87.940083,
+          "elapsed_ms": 113.092083,
+          "worker_ms": 66,
+          "peak_bytes": 51986432,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 71.767208,
+          "worker_ms": 0,
+          "peak_bytes": 31801344,
+          "manifest_received": false
+        }
+      },
+      "candidate": {
+        "fresh": {
+          "request_ms": 42.051875,
+          "manifest_ms": 52.336083,
+          "query_ms": 78.176416,
+          "elapsed_ms": 101.484291,
+          "worker_ms": 58,
+          "peak_bytes": 46759936,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 46.484666,
+          "worker_ms": 0,
+          "peak_bytes": 25100288,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "candidate": {
+        "fresh": {
+          "request_ms": 41.70075,
+          "manifest_ms": 51.85475,
+          "query_ms": 78.524,
+          "elapsed_ms": 102.930459,
+          "worker_ms": 58,
+          "peak_bytes": 47857664,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 47.07925,
+          "worker_ms": 0,
+          "peak_bytes": 24625152,
+          "manifest_received": false
+        }
+      },
+      "baseline": {
+        "fresh": {
+          "request_ms": 61.0815,
+          "manifest_ms": 71.759542,
+          "query_ms": 85.571833,
+          "elapsed_ms": 111.358833,
+          "worker_ms": 67,
+          "peak_bytes": 51642368,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 66.847083,
+          "worker_ms": 0,
+          "peak_bytes": 31752192,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "baseline": {
+        "fresh": {
+          "request_ms": 59.86625,
+          "manifest_ms": 70.239,
+          "query_ms": 84.110958,
+          "elapsed_ms": 110.297625,
+          "worker_ms": 65,
+          "peak_bytes": 51838976,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 68.385625,
+          "worker_ms": 0,
+          "peak_bytes": 31637504,
+          "manifest_received": false
+        }
+      },
+      "candidate": {
+        "fresh": {
+          "request_ms": 42.772709,
+          "manifest_ms": 53.544209,
+          "query_ms": 80.854875,
+          "elapsed_ms": 106.241959,
+          "worker_ms": 61,
+          "peak_bytes": 47529984,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 45.979041,
+          "worker_ms": 0,
+          "peak_bytes": 24707072,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "candidate": {
+        "fresh": {
+          "request_ms": 41.108,
+          "manifest_ms": 52.031334,
+          "query_ms": 79.510417,
+          "elapsed_ms": 103.81325,
+          "worker_ms": 60,
+          "peak_bytes": 47038464,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 46.751459,
+          "worker_ms": 0,
+          "peak_bytes": 24625152,
+          "manifest_received": false
+        }
+      },
+      "baseline": {
+        "fresh": {
+          "request_ms": 61.895292,
+          "manifest_ms": 72.326584,
+          "query_ms": 86.616209,
+          "elapsed_ms": 111.819209,
+          "worker_ms": 67,
+          "peak_bytes": 52232192,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 70.29175,
+          "worker_ms": 0,
+          "peak_bytes": 32112640,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "baseline": {
+        "fresh": {
+          "request_ms": 61.309542,
+          "manifest_ms": 71.815792,
+          "query_ms": 85.551209,
+          "elapsed_ms": 110.599417,
+          "worker_ms": 65,
+          "peak_bytes": 51593216,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 67.0955,
+          "worker_ms": 0,
+          "peak_bytes": 31227904,
+          "manifest_received": false
+        }
+      },
+      "candidate": {
+        "fresh": {
+          "request_ms": 40.926167,
+          "manifest_ms": 51.425417,
+          "query_ms": 76.714334,
+          "elapsed_ms": 100.612209,
+          "worker_ms": 57,
+          "peak_bytes": 47251456,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 46.209,
+          "worker_ms": 0,
+          "peak_bytes": 24969216,
+          "manifest_received": false
+        }
+      }
+    },
+    {
+      "candidate": {
+        "fresh": {
+          "request_ms": 49.127458,
+          "manifest_ms": 59.828458,
+          "query_ms": 86.672958,
+          "elapsed_ms": 111.644458,
+          "worker_ms": 60,
+          "peak_bytes": 47431680,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 50.575459,
+          "worker_ms": 0,
+          "peak_bytes": 25051136,
+          "manifest_received": false
+        }
+      },
+      "baseline": {
+        "fresh": {
+          "request_ms": 62.85175,
+          "manifest_ms": 73.391792,
+          "query_ms": 87.724292,
+          "elapsed_ms": 112.975667,
+          "worker_ms": 68,
+          "peak_bytes": 52133888,
+          "manifest_received": true
+        },
+        "warm": {
+          "elapsed_ms": 66.746208,
+          "worker_ms": 0,
+          "peak_bytes": 31621120,
+          "manifest_received": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "fresh": {
+      "baseline": {
+        "request_ms": 61.895292,
+        "manifest_ms": 72.326584,
+        "query_ms": 86.616209,
+        "elapsed_ms": 111.819209,
+        "worker_ms": 67,
+        "peak_bytes": 51970048,
+        "manifest_received": true
+      },
+      "candidate": {
+        "request_ms": 42.051875,
+        "manifest_ms": 52.336083,
+        "query_ms": 79.510417,
+        "elapsed_ms": 103.81325,
+        "worker_ms": 60,
+        "peak_bytes": 47251456,
+        "manifest_received": true
+      }
+    },
+    "warm": {
+      "baseline": {
+        "elapsed_ms": 68.385625,
+        "worker_ms": 0,
+        "peak_bytes": 31752192,
+        "manifest_received": false
+      },
+      "candidate": {
+        "elapsed_ms": 46.751459,
+        "worker_ms": 0,
+        "peak_bytes": 24707072,
+        "manifest_received": false
+      }
+    }
+  }
+}

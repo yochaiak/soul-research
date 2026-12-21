@@ -1,0 +1,486 @@
+{
+  "docs": 2048,
+  "invalid_manifest_refused": true,
+  "paired": [
+    {
+      "case": "single",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 74950917
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 77237125
+      },
+      "trial": 0
+    },
+    {
+      "case": "single",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 78297917
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 82331250
+      },
+      "trial": 1
+    },
+    {
+      "case": "single",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 79555208
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 77811833
+      },
+      "trial": 2
+    },
+    {
+      "case": "single",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 78670500
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 77275084
+      },
+      "trial": 3
+    },
+    {
+      "case": "two",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 84039292
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 1155088,
+        "manifests": 2,
+        "processes": 2,
+        "whole_answer_hits": 0,
+        "worker_ns": 167830292
+      },
+      "trial": 0
+    },
+    {
+      "case": "two",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 82128958
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 1155088,
+        "manifests": 2,
+        "processes": 2,
+        "whole_answer_hits": 0,
+        "worker_ns": 157260625
+      },
+      "trial": 1
+    },
+    {
+      "case": "two",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 95666625
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 1155088,
+        "manifests": 2,
+        "processes": 2,
+        "whole_answer_hits": 0,
+        "worker_ns": 154695875
+      },
+      "trial": 2
+    },
+    {
+      "case": "two",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 81088625
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 1155088,
+        "manifests": 2,
+        "processes": 2,
+        "whole_answer_hits": 0,
+        "worker_ns": 153448291
+      },
+      "trial": 3
+    },
+    {
+      "case": "four",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 88348375
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 2310176,
+        "manifests": 4,
+        "processes": 4,
+        "whole_answer_hits": 0,
+        "worker_ns": 309833166
+      },
+      "trial": 0
+    },
+    {
+      "case": "four",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 90492542
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 2310176,
+        "manifests": 4,
+        "processes": 4,
+        "whole_answer_hits": 0,
+        "worker_ns": 306030750
+      },
+      "trial": 1
+    },
+    {
+      "case": "four",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 88677792
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 2310176,
+        "manifests": 4,
+        "processes": 4,
+        "whole_answer_hits": 0,
+        "worker_ns": 312507292
+      },
+      "trial": 2
+    },
+    {
+      "case": "four",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 97263292
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 2310176,
+        "manifests": 4,
+        "processes": 4,
+        "whole_answer_hits": 0,
+        "worker_ns": 308920792
+      },
+      "trial": 3
+    },
+    {
+      "case": "eight",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 106879583
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 4620352,
+        "manifests": 8,
+        "processes": 8,
+        "whole_answer_hits": 0,
+        "worker_ns": 632287416
+      },
+      "trial": 0
+    },
+    {
+      "case": "eight",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 102233334
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 4620352,
+        "manifests": 8,
+        "processes": 8,
+        "whole_answer_hits": 0,
+        "worker_ns": 612195709
+      },
+      "trial": 1
+    },
+    {
+      "case": "eight",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 113326292
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 4620352,
+        "manifests": 8,
+        "processes": 8,
+        "whole_answer_hits": 0,
+        "worker_ns": 627565125
+      },
+      "trial": 2
+    },
+    {
+      "case": "eight",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 0,
+        "worker_ns": 104785709
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 4620352,
+        "manifests": 8,
+        "processes": 8,
+        "whole_answer_hits": 0,
+        "worker_ns": 632191125
+      },
+      "trial": 3
+    },
+    {
+      "case": "all_hits",
+      "group": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 1,
+        "whole_answer_hits": 7,
+        "worker_ns": 76708958
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 577544,
+        "manifests": 1,
+        "processes": 8,
+        "whole_answer_hits": 7,
+        "worker_ns": 575964125
+      },
+      "trial": 0
+    },
+    {
+      "case": "all_hits",
+      "group": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 1,
+        "whole_answer_hits": 8,
+        "worker_ns": 72269500
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 8,
+        "whole_answer_hits": 8,
+        "worker_ns": 565629875
+      },
+      "trial": 1
+    },
+    {
+      "case": "all_hits",
+      "group": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 1,
+        "whole_answer_hits": 8,
+        "worker_ns": 69608542
+      },
+      "order": [
+        "single",
+        "group"
+      ],
+      "single": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 8,
+        "whole_answer_hits": 8,
+        "worker_ns": 590504708
+      },
+      "trial": 2
+    },
+    {
+      "case": "all_hits",
+      "group": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 1,
+        "whole_answer_hits": 8,
+        "worker_ns": 73332625
+      },
+      "order": [
+        "group",
+        "single"
+      ],
+      "single": {
+        "manifest_bytes": 0,
+        "manifests": 0,
+        "processes": 8,
+        "whole_answer_hits": 8,
+        "worker_ns": 566871875
+      },
+      "trial": 3
+    }
+  ],
+  "python": "3.11.13",
+  "source_receipt_matches": true,
+  "summary": {
+    "all_hits": {
+      "median_ms": {
+        "group": 72.8010625,
+        "single": 571.418
+      },
+      "paired_savings": 0.8714340757510175
+    },
+    "eight": {
+      "median_ms": {
+        "group": 105.832646,
+        "single": 629.878125
+      },
+      "paired_savings": 0.8319845399669978
+    },
+    "four": {
+      "median_ms": {
+        "group": 89.585167,
+        "single": 309.376979
+      },
+      "paired_savings": 0.7095771178950222
+    },
+    "single": {
+      "median_ms": {
+        "group": 78.4842085,
+        "single": 77.5434585
+      },
+      "paired_savings": 0.005771042455567366
+    },
+    "two": {
+      "median_ms": {
+        "group": 83.084125,
+        "single": 155.97825
+      },
+      "paired_savings": 0.4746549463104462
+    }
+  },
+  "superseded_group_refused": true
+}

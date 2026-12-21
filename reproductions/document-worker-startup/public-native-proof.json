@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "qualification": "Offline locked Rust build, followed by the existing headless native grant broker test",
+  "baseline_commit": "1a14673815cd7406cda998599c4629859a8bab37",
+  "candidate_commit": "61fd6daecccc0dbbb43e5ea84a78bbd20a3098e9",
+  "patch_sha256": "2c640c92a606734363ef2c9eac2d05ab447422443e1b29f7e42dfc9aeaa74537",
+  "binary_sha256": "311d31e38288284a8dbf32b503cd130864627b85876ec348cee48af467124e88",
+  "synthetic_text_documents_per_run": 260,
+  "runs": {
+    "two_term": {
+      "fresh": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          130,
+          130
+        ],
+        "histogram": [
+          65,
+          130,
+          65
+        ],
+        "indexed_files": 260,
+        "ordered_witness_ordinals": [
+          0,
+          0
+        ]
+      },
+      "cache_hit": {
+        "cached": true,
+        "manifest_read": false,
+        "counts": [
+          130,
+          130
+        ],
+        "histogram": [
+          65,
+          130,
+          65
+        ],
+        "indexed_files": 0,
+        "ordered_witness_ordinals": [
+          0,
+          0
+        ]
+      },
+      "reordered": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          130,
+          130
+        ],
+        "histogram": [
+          65,
+          130,
+          65
+        ],
+        "indexed_files": 0,
+        "ordered_witness_ordinals": [
+          0,
+          0
+        ]
+      },
+      "stale_version": {
+        "error": "data_changed"
+      },
+      "revocation": {
+        "post_revoke_list": "expired"
+      },
+      "fresh_replacement": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          130,
+          129
+        ],
+        "histogram": [
+          65,
+          131,
+          64
+        ],
+        "indexed_files": 260,
+        "ordered_witness_ordinals": [
+          4,
+          4
+        ]
+      }
+    },
+    "three_term_with_ordered_ties": {
+      "fresh": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          156,
+          104,
+          104
+        ],
+        "histogram": [
+          52,
+          52,
+          156,
+          0
+        ],
+        "indexed_files": 260,
+        "ordered_witness_ordinals": [
+          0,
+          0,
+          1
+        ]
+      },
+      "cache_hit": {
+        "cached": true,
+        "manifest_read": false,
+        "counts": [
+          156,
+          104,
+          104
+        ],
+        "histogram": [
+          52,
+          52,
+          156,
+          0
+        ],
+        "indexed_files": 0,
+        "ordered_witness_ordinals": [
+          0,
+          0,
+          1
+        ]
+      },
+      "reordered": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          104,
+          104,
+          156
+        ],
+        "histogram": [
+          52,
+          52,
+          156,
+          0
+        ],
+        "indexed_files": 0,
+        "ordered_witness_ordinals": [
+          1,
+          2,
+          1
+        ]
+      },
+      "stale_version": {
+        "error": "data_changed"
+      },
+      "revocation": {
+        "post_revoke_list": "expired"
+      },
+      "fresh_replacement": {
+        "cached": false,
+        "manifest_read": true,
+        "counts": [
+          156,
+          103,
+          104
+        ],
+        "histogram": [
+          52,
+          53,
+          155,
+          0
+        ],
+        "indexed_files": 260,
+        "ordered_witness_ordinals": [
+          1,
+          5,
+          1
+        ]
+      }
+    }
+  },
+  "timing_scope": "Correctness verification. No paired native broker timing claim."
+}
