@@ -22,6 +22,8 @@ The measured interval is the time until every answer in the group is available. 
 
 The 512-document replay was also paired with the [lazy-import candidate](../document-worker-startup/README.md) on both arms. The grouped worker still reduces time to all results by 49.7%, 74.1% and 85.5% for two, four and eight fresh independent plans. Each arm uses the faster startup path and retains the live validation and evidence work. [Faster-startup control](paired-512-lazy.json)
 
+An instrumented Desktop test now measures the corresponding approval and source checks around the native path. All 90 paired groups return the same complete receipts and citations as serial native queries. [Native follow-up and timing pairs](native.md) · [Existing workbook and inventory controls](stock-controls.md) · [Scheduling an already-ready group](../closed-group-scheduling/)
+
 ## Replay
 
 Use macOS, Python 3.11 and the currently installed worker dependencies. The runner generates a new fixture under your chosen private work directory. It uses the passed Desktop source, runs each child with network access denied and publishes only aggregate timings.

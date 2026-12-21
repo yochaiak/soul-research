@@ -1,0 +1,86 @@
+{
+  "documents": 17948,
+  "formats": {
+    "pdf": 17948
+  },
+  "binary_sha256": "311d31e38288284a8dbf32b503cd130864627b85876ec348cee48af467124e88",
+  "all_runs": [
+    {
+      "inventory_native_ms": 996,
+      "list_native_ms": 492,
+      "inventory_roundtrip_ms": 996.905,
+      "list_roundtrip_ms": 492.452,
+      "total_roundtrip_ms": 1489.357
+    },
+    {
+      "inventory_native_ms": 959,
+      "list_native_ms": 496,
+      "inventory_roundtrip_ms": 959.875,
+      "list_roundtrip_ms": 496.631,
+      "total_roundtrip_ms": 1456.506
+    },
+    {
+      "inventory_native_ms": 999,
+      "list_native_ms": 507,
+      "inventory_roundtrip_ms": 999.239,
+      "list_roundtrip_ms": 507.955,
+      "total_roundtrip_ms": 1507.194
+    },
+    {
+      "inventory_native_ms": 1004,
+      "list_native_ms": 485,
+      "inventory_roundtrip_ms": 1004.634,
+      "list_roundtrip_ms": 485.163,
+      "total_roundtrip_ms": 1489.797
+    },
+    {
+      "inventory_native_ms": 984,
+      "list_native_ms": 495,
+      "inventory_roundtrip_ms": 984.883,
+      "list_roundtrip_ms": 495.567,
+      "total_roundtrip_ms": 1480.45
+    },
+    {
+      "inventory_native_ms": 1027,
+      "list_native_ms": 491,
+      "inventory_roundtrip_ms": 1027.405,
+      "list_roundtrip_ms": 491.924,
+      "total_roundtrip_ms": 1519.329
+    },
+    {
+      "inventory_native_ms": 1031,
+      "list_native_ms": 507,
+      "inventory_roundtrip_ms": 1031.364,
+      "list_roundtrip_ms": 507.172,
+      "total_roundtrip_ms": 1538.536
+    },
+    {
+      "inventory_native_ms": 970,
+      "list_native_ms": 477,
+      "inventory_roundtrip_ms": 970.392,
+      "list_roundtrip_ms": 477.691,
+      "total_roundtrip_ms": 1448.083
+    },
+    {
+      "inventory_native_ms": 966,
+      "list_native_ms": 546,
+      "inventory_roundtrip_ms": 966.769,
+      "list_roundtrip_ms": 546.182,
+      "total_roundtrip_ms": 1512.951
+    }
+  ],
+  "median_all_runs": {
+    "inventory_native_ms": 996,
+    "list_native_ms": 495,
+    "inventory_roundtrip_ms": 996.905,
+    "list_roundtrip_ms": 495.567,
+    "total_roundtrip_ms": 1489.797
+  },
+  "median_after_first": {
+    "inventory_native_ms": 991.5,
+    "list_native_ms": 495.5,
+    "inventory_roundtrip_ms": 992.061,
+    "list_roundtrip_ms": 496.099,
+    "total_roundtrip_ms": 1498.4955
+  }
+}

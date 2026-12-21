@@ -1,0 +1,30 @@
+# Exact scheduling for requests that are already ready
+
+This replay studies a single worker handling independent requests under one approved, fixed source snapshot. All requests are available before scheduling. A group has a fixed startup cost and an additive cost per request. The worker publishes the answers to a group together, subject to the group's size limit. The [earlier worker replay](../document-snapshot-batch/) provides the setting. This scheduler uses synthetic durations and deadlines.
+
+Run `python3 -B replay.py` offline with Python 3.11 or later and its standard library. Output contains all policy summaries and the exactness checks. `result.json` records one run. Tick totals reproduce exactly. Local Python timings depend on the host. A tick is a simulation unit.
+
+## The sufficient state
+
+Let `s` be the per-group setup bound and `u[i]` the processing bound for request `i`. After a delivered subset `S` and `b` groups, the upper bound on elapsed service time is `b*s + sum(u[i] for i in S)`. Adding a group checks that its new completion bound meets the earliest deadline anywhere in that group.
+
+At the same `S`, a prefix with fewer starts finishes no later because `s >= 0`. Any feasible remaining groups after a slower prefix are therefore available after the faster prefix, which will still finish with fewer starts. If two prefixes use the same number of starts, their bounded and predicted elapsed times are identical for any given continuation. Keep the prefix with the smaller accrued predicted sum of completion times. This gives one optimal state per subset for the lexicographic objective of fewest launches, then least predicted total completion. The implementation enumerates subsets and their possible next groups, using worst-case `O(3^n)` group transitions and `O(2^n)` state. The replay caps groups at three requests and schedules at most eight pending requests.
+
+An independent enumerator checks 160 fixtures by trying permutations and every allowable set of group boundaries. It includes setup costs of zero, singleton capacities, and infeasible cases. With processing bounds `[10, 5, 3, 15, 3]`, deadlines `[59, 99, 71, 26, 71]`, setup eight and capacity three, two groups suffice. The groups `[3, 4]` and `[0, 1, 2]` finish at ticks 26 and 52. Contiguous earliest-deadline groups need three starts. Request 3 must be first and its deadline leaves no time for request 0, the next request by deadline. Four requests then remain. Swapping the two tied deadlines has no effect. In production, certifying a deadline would require a valid service envelope covering dispatch, verification and publication overhead as well. The replay explicitly checks that an execution outside its envelope can miss a deadline.
+
+If every request has the same service bound, sorting by deadline preserves feasibility for any fixed sequence of group sizes. If an earlier deadline is assigned a later completion, swapping two such requests is safe because the later completion already meets the earlier deadline. This reduces the minimum-start problem to a dynamic program over prefixes in deadline order. After sorting, it takes `O(n*k)` transitions for a group size limit of `k`. A separate 240-case randomized comparison matches the unrestricted solver on feasibility and worker starts. Predicted completion time can still benefit from noncontiguous schedules when actual durations differ.
+
+## Learning from completed work
+
+Four seeded streams each contain 160 previous completed observations and 400 held workloads of four to eight requests. The selector chooses among global statistics, size, opaque tag and size/tag interaction, based on rolling prediction error measured before each update. Only completed durations from prior requests are available at decision time. The four streams contain a stable size relationship, a primarily tag-dependent relationship, an opaque tag recoding with stable size, and a reversal of the size relationship. All projections, features and the update rule are supplied.
+
+Controls use the same exact search with global, size-only, tag-only and interaction estimates, conventional exponentially weighted size and interaction controls, an upper-envelope ranking, and an oracle that sees the realized duration for ranking while still checking the supplied upper bound. Contiguous earliest-deadline grouping is a separate exact search over a smaller set of schedules. All arms serve the same requests. When no compliant schedule is found, the replay records the workload as uncertified and measures the sequential fallback separately. Fallback can miss deadlines. The oracle's role is to bound better ranking under the same safety envelope.
+
+| Regime | Feasible within envelope | Deadline order | Learned selection | Best conventional learned ranking | Oracle |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Stable | 214 of 400 | 594,498 | 587,335 | 587,335 | 587,218 |
+| Tag-dependent | 220 of 400 | 607,037 | 600,821 | 600,821 | 600,707 |
+| Recoded tags | 221 of 400 | 576,721 | 570,393 | 570,390 | 570,267 |
+| Reversed size relationship | 206 of 400 | 620,405 | 614,157 | 613,744 | 613,598 |
+
+The measured scores sum realized completion ticks across all requests, including the common sequential fallback. Every certified group meets its deadlines by construction and on replay. All methods have the same worker-start count in these four streams because their service envelope is uniform. Learned selection saves about 1.0%–1.2% of completion ticks against deadline order and loses its advantage against the strongest equally informed ranking. The prefix optimizer takes about 3 µs per workload on this Mac, while the unrestricted solver with learned selection takes about 189–210 µs for search plus 13–14 µs for statistics and prediction. Timing units are separate from simulated ticks. There is no measured application speedup from the learned scheduler. [Recorded measurements](result.json) · [Independent WEAK transfer study](weak-transfer.md)
