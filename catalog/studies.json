@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 30,
+  "latest_cycle": 31,
   "record": [
     {
       "cycle": 11,
@@ -446,6 +446,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "daa75849943cff57d8fcdd4b931963fb338b5c3769a207b8283d422f19fe069d"
+    },
+    {
+      "cycle": 31,
+      "source": "catalog/cycle31.json",
+      "page": "cycle-31.html",
+      "question": "Can a changing material predict what comes next?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "fa107a9df3de3e952c400bb61a8733e28e9df0dee5470b361c187a50cbd5e51b"
     }
   ]
 }

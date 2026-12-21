@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 30 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 31 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 31 · Can a changing material predict what comes next? | Outside the portable API | [Recorded comparison](../cycle-31.html) · [Data](../catalog/cycle31.json) | No product claim |
 | Cycle 30 · When is a shortcut worth keeping? | Outside the portable API | [Recorded comparison](../cycle-30.html) · [Data](../catalog/cycle30.json) | No product claim |
 | Cycle 29 · When does a shorter calculation take longer? | Outside the portable API | [Recorded comparison](../cycle-29.html) · [Data](../catalog/cycle29.json) | No product claim |
 | Cycle 28 · Can an old proof survive a change in the equation? | Outside the portable API | [Recorded comparison](../cycle-28.html) · [Data](../catalog/cycle28.json) | No product claim |
@@ -41,6 +42,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 31
+
+**[Can a changing material predict what comes next?](../cycle-31.html)** In the eight-grain model, a matching past led to more correct predictions than a mismatched past in both groups. Blocking exchanges between reservoirs worked about as well. The test did not establish that the changing connections improved prediction.
+
+In the first group, the material got 323 of 768 late predictions right with a matching past and 270 with the other history. Separate reservoirs got 319 right. Ordinary transition counts got 342.
+
+Every configuration missed some of its eleven tests. Changing only the connections did not establish a causal benefit. In the four-grain model, a new contact overwrote the opening’s previous state before that state could affect the tested action.
+
+This was a simulation. A work unit counts prescribed events. It does not measure heat, energy or the behavior of a physical device.
+
+A separate planning check cut CPU time from 2.183 to 1.302 ms on a larger disclosed case by counting candidate steps and building only the chosen plan. This measured planning on existing inputs. The calculation itself was not rerun.
 
 ## Cycle 30
 
