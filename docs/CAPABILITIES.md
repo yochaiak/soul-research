@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 28 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 29 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 29 · When does a shorter calculation take longer? | Outside the portable API | [Recorded comparison](../cycle-29.html) · [Data](../catalog/cycle29.json) | No product claim |
 | Cycle 28 · Can an old proof survive a change in the equation? | Outside the portable API | [Recorded comparison](../cycle-28.html) · [Data](../catalog/cycle28.json) | No product claim |
 | Cycle 27 · Can an old assignment help solve a new one? | Outside the portable API | [Recorded comparison](../cycle-27.html) · [Data](../catalog/cycle27.json) | No product claim |
 | Cycle 26 · If a machine remembers, does it work less? | Outside the portable API | [Recorded comparison](../cycle-26.html) · [Data](../catalog/cycle26.json) | No product claim |
@@ -39,6 +40,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 29
+
+**[When does a shorter calculation take longer?](../cycle-29.html)** Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.
+
+For four inputs, an earlier recipe cut the partial batch from 751 steps to 633. Across the whole workload the reuse procedure took 14.779 ms of CPU. The fastest conventional comparison took 1.366 ms. The two comparisons use different baselines.
+
+Neither arithmetic profile advanced to a fresh numerical cohort. The separate local study missed its full criteria in all four panels. Timing and modeled work are different measurements. No hardware energy was measured.
+
+Matching prior experience changed later combinations. In the recorded example the advantage over a swapped history reversed in the second group. Direct application cost less in both.
+
+In the separate software comparison, direct application took 59.087 and 60.216 ms of CPU. An ordinary priority queue implementing the local rule took 268.108 and 271.335 ms. The released software is unchanged.
 
 ## Cycle 28
 

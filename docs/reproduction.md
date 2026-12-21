@@ -2,7 +2,7 @@
 
 Work from the Research root. Use Python 3.11 or later on Unix for the panel tools. The native studies used CPython 3.14.6 on arm64 macOS. Preserve recorded files, original line endings and Python assertions. The checks use the standard library.
 
-**Studies through Cycle 28** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 29** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 ## Choose your source
 
@@ -11,6 +11,14 @@ For the current studies, [download the Research main branch](https://github.com/
 The [signed v0.1.0 source](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) preserves the earlier studies through Cycle 14. Its checker predates the Cycle 19 option. If the command below reports an unknown option, check which copy you opened. Keep the release unchanged in its own folder.
 
 ## Inspect the later research record
+
+In [Cycle 29](../cycle-29.html#walkthrough), compare the number of operations with the time for the whole run. Check which conventional method provides the comparison for each measurement. The [selected measurements](../catalog/cycle29.json) separate the calculation profiles from [local composition](../cycle-29.html#controls). Use the current Research source checkout.
+
+~~~sh
+python3.11 -B tools/check_catalog.py --explain-29
+~~~
+
+The check uses recorded measurements. The original test systems and grading programs remain private.
 
 In [Cycle 28](../cycle-28.html#walkthrough), follow a root as its interval changes. Compare the total cost with the fastest conventional solver given the same prior outputs. The [selected measurements](../catalog/cycle28.json) separate the polynomial tasks from [signed-digit arithmetic](../cycle-28.html#controls). Use the current Research source checkout.
 

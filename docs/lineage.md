@@ -1,6 +1,6 @@
 # From the earlier experiments to the panel studies
 
-**Studies through Cycle 28** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
+**Studies through Cycle 29** · [Cycle 15](../cycle-15.html) · [Cycle 16](../cycle-16.html) · [Cycle 17](../cycle-17.html) · [Cycle 18](../cycle-18.html) · [Cycle 19](../cycle-19.html) · [Cycle 20](../cycle-20.html) · [Cycle 21](../cycle-21.html) · [Cycle 22](../cycle-22.html) · [Cycle 23](../cycle-23.html) · [Cycle 24](../cycle-24.html) · [Cycle 25](../cycle-25.html) · [Cycle 26](../cycle-26.html) · [Cycle 27](../cycle-27.html) · [Cycle 28](../cycle-28.html) · [Cycle 29](../cycle-29.html) · [Earlier studies](earlier.md) · [Website editions](site-record.md)
 
 The newer studies move from a learned investment decision to incidental proof, composition and discovery inside other work. The [study index](../catalog/studies.json) preserves the first 17 entries and adds a separate list of report editions from Cycle 11. Each panel has its own denominator.
 
@@ -132,3 +132,11 @@ The public checker compares recorded costs and counts. The original inputs and f
 In the 12-root example, none of the old answers still worked. Two earlier batches of measurements helped SOUL prove where the new roots lay. A conventional solver with the same information finished faster.
 
 The local checker compares published signs, intervals, counts and timings. The original inputs and grading tools remain private. The team checked its own results independently. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle28.json).
+
+## What does a shorter calculation cost?
+
+[Cycle 29](../cycle-29.html) follows [Cycle 28](../cycle-28.html#walkthrough) by asking how much work it takes to reuse a calculation. The team supplied the arithmetic identity, mapping between inputs, planners and selection rule. Earlier tasks provided recipes for intermediate products. Each new numerical answer was computed afresh. Ordinary algorithms could also reuse that information.
+
+Reusing intermediate steps shortened two calculations. The cost of choosing and assembling those steps left the complete procedure slower than the best conventional method in both profiles.
+
+The local checker compares published counts, costs and the two recorded examples. The underlying traces and grading tools remain private. Both independent checks were internal. External reproduction remains open. [Selected measurements and fingerprints](../catalog/cycle29.json).
