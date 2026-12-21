@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Which request should we check first? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-91">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 91</p>
+    <h1 id="title">Which request should we check first?</h1>
+    <p class="intro-copy">Three authorized tasks can use one exact subtotal. We stop checking when any task confirms demand. If their outcomes are dependent, starting with the most likely request can make the whole check more expensive.</p>
+  </section>
+  <section class="workbench" aria-label="Exact demand check and comparison of orders">
+    <section class="source" aria-labelledby="setup">
+      <h2 id="setup">Choose an order</h2>
+      <fieldset id="controls" disabled>
+        <label for="order">Inspect in this order</label>
+        <select id="order">
+          <option value="012">1 → 2 → 3</option>
+          <option value="021">1 → 3 → 2</option>
+          <option value="102">2 → 1 → 3</option>
+          <option value="120">2 → 3 → 1</option>
+          <option value="201">3 → 1 → 2</option>
+          <option value="210">3 → 2 → 1</option>
+        </select>
+      </fieldset>
+      <p class="hint">Each check costs 1. Task 1 returns in 17 of the 32 equally weighted cases. Tasks 2 and 3 each return in 16. A positive result answers the joint question immediately.</p>
+      <dl class="values">
+        <div><dt>Cases that need the first check</dt><dd>32 of 32</dd></div>
+        <div><dt>Cases that need the second check</dt><dd id="second">15 of 32</dd></div>
+        <div><dt>Cases that need all three checks</dt><dd id="third">7 of 32</dd></div>
+      </dl>
+    </section>
+    <section class="work" aria-labelledby="outcome">
+      <h2 id="outcome">Check the entire plan</h2>
+      <dl class="values costs">
+        <div><dt>Expected checks in this order</dt><dd id="selected-cost">27/16</dd></div>
+        <div><dt>Expected checks in an optimal order</dt><dd>25/16</dd></div>
+      </dl>
+      <p class="result" id="comparison" role="status">Starting with the most likely task costs 1/8 more per case.</p>
+      <p class="hint">The order 2 → 3 → 1 leaves two cases unresolved after two checks. The greedy order 1 → 2 → 3 leaves seven. Both orders reach exactly the same answer in every case.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="scope">
+    <h2 id="scope">What independent reports allow</h2>
+    <p>For independent demands and known check prices, the ordinary cost-per-positive rule puts lower price divided by positive probability first. If the goal is optional upkeep and there is no inspection budget, compare blind actions with the ordered list of checks whose price per positive is below the saving on a confirmed request.</p>
+    <p>Dependence changes the comparison. Every pair of reports can look identical in two three-task models even when the combined demand is 75% in one and 100% in the other. The <a href="../paired-reports/index.html">previous study</a> examines two tasks.</p>
+  </section>
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the orders</h2>
+    <p>The synthetic checks refer to one exactly reusable subtotal and apply the same authorized evidence to every policy. The replay enumerates short-circuit plans and checks the joint-demand bounds.</p>
+    <p>Download the <a href="proof.md" download>proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3.11 -IBS replay.py</code> or use a newer Python release.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

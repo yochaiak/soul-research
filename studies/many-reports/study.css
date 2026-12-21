@@ -1,0 +1,6 @@
+#order { width: 100%; min-height: 2.65rem; margin: .3rem 0 .85rem; padding: .3rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+.values { margin: .55rem 0 0; }
+.values div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; align-items: baseline; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+.values dd { margin: 0; color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums; }
+.costs dd { font-size: 1.27rem; }
+.result { margin: .9rem 0 .65rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }

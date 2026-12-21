@@ -1,0 +1,5 @@
+Independent optional example: order 3 then 1, cold 32/5, blind hold 6, optimal adaptive 109/20.
+Enumerated actual costs of all optional plans in 768 independent cost/rate cases.
+Parity worlds with 3..8 tasks match every proper marginal. For 3 tasks their union rates are 3/4 and 1.
+Sharp three-way intersection bounds equal all feasible completions in 2957 count profiles.
+All-positive-support dependent example: greedy 1→2→3 costs 27/16; optimum 2→3→1 costs 25/16.
