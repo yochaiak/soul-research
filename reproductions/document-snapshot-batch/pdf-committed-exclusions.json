@@ -1,0 +1,62 @@
+{
+  "case": "Fully committed synthetic PDF snapshot with explicit exclusions",
+  "documents": 4,
+  "readable": 1,
+  "exclusions": 3,
+  "complete": false,
+  "freshExactPairs": 2,
+  "cachedExactPairs": 2,
+  "counts": [
+    [
+      1,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "citationCounts": [
+    1,
+    0
+  ],
+  "warnings": [
+    "Skipped entries: 3",
+    "Excluded document (data_empty): 01-blank.pdf",
+    "Excluded document (data_empty): 02-blank.pdf",
+    "Excluded document (data_empty): 03-blank.pdf",
+    "Extracted text only. Image-only content is excluded."
+  ],
+  "afterEdit": {
+    "readable": 2,
+    "counts": [
+      1
+    ],
+    "complete": false
+  },
+  "rendering": {
+    "en": {
+      "ordinarilyPartial": true,
+      "groupedPartial": true,
+      "verifiedReceiptReload": true
+    },
+    "he": {
+      "ordinarilyPartial": true,
+      "groupedPartial": true,
+      "verifiedReceiptReload": true
+    }
+  },
+  "denials": [
+    "cold",
+    "absent snapshot",
+    "wrong snapshot",
+    "duplicate snapshot",
+    "stale OCR epoch",
+    "cached false completeness",
+    "cached missing exclusion warning",
+    "old authorization revision",
+    "broker skipped entry",
+    "query-time revoke",
+    "expired grant",
+    "committed no-text snapshot"
+  ]
+}

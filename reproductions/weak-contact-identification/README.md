@@ -23,8 +23,17 @@ Use Rust and the verified SOULDEX Desktop 0.73.0 source tarball. In a disposable
 
 ```sh
 tar -xzf /path/to/SOULDEX-Desktop-0.73.0-source.tar.gz souldex/vendor/soul-runtime
-cargo run --offline --locked --release --quiet > observed.csv
+cargo run --offline --locked --release --quiet -- --contact-only > observed.csv
 cmp results.csv observed.csv
+cargo run --offline --locked --release --quiet > full-observed.csv
+cmp full-replay-results.csv full-observed.csv
 ```
 
 The output has nine columns. For an `input` line, the middle fields give tested projections, surviving projections, source rows, distinct source pairs, and unseen held rows. A `selected` or `source-fit` line gives the two projection coefficients, projected knots, covered knots and line count, followed by correct and incorrect predictions. The `distinct` and `unseen-coordinate` lines give their denominators in the seventh column. In a `rollout` line, columns five through nine give channel count, fully completed channels, potential pulse steps, correct pulse steps and wrong pulse steps.
+
+
+## Learning the nonlinear event count from aggregate receipts
+
+The original first-contact fit also supports recovery of a latent binary flag for each of its seven inferred intervals. Each source transition supplies one observed total for both contacts. The learner assigns the two contacts to intervals and solves the additive constraints over both binary flags exactly. It uses 4,094 source transitions with 17 distinct ordered interval pairs. Two source transitions fall outside the fitted intervals. Holding only total-one observations leaves two complementary assignments. Introducing a conflicting total eliminates every assignment. The unconstrained first-position and second-position flag tables also each resolve to the same pattern in their unique joint assignment. The flag values and observed interval pairings come from experience. The Boolean-per-interval and additive structures are supplied.
+
+The resulting model predicts the second carrier and advances both residents from its own previous state. On three seeds it completes 754, 749, and 752 of 768 histories with exact agreement on all six receipt fields, including the nonlinear count. It abstains on 49 histories and produces zero wrong accepted steps. The grader checks 36,513 predicted pulse steps, including nonlinear events in every completed history. The positive result covers this WEAK law and these generated valid observations. The previously recorded frozen-fit drift failure still applies. [All-field replay results](full-replay-results.csv)

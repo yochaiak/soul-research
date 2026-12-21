@@ -1,0 +1,44 @@
+{
+  "citationCounts": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "documents": 35,
+  "exactSemanticParity": true,
+  "grouped": true,
+  "indexedPassages": 115,
+  "ocrCitationCounts": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "ordinaryScopeComplete": true,
+  "readable": 35,
+  "recognized": 35,
+  "stockCounts": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "uncachedGroupedReceipts": 4,
+  "uncachedSerialReceipts": 4,
+  "historicalIndexedPassages": 115
+}

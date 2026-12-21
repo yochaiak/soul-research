@@ -1,0 +1,21 @@
+{
+  "pin": "e8e49f9a65abe103cf572e6cd0a813d8b3c6e7ba",
+  "tree": "515451c0135631376e738b7239d4bc7e3e0b1f76",
+  "sameManifestIndependentIndexReplacement": {
+    "semanticFieldsUnchanged": true,
+    "ordinaryMissedOldReceipt": true,
+    "groupMissedOldReceipt": true,
+    "nextWarmGroupReusedNewReceipts": true
+  },
+  "durableWalOnlyChange": {
+    "databaseIdentityUnchanged": true,
+    "walIdentityChanged": true,
+    "ordinaryMissedOldReceipt": true,
+    "groupMissedOldReceipt": true,
+    "nextWarmGroupReusedNewReceipts": true
+  },
+  "legacyBareReceiptRecomputedOnce": true,
+  "indexProofOmittedFromReplies": true,
+  "nativeAuthorityPassed": true,
+  "focusedPythonTestsPassed": 46
+}

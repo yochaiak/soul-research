@@ -96,13 +96,19 @@ struct Model {
 }
 
 impl Model {
-    fn response(&self, input: Point) -> Option<Int> {
+    fn interval_response(&self, input: Point) -> Option<(usize, Int)> {
         let key = project(self.projection, input);
         let index = self.segments.partition_point(|part| part.last.0 < key);
-        self.segments
+        let response = self
+            .segments
             .get(index)
             .filter(|part| part.first.0 <= key)?
-            .value(key)
+            .value(key)?;
+        Some((index, response))
+    }
+
+    fn response(&self, input: Point) -> Option<Int> {
+        Some(self.interval_response(input)?.1)
     }
 }
 
@@ -230,21 +236,24 @@ fn grade_model(name: &str, source: &[Observation], transfer: &[Observation], mod
     );
 }
 
-fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize) {
+fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize, flags: Option<usize>) {
     let mut exact_channels = 0;
     let mut exact_steps = 0;
     let mut wrong_steps = 0;
     for _ in 0..channels {
         let mut grader = Context::default();
         let (mut first, mut second, mut spent, mut supplied) = (0, 0, 0, 0);
+        let mut nonlinear = 0;
         let mut accepted = 0;
         for pulse in word(&mut seed) {
             let drive = Int::from(pulse) * (Context::SCALE / 8);
-            let Some(first_delta) = model.response((drive, first)) else {
+            let Some((first_interval, first_delta)) = model.interval_response((drive, first))
+            else {
                 break;
             };
             let carrier = drive - first_delta;
-            let Some(second_delta) = model.response((carrier, second)) else {
+            let Some((second_interval, second_delta)) = model.interval_response((carrier, second))
+            else {
                 break;
             };
             first += first_delta;
@@ -254,6 +263,10 @@ fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize) {
             let heat = supplied - spent - first.pow(2) - second.pow(2);
             grader.push(pulse).unwrap();
             let expected = grader.readout();
+            let events_match = flags.is_none_or(|flags| {
+                nonlinear += flag(flags, first_interval) + flag(flags, second_interval);
+                nonlinear == expected.nonlinear()
+            });
             if [first, second, spent, supplied, heat]
                 != [
                     expected.first(),
@@ -262,6 +275,7 @@ fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize) {
                     expected.supplied(),
                     expected.heat(),
                 ]
+                || !events_match
             {
                 wrong_steps += 1;
                 break;
@@ -275,6 +289,67 @@ fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize) {
         "{name},rollout,0,0,{channels},{exact_channels},{},{exact_steps},{wrong_steps}",
         channels * STEPS
     );
+}
+
+#[derive(Clone, Copy, Eq, Hash, PartialEq)]
+struct EventConstraint {
+    contacts: [usize; 2],
+    observed: usize,
+}
+
+fn flag(mask: usize, index: usize) -> usize {
+    (mask >> index) & 1
+}
+
+fn event_solutions(intervals: usize, facts: &HashSet<EventConstraint>) -> Vec<usize> {
+    assert!(intervals <= 16);
+    (0..(1usize << intervals))
+        .filter(|&bits| {
+            facts.iter().all(|row| {
+                flag(bits, row.contacts[0]) + flag(bits, row.contacts[1]) == row.observed
+            })
+        })
+        .collect()
+}
+
+fn source_events(
+    model: &Model,
+    mut seed: u64,
+    channels: usize,
+) -> (HashSet<EventConstraint>, usize, usize) {
+    let mut constraints = HashSet::new();
+    let mut covered = 0;
+    let mut rejected = 0;
+    for _ in 0..channels {
+        let mut stock = Context::default();
+        for pulse in word(&mut seed) {
+            let drive = Int::from(pulse) * (Context::SCALE / 8);
+            let first = stock.readout().first();
+            let second = stock.readout().second();
+            let before = stock.readout().nonlinear();
+            stock.push(pulse).unwrap();
+            let after = stock.readout();
+            let Some((first_interval, first_delta)) = model.interval_response((drive, first))
+            else {
+                continue;
+            };
+            let Some((second_interval, second_delta)) =
+                model.interval_response((drive - first_delta, second))
+            else {
+                continue;
+            };
+            if after.first() - first != first_delta || after.second() - second != second_delta {
+                rejected += 1;
+                continue;
+            }
+            constraints.insert(EventConstraint {
+                contacts: [first_interval, second_interval],
+                observed: after.nonlinear() - before,
+            });
+            covered += 1;
+        }
+    }
+    (constraints, covered, rejected)
 }
 
 fn alternate(data: &[Observation]) -> Vec<Observation> {
@@ -315,6 +390,72 @@ fn main() {
     let (models, _) = discover(&source);
     let model = models.first().expect("source-consistent model");
     grade_model("frozen-model-drift", &source, &drift(&transfer), model);
-    grade_rollout("portable-weak-primary-seed", model, HELD_SEED, 768);
-    grade_rollout("portable-weak-second-seed", model, REPLICATION_SEED, 768);
+    grade_rollout("portable-weak-primary-seed", model, HELD_SEED, 768, None);
+    grade_rollout(
+        "portable-weak-second-seed",
+        model,
+        REPLICATION_SEED,
+        768,
+        None,
+    );
+    if std::env::args().skip(1).any(|arg| arg == "--contact-only") {
+        return;
+    }
+    let (facts, covered, rejected) = source_events(model, SOURCE_SEED, 256);
+    let intervals = model.segments.len();
+    let solutions = event_solutions(intervals, &facts);
+    let ambiguous = event_solutions(intervals, &HashSet::new()).len();
+    let odd_facts = facts.iter().copied().filter(|r| r.observed == 1).collect();
+    let separate = facts
+        .iter()
+        .map(|r| EventConstraint {
+            contacts: [r.contacts[0], r.contacts[1] + intervals],
+            observed: r.observed,
+        })
+        .collect();
+    let separate_solutions = event_solutions(2 * intervals, &separate);
+    let mut inconsistent = facts.clone();
+    let contradictory = facts
+        .iter()
+        .filter(|r| r.contacts[0] == r.contacts[1])
+        .min_by_key(|r| r.contacts[0])
+        .expect("source contains a repeated interval");
+    inconsistent.insert(EventConstraint {
+        observed: 1,
+        ..*contradictory
+    });
+    println!("unlabeled-source-events,identification,{intervals},{},{covered},{rejected},{},{ambiguous},{}",
+        facts.len(),solutions.len(),event_solutions(intervals,&inconsistent).len());
+    println!(
+        "unlabeled-source-events,ablations,0,0,{},{},0,0,0",
+        event_solutions(intervals, &odd_facts).len(),
+        separate_solutions.len()
+    );
+    if let [mask] = &separate_solutions[..] {
+        println!("unlabeled-source-events,separate-position-mask,0,0,{mask},0,0,0,0");
+    }
+    if let ([mask], 0) = (&solutions[..], rejected) {
+        println!("unlabeled-source-events,flag-mask,0,0,{mask},0,0,0,0");
+        grade_rollout(
+            "all-fields-primary-seed",
+            model,
+            HELD_SEED,
+            768,
+            Some(*mask),
+        );
+        grade_rollout(
+            "all-fields-second-seed",
+            model,
+            REPLICATION_SEED,
+            768,
+            Some(*mask),
+        );
+        grade_rollout(
+            "all-fields-third-seed",
+            model,
+            0x609f_66d1_7e85_0da3,
+            768,
+            Some(*mask),
+        );
+    }
 }

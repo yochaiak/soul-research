@@ -1,0 +1,187 @@
+{
+  "documents": 4,
+  "ocrDocuments": 2,
+  "exactSerialGroupedSemanticParity": true,
+  "members": [
+    {
+      "terms": [
+        "\"cobalt atlas\"",
+        "\"amber grove\"",
+        "\"magenta valley\""
+      ],
+      "documentCounts": [
+        2,
+        2,
+        0
+      ],
+      "numericRows": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "0"
+        ]
+      ],
+      "citationReferences": [
+        1,
+        2,
+        null
+      ],
+      "citations": [
+        {
+          "fixture": "01-scan.pdf",
+          "page": "page 1",
+          "ocr": true
+        },
+        {
+          "fixture": "01-scan.pdf",
+          "page": "page 2",
+          "ocr": true
+        }
+      ]
+    },
+    {
+      "terms": [
+        "\"silver bridge\"",
+        "\"cobalt atlas\"",
+        "\"quiet harbor\""
+      ],
+      "documentCounts": [
+        2,
+        2,
+        0
+      ],
+      "numericRows": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "0"
+        ]
+      ],
+      "citationReferences": [
+        1,
+        1,
+        null
+      ],
+      "citations": [
+        {
+          "fixture": "03-text.pdf",
+          "page": "page 1",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "terms": [
+        "\"amber grove\"",
+        "\"silver bridge\""
+      ],
+      "documentCounts": [
+        2,
+        2
+      ],
+      "numericRows": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "4"
+        ],
+        [
+          "2",
+          "0"
+        ]
+      ],
+      "citationReferences": [
+        1,
+        2
+      ],
+      "citations": [
+        {
+          "fixture": "01-scan.pdf",
+          "page": "page 2",
+          "ocr": true
+        },
+        {
+          "fixture": "03-text.pdf",
+          "page": "page 1",
+          "ocr": false
+        }
+      ]
+    },
+    {
+      "terms": [
+        "\"quiet harbor\""
+      ],
+      "documentCounts": [
+        0
+      ],
+      "numericRows": [
+        [
+          "0",
+          "4"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "citationReferences": [
+        null
+      ],
+      "citations": []
+    }
+  ],
+  "partial": {
+    "documents": 5,
+    "readable": 4,
+    "counts": [
+      0,
+      2
+    ],
+    "recognized": 2,
+    "complete": false
+  },
+  "renderer": {
+    "en": {
+      "baselineScopeNoticeCount": 0,
+      "candidateScopeNoticeCount": 1,
+      "scopeNotice": "For PDFs with selectable text, the count covers the text layer only. For image-only PDFs, it covers text recovered by OCR."
+    },
+    "he": {
+      "baselineScopeNoticeCount": 0,
+      "candidateScopeNoticeCount": 1,
+      "scopeNotice": "בקובצי PDF עם טקסט שניתן לסמן, הספירה כוללת את שכבת הטקסט בלבד. בקובצי PDF שמכילים תמונות בלבד, נספר טקסט שחולץ בזיהוי תווים."
+    }
+  },
+  "controls": {
+    "allFilesNativeScope": true,
+    "blankPageRejectsPartialDocument": true,
+    "cachedProofRecheckedOnRecognitionEpochChange": true,
+    "coldRefused": true,
+    "completeMembers": 4
+  }
+}

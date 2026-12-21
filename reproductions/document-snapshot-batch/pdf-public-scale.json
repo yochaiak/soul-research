@@ -1,0 +1,126 @@
+{
+  "selection": {
+    "2048": {
+      "archive_documents": 17948,
+      "selected_documents": 2048,
+      "logical_pdf_bytes": 6576899912,
+      "kind": "deterministic midpoint positions in lexicographically ordered acquisition manifest",
+      "copy_on_write": true
+    },
+    "8192": {
+      "archive_documents": 17948,
+      "eligible_at_or_under_2_mib": 10621,
+      "selected_documents": 8192,
+      "logical_pdf_bytes": 7865945657,
+      "kind": "deterministic lexicographic midpoint sampling within the at-or-under-2-MiB stratum",
+      "copy_on_write": true
+    }
+  },
+  "native": {
+    "2048": {
+      "SD_PUBLIC_WARM": [
+        {
+          "complete": true,
+          "documents": 2048,
+          "indexBytes": 140660736,
+          "ocrDocuments": 2,
+          "passages": 41444,
+          "readable": 2048,
+          "setupUs": 87578379
+        }
+      ],
+      "SD_PUBLIC_PAIR": [
+        {
+          "citationsChecked": 38,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": false,
+          "groupUs": 318771,
+          "receiptCount": 8,
+          "repeat": 0,
+          "serialUs": 1905881
+        },
+        {
+          "citationsChecked": 38,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": true,
+          "groupUs": 324823,
+          "receiptCount": 8,
+          "repeat": 1,
+          "serialUs": 1928063
+        },
+        {
+          "citationsChecked": 38,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": false,
+          "groupUs": 314774,
+          "receiptCount": 8,
+          "repeat": 2,
+          "serialUs": 1902935
+        },
+        {
+          "citationsChecked": 38,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": true,
+          "groupUs": 322414,
+          "receiptCount": 8,
+          "repeat": 3,
+          "serialUs": 1945576
+        },
+        {
+          "citationsChecked": 38,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": false,
+          "groupUs": 320256,
+          "receiptCount": 8,
+          "repeat": 4,
+          "serialUs": 1931786
+        },
+        {
+          "citationsChecked": 39,
+          "documents": 2048,
+          "exact": true,
+          "groupFirst": true,
+          "groupUs": 319600,
+          "receiptCount": 8,
+          "repeat": 5,
+          "serialUs": 1928137
+        }
+      ]
+    },
+    "8192": {
+      "SD_PUBLIC_WARM": [
+        {
+          "complete": false,
+          "documents": 8192,
+          "indexBytes": 489943040,
+          "ocrDocuments": 15,
+          "passages": 140818,
+          "readable": 8191,
+          "setupUs": 268598721
+        }
+      ]
+    },
+    "17948": {
+      "SD_PUBLIC_GATE": [
+        {
+          "allocations": 0,
+          "documents": 17948,
+          "unready": true
+        }
+      ]
+    }
+  },
+  "summary_2048": {
+    "pair_count": 6,
+    "receipts_per_arm": 48,
+    "citations_checked": 229,
+    "stock_serial_median_ms": 1928.1,
+    "group_median_ms": 319.928,
+    "paired_speed_ratio": 6.032487491077226
+  }
+}
