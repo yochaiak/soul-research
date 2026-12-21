@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Cycle 39 · When does it pay to do a shared step only once? · SOUL</title><meta name="description" content="With eight identical entries, sharing steps cut search time by 95.326% even when the machine rebuilt the plan for every search. In the other three workloads a ready plan was still slower, including the case that reused acquired programs."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Cycle 39 · When does it pay to do a shared step only once? · SOUL"><meta property="og:description" content="With eight identical entries, sharing steps cut search time by 95.326% even when the machine rebuilt the plan for every search. In the other three workloads a ready plan was still slower, including the case that reused acquired programs."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="walk39.css"><script defer src="walk39.js"></script><script defer src="common.js"></script><link rel="stylesheet" href="record.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="page">Research</a><a href="docs/ARCHITECTURE.md">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="README.md">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="README.md" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><article class="record wrap s39">
+<nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a href="cycle-32.html">Cycle 32</a><a href="cycle-33.html">Cycle 33</a><a href="cycle-34.html">Cycle 34</a><a href="cycle-35.html">Cycle 35</a><a href="cycle-36.html">Cycle 36</a><a href="cycle-37.html">Cycle 37</a><a href="cycle-38.html">Cycle 38</a><a aria-current="page" href="cycle-39.html">Cycle 39</a></nav>
+<header class="c39-top"><div class="kicker">Cycle 39 · 21 Dec 2026 · Recorded study</div>
+<h1>When does it pay to do a shared step only once?</h1><p class="rec-lead">With eight identical entries, sharing steps cut search time by 95.326% even when the machine rebuilt the plan for every search. In the other three workloads a ready plan was still slower, including the case that reused acquired programs.</p>
+<nav class="rec-more" aria-label="Study sections"><a href="#walkthrough">Compare workloads ↓</a><a href="#controls">Five paths to one answer</a><a href="#cost39">Check the cost</a><a href="#limits39">What else could work?</a><a href="#evidence">Evidence</a></nav></header>
+<section id="walkthrough" aria-labelledby="c39-title">
+<div class="c39-cap"><h2 id="c39-title">Try the same shortcut on four problems</h2><span>Recorded replay</span></div>
+<p class="c39-intro">Double 1 four times and you reach 16. Repeat those four steps and you reach 256. If eight entries all begin with the same four doublings, why calculate them eight times? A plan can group the identical starting steps, called prefixes, and use each result wherever it belongs.</p>
+<p class="c39-intro">Making the plan costs time. Choose a workload to compare direct search, rebuilding the plan each time and sharing one build across 128 searches.</p>
+<div class="c39-controls" data-c39-controls role="group" aria-label="Recorded workloads" hidden><button type="button" data-c39-view="doubling" aria-controls="c39-output">Repeated doubling</button><button type="button" data-c39-view="shifts" aria-controls="c39-output">Distinct shifts</button><button type="button" data-c39-view="acquired" aria-controls="c39-output">Acquired mix</button><button type="button" data-c39-view="tiny" aria-controls="c39-output">One short rule</button></div>
+<div class="c39-sr" role="status" aria-atomic="true" id="c39-announcement"></div>
+<div id="c39-output"><section data-c39-result="doubling" aria-labelledby="c39-doubling">
+<div><div class="c39-tag">Repeated doubling · 8 distinct prefixes</div>
+<h3 data-c39-summary id="c39-doubling">The first search pays for the plan</h3>
+<div class="c39-spec">Build each time · 95.326% less time<br>Plan ready · 96.535% less time</div>
+<p class="c39-start">Eight copies of the same four-step program offer many ways to repeat a calculation. Sharing saves enough time to cover the build on the very first search.</p></div>
+<div><div class="c39-plot"><h4>Microseconds per search · lower is better</h4><div class="c39-bar">
+<span>Direct</span><b>81.5850</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="81.5850" width="95.982352941176" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Build each</span><b>3.7865</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="3.7865" width="4.454705882353" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Share ×128</span><b>2.8140</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="2.8140" width="3.310588235294" height="10"/></svg>
+</div></div>
+<p class="c39-description">Direct search took 81.5850 µs. Building the plan alone took 1.0029 µs. Reusing a ready plan took 2.8063 µs per search. Sharing one build across 128 searches brought the cost to 2.8140 µs each.</p></div>
+</section><section data-c39-result="shifts" aria-labelledby="c39-shifts">
+<div><div class="c39-tag">Distinct shifts · 288 distinct prefixes</div>
+<h3 data-c39-summary id="c39-shifts">Direct search stays faster</h3>
+<div class="c39-spec">Build each time · 12.450% more time<br>Plan ready · 6.590% more time</div>
+<p class="c39-start">Each entry starts with a different addition. The direct search already reuses each first result. The plan has no further steps to share.</p></div>
+<div><div class="c39-plot"><h4>Microseconds per search · lower is better</h4><div class="c39-bar">
+<span>Direct</span><b>35.3773</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="35.3773" width="41.620352941176" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Build each</span><b>40.7646</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="40.7646" width="47.958352941176" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Share ×128</span><b>38.3691</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="38.3691" width="45.140117647059" height="10"/></svg>
+</div></div>
+<p class="c39-description">Direct search took 35.3773 µs. Building the plan alone took 1.9043 µs. Reusing a ready plan took 38.3542 µs per search. Sharing one build across 128 searches brought the cost to 38.3691 µs each.</p></div>
+</section><section data-c39-result="acquired" aria-labelledby="c39-acquired">
+<div><div class="c39-tag">Acquired mix · 16 distinct prefixes</div>
+<h3 data-c39-summary id="c39-acquired">Direct search stays faster</h3>
+<div class="c39-spec">Build each time · 12.784% more time<br>Plan ready · 4.505% more time</div>
+<p class="c39-start">The search combines an earlier two-step rule, a quadratic and a constant. Knowing a useful rule does not guarantee that a plan will make it faster to apply.</p></div>
+<div><div class="c39-plot"><h4>Microseconds per search · lower is better</h4><div class="c39-bar">
+<span>Direct</span><b>4.6104</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="4.6104" width="5.424000000000" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Build each</span><b>5.0866</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="5.0866" width="5.984235294118" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Share ×128</span><b>4.7801</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="4.7801" width="5.623647058824" height="10"/></svg>
+</div></div>
+<p class="c39-description">Direct search took 4.6104 µs. Building the plan alone took 0.4040 µs. Reusing a ready plan took 4.7770 µs per search. Sharing one build across 128 searches brought the cost to 4.7801 µs each.</p></div>
+</section><section data-c39-result="tiny" aria-labelledby="c39-tiny">
+<div><div class="c39-tag">One short rule · 2 distinct prefixes</div>
+<h3 data-c39-summary id="c39-tiny">Direct search stays faster</h3>
+<div class="c39-spec">Build each time · 50.984% more time<br>Plan ready · 2.089% more time</div>
+<p class="c39-start">The only entry doubles its input. A single step or two in succession already costs very little. Even with the plan ready, direct search wins.</p></div>
+<div><div class="c39-plot"><h4>Microseconds per search · lower is better</h4><div class="c39-bar">
+<span>Direct</span><b>0.6787</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="0.6787" width="0.798470588235" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Build each</span><b>1.0244</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="1.0244" width="1.205176470588" height="10"/></svg>
+</div><div class="c39-bar">
+<span>Share ×128</span><b>0.7016</b>
+<svg aria-hidden="true" focusable="false" data-unit="microseconds" data-scale="85" viewBox="0 0 100 10" preserveAspectRatio="none"><rect data-amount="0.7016" width="0.825411764706" height="10"/></svg>
+</div></div>
+<p class="c39-description">Direct search took 0.6787 µs. Building the plan alone took 0.3096 µs. Reusing a ready plan took 0.6992 µs per search. Sharing one build across 128 searches brought the cost to 0.7016 µs each.</p></div>
+</section></div>
+<p class="c39-guide">All bars use the same scale from 0 to 85 microseconds (µs). A microsecond is one millionth of a second. Read the numbers for the shortest bars. The percentages compare paired times. The last bar pays for one build. The plan-ready percentage excludes it. This page replays recorded results.</p>
+</section>
+<section id="controls" class="rec-pair"><div><div class="kicker">Separate exact check · repeated doubling</div>
+<h2>Can five paths give one answer?</h2>
+<p>The timed case used eight identical entries. This separate check mixes lengths. The eight entries double their input 8, 4, 2, 1, 1, 2, 4 and 1 times. The search can choose one entry or two in order, with at most eight steps in total.</p>
+<p>Zero gives zero for every choice. When 1 gives 256, only eight doublings fit. One entry does all eight. Either of the two four-step entries can come first and either can follow. That gives four more possibilities.</p>
+<p><strong>At input 2/3 all five give 512/3.</strong> The search can report the value conditionally. It still cannot identify a unique path. Sharing the arithmetic preserves all five positions.</p></div>
+<div><h3>Where does the work go?</h3>
+<p>Before the first observation, direct search needs 128 rule evaluations. It already shares a first result across that entry’s continuations. Sharing common starts across entries reduces the count to 8.</p>
+<details><summary>Count the steps by hand</summary>
+<p>The entries take 23 steps together. The eight-step entry cannot form a pair. Each of the seven shorter entries can precede any of those same seven. Their lengths add to 15. Direct search therefore takes 23 + 7 × 15 = 128 steps. With sharing, every result lies along a single chain of eight doublings.</p>
+<p>Now give each of eight entries a different first addition, repeated four times. There are 8 × 4 initial steps and 64 × 4 continuation steps. Direct search and the plan both need 288 steps.</p></details>
+<p>Across 50 successful visits to active choices, the counts were 1,341 direct evaluations and 949 shared evaluations. They exclude partial work during arithmetic errors. The timing comparison below answers a separate question.</p></div></section>
+<section id="cost39">
+<div class="c39-cap"><h2 id="cost">What did the clock include?</h2><span>Recorded native wall time</span></div>
+<p>Four workloads × 5 paired repeats × four methods gave 80 timed groups of 128 operations. Three methods ran 7,680 fresh searches in total. Each search took observations and made two predictions. The fourth method built 2,560 plans without running a search.</p>
+<p>All three search methods received the same programs and inputs. <strong>Acquiring the programs happened before timing.</strong> Correctness checks warmed the process. Building a plan for each search includes compilation with the code already loaded.</p>
+<table role="table"><caption>Median microseconds per search · build alone is per plan</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Workload</th><th role="columnheader" scope="col">Direct</th><th role="columnheader" scope="col">Build each</th><th role="columnheader" scope="col">Plan ready</th><th role="columnheader" scope="col">Build alone</th><th role="columnheader" scope="col">One build across 128</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Repeated doubling</th><td role="cell" data-label="Direct">81.5850</td><td role="cell" data-label="Build each">3.7865</td><td role="cell" data-label="Plan ready">2.8063</td><td role="cell" data-label="Build alone">1.0029</td><td role="cell" data-label="One build across 128">2.8140</td></tr><tr role="row"><th role="rowheader" scope="row">Distinct shifts</th><td role="cell" data-label="Direct">35.3773</td><td role="cell" data-label="Build each">40.7646</td><td role="cell" data-label="Plan ready">38.3542</td><td role="cell" data-label="Build alone">1.9043</td><td role="cell" data-label="One build across 128">38.3691</td></tr><tr role="row"><th role="rowheader" scope="row">Acquired mix</th><td role="cell" data-label="Direct">4.6104</td><td role="cell" data-label="Build each">5.0866</td><td role="cell" data-label="Plan ready">4.7770</td><td role="cell" data-label="Build alone">0.4040</td><td role="cell" data-label="One build across 128">4.7801</td></tr><tr role="row"><th role="rowheader" scope="row">One short rule</th><td role="cell" data-label="Direct">0.6787</td><td role="cell" data-label="Build each">1.0244</td><td role="cell" data-label="Plan ready">0.6992</td><td role="cell" data-label="Build alone">0.3096</td><td role="cell" data-label="One build across 128">0.7016</td></tr></tbody></table>
+<p>Each number starts from a group time divided by 128. The last column adds one measured build divided by 128 to the ready time within each repeat. The table then takes the median across five repeats. Adding the displayed medians can give a different answer.</p>
+<table role="table"><caption>Paired savings against direct search · median and full range</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Workload</th><th role="columnheader" scope="col">Build each</th><th role="columnheader" scope="col">Plan ready</th><th role="columnheader" scope="col">First paid win</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Repeated doubling</th><td role="cell" data-label="Build each">+95.326% (+95.187% to +95.844%)</td><td role="cell" data-label="Plan ready">+96.535% (+96.494% to +96.867%)</td><td role="cell" data-label="First paid win">First search in all five</td></tr><tr role="row"><th role="rowheader" scope="row">Distinct shifts</th><td role="cell" data-label="Build each">−12.450% (−15.832% to −12.219%)</td><td role="cell" data-label="Plan ready">−6.590% (−9.953% to −3.477%)</td><td role="cell" data-label="First paid win">None in all five</td></tr><tr role="row"><th role="rowheader" scope="row">Acquired mix</th><td role="cell" data-label="Build each">−12.784% (−14.494% to −9.662%)</td><td role="cell" data-label="Plan ready">−4.505% (−8.433% to −2.080%)</td><td role="cell" data-label="First paid win">None in all five</td></tr><tr role="row"><th role="rowheader" scope="row">One short rule</th><td role="cell" data-label="Build each">−50.984% (−55.895% to −47.819%)</td><td role="cell" data-label="Plan ready">−2.089% (−4.268% to −1.801%)</td><td role="cell" data-label="First paid win">None in all five</td></tr></tbody></table>
+<p>For each pair, savings equal 100 × (1 − time with plan / direct time). A minus sign means slower execution. The ranges show the smallest and largest of five paired percentages. These are descriptive measurements on one host.</p>
+<details><summary>Recalculate all four comparisons</summary><p>The <a href="catalog/cycle39.json">study data</a> include five rows of group totals in nanoseconds for each workload. In <code>groupNs</code> the columns run from direct search to building each time, using a ready plan and building alone. Divide a total by 128,000 for microseconds per operation. The <a href="docs/reproduction.md">catalog check</a> recomputes medians, ranges and each first win.</p></details>
+<p><strong>When does a plan pay?</strong> Find the first whole number N of searches for which build time + N × ready time is less than N × direct time. Only the deliberately repetitive case crossed that line. In the other three cases even a free plan would have taken longer to use.</p>
+</section>
+<section id="limits39" class="rec-pair"><div><div class="kicker">What was supplied?</div>
+<h2>Could ordinary software do this?</h2>
+<p>Yes. The researchers supplied a conventional way to group shared prefixes. The plan stores links between steps, leaves the programs in place and keeps every original candidate position. Each search starts with fresh evidence. This comparison tests execution of existing programs.</p>
+<p>The acquired mix used a two-step rule from the <a href="cycle-38.html#walkthrough">earlier study</a>, a quadratic and a constant. In that workload direct search still won. The direct path remains the default.</p></div>
+<div><h3>What could beat either method?</h3>
+<p>For simple rules such as doubling or adding a fixed number, ordinary software can combine several operations into one formula. For repeated inputs it could save earlier answers. Neither alternative was timed here.</p>
+<p>Sharing also costs space. In the recorded native build, each plan occupied 6,960 bytes even for a short rule. A search occupied 48 bytes and each program 528 bytes. Both methods need program storage.</p>
+<p>These times cover one native workload comparison. They cannot establish lower lifetime learning cost, CPU use, energy demand or browser latency.</p></div></section>
+<section class="rec-pair" id="evidence"><div><div class="kicker">Evidence and scope</div><h2>Did sharing change the answer?</h2>
+<p>Direct and compiled searches agreed on the checked answers, accepted observations, surviving positions and selected sequences. A branch that no longer applied was skipped. In both tested branch orders, overflow in an active calculation left the previous evidence intact.</p>
+<p>Native and WebAssembly runs matched a separate exact calculation inside the project across 97 records and 3,648 32-bit words per target. The native suite passed 44 tests. The records include refusals and repeated checks.</p>
+<p class="c39-note">The public check covers the published arithmetic and recorded summaries. The project compared native and WebAssembly results with a separate exact implementation internally. The original programs, raw timings and execution logs remain private. External replication remains open.</p></div>
+<div><h3>Inspect the record</h3><nav class="rec-more" aria-label="Evidence"><a href="catalog/cycle39.json">Selected data ↗</a><a href="docs/reproduction.md">Check locally</a></nav>
+<details open><summary>Internal evidence · SHA-256</summary><p>These fingerprints identify internal files. Comparing them with the originals requires access to those files.</p><ul class="c39-hashes"><li>Native tests<code>832627e9b81f54adb1ae75533e3fd88d7cd1e9a5a991831b481a240dd7256e19</code></li><li>Build fingerprints<code>3083f4185f7ffcc87c2995c0c7c1f51e538e6215eccc1a38faa40b1fee920152</code></li><li>Independent arithmetic reference<code>896a72b4840a0b07ce2d5ba767e8a8296406c7ad3dd238b7bec6287e86ed1561</code></li><li>Native results and layout sizes<code>ecf5976fd49f1eeaa3cdd67ae8d5fcacc0f508096ce1c8e927ac848f558d9c42</code></li><li>Eighty timed groups<code>8722c5c9e5d2a9b8fbe8c1e3e99f0464a6cb51e922752be5ee80d8068f2b9ded</code></li><li>Direct and shared execution report<code>66a4ce86144d29f321f292905ff97b197d8708151ac25bfd7923a70f374ad7a6</code></li><li>Cost bounds and conventional controls<code>36c9514e7d723f3ad17fefc7f59863ac1037e8faf41eea303c2496c5e8123cd5</code></li></ul></details></div></section>
+<section class="rec-tail"><div class="kicker">Open question</div><h2>Can the machine tell when a shared plan will pay for itself before spending time to build it?</h2>
+<nav class="rec-links" aria-label="Related work"><a href="cycle-38.html#walkthrough">← Cycle 38 · Reusing a selected rule</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/site-record.md">Verify this edition</a><a href="updates.html#cycle-39">Study timeline →</a></nav></section></article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
+<div><b>Participate</b><a href="README.md">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span>Engine v0.1.0 · record-39.1</span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

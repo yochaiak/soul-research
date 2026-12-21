@@ -1,0 +1,301 @@
+{
+  "id": 39,
+  "date": "2026-12-21",
+  "question": "When does it pay to do a shared step only once?",
+  "status": "Recorded · native timing and exact comparison",
+  "scope": "Four fixed search workloads on one host. Both methods received the same programs and observations. The clock started after the programs had been acquired.",
+  "finding": "With eight identical entries, sharing steps cut search time by 95.326% even when the machine rebuilt the plan for every search. In the other three workloads a ready plan was still slower, including the case that reused acquired programs.",
+  "example": "Five paths agree that doubling 2/3 eight times gives 512/3. The machine can share the calculation and still keep five possible explanations.",
+  "method": "The direct search already uses each first result across its possible continuations. An optional compiler groups identical starting steps across entries and preserves the original choices. Both paths check exact fractions.",
+  "limitation": "This comparison measures native elapsed time for a search. It leaves out earlier learning and cannot establish lifetime savings, faster browser execution or a general advantage over other conventional techniques.",
+  "next": "Can the machine tell when a shared plan will pay for itself before spending time to build it?",
+  "reproduction": "The public check covers the published arithmetic and recorded summaries. The project compared native and WebAssembly results with a separate exact implementation internally. The original programs, raw timings and execution logs remain private. External replication remains open.",
+  "denominator": "Four workloads × five paired repeats × four methods gave 80 timed groups of 128 operations. Three methods ran 7,680 searches in total. The fourth made 2,560 compilation calls. The separate correctness check covered 97 records and 3,648 words per target.",
+  "comparators": "Direct search, compilation for every search, reuse of a plan and compilation alone were timed. Combining affine steps or saving answers to repeated inputs could do better on suitable problems. Those alternatives were not timed.",
+  "metrics": {
+    "records": 97,
+    "words": 3648,
+    "nativeTests": 44,
+    "visits": 50,
+    "steps": [
+      1341,
+      949
+    ],
+    "doubling": [
+      128,
+      8
+    ],
+    "shifts": [
+      288,
+      288
+    ],
+    "groups": 80,
+    "perGroup": 128,
+    "repeats": 5,
+    "searches": 7680,
+    "compiles": 2560,
+    "groupColumns": [
+      "direct",
+      "buildEach",
+      "planReady",
+      "buildOnly"
+    ],
+    "cases": [
+      {
+        "breakEven": 1,
+        "cold": [
+          95.326,
+          95.187,
+          95.844
+        ],
+        "groupNs": [
+          [
+            11746375,
+            488166,
+            368041,
+            127333
+          ],
+          [
+            10561125,
+            484375,
+            355083,
+            128375
+          ],
+          [
+            10296208,
+            481250,
+            357000,
+            131250
+          ],
+          [
+            10366167,
+            484667,
+            359208,
+            126250
+          ],
+          [
+            10442875,
+            502667,
+            366125,
+            130542
+          ]
+        ],
+        "key": "doubling",
+        "prefixes": 8,
+        "us": [
+          81.585,
+          3.7865,
+          2.8063,
+          1.0029,
+          2.814
+        ],
+        "warm": [
+          96.535,
+          96.494,
+          96.867
+        ]
+      },
+      {
+        "breakEven": null,
+        "cold": [
+          -12.45,
+          -15.832,
+          -12.219
+        ],
+        "groupNs": [
+          [
+            4528291,
+            5092041,
+            4826708,
+            237333
+          ],
+          [
+            4504709,
+            5217875,
+            4953042,
+            243750
+          ],
+          [
+            4514083,
+            5065667,
+            4824583,
+            235083
+          ],
+          [
+            4744375,
+            5331083,
+            4909334,
+            244083
+          ],
+          [
+            4748084,
+            5401958,
+            5048750,
+            246666
+          ]
+        ],
+        "key": "shifts",
+        "prefixes": 288,
+        "us": [
+          35.3773,
+          40.7646,
+          38.3542,
+          1.9043,
+          38.3691
+        ],
+        "warm": [
+          -6.59,
+          -9.953,
+          -3.477
+        ]
+      },
+      {
+        "breakEven": null,
+        "cold": [
+          -12.784,
+          -14.494,
+          -9.662
+        ],
+        "groupNs": [
+          [
+            595375,
+            681667,
+            645583,
+            51625
+          ],
+          [
+            574625,
+            648083,
+            594458,
+            52500
+          ],
+          [
+            599000,
+            656875,
+            611458,
+            51000
+          ],
+          [
+            573500,
+            651084,
+            605375,
+            51709
+          ],
+          [
+            590125,
+            649666,
+            616708,
+            58625
+          ]
+        ],
+        "key": "acquired",
+        "prefixes": 16,
+        "us": [
+          4.6104,
+          5.0866,
+          4.777,
+          0.404,
+          4.7801
+        ],
+        "warm": [
+          -4.505,
+          -8.433,
+          -2.08
+        ]
+      },
+      {
+        "breakEven": null,
+        "cold": [
+          -50.984,
+          -55.895,
+          -47.819
+        ],
+        "groupNs": [
+          [
+            86875,
+            131167,
+            90583,
+            42666
+          ],
+          [
+            86083,
+            129334,
+            87875,
+            39583
+          ],
+          [
+            87917,
+            129958,
+            89500,
+            39625
+          ],
+          [
+            86709,
+            131125,
+            88875,
+            38542
+          ],
+          [
+            89750,
+            139916,
+            91625,
+            43917
+          ]
+        ],
+        "key": "tiny",
+        "prefixes": 2,
+        "us": [
+          0.6787,
+          1.0244,
+          0.6992,
+          0.3096,
+          0.7016
+        ],
+        "warm": [
+          -2.089,
+          -4.268,
+          -1.801
+        ]
+      }
+    ],
+    "scope": {
+      "acquisitionTimed": false,
+      "wasmTimed": false,
+      "installed": false,
+      "externalReplication": false,
+      "defaultPlan": false
+    }
+  },
+  "application": "Direct search remains the default. Sharing is optional in the research implementation. Public software remains at version 0.1.0.",
+  "physical": "The measurements cover elapsed time on one computer. Counting mathematical steps cannot establish CPU or energy savings.",
+  "evidence": [
+    {
+      "source": "Native tests",
+      "sha256": "832627e9b81f54adb1ae75533e3fd88d7cd1e9a5a991831b481a240dd7256e19"
+    },
+    {
+      "source": "Build fingerprints",
+      "sha256": "3083f4185f7ffcc87c2995c0c7c1f51e538e6215eccc1a38faa40b1fee920152"
+    },
+    {
+      "source": "Independent arithmetic reference",
+      "sha256": "896a72b4840a0b07ce2d5ba767e8a8296406c7ad3dd238b7bec6287e86ed1561"
+    },
+    {
+      "source": "Native results and layout sizes",
+      "sha256": "ecf5976fd49f1eeaa3cdd67ae8d5fcacc0f508096ce1c8e927ac848f558d9c42"
+    },
+    {
+      "source": "Eighty timed groups",
+      "sha256": "8722c5c9e5d2a9b8fbe8c1e3e99f0464a6cb51e922752be5ee80d8068f2b9ded"
+    },
+    {
+      "source": "Direct and shared execution report",
+      "sha256": "66a4ce86144d29f321f292905ff97b197d8708151ac25bfd7923a70f374ad7a6"
+    },
+    {
+      "source": "Cost bounds and conventional controls",
+      "sha256": "36c9514e7d723f3ad17fefc7f59863ac1037e8faf41eea303c2496c5e8123cd5"
+    }
+  ]
+}

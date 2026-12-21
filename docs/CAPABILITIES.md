@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 38 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 39 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 39 · When does it pay to do a shared step only once? | Outside the portable API | [Recorded comparison](../cycle-39.html) · [Data](../catalog/cycle39.json) | No product claim |
 | Cycle 38 · Can a learned rule become a tool for another task? | Outside the portable API | [Recorded comparison](../cycle-38.html) · [Data](../catalog/cycle38.json) | No product claim |
 | Cycle 37 · Can one query check 128 possible links? | Outside the portable API | [Recorded comparison](../cycle-37.html) · [Data](../catalog/cycle37.json) | No product claim |
 | Cycle 36 · Can one count replace many searches? | Outside the portable API | [Recorded comparison](../cycle-36.html) · [Data](../catalog/cycle36.json) | No product claim |
@@ -49,6 +50,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 39
+
+**[When does it pay to do a shared step only once?](../cycle-39.html)** With eight identical entries, sharing steps cut search time by 95.326% even when the machine rebuilt the plan for every search. In the other three workloads a ready plan was still slower, including the case that reused acquired programs.
+
+Five paths agree that doubling 2/3 eight times gives 512/3. The machine can share the calculation and still keep five possible explanations.
+
+This comparison measures native elapsed time for a search. It leaves out earlier learning and cannot establish lifetime savings, faster browser execution or a general advantage over other conventional techniques.
+
+The measurements cover elapsed time on one computer. Counting mathematical steps cannot establish CPU or energy savings.
+
+Direct search remains the default. Sharing is optional in the research implementation. Public software remains at version 0.1.0.
 
 ## Cycle 38
 
