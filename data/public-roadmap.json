@@ -6,7 +6,7 @@
       "repository": "soul-engine",
       "releases": [
         {
-          "tag": "v0.1.0",
+          "tag": "v0.2.0",
           "kind": "stable"
         },
         {
@@ -42,13 +42,13 @@
         {
           "number": 2,
           "title": "0.2.0 \u00b7 Stable exact workflows",
-          "state": "open",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
               "number": 5,
               "title": "Define and enforce the 0.2 stable compatibility gate",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 9,
@@ -58,10 +58,10 @@
             {
               "number": 10,
               "title": "Gate stable releases on legacy Wasm ABI and projective fallback replay",
-              "state": "open"
+              "state": "closed"
             }
           ],
-          "summary": "Ship exact rational workflows and scoped transfer through documented native and WebAssembly interfaces. Require installed replay, compatibility, exact status checks, dependency-source inventory and fresh release authorization. The delivery window follows successful candidate and independent receiver qualification, with medium confidence in scope and an undated release."
+          "summary": "Released 0.2.0. The stable compatibility boundary covers the existing numeric CLI and learner line protocol, the four-byte interaction profile, and WebAssembly interface 1. The same source archive passed offline installation and exact replay on macOS ARM64 and Linux x86-64. Projective examples are opt-in."
         },
         {
           "number": 3,
