@@ -1,0 +1,320 @@
+use soul_runtime::{Context, STEPS};
+use std::collections::{BTreeMap, HashSet};
+
+type Int = i128;
+type Point = (Int, Int);
+type Projection = (Int, Int);
+const SOURCE_SEED: u64 = 0x311b_bba7_e371_b9c1;
+const HELD_SEED: u64 = 0x64ea_c988_0cc1_3edd;
+const REPLICATION_SEED: u64 = 0x3e7e_8e7c_4adc_62f3;
+
+#[derive(Clone, Copy)]
+struct Observation {
+    input: Point,
+    response: Int,
+}
+
+fn random(seed: &mut u64) -> u64 {
+    let mut value = *seed;
+    value ^= value << 13;
+    value ^= value >> 7;
+    value ^= value << 17;
+    *seed = value;
+    value
+}
+
+fn word(seed: &mut u64) -> [i8; STEPS] {
+    std::array::from_fn(|_| {
+        let index = (random(seed) % 32) as i8;
+        if index >= 16 {
+            index - 15
+        } else {
+            index - 16
+        }
+    })
+}
+
+fn observations(mut seed: u64, count: usize) -> (Vec<Observation>, Vec<Observation>) {
+    let mut primary = Vec::with_capacity(count * STEPS);
+    let mut secondary = Vec::with_capacity(count * STEPS);
+    for _ in 0..count {
+        let mut context = Context::default();
+        for pulse in word(&mut seed) {
+            let first = context.readout().first();
+            let second = context.readout().second();
+            let drive = Int::from(pulse) * (Context::SCALE / 8);
+            context.push(pulse).unwrap();
+            let first_change = context.readout().first() - first;
+            primary.push(Observation {
+                input: (drive, first),
+                response: first_change,
+            });
+            secondary.push(Observation {
+                input: (drive - first_change, second),
+                response: context.readout().second() - second,
+            });
+        }
+    }
+    (primary, secondary)
+}
+
+fn gcd(mut a: Int, mut b: Int) -> Int {
+    while b != 0 {
+        (a, b) = (b, a % b);
+    }
+    a.abs()
+}
+
+fn project(w: Projection, x: Point) -> Int {
+    w.0 * x.0 + w.1 * x.1
+}
+
+#[derive(Clone, Copy)]
+struct Segment {
+    first: Point,
+    last: Point,
+}
+
+impl Segment {
+    fn extends(self, next: Point) -> bool {
+        (next.1 - self.first.1) * (self.last.0 - self.first.0)
+            == (self.last.1 - self.first.1) * (next.0 - self.first.0)
+    }
+
+    fn value(self, key: Int) -> Option<Int> {
+        let span = self.last.0 - self.first.0;
+        let product = (self.last.1 - self.first.1) * (key - self.first.0);
+        (product % span == 0).then_some(self.first.1 + product / span)
+    }
+}
+
+struct Model {
+    projection: Projection,
+    knots: usize,
+    covered: usize,
+    segments: Vec<Segment>,
+}
+
+impl Model {
+    fn response(&self, input: Point) -> Option<Int> {
+        let key = project(self.projection, input);
+        let index = self.segments.partition_point(|part| part.last.0 < key);
+        self.segments
+            .get(index)
+            .filter(|part| part.first.0 <= key)?
+            .value(key)
+    }
+}
+
+fn train(projection: Projection, source: &[Observation]) -> Option<Model> {
+    let mut by_key = BTreeMap::new();
+    for row in source {
+        let prior = by_key.insert(project(projection, row.input), row.response);
+        if prior.is_some_and(|previous| previous != row.response) {
+            return None;
+        }
+    }
+    let knots: Vec<_> = by_key.into_iter().collect();
+    let mut model = Model {
+        projection,
+        knots: knots.len(),
+        covered: 0,
+        segments: vec![],
+    };
+    let mut start = 0;
+    let mut end_seen = 0;
+    while start + 2 < knots.len() {
+        let mut end = start + 1;
+        let segment = Segment {
+            first: knots[start],
+            last: knots[end],
+        };
+        while end + 1 < knots.len() && segment.extends(knots[end + 1]) {
+            end += 1;
+        }
+        if end > start + 1 {
+            model.segments.push(Segment {
+                last: knots[end],
+                ..segment
+            });
+            model.covered += end + 1 - start.max(end_seen);
+            end_seen = end + 1;
+        }
+        start = end;
+    }
+    Some(model)
+}
+
+fn discover(source: &[Observation]) -> (Vec<Model>, usize) {
+    let candidates = (0..=2).flat_map(|a| (-2..=2).map(move |b| (a, b)));
+    let candidates = candidates.filter(|&(a, b)| (a > 0 || b > 0) && gcd(a, b) == 1);
+    let mut viable = Vec::new();
+    let mut tested = 0;
+    for projection in candidates {
+        tested += 1;
+        if let Some(model) = train(projection, source) {
+            viable.push(model);
+        }
+    }
+    viable.sort_by_key(|m| (m.knots - m.covered, m.segments.len(), m.knots, m.projection));
+    (viable, tested)
+}
+
+fn grade(name: &str, source: &[Observation], transfer: &[Observation]) {
+    let known: HashSet<_> = source.iter().map(|row| row.input).collect();
+    let evaluation: Vec<_> = transfer
+        .iter()
+        .filter(|row| !known.contains(&row.input))
+        .collect();
+    let distinct: HashSet<_> = evaluation.iter().map(|row| row.input).collect();
+    let (viable, tested) = discover(source);
+    println!(
+        "{name},input,{tested},{},{},{},{},0,0",
+        viable.len(),
+        source.len(),
+        known.len(),
+        evaluation.len()
+    );
+    println!("{name},distinct,0,0,0,0,{},0,0", distinct.len());
+    for candidate in &viable {
+        println!(
+            "{name},source-fit,{},{},{},{},{},0,0",
+            candidate.projection.0,
+            candidate.projection.1,
+            candidate.knots,
+            candidate.covered,
+            candidate.segments.len()
+        );
+    }
+    if let Some(model) = viable.first() {
+        grade_model(name, source, transfer, model);
+    }
+}
+
+fn grade_model(name: &str, source: &[Observation], transfer: &[Observation], model: &Model) {
+    let known: HashSet<_> = source.iter().map(|row| row.input).collect();
+    let observed_keys: HashSet<_> = source
+        .iter()
+        .map(|row| project(model.projection, row.input))
+        .collect();
+    let mut exact = 0;
+    let mut errors = 0;
+    let mut novel = 0;
+    let mut novel_exact = 0;
+    let mut novel_errors = 0;
+    for observation in transfer.iter().filter(|row| !known.contains(&row.input)) {
+        let key = project(model.projection, observation.input);
+        let unseen = !observed_keys.contains(&key);
+        novel += usize::from(unseen);
+        if let Some(value) = model.response(observation.input) {
+            if value == observation.response {
+                exact += 1;
+                novel_exact += usize::from(unseen);
+            } else {
+                errors += 1;
+                novel_errors += usize::from(unseen);
+            }
+        }
+    }
+    println!(
+        "{name},selected,{},{},{},{},{},{exact},{errors}",
+        model.projection.0,
+        model.projection.1,
+        model.knots,
+        model.covered,
+        model.segments.len()
+    );
+    println!(
+        "{name},unseen-coordinate,{},{},0,0,{novel},{novel_exact},{novel_errors}",
+        model.projection.0, model.projection.1
+    );
+}
+
+fn grade_rollout(name: &str, model: &Model, mut seed: u64, channels: usize) {
+    let mut exact_channels = 0;
+    let mut exact_steps = 0;
+    let mut wrong_steps = 0;
+    for _ in 0..channels {
+        let mut grader = Context::default();
+        let (mut first, mut second, mut spent, mut supplied) = (0, 0, 0, 0);
+        let mut accepted = 0;
+        for pulse in word(&mut seed) {
+            let drive = Int::from(pulse) * (Context::SCALE / 8);
+            let Some(first_delta) = model.response((drive, first)) else {
+                break;
+            };
+            let carrier = drive - first_delta;
+            let Some(second_delta) = model.response((carrier, second)) else {
+                break;
+            };
+            first += first_delta;
+            second += second_delta;
+            spent += (carrier - second_delta).pow(2);
+            supplied += drive.pow(2);
+            let heat = supplied - spent - first.pow(2) - second.pow(2);
+            grader.push(pulse).unwrap();
+            let expected = grader.readout();
+            if [first, second, spent, supplied, heat]
+                != [
+                    expected.first(),
+                    expected.second(),
+                    expected.discarded(),
+                    expected.supplied(),
+                    expected.heat(),
+                ]
+            {
+                wrong_steps += 1;
+                break;
+            }
+            accepted += 1;
+        }
+        exact_steps += accepted;
+        exact_channels += usize::from(accepted == STEPS);
+    }
+    println!(
+        "{name},rollout,0,0,{channels},{exact_channels},{},{exact_steps},{wrong_steps}",
+        channels * STEPS
+    );
+}
+
+fn alternate(data: &[Observation]) -> Vec<Observation> {
+    data.iter()
+        .map(|row| {
+            let key = project((2, 1), row.input);
+            let limit = Context::SCALE / 2;
+            Observation {
+                input: row.input,
+                response: key.clamp(-limit, limit),
+            }
+        })
+        .collect()
+}
+
+fn drift(data: &[Observation]) -> Vec<Observation> {
+    data.iter()
+        .map(|row| Observation {
+            input: row.input,
+            response: row.response
+                + row.input.1.signum() * ((row.input.0 / (Context::SCALE / 8)).abs() % 5),
+        })
+        .collect()
+}
+
+fn main() {
+    let (source, _) = observations(SOURCE_SEED, 256);
+    let (transfer, secondary) = observations(HELD_SEED, 768);
+    println!("environment,record,p0,p1,c0,c1,c2,exact,errors");
+    grade("portable-weak-first", &source, &transfer);
+    grade("portable-weak-second", &source, &secondary);
+    grade(
+        "alternate-coordinate",
+        &alternate(&source),
+        &alternate(&transfer),
+    );
+    grade("dependence-drift", &drift(&source), &drift(&transfer));
+    let (models, _) = discover(&source);
+    let model = models.first().expect("source-consistent model");
+    grade_model("frozen-model-drift", &source, &drift(&transfer), model);
+    grade_rollout("portable-weak-primary-seed", model, HELD_SEED, 768);
+    grade_rollout("portable-weak-second-seed", model, REPLICATION_SEED, 768);
+}
