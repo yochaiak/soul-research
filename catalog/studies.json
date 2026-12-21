@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 41,
+  "latest_cycle": 42,
   "record": [
     {
       "cycle": 11,
@@ -545,6 +545,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "ddf2a88dfcbb4581db2b167b7b6f332fed6f66da916ae0c0742637e9968c350d"
+    },
+    {
+      "cycle": 42,
+      "source": "catalog/cycle42.json",
+      "page": "cycle-42.html",
+      "question": "Can a faster reaction change more bonds?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "771d9ca0166589aca8f566ecef9e55d55dbdb8ee1a9ef0173da7885eaa5becc6"
     }
   ]
 }

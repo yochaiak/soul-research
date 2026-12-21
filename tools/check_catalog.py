@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="a61b53370efec4d91b068a714f87e69e3445c40d2b07efd69778e831f67a81cc", "extended study record")
+    require(digest(CATALOG)=="c144211ae6ea46d3002e0ecd720ad4e96c945c57acac1117adea30424b644712", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -127,6 +127,9 @@ def study_record():
             continue
         if r["cycle"] == 41:
             require(sorted(v["metrics"]) == ['A', 'B', 'fullRecovery', 'g', 'history', 'pilot', 'rates', 'scope', 'start', 'stay', 'switch'], "41 evidence groups")
+            continue
+        if r["cycle"] == 42:
+            require(sorted(v["metrics"]) == ['columns', 'fading', 'fixed', 'generators', 'matched', 'retained', 'rows', 'scope', 'unbound', 'unchanged', 'work'], "42 evidence groups")
             continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
@@ -1327,6 +1330,24 @@ def study_record():
             require(case41[side41]==gaps41 and case41["target"]==taps41[-1]==load41,"41 coalescence")
         require(delta41(case41["A"],case41["B"])==(case41["delta"],case41["moves"])==sign41,
                 "41 future difference")
+    # Reconcile the published deterministic rows. Bond counts are not energy.
+    from fractions import Fraction as F42
+    r42=read("catalog/cycle42.json")
+    m42=r42["metrics"]
+    require(r42["id"]==42 and m42["rows"]==[180,1170,480,6] and sum(m42["rows"])==1836, "42 row groups")
+    require(m42["work"]==[59,3,73] and sum(m42["work"])==135 and m42["unchanged"]==45 and
+            sum(m42["work"])+m42["unchanged"]==180 and m42["generators"]==360, "42 changed rates")
+    require(m42["columns"]==["captureRate","ordinaryTime","readyTime","ordinaryBonds","readyBonds"],"42 columns")
+    for actual42,target42 in zip(m42["fixed"],[[1,"6","14/3","12","56/3"],[6,"8/3","4/3","16/3","16/3"],[12,"7/3","1","14/3","4"]]):
+        require(actual42==target42,"42 fixed cases")
+        c42,t42,u42,b42,v42=map(F42,actual42)
+        require(t42-u42==F42(4,3) and b42-v42=={1:F42(-20,3),6:0,12:F42(2,3)}[c42],"42 costs")
+    require(len(m42["fixed"])==3 and m42["unbound"]==["173/72","223/36"]
+            and F42(173,72)>F42(7,3) and F42(223,36)>F42(14,3),"42 adverse capture")
+    require(m42["matched"]==16 and m42["retained"]==["16/3","8/3"] and
+            m42["fading"]==["21845/65536","21845/131072"], "42 history budgets")
+    require(all(m42["scope"][k] is False for k in ("measuredEnergy","device","stochastic","economicAdvantage")),
+            "42 interpretation")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -1823,6 +1844,20 @@ def explain41():
     print("The futures are alternatives. Neither includes the cost of reaching the starting settings.")
     print(f"Full recovery · χ = 1 · reflection energy difference {m['fullRecovery']}. Peak power, movement and delay can still differ.")
     print("An ordinary controller can match the same steps with the same signed measurement. No overall advantage established.")
+def explain42():
+    m = read("catalog/cycle42.json")["metrics"]
+    print("Cycle 42 · can a faster reaction change more bonds?")
+    print("Exact model expectations only. No physical experiment or random simulation.")
+    print(f"{sum(m['rows'])} analytical rows · {m['rows'][0]} rate pairs, {m['rows'][1]} history and retention, {m['rows'][2]} lifetime, {m['rows'][3]} hypothetical binding cases.")
+    fewer, equal, more = m["work"]
+    print(f"All {sum(m['work'])} increased-rate pairs shortened the wait. Bond changes · {fewer} fewer, {equal} tied, {more} more. Another {m['unchanged']} pairs kept the rate unchanged.")
+    print("No scaffold → ready scaffold. Both required bonds must be present and the product captured.")
+    for rate, t0, t1, b0, b1 in m["fixed"]:
+        print(f"Capture rate {rate} per second · expected seconds {t0} → {t1} · expected bond changes {b0} → {b1}")
+    print("The ready route saves 4/3 modeled seconds at all three rates. At rate 1 it adds 20/3 bond changes. At 6 the counts tie. At 12 it saves 2/3.")
+    print(f"Separate hypothetical release before capture at 12 · {m['unbound'][0]} seconds and {m['unbound'][1]} changes. Both exceed 7/3 seconds and 14/3 changes.")
+    print(f"{m['matched']} matching tasks · gross time saving {m['retained'][0]} seconds with full retention or {m['fading'][0]} seconds with half survival per interval.")
+    print("Bond counts do not measure energy. An ordinary preparation in the same state matches this model. No net advantage established.")
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -1871,6 +1906,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-39", action="store_true", help="compare the cost of doing a repeated step once across four workloads for Cycle 39")
     parser.add_argument("--explain-40", action="store_true", help="follow two programs from repeated inputs to a proof and then a failed prediction for Cycle 40")
     parser.add_argument("--explain-41", action="store_true", help="compare the cost of two settings when the load stays the same or changes for Cycle 41")
+    parser.add_argument("--explain-42", action="store_true", help="compare the time to capture a product and the work required in an exact model for Cycle 42")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -1919,5 +1955,7 @@ if __name__ == "__main__":
         explain40()
     if args.explain_41:
         explain41()
+    if args.explain_42:
+        explain42()
     if args.regrade:
         regrade()
