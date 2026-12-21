@@ -1,0 +1,24 @@
+{
+  "hazards": [
+    "1/16",
+    "1/4"
+  ],
+  "compatibility_probabilities": [
+    "1/2",
+    "7/8"
+  ],
+  "renewal_threshold": "8/11",
+  "suffix_depth": 4,
+  "history_limit": 13,
+  "example_histories": {
+    "00111": "23539970503/33234664832",
+    "10111": "4318937291/5842114432"
+  },
+  "expected_history_count": 16383,
+  "expected_certified_count": 9212,
+  "unmodeled_hazard": {
+    "rate": "1/2",
+    "suffix": "111111",
+    "expected_renewal_payoff": "-7/16"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Reproduce the catalog certificate · SOUL</title>
+  <link rel="stylesheet" href="../../cycle-67.css">
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-73">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 73</p>
+    <h1 id="title">When does the last evidence suffice?</h1>
+    <p class="intro-copy">Two histories can end with the same four observations and rationally call for different decisions. A certificate can use those four observations when every possible earlier state gives the same answer.</p>
+  </section>
+  <section class="notes" aria-labelledby="reproduce">
+    <h2 id="reproduce">Run the finite check</h2>
+    <p>Save <a href="check.py" download>check.py</a> and <a href="model.json" download>model.json</a> together. Run <code>python3 -I -B -S check.py</code>. Python checks all 16,383 histories using exact fractions and verifies the decision whenever the recent-suffix certificate applies.</p>
+  </section>
+  <section class="notes" aria-labelledby="threshold">
+    <h2 id="threshold">Why the two answers differ</h2>
+    <p>The model earns 3 units if the next catalog scope matches and loses 8 if it changes. Renew when the predicted match probability exceeds 8/11. In a history, 1 marks a compatible scope and 0 marks a changed scope.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Same suffix, different action">
+      <table>
+        <thead><tr><th scope="col">History</th><th scope="col">Match probability</th><th scope="col">Decision</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>00111</code></th><td>23539970503/33234664832</td><td>Inspect directly</td></tr>
+          <tr><th scope="row"><code>10111</code></th><td>4318937291/5842114432</td><td>Renew</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Both histories end in <code>0111</code>. The model supplies two possible hazard rates, two emission probabilities and a fair prior. After an ambiguous suffix, the full filter uses the older evidence. The exercise verifies decision equivalence for that filter. Application latency and hardware cost remain unmeasured.</p>
+    <p>There is a separate stress case. A certificate using six consecutive matches calls for renewal under the supplied model. If the actual mode instead flips with probability 1/2, the match probability is always 11/16 and renewing costs an expected 7/16 of a unit. An exact certificate inherits the assumptions of its filter.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

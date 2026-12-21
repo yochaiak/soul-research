@@ -6,7 +6,7 @@
       "repository": "soul-engine",
       "releases": [
         {
-          "tag": "v0.2.0",
+          "tag": "v0.3.0",
           "kind": "stable"
         },
         {
@@ -66,7 +66,7 @@
         {
           "number": 3,
           "title": "0.3.0 \u00b7 Portable, revocable knowledge",
-          "state": "open",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
@@ -80,7 +80,7 @@
               "state": "closed"
             }
           ],
-          "summary": "Proposed minor. Define explicit knowledge format and version metadata, preserve previous supported state on refusal, and demonstrate transfer, revocation and rollback across independent instances. Delivery is after 0.2.0 plus format review and two migration fixtures, with medium confidence in scope."
+          "summary": "Released 0.3.0. The SULK v1 Rust wire contract, scoped refusal, revocation and restart recovery passed mixed-version replay against the published 0.2.0 source on macOS ARM64 and Linux x86-64. The separate host migration fixture passed interrupted staging and exact rollback."
         },
         {
           "number": 4,
