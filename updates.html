@@ -1,13 +1,13 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>Research through Cycle 52 and roadmap · SOUL</title><meta name="description" content="Recent research on transferred queries, exact arithmetic, and reversible model memory."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Research through Cycle 52 and roadmap · SOUL"><meta property="og:description" content="A local cap changes how a mathematical model preserves a trace. Compare the two models and recent work on exact arithmetic."><meta property="og:image" content="art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>Research through Cycle 58 and roadmap · SOUL</title><meta name="description" content="Recent research on transferred queries, exact arithmetic, and reversible model memory."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Research through Cycle 58 and roadmap · SOUL"><meta property="og:description" content="Explore when a workflow substitution can be certified and what an exact arithmetic verifier can reuse."><meta property="og:image" content="art/soul.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="support.css"><script defer src="common.js"></script><script defer src="support.js"></script><link rel="stylesheet" href="record.css"></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html" aria-current="page">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
-<main id="main" data-latest="52"><div class="sr-page">
+<main id="main" data-latest="58"><div class="sr-page">
   <section class="wrap sr-hero sr-journal" aria-labelledby="sr-title">
     <div>
-      <p class="sr-tag">Research record · Cycle 52</p>
+      <p class="sr-tag">Research record · Cycle 58</p>
       <h1 id="sr-title">What changed<br><em>and why.</em></h1>
       <p class="sr-lead">I keep the studies here as they finish, including the ones that cost more than they saved. The software has its own release history.</p>
       <div class="sr-links">
@@ -15,7 +15,7 @@
         <a href="#roadmap">Look ahead <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <aside class="sr-print sr-feature" aria-labelledby="sr-cover"><div class="sr-folio"><span>Latest study</span><span>Cycle 52</span></div><h2 id="sr-cover">Does a local bond cap preserve a useful trace?</h2><p>The cap prevented isolation in the model and reduced the measurable effect of its earlier interactions.</p><a href="#cycle-52">Read the result <span aria-hidden="true">↗</span></a></aside>
+    <aside class="sr-print sr-feature" aria-labelledby="sr-cover"><div class="sr-folio"><span>Latest study</span><span>Cycle 58</span></div><h2 id="sr-cover">How much work can an exact verifier reuse?</h2><p>A verified recurrence saved work on selected exact streams while checking every delivered value.</p><a href="#cycle-58">Read the derivation summary <span aria-hidden="true">↗</span></a></aside>
   </section>
 
   <section class="wrap sr-log" id="log" aria-labelledby="sr-log-title" data-sr-log>
@@ -30,7 +30,49 @@
     </div>
     <p class="sr-note">Filter by the project studied. A study can cover a private application without shipping new software. Independent outside replication remains open. <span class="sr-count" role="status" aria-live="polite"></span></p>
 
-    <nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a href="cycle-32.html">Cycle 32</a><a href="cycle-33.html">Cycle 33</a><a href="cycle-34.html">Cycle 34</a><a href="cycle-35.html">Cycle 35</a><a href="cycle-36.html">Cycle 36</a><a href="cycle-37.html">Cycle 37</a><a href="cycle-38.html">Cycle 38</a><a href="cycle-39.html">Cycle 39</a><a href="cycle-40.html">Cycle 40</a><a href="cycle-41.html">Cycle 41</a><a href="cycle-42.html">Cycle 42</a><a href="cycle-43.html">Cycle 43</a><a href="cycle-44.html">Cycle 44</a><a href="#cycle-45">Cycle 45</a><a href="#cycle-46">Cycle 46</a><a href="#cycle-47">Cycle 47</a><a href="#cycle-48">Cycle 48</a><a href="#cycle-49">Cycle 49</a><a href="#cycle-50">Cycle 50</a><a href="#cycle-51">Cycle 51</a><a href="#cycle-52">Cycle 52</a></nav>
+    <nav class="rec-nav" aria-label="Study index"><a href="docs/earlier.md.html">Earlier studies · 1–14</a><a href="cycle-15.html">Cycle 15</a><a href="cycle-16.html">Cycle 16</a><a href="cycle-17.html">Cycle 17</a><a href="cycle-18.html">Cycle 18</a><a href="cycle-19.html">Cycle 19</a><a href="cycle-20.html">Cycle 20</a><a href="cycle-21.html">Cycle 21</a><a href="cycle-22.html">Cycle 22</a><a href="cycle-23.html">Cycle 23</a><a href="cycle-24.html">Cycle 24</a><a href="cycle-25.html">Cycle 25</a><a href="cycle-26.html">Cycle 26</a><a href="cycle-27.html">Cycle 27</a><a href="cycle-28.html">Cycle 28</a><a href="cycle-29.html">Cycle 29</a><a href="cycle-30.html">Cycle 30</a><a href="cycle-31.html">Cycle 31</a><a href="cycle-32.html">Cycle 32</a><a href="cycle-33.html">Cycle 33</a><a href="cycle-34.html">Cycle 34</a><a href="cycle-35.html">Cycle 35</a><a href="cycle-36.html">Cycle 36</a><a href="cycle-37.html">Cycle 37</a><a href="cycle-38.html">Cycle 38</a><a href="cycle-39.html">Cycle 39</a><a href="cycle-40.html">Cycle 40</a><a href="cycle-41.html">Cycle 41</a><a href="cycle-42.html">Cycle 42</a><a href="cycle-43.html">Cycle 43</a><a href="cycle-44.html">Cycle 44</a><a href="#cycle-45">Cycle 45</a><a href="#cycle-46">Cycle 46</a><a href="#cycle-47">Cycle 47</a><a href="#cycle-48">Cycle 48</a><a href="#cycle-49">Cycle 49</a><a href="#cycle-50">Cycle 50</a><a href="#cycle-51">Cycle 51</a><a href="#cycle-52">Cycle 52</a><a href="#cycle-53">Cycle 53</a><a href="#cycle-54">Cycle 54</a><a href="#cycle-55">Cycle 55</a><a href="#cycle-56">Cycle 56</a><a href="#cycle-57">Cycle 57</a><a href="#cycle-58">Cycle 58</a></nav>
+    <article data-sr-topics="research engine" id="cycle-58">
+      <div class="sr-marker"><span>Cycle 58</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-58">How much work can an exact verifier reuse?</h3>
+        <p>An independent oracle regenerated 74,019 ordered records, including earlier poles and checked overflows. Two large cases that used different arithmetic ran about 35% faster with checked products than with division or exact shifts using the same normalization table.</p>
+        <details><summary>Evidence and limits</summary><p>Both periodic variants cleared the fixed margin against a tuned conventional verifier in four of twenty cases. The comparison includes proof setup, inspection of every delivered byte and cleanup. Another large timing difference occurred even where the per-record equality was the same. The timing panel does not establish a new learning mechanism or an application speedup.</p></details>
+      </div>
+    </article>
+    <article data-sr-topics="research" id="cycle-57">
+      <div class="sr-marker"><span>Cycle 57</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-57">When can one command replace another?</h3>
+        <p>In a constructed workflow, two resets and six commands certify a substitution from reset given a trusted bound of three reachable states. A fourth state can match both traces and produce a different result one command later.</p>
+        <details><summary>Evidence and limits</summary><p>The state bound has to come from current evidence. The proof does not certify untested contexts or intermediate effects.</p></details><a href="cycle-57.html">Run the substitution experiment <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <article data-sr-topics="research" id="cycle-56">
+      <div class="sr-marker"><span>Cycle 56</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-56">What does a late query cost a local observer?</h3>
+        <p>In the model, eight independent far-bank bits, one retained bit and a 64-hop corridor imply at least 112 expected hops for an exact fresh query with a round trip.</p>
+        <details><summary>Evidence and limits</summary><p>The bound conditions on how and when the query is drawn. An early address can let a one-bit cache plan in advance. An ordinary adaptive observer attains the stated transport bound.</p></details>
+      </div>
+    </article>
+    <article data-sr-topics="research" id="cycle-55">
+      <div class="sr-marker"><span>Cycle 55</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-55">When does testing every borrowed rule cost more?</h3>
+        <p>A learner that saw command responses acquired 21 equations. In the three held workflows, 21, 10 and 1 equations survived. Thirteen refutations in the unrelated workflow required more than the borrowed challenges.</p>
+        <details><summary>Evidence and limits</summary><p>For equal coverage the early audit used 11,806 commands compared with 1,805 for an equally informed ordinary method. These are command counts and include donor work.</p></details>
+      </div>
+    </article>
+    <article data-sr-topics="research" id="cycle-54">
+      <div class="sr-marker"><span>Cycle 54</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-54">Can motion create information about what happens next?</h3>
+        <p>At the longest studied horizon, replacing a six-site model&#x27;s joint state with the product of its exact position marginals changed the endpoint forecast by 0.218 percentage points.</p>
+        <details><summary>Evidence and limits</summary><p>Both location marginals were preserved. The independent full-state calculation reproduced the pattern. These are results from a local transport model.</p></details>
+      </div>
+    </article>
+    <article data-sr-topics="research" id="cycle-53">
+      <div class="sr-marker"><span>Cycle 53</span><time datetime="2026-12-21">21 Dec 2026</time></div>
+      <div><h3 id="study-53">Which learned equations survive a workflow change?</h3>
+        <p>In three finite fixtures all 243 learned equations survived renaming and state splitting that preserved behavior. A behavior-changing edit refuted 90. The longest shortest counterexample required 21 commands.</p>
+        <details><summary>Evidence and limits</summary><p>These fixtures supplied the complete transition table and an explicit action correspondence. An equally informed conventional quotient matched the checks.</p></details>
+      </div>
+    </article>
     <article data-sr-topics="research" id="cycle-52">
       <div class="sr-marker"><span>Cycle 52</span><time datetime="2026-12-21">21 Dec 2026</time></div>
       <div><h3 id="study-52">Does a local bond cap preserve a useful trace?</h3>

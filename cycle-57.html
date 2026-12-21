@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-sEHkvtR4XbqA/P0420FQg0me+6+1B3P6enBuOup5KWk='; base-uri 'none'; form-action 'none'">
+<title>Check a workflow substitution · SOUL</title>
+<style>
+:root{color-scheme:light;background:#f8f6ee;color:#102e31;--green:#006859;--line:#b6c0b7;--muted:#485f5f;--red:#94311d;font:1rem/1.58 "Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:68rem;width:calc(100% - 2rem);margin:auto;padding:2rem 0 4rem}
+a{color:var(--green);text-underline-offset:.23em}
+:is(a,button,input,summary):focus-visible{outline:3px solid var(--green);outline-offset:4px}
+p{max-width:65ch}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04}
+h1{font-size:clamp(2.7rem,7vw,5.7rem);letter-spacing:-.054em;max-width:13ch;margin:.65rem 0 1.05rem}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.035em;margin:.3rem 0 .9rem}
+.mast{border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:clamp(2rem,6vw,4.5rem)}
+.mast a{font-weight:600}
+.eyebrow{color:var(--green);font:.76rem/1.5 Menlo,monospace;letter-spacing:.07em;text-transform:uppercase}
+.lead{font:1.23rem/1.46 Georgia,"Times New Roman",serif;max-width:51ch}
+.work{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.45rem,5vw,4rem);border-top:1px solid var(--line);margin:2.4rem 0;padding:2rem 0}
+fieldset{margin:1.4rem 0;padding:0;border:0}
+legend{font-weight:650;margin-bottom:.45rem}
+.choice{display:flex;align-items:center;gap:.75rem;min-height:2.65rem}
+input{accent-color:var(--green)}
+button{font:inherit;font-weight:600;min-height:44px;cursor:pointer;border:1px solid var(--green);border-radius:2px;padding:.5rem .85rem;background:none;color:var(--green)}
+button.primary{background:var(--green);color:#fff}
+button:disabled{border-color:var(--line);color:var(--muted);background:none;cursor:default}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem}
+.paper{align-self:start;min-width:0;padding:clamp(1rem,3vw,1.9rem);background:#fffef8;border:1px solid #d6d8c9;box-shadow:0 12px 32px #1837330c,0 1px 3px #1837331a}
+.outcome{font:1.28rem/1.35 Georgia,"Times New Roman",serif;margin:.9rem 0}
+.outcome[data-state="refuted"]{color:var(--red)}
+dl{display:flex;gap:1.8rem;margin:0 0 1rem}
+dt{font-size:.84rem;color:var(--muted)}
+dd{margin:0;font:1.4rem/1.4 Georgia,serif}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+caption{text-align:left;font-weight:650;margin:.4rem 0}
+th,td{border-bottom:1px solid var(--line);text-align:left;padding:.52rem .35rem}
+th{font-weight:600}
+code{font-family:Menlo,monospace;color:var(--green)}
+details{border-top:1px solid var(--line);padding:1rem 0}
+summary{cursor:pointer;font-weight:650;min-height:32px}
+@media(max-width:650px){.work{grid-template-columns:1fr}}
+</style>
+<main>
+  <header class="mast"><a href="updates.html#cycle-57">SOUL · Study timeline</a></header>
+  <p class="eyebrow">Research · Cycle 57</p>
+  <h1>When can one command replace another?</h1>
+  <p class="lead">Two short tests give the same observations in both workflows below. One workflow has another possible state. Run one more command to see why that changes the conclusion.</p>
+  <section class="work" aria-label="Interactive substitution experiment">
+    <div>
+      <h2>Choose a workflow</h2>
+      <p>Test whether <code>b</code> can replace <code>a</code> immediately after reset. Commands emit <code>0</code> or <code>1</code>.</p>
+      <fieldset>
+        <legend>Independently supplied state bound</legend>
+        <label class="choice"><input type="radio" name="model" value="three" checked>Three reachable states</label>
+        <label class="choice"><input type="radio" name="model" value="four">Four reachable states</label>
+      </fieldset>
+      <div class="controls">
+        <button id="run" class="primary" type="button">Run both traces</button>
+        <button id="extend" type="button" disabled>Extend <code>ba</code> with <code>a</code></button>
+        <button id="reset" type="button">Clear observations</button>
+      </div>
+      <noscript><p>The two traces emit <code>0011</code> and <code>00</code> in both workflows. Extending <code>ba</code> emits 1 in the three-state workflow and 0 in the four-state workflow.</p></noscript>
+    </div>
+    <div class="paper">
+      <h2>Current observations</h2>
+      <p class="outcome" id="verdict" role="status">Run both traces to test the substitution.</p>
+      <dl><div><dt>Resets</dt><dd id="resets">0</dd></div><div><dt>Commands</dt><dd id="commands">0</dd></div><div><dt>Distinct profiles</dt><dd id="profiles">0</dd></div></dl>
+      <table>
+        <caption>Outputs in order</caption>
+        <thead><tr><th scope="col">Executed word</th><th scope="col">Responses</th></tr></thead>
+        <tbody id="observations"><tr><td colspan="2">No traces run.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+  <details><summary>Why do six commands suffice in one workflow?</summary>
+  <p>The traces <code>aaaa</code> and <code>ba</code> include the responses after each prefix. For <code>a</code>, <code>aa</code> and <code>aaa</code>, the response now and the response after one further <code>a</code> give the distinct profiles <code>(0,0)</code>, <code>(0,1)</code> and <code>(1,1)</code>. With a valid upper bound of three reachable behaviors, the profiles distinguish every behavior in scope. Then <code>b</code> shares <code>a</code>'s profile, which proves they have the same future from reset.</p>
+  <p>With a bound of four, three distinct profiles leave a possible fourth behavior. The earlier response to <code>aaa</code> is already cached. Continuing the live trace <code>ba</code> by one command gives <code>baa</code>, which exposes a different response in the four-state workflow.</p></details>
+  <details><summary>Which claim does the example verify?</summary>
+  <p>This is a constructed deterministic model. The proof concerns behavior from the chosen reset context under the stated bound. Other contexts and intermediate effects have their own tests. An ordinary verifier with the same bound and observations can use the proof.</p></details>
+</main>
+<script>(() => {
+  "use strict";
+  const byId = id => document.getElementById(id);
+  const table = byId("observations");
+  const verdict = byId("verdict");
+  const extend = byId("extend");
+  const states = {
+    reset: {a:"U",b:"U"},
+    U:{a:"V",b:"U"}, V:{a:"T",b:"V"}, T:{a:"T",b:"T"}, extra:{a:"extra",b:"extra"}
+  };
+  let model, resets, commands, live, traces, known;
+
+  function start() {
+    resets++;
+    live = {word:"",state:"reset",responses:[]};
+    traces.push(live);
+  }
+
+  function advance(action) {
+    commands++;
+    const next = live.state === "reset" && action === "b" && model === "four"
+      ? "extra" : states[live.state][action];
+    live.state = next;
+    live.word += action;
+    const value = Number(next === "T");
+    live.responses.push(value);
+    known.set(live.word, value);
+  }
+
+  function profile(word) {
+    return `${known.get(word)},${known.get(word + "a")}`;
+  }
+
+  function render() {
+    byId("resets").textContent = resets;
+    byId("commands").textContent = commands;
+    const samples = ["a", "aa", "aaa", "b"];
+    const profiles = traces.length ? new Set(samples.map(profile)).size : 0;
+    byId("profiles").textContent = profiles;
+    table.replaceChildren();
+    if (!traces.length) {
+      const cell = table.insertRow().insertCell();
+      cell.colSpan = 2;
+      cell.textContent = "No traces run.";
+    }
+    for (const trace of traces) {
+      const row = table.insertRow();
+      row.insertCell().textContent = trace.word;
+      row.insertCell().textContent = trace.responses.join(" · ");
+    }
+    extend.disabled = live?.word !== "ba";
+    if (!traces.length) {
+      verdict.dataset.state = "ready";
+      verdict.textContent = "Run both traces to test the substitution.";
+    } else if (known.has("baa") && known.get("baa") !== known.get("aaa")) {
+      verdict.dataset.state = "refuted";
+      verdict.textContent = `Refuted. aaa emits ${known.get("aaa")} and baa emits ${known.get("baa")}.`;
+    } else if (model === "three" && profiles === 3 && profile("a") === profile("b")) {
+      verdict.dataset.state = "proved";
+      verdict.textContent = "Proved at reset under the three-state bound.";
+    } else {
+      verdict.dataset.state = "undecided";
+      verdict.textContent = "Undecided. The three observed profiles leave a fourth behavior possible.";
+    }
+  }
+
+  function clear() {
+    model = document.querySelector('input[name="model"]:checked').value;
+    resets = 0;
+    commands = 0;
+    live = null;
+    traces = [];
+    known = new Map();
+    render();
+  }
+
+  byId("run").addEventListener("click", () => {
+    clear();
+    for (const word of ["aaaa", "ba"]) {
+      start();
+      for (const action of word) advance(action);
+    }
+    render();
+  });
+  extend.addEventListener("click", () => {
+    if (live?.word !== "ba") return;
+    advance("a");
+    render();
+  });
+  byId("reset").addEventListener("click", clear);
+  document.querySelectorAll('input[name="model"]').forEach(input => input.addEventListener("change", clear));
+  clear();
+})();
+</script>
