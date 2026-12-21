@@ -1,0 +1,137 @@
+{
+  "scope": {
+    "documents": 17388,
+    "errors": 0,
+    "passages": 349578,
+    "sections": 227960
+  },
+  "manifestWireBytes": 3976980,
+  "pairs": [
+    {
+      "repeat": 0,
+      "groupFirst": true,
+      "group": {
+        "elapsedMs": 463.8535,
+        "peakBytes": 51986432,
+        "citations": 40
+      },
+      "serial": {
+        "elapsedMs": 1093.520751,
+        "peakBytes": 52264960,
+        "citations": 40
+      }
+    },
+    {
+      "repeat": 1,
+      "groupFirst": false,
+      "serial": {
+        "elapsedMs": 928.579792,
+        "peakBytes": 52232192,
+        "citations": 40
+      },
+      "group": {
+        "elapsedMs": 284.638625,
+        "peakBytes": 53100544,
+        "citations": 40
+      }
+    },
+    {
+      "repeat": 2,
+      "groupFirst": true,
+      "group": {
+        "elapsedMs": 289.1595,
+        "peakBytes": 52297728,
+        "citations": 40
+      },
+      "serial": {
+        "elapsedMs": 928.2526679999999,
+        "peakBytes": 52101120,
+        "citations": 40
+      }
+    },
+    {
+      "repeat": 3,
+      "groupFirst": false,
+      "serial": {
+        "elapsedMs": 923.949207,
+        "peakBytes": 51838976,
+        "citations": 40
+      },
+      "group": {
+        "elapsedMs": 278.328959,
+        "peakBytes": 51920896,
+        "citations": 40
+      }
+    },
+    {
+      "repeat": 4,
+      "groupFirst": true,
+      "group": {
+        "elapsedMs": 287.129042,
+        "peakBytes": 52805632,
+        "citations": 40
+      },
+      "serial": {
+        "elapsedMs": 920.808001,
+        "peakBytes": 52232192,
+        "citations": 40
+      }
+    }
+  ],
+  "logicalExact": true,
+  "oracleCounts": [
+    1902,
+    1066,
+    5075,
+    3002,
+    1270,
+    5407,
+    1085,
+    1998,
+    4376,
+    1882,
+    4723,
+    2904,
+    2526,
+    5229,
+    6405,
+    4079,
+    484,
+    4677,
+    1535,
+    2006,
+    16894,
+    16273,
+    16245,
+    14098,
+    15954,
+    7862,
+    15858,
+    10669,
+    4079,
+    7184,
+    16049,
+    4395,
+    1333,
+    11970,
+    9939,
+    7345,
+    1188,
+    782,
+    2086,
+    635
+  ],
+  "baselineGroupRefused": true,
+  "oversizeDocsRefused": true,
+  "oversizeBytesRefused": true,
+  "medians": {
+    "serial": {
+      "elapsedMs": 928.2526679999999,
+      "peakBytes": 52232192
+    },
+    "group": {
+      "elapsedMs": 287.129042,
+      "peakBytes": 52297728
+    }
+  }
+}

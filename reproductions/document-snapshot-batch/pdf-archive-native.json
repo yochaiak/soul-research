@@ -1,0 +1,88 @@
+{
+  "source": "synthetic",
+  "nativeBroker": true,
+  "cold": [
+    {
+      "allocations": 0,
+      "documents": 17948,
+      "refusal": "data_index_unready"
+    }
+  ],
+  "build": [
+    {
+      "documents": 17948,
+      "elapsedUs": 7520275,
+      "indexBytes": 11079680,
+      "pdfDecodeWorkerPeakBytes": 80723968
+    }
+  ],
+  "pair": [
+    {
+      "citations": 8,
+      "documents": 17948,
+      "exact": true,
+      "groupFirst": true,
+      "groupPeakBytes": 46858240,
+      "groupUs": 846522,
+      "queries": 8,
+      "repeat": 0,
+      "serialPeakBytes": 46858240,
+      "serialUs": 5494027
+    },
+    {
+      "citations": 8,
+      "documents": 17948,
+      "exact": true,
+      "groupFirst": false,
+      "groupPeakBytes": 46055424,
+      "groupUs": 867168,
+      "queries": 8,
+      "repeat": 1,
+      "serialPeakBytes": 46743552,
+      "serialUs": 5405836
+    },
+    {
+      "citations": 8,
+      "documents": 17948,
+      "exact": true,
+      "groupFirst": true,
+      "groupPeakBytes": 46317568,
+      "groupUs": 984332,
+      "queries": 8,
+      "repeat": 2,
+      "serialPeakBytes": 46841856,
+      "serialUs": 5906076
+    },
+    {
+      "citations": 8,
+      "documents": 17948,
+      "exact": true,
+      "groupFirst": false,
+      "groupPeakBytes": 46923776,
+      "groupUs": 853875,
+      "queries": 8,
+      "repeat": 3,
+      "serialPeakBytes": 46759936,
+      "serialUs": 5643899
+    },
+    {
+      "citations": 8,
+      "documents": 17948,
+      "exact": true,
+      "groupFirst": true,
+      "groupPeakBytes": 46415872,
+      "groupUs": 799333,
+      "queries": 8,
+      "repeat": 4,
+      "serialPeakBytes": 46645248,
+      "serialUs": 5566409
+    }
+  ],
+  "cancel": [
+    {
+      "documents": 17948,
+      "publication": false,
+      "refusal": "data_cancelled"
+    }
+  ]
+}

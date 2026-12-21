@@ -1,0 +1,55 @@
+{
+  "source": "synthetic",
+  "worker": {
+    "legacyCounts": [
+      1,
+      0,
+      1
+    ],
+    "candidateCounts": [
+      1,
+      1,
+      1
+    ],
+    "sameDatabaseInPlace": true,
+    "oldIndexRefused": true,
+    "allCitationsReopen": true,
+    "legacyCitationsReopen": true,
+    "legacyCitationPastNewSelectivePageCapReopens": true,
+    "falseProvenanceRefused": true,
+    "typedOcrEngineNotLoaded": true,
+    "missingOcrExcluded": true,
+    "overBudgetExitedWithoutPartialDocument": true,
+    "citations": [
+      [
+        "page 1",
+        1,
+        1,
+        false
+      ],
+      [
+        "page 2",
+        2,
+        2,
+        true
+      ],
+      [
+        "page 3",
+        3,
+        3,
+        false
+      ]
+    ]
+  },
+  "nativeExactParity": {
+    "allFilesNativeScope": true,
+    "blankPageRejectsWholeDocument": true,
+    "cachedProofRecheckedOnRecognitionEpochChange": true,
+    "coldRefused": true,
+    "completeMembers": 4,
+    "failedMixedPageRejectsWholeDocument": true,
+    "revokeCancelsAtomicQuery": true
+  },
+  "nativeReceiptCountPerArm": 4,
+  "nativeHebrewQuotation": "baseline and candidate fixture excluded"
+}
