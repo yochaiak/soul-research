@@ -29,7 +29,7 @@ def catalog():
     base = {k:data[k] for k in ("schema","studies")}
     original = (json.dumps(base,indent=2,ensure_ascii=False)+"\n").encode()
     require(hashlib.sha256(original).hexdigest()==CATALOG_DIGEST, "original ledger")
-    require(digest(CATALOG)=="28e46579e877b4c79e36f3ba4ff949f724c02c4dce45b7fbce3793fe2c890cdd", "extended study record")
+    require(digest(CATALOG)=="c8efb2414472bc5396c476f2a7171a5effa53d7a3418eb71dc96db13d7de0d6f", "extended study record")
     study_record()
     studies = read("catalog/studies.json")["studies"]
     ids = {s["id"] for s in studies}
@@ -77,6 +77,9 @@ def study_record():
             continue
         v = read(r["source"])
         require(v["id"] == r["cycle"] and v["question"] == r["question"], "study mismatch")
+        if r["cycle"] == 25:
+            require(set(v["metrics"]) == {"rotor","disclosed_matrix"}, "25 evidence groups")
+            continue
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
                     metric["cpu_ms"][metric["best_conventional"]] > 0, "cost denominator")
@@ -381,6 +384,37 @@ def study_record():
     require(e["direct"]+e["memo"]+e["lift"]==e["requests"]==1536 and
             e["rejected"]==6 and e["proved"]==60 and e["previous_lift"]==116 and e["lift"]==434,
             "24 recorded denominator check")
+    study = read("catalog/cycle25.json")["metrics"]
+    groups = study["rotor"]
+    require(len(groups) == 2 and sum(g["packet_checks"] for g in groups) == 179712
+            and sum(g["rotor_hops_and_updates"] for g in groups) == 5139506, "25 combined checks")
+    for i,g in enumerate(groups):
+        require(g["worlds"] * 6 == g["paired_streams"] == g["aligned_before_late"] == 144
+                and g["packet_checks"] == 89856 and g["deliveries_per_method"] == 15360, "25 denominator")
+        require(g["last_alignment"] == [17,27][i] and g["passed_tests"] == 1-i
+                and g["tests"] == 9 and not g["qualified"], "25 alignment and controls")
+        require(g["crossed_late_pp"] == g["shuffled_late_pp"] == g["boundary_neutral_late_pp"] == 0, "25 matched late savings")
+        v = g["example"]
+        require(v["prefix_hops_inclusive"] == [[284,355],[815,805]][i]
+                and v["last_prefix_packet_hops"] == [[9,48],[16,18]][i]
+                and v["late_hops"] == [[1606,1606],[1511,1511]][i], "25 recorded paths")
+        rt,bt = (g["task_cpu_repeats_ms"][k] for k in ("rotor","cached_shortest"))
+        require(len(rt) == len(bt) == 3 and sum(rt) < sum(bt)
+                and g["task_cpu_median_ms"]["cached_shortest"] == median(bt) < median(rt)
+                == g["task_cpu_median_ms"]["rotor"], "25 task medians and slow repeats")
+        require(g["task_hops"]["rotor"] > g["task_hops"]["cached_shortest"] > 0, "25 shortest paths")
+    matrix = study["disclosed_matrix"]
+    require(sum(matrix["positions"])*matrix["methods"]*matrix["variants"]*
+            (matrix["ordinary_runs"] + matrix["audit_runs"]) == matrix["repeated_checks"] == 1047360
+            and matrix["errors"] == 0, "25 repeated exact vector checks")
+    costs = matrix["sums_of_version_medians_ms"]
+    for i in range(3):
+        require(matrix["whole_history_median_ms"]["direct"][i] < matrix["whole_history_median_ms"]["adaptive"][i],
+                "25 measured whole-history cost")
+        for k in ("hindsight","free_acquisition"):
+            savings = 100*(1-costs[k][i]/costs["ordinary"][i])
+            require(0 < savings < matrix["threshold_pct"] == 5 and
+                    abs(savings-matrix["reported_savings_pct"][k][i]) < .01, "25 disclosed diagnostic only")
     print(f"Study extracts through Cycle {latest} match their record. Aggregate checks only.")
 
 def explain19():
@@ -552,6 +586,26 @@ def explain24():
     print('The separate movement simulation failed all eight conditions in each cohort.')
 
 
+def explain25():
+    """Arithmetic on selected recorded results. Does not simulate any trajectory."""
+    from statistics import median
+    study = read("catalog/cycle25.json")["metrics"]
+    for g in study["rotor"]:
+        v = g["example"]
+        first,second = v["prefix_hops_inclusive"]
+        print(g["cohort"], "· through packet", v["aligned_after"], first, "vs", second,
+              "hops · shuffled minus matched", second-first, "· last 48", *v["late_hops"])
+        for method, times in g["task_cpu_repeats_ms"].items():
+            print(method, "· CPU median", median(times), "ms · mean", round(sum(times)/len(times),3), "ms")
+    m = study["disclosed_matrix"]
+    print(m["repeated_checks"], "repeated checks · disclosed histories only")
+    costs = m["sums_of_version_medians_ms"]
+    for k in ("hindsight", "free_acquisition"):
+        print(k, "· diagnostic savings from version sums",
+              *[f"{100*(1-a/b):.2f}%" for a,b in zip(costs[k],costs["ordinary"])])
+    print("Recorded aggregates only. Both diagnostics stayed below 5%. No new solver was timed.")
+
+
 def regrade():
     # Run only the original grading routines. This path does not check a local
     # Engine build or recreate the process transcripts and runtime measurements.
@@ -583,6 +637,7 @@ if __name__ == "__main__":
     parser.add_argument("--explain-22", action="store_true", help="show Cycle 22 arithmetic and interpreted checks")
     parser.add_argument("--explain-23", action="store_true", help="show Cycle 23 arithmetic and interpreted checks")
     parser.add_argument("--explain-24", action="store_true", help="compare matched reuse, adaptive selection and cold costs for Cycle 24")
+    parser.add_argument("--explain-25", action="store_true", help="compare early and late routing, CPU repeats and disclosed matrix costs for Cycle 25")
     args = parser.parse_args()
     catalog()
     if args.explain_19:
@@ -597,5 +652,7 @@ if __name__ == "__main__":
         explain23()
     if args.explain_24:
         explain24()
+    if args.explain_25:
+        explain25()
     if args.regrade:
         regrade()

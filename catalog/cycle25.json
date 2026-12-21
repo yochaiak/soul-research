@@ -1,0 +1,246 @@
+{
+  "id": 25,
+  "date": "2026-12-21",
+  "question": "Can two different pasts lead to exactly the same future?",
+  "status": "Recorded · no lasting routing benefit",
+  "scope": "Two independent cohorts within the project and a separate disclosed matrix comparison.",
+  "finding": "Two copies of a network took 284 and 355 hops to carry the same first 17 packets. By then every routing pointer agreed. The final 48 packets took 1,606 hops in each copy.",
+  "example": "In the second group the early advantage reversed. The matching history took 815 hops and the shuffled one 805 through packet 27. Both used 1,511 hops in the last 48 packets.",
+  "method": "The experiment supplied the network, rotating exits, source, destination and payload. Only the pointer positions depended on earlier deliveries. The researchers froze the two sets of traces before separate internal grading.",
+  "limitation": "One of nine tests passed in the first group and none passed in the second. The study found no replicated advantage from matching history. Other routing rules may behave differently.",
+  "next": "When can a useful difference survive repeated inputs?",
+  "reproduction": "The public check recomputes arithmetic from selected measurements. Full paths, private graders and test environments are unavailable. The independent groups belong to one project. External reproduction remains open.",
+  "denominator": "Two cohorts of 24 worlds. Each world supplied six comparisons of histories under a common future. The 179,712 packet checks and 5,139,506 hops cover both cohorts together. Repeated comparisons share worlds.",
+  "comparators": "For delivery alone, cached shortest paths used fewer hops and had lower median CPU time in both groups. The cache also had a slow repeat in each. Full pointer trajectories require a different comparison.",
+  "metrics": {
+    "rotor": [
+      {
+        "cohort": "First",
+        "worlds": 24,
+        "packet_checks": 89856,
+        "rotor_hops_and_updates": 2547585,
+        "paired_streams": 144,
+        "aligned_initially": 38,
+        "aligned_before_late": 144,
+        "last_alignment": 17,
+        "crossed_late_pp": 0,
+        "shuffled_late_pp": 0,
+        "boundary_neutral_late_pp": 0,
+        "geometry_neutral_pp_estimate_low_high": [
+          2.66,
+          0.094,
+          5.465
+        ],
+        "geometry_actual_pp_estimate_low_high": [
+          2.464,
+          -0.136,
+          5.287
+        ],
+        "passed_tests": 1,
+        "tests": 9,
+        "qualified": false,
+        "example": {
+          "initial_differences": 17,
+          "aligned_after": 17,
+          "prefix_hops_inclusive": [
+            284,
+            355
+          ],
+          "late_hops": [
+            1606,
+            1606
+          ],
+          "last_prefix_packet_hops": [
+            9,
+            48
+          ]
+        },
+        "deliveries_per_method": 15360,
+        "task_hops": {
+          "rotor": 426119,
+          "cached_shortest": 38784
+        },
+        "task_cpu_repeats_ms": {
+          "rotor": [
+            27.722,
+            26.259,
+            25.929
+          ],
+          "cached_shortest": [
+            12.777,
+            141.966,
+            12.876
+          ]
+        },
+        "task_cpu_median_ms": {
+          "rotor": 26.259,
+          "cached_shortest": 12.876,
+          "uncached_shortest": 118.191
+        },
+        "full_trace_indexed_median_ms": 419.654
+      },
+      {
+        "cohort": "Second",
+        "worlds": 24,
+        "packet_checks": 89856,
+        "rotor_hops_and_updates": 2591921,
+        "paired_streams": 144,
+        "aligned_initially": 30,
+        "aligned_before_late": 144,
+        "last_alignment": 27,
+        "crossed_late_pp": 0,
+        "shuffled_late_pp": 0,
+        "boundary_neutral_late_pp": 0,
+        "geometry_neutral_pp_estimate_low_high": [
+          2.039,
+          -0.793,
+          4.819
+        ],
+        "geometry_actual_pp_estimate_low_high": [
+          2.322,
+          -0.467,
+          5.101
+        ],
+        "passed_tests": 0,
+        "tests": 9,
+        "qualified": false,
+        "example": {
+          "initial_differences": 16,
+          "aligned_after": 27,
+          "prefix_hops_inclusive": [
+            815,
+            805
+          ],
+          "late_hops": [
+            1511,
+            1511
+          ],
+          "last_prefix_packet_hops": [
+            16,
+            18
+          ]
+        },
+        "deliveries_per_method": 15360,
+        "task_hops": {
+          "rotor": 432491,
+          "cached_shortest": 35584
+        },
+        "task_cpu_repeats_ms": {
+          "rotor": [
+            28.523,
+            26.912,
+            27.022
+          ],
+          "cached_shortest": [
+            13.755,
+            160.398,
+            12.957
+          ]
+        },
+        "task_cpu_median_ms": {
+          "rotor": 27.022,
+          "cached_shortest": 13.755,
+          "uncached_shortest": 118.86
+        },
+        "full_trace_indexed_median_ms": 426.389
+      }
+    ],
+    "disclosed_matrix": {
+      "positions": [
+        2312,
+        3080,
+        3336
+      ],
+      "methods": 10,
+      "variants": 3,
+      "ordinary_runs": 3,
+      "audit_runs": 1,
+      "repeated_checks": 1047360,
+      "errors": 0,
+      "matrix_shapes": [
+        [
+          128,
+          192
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          512,
+          384
+        ]
+      ],
+      "whole_history_median_ms": {
+        "adaptive": [
+          15.983,
+          26.901,
+          47.997
+        ],
+        "direct": [
+          13.307,
+          23.647,
+          43.651
+        ]
+      },
+      "sums_of_version_medians_ms": {
+        "ordinary": [
+          13.051,
+          23.675,
+          43.566
+        ],
+        "hindsight": [
+          12.881,
+          23.072,
+          42.39
+        ],
+        "free_acquisition": [
+          12.676,
+          22.824,
+          41.695
+        ]
+      },
+      "reported_savings_pct": {
+        "hindsight": [
+          1.3,
+          2.55,
+          2.7
+        ],
+        "free_acquisition": [
+          2.87,
+          3.59,
+          4.29
+        ]
+      },
+      "threshold_pct": 5
+    }
+  },
+  "application": "The separate matrix study stopped on three disclosed histories. Even a free choice of measured methods with acquisition costs removed projected less than 5% savings in each history. Cycle 24’s matched execution result stands. These studies leave the software unchanged.",
+  "physical": "All 144 comparisons in each group reached identical pointer states before the last 48 packets. Simulated hops count routing work. They do not measure energy.",
+  "evidence": [
+    {
+      "source": "Disclosed matrix comparison",
+      "sha256": "42d32498cb5e4504ee6a8aaa28fa11e33866d410349245946248d744f773086f"
+    },
+    {
+      "source": "Matrix timing and diagnostic totals",
+      "sha256": "aa6cf2f1f7331ace3d295f796cd9af9eaf99aa4328659a35c5959d0ce3bc0283"
+    },
+    {
+      "source": "Rotor study report",
+      "sha256": "bf7b0fcccbd76c02cafd5157d7a22fcb5f2265fbd0eab9b65cfbcf5a455fd9f9"
+    },
+    {
+      "source": "Rotor precommitments",
+      "sha256": "dc75674553315ff48fd115cd1a4a3e12cf683137619212671b1b65c102371ace"
+    },
+    {
+      "source": "First internal rotor grade",
+      "sha256": "a39e47d52728cf75f273d8000c811500ee63494960280e2d9f0e881585e77e1f"
+    },
+    {
+      "source": "Second internal rotor grade",
+      "sha256": "2526c51dfc5f367b8c8a9eee1727a3e046c54a5abbeb315325088366f8224274"
+    }
+  ]
+}
