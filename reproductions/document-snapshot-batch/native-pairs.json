@@ -1,0 +1,902 @@
+[
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28884992,
+    "groupUs": 204447,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 28770304,
+    "singleUs": 306013,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29196288,
+    "groupUs": 208528,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 29278208,
+    "singleUs": 314996,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28737536,
+    "groupUs": 192113,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 28999680,
+    "singleUs": 303371,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29507584,
+    "groupUs": 200324,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 28983296,
+    "singleUs": 311502,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29278208,
+    "groupUs": 200707,
+    "mode": "cold",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 29048832,
+    "singleUs": 313875,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29261824,
+    "groupUs": 216973,
+    "mode": "cold",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 29097984,
+    "singleUs": 318211,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28704768,
+    "groupUs": 108900,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 28737536,
+    "singleUs": 224542,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28459008,
+    "groupUs": 112430,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 28721152,
+    "singleUs": 225302,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28508160,
+    "groupUs": 106389,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 28704768,
+    "singleUs": 220354,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28672000,
+    "groupUs": 216640,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 28934144,
+    "singleUs": 231608,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28868608,
+    "groupUs": 111992,
+    "mode": "indexed",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 28721152,
+    "singleUs": 223228,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28262400,
+    "groupUs": 110807,
+    "mode": "indexed",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 28639232,
+    "singleUs": 226368,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25526272,
+    "groupUs": 77322,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25264128,
+    "singleUs": 155505,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25182208,
+    "groupUs": 77173,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25378816,
+    "singleUs": 156928,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25313280,
+    "groupUs": 76261,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25575424,
+    "singleUs": 153804,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25116672,
+    "groupUs": 79584,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25624576,
+    "singleUs": 166820,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 24985600,
+    "groupUs": 90272,
+    "mode": "answers",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 25591808,
+    "singleUs": 156749,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25001984,
+    "groupUs": 77655,
+    "mode": "answers",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 25198592,
+    "singleUs": 153064,
+    "size": 2
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29310976,
+    "groupUs": 198332,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 28786688,
+    "singleUs": 533327,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29212672,
+    "groupUs": 200391,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 29245440,
+    "singleUs": 527162,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29409280,
+    "groupUs": 195193,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 29229056,
+    "singleUs": 528643,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29130752,
+    "groupUs": 200556,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 29097984,
+    "singleUs": 534138,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29147136,
+    "groupUs": 202460,
+    "mode": "cold",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 29786112,
+    "singleUs": 535189,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29540352,
+    "groupUs": 215564,
+    "mode": "cold",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 29065216,
+    "singleUs": 527152,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28557312,
+    "groupUs": 110490,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 28819456,
+    "singleUs": 432498,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28213248,
+    "groupUs": 111321,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 28884992,
+    "singleUs": 431081,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28426240,
+    "groupUs": 111887,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 28786688,
+    "singleUs": 438944,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28606464,
+    "groupUs": 111871,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 28672000,
+    "singleUs": 431512,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29343744,
+    "groupUs": 112586,
+    "mode": "indexed",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 28753920,
+    "singleUs": 435052,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28524544,
+    "groupUs": 107601,
+    "mode": "indexed",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 28655616,
+    "singleUs": 435333,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25051136,
+    "groupUs": 77606,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25395200,
+    "singleUs": 339600,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25395200,
+    "groupUs": 77574,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25493504,
+    "singleUs": 332386,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25329664,
+    "groupUs": 79277,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25395200,
+    "singleUs": 330101,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25296896,
+    "groupUs": 79224,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25477120,
+    "singleUs": 328633,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25706496,
+    "groupUs": 80319,
+    "mode": "answers",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 25493504,
+    "singleUs": 346064,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25133056,
+    "groupUs": 81583,
+    "mode": "answers",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 25493504,
+    "singleUs": 342105,
+    "size": 4
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28983296,
+    "groupUs": 206336,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 29097984,
+    "singleUs": 961041,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28950528,
+    "groupUs": 216828,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 28999680,
+    "singleUs": 959463,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29130752,
+    "groupUs": 199730,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 29179904,
+    "singleUs": 959829,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29409280,
+    "groupUs": 220962,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 28917760,
+    "singleUs": 962051,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29179904,
+    "groupUs": 211479,
+    "mode": "cold",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 28884992,
+    "singleUs": 1010248,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29294592,
+    "groupUs": 225664,
+    "mode": "cold",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 29261824,
+    "singleUs": 991524,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29065216,
+    "groupUs": 117108,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 28721152,
+    "singleUs": 889559,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28983296,
+    "groupUs": 119963,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 28868608,
+    "singleUs": 876559,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28966912,
+    "groupUs": 117689,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 28770304,
+    "singleUs": 860269,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28590080,
+    "groupUs": 116638,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 28868608,
+    "singleUs": 887221,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 28622848,
+    "groupUs": 114705,
+    "mode": "indexed",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 28753920,
+    "singleUs": 924963,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 29065216,
+    "groupUs": 120394,
+    "mode": "indexed",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 28999680,
+    "singleUs": 875534,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25247744,
+    "groupUs": 79959,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25493504,
+    "singleUs": 674591,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25411584,
+    "groupUs": 80045,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25247744,
+    "singleUs": 643346,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25165824,
+    "groupUs": 78622,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25542656,
+    "singleUs": 635914,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25673728,
+    "groupUs": 83151,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25559040,
+    "singleUs": 640772,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25264128,
+    "groupUs": 80738,
+    "mode": "answers",
+    "repeat": 4,
+    "singleMaxWorkerBytes": 25509888,
+    "singleUs": 651889,
+    "size": 8
+  },
+  {
+    "documents": 512,
+    "groupMaxWorkerBytes": 25395200,
+    "groupUs": 79026,
+    "mode": "answers",
+    "repeat": 5,
+    "singleMaxWorkerBytes": 25657344,
+    "singleUs": 674309,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31653888,
+    "groupUs": 753146,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 31129600,
+    "singleUs": 779027,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31473664,
+    "groupUs": 592391,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 31490048,
+    "singleUs": 780505,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31309824,
+    "groupUs": 593850,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 31014912,
+    "singleUs": 779987,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31539200,
+    "groupUs": 561282,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 31670272,
+    "singleUs": 734421,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 29949952,
+    "groupUs": 201738,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 29900800,
+    "singleUs": 421746,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 29458432,
+    "groupUs": 201651,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 29900800,
+    "singleUs": 391397,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30277632,
+    "groupUs": 193550,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 29753344,
+    "singleUs": 497712,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 29966336,
+    "groupUs": 212549,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 29917184,
+    "singleUs": 395363,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25034752,
+    "groupUs": 160621,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25640960,
+    "singleUs": 313399,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25067520,
+    "groupUs": 181009,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25296896,
+    "singleUs": 335294,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25198592,
+    "groupUs": 156922,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25280512,
+    "singleUs": 318655,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25640960,
+    "groupUs": 160616,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25427968,
+    "singleUs": 320763,
+    "size": 2
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31539200,
+    "groupUs": 538187,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 32014336,
+    "singleUs": 1193569,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31571968,
+    "groupUs": 562469,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 31588352,
+    "singleUs": 1166163,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31145984,
+    "groupUs": 603662,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 31784960,
+    "singleUs": 1154736,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31473664,
+    "groupUs": 612261,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 31490048,
+    "singleUs": 1431010,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 29900800,
+    "groupUs": 282187,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 29818880,
+    "singleUs": 786599,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30179328,
+    "groupUs": 206274,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 30408704,
+    "singleUs": 787760,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 29933568,
+    "groupUs": 209331,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 30572544,
+    "singleUs": 947807,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30212096,
+    "groupUs": 210083,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 30031872,
+    "singleUs": 783666,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25559040,
+    "groupUs": 158346,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25395200,
+    "singleUs": 631113,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25362432,
+    "groupUs": 159616,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25329664,
+    "singleUs": 642705,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25296896,
+    "groupUs": 160197,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25690112,
+    "singleUs": 636174,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25460736,
+    "groupUs": 161460,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25657344,
+    "singleUs": 637972,
+    "size": 4
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31735808,
+    "groupUs": 788993,
+    "mode": "cold",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 31260672,
+    "singleUs": 2108311,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31768576,
+    "groupUs": 700183,
+    "mode": "cold",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 31834112,
+    "singleUs": 2163654,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31784960,
+    "groupUs": 554220,
+    "mode": "cold",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 31457280,
+    "singleUs": 1992190,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 31621120,
+    "groupUs": 615235,
+    "mode": "cold",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 31244288,
+    "singleUs": 2050427,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30359552,
+    "groupUs": 223466,
+    "mode": "indexed",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 30031872,
+    "singleUs": 1525081,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30277632,
+    "groupUs": 208919,
+    "mode": "indexed",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 30507008,
+    "singleUs": 1559633,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30064640,
+    "groupUs": 216598,
+    "mode": "indexed",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 30294016,
+    "singleUs": 1554578,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 30146560,
+    "groupUs": 273421,
+    "mode": "indexed",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 30212096,
+    "singleUs": 1577119,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25395200,
+    "groupUs": 160743,
+    "mode": "answers",
+    "repeat": 0,
+    "singleMaxWorkerBytes": 25313280,
+    "singleUs": 1236903,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25149440,
+    "groupUs": 155187,
+    "mode": "answers",
+    "repeat": 1,
+    "singleMaxWorkerBytes": 25640960,
+    "singleUs": 1284522,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25313280,
+    "groupUs": 160120,
+    "mode": "answers",
+    "repeat": 2,
+    "singleMaxWorkerBytes": 25493504,
+    "singleUs": 1302035,
+    "size": 8
+  },
+  {
+    "documents": 2048,
+    "groupMaxWorkerBytes": 25378816,
+    "groupUs": 157364,
+    "mode": "answers",
+    "repeat": 3,
+    "singleMaxWorkerBytes": 25460736,
+    "singleUs": 1252585,
+    "size": 8
+  }
+]
