@@ -2,6 +2,8 @@
 
 # SOUL Research
 
+[Public roadmap](https://github.com/yochaiak/soul-research/issues/7) · [Current research timeline](https://yochaiak.github.io/soul-research/updates.html)
+
 ## New in the research record · Cycle 44
 
 **[Can an early advantage survive the next task?](https://yochaiak.github.io/soul-research/cycle-44.html)** In all 12 comparisons in this model, the two histories finished the first task with the same intermediate. A head start still affected the total, but the entire difference came from that first stage.
