@@ -7,16 +7,17 @@
 <main id="main"><div class="dv-root">
 <section class="wrap dv-opening" id="stable-release" aria-labelledby="dv-title">
   <div class="dv-intro">
-    <div class="kicker">Developer guide · Stable v0.3.0</div>
+    <div class="kicker">Developer guide · Stable v0.3.1</div>
     <h1 id="dv-title">Build with<br><em>SOUL Engine.</em></h1>
-    <p>Install the Rust library and CLI offline. Rust clients can transfer scoped knowledge, revoke it and reject a stale generation after restart. Browser clients can use the four-byte WebAssembly interface.</p>
+    <p>Install the Rust library and CLI offline. Rust clients can transfer scoped knowledge, revoke it and reject a stale generation after restart. Browser clients can use the four-byte interface or the separate scoped module.</p>
     <div class="actions03">
-      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.0/SOUL-Engine-0.3.0-SOURCE.tar.gz">Download v0.3.0 source <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
-      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.0/soul_wasm.wasm">Download WebAssembly <span aria-hidden="true">↗</span></a>
+      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SOUL-Engine-0.3.1-SOURCE.tar.gz">Download v0.3.1 source <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_wasm.wasm">Legacy WebAssembly <span aria-hidden="true">↗</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_scoped_wasm.wasm">Scoped WebAssembly <span aria-hidden="true">↗</span></a>
     </div>
-    <p class="quiet">The published source passed 56 workspace tests on macOS ARM64, Linux x86-64, Linux ARM64 and Windows x64. Scoped transfer and recovery were verified in both directions with 0.2.0. The <a href="https://github.com/yochaiak/soul-engine/actions/runs/50816188929">native Linux ARM64 check</a> reproduced the published WebAssembly bytes. The <a href="https://github.com/yochaiak/soul-engine/actions/runs/50821602472">hosted Apple Silicon check</a> installed and exercised the exact archive with networking denied, also reproducing the WebAssembly bytes. The <a href="https://github.com/yochaiak/soul-engine/actions/runs/50813688127">native Windows check</a> tested the installed <code>soul.exe</code>.</p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.0/docs/QUICKSTART.md">Offline quickstart</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">Release notes and source inventory</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.0/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.0/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.0/core/AUTHORIZED-TRANSFER.md">Scoped Rust contract</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0">Previous stable release</a></p>
+    <p class="quiet">The exact source archive passed 58 workspace tests on hosted macOS ARM64, Linux x86-64, Linux ARM64 and Windows x64. The release’s legacy module reproduces the v0.1.0 Wasm asset byte for byte. <a href="https://github.com/yochaiak/soul-engine/actions/runs/50833962132">See the four native receiver checks</a>.</p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/docs/QUICKSTART.md">Offline quickstart</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.1">Release notes and source inventory</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/core/AUTHORIZED-TRANSFER.md">Scoped Rust contract</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">Previous stable release</a></p>
   </div>
   <figure class="dv-plot" aria-labelledby="dv-figure" aria-describedby="dv-explain">
     <div class="dv-plot-title"><span id="dv-figure">01 &nbsp; / &nbsp; The four-point client</span><span>y = 1 + x²/9</span></div>
@@ -64,7 +65,8 @@
 </section>
 <section id="wasm-js" class="wrap new-record" aria-labelledby="wasm-js-title">
   <h2 id="wasm-js-title">Use the stable Wasm in JavaScript</h2>
-  <p>Load the published Engine 0.3.0 Wasm asset from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls in Node or a browser.</p>
+  <p>Load the Engine 0.3.1 legacy module from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls.</p>
+  <p>Both release modules loaded in Node. The scoped module passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.3.1/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
   <p><a href="lab/stable-engine/index.html">Run the stable Engine in the browser</a> · <a href="https://github.com/yochaiak/soul-engine/tree/73be3c2cdb00d8774a7f3e891fba8c343fba6df4/examples/legacy-wasm">Use the verified offline JavaScript example</a></p>
 </section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">
@@ -218,4 +220,4 @@ Costs, assumptions and any checks skipped</code></pre></div>
 <div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
 <div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
 <div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
-<div class="colophon"><span><a href="#stable-release">Stable Engine v0.3.0</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span><a href="#stable-release">Stable Engine v0.3.1</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
