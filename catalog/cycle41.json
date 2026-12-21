@@ -1,0 +1,125 @@
+{
+  "id": 41,
+  "date": "2026-12-21",
+  "question": "Can yesterday’s setting save energy today?",
+  "status": "Analytical result · ideal energy transfer",
+  "scope": "A mathematical model of an adjustable transformer delivering the same energy on every turn. The calculation assumes an ideal line and a steady resistive load during each delivery. No device or simulation ran.",
+  "finding": "Two different orders of the same four loads leave the switch in different positions. One position wastes less energy if the last load stays and more if it changes back. Recover all reflected energy and that difference disappears.",
+  "example": "Start at setting 1. Loads 0, 0, 4, 4 leave the switch at 2. Loads 0, 4, 0, 4 leave it at 1. Both sequences end on load 4. Which position helps depends on the next load.",
+  "method": "Two pulses deliver the same required energy. After each delivery, the sign of the reflection tells the switch which way to move by one step. The analysis counts energy that returns without being recovered and tracks the moves separately.",
+  "limitation": "The future comparison excludes earlier costs. Moving the switch, sensing, waiting and recovering energy also have costs. The setting alone explains the memory effect. No advantage over an equally informed conventional controller was established.",
+  "next": "How much of the apparent saving would survive after counting every movement, measurement and delay?",
+  "reproduction": "The public check covers the tap positions, distances and exact fractions in the model. Two internal documents describe the same analysis. There are no measurements or simulation results to reproduce.",
+  "denominator": "Each starting sequence has four deliveries. The two alternative continuations compare three deliveries at load 4 or two at load 0. These are calculated examples with the same energy delivered per turn.",
+  "comparators": "With the same signed reflection and one move per turn, an ordinary controller can follow the same path. If faster movement is allowed, it can match a steady load sooner.",
+  "metrics": {
+    "start": 1,
+    "g": 2,
+    "pilot": [
+      1,
+      4
+    ],
+    "A": {
+      "targets": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "taps": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "distances": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "moves": 3
+    },
+    "B": {
+      "targets": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "taps": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "distances": [
+        1,
+        4,
+        1,
+        4
+      ],
+      "moves": 4
+    },
+    "rates": [
+      "0",
+      "1/8",
+      "9/16",
+      "49/32",
+      "225/64"
+    ],
+    "history": {
+      "delta": "-135/64",
+      "moves": -1
+    },
+    "stay": {
+      "target": 4,
+      "A": [
+        2,
+        1,
+        0
+      ],
+      "B": [
+        3,
+        2,
+        1
+      ],
+      "delta": "-49/32",
+      "moves": -1
+    },
+    "switch": {
+      "target": 0,
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "delta": "9/16",
+      "moves": 1
+    },
+    "fullRecovery": 0,
+    "scope": {
+      "physicalRun": false,
+      "simulation": false,
+      "timed": false,
+      "advantage": false
+    }
+  },
+  "application": "This is a calculation about energy transfer. It introduces no software feature or change to the public 0.1.0 release.",
+  "physical": "The example bounds one part of an ideal energy budget. Actual losses, timing and the cost of sensing and actuation remain unmeasured. A real transformer ratio alone cannot generally match a reactive load.",
+  "evidence": [
+    {
+      "source": "Fixed energy delivery and reflection model",
+      "sha256": "62f4e1644d5ff16af5bd1e8fb0aeccc026d62053c7c5801a347c3e26ef6168c9"
+    },
+    {
+      "source": "Analytical summary and control limits",
+      "sha256": "ac3015ab663a6f9429438d35e32aba7cdc9eaba53c610d541c16396f21b2b091"
+    }
+  ]
+}
