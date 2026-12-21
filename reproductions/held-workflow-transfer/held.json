@@ -1,0 +1,390 @@
+{
+  "design_seed": 551810,
+  "recoding_seed": 574229,
+  "lanes": [
+    {
+      "id": "H4-1",
+      "horizon": 4,
+      "reference_bits": "111110100000011011001010111111",
+      "reference_recoding": 2883512752,
+      "donor": {
+        "edit": "1000",
+        "recoding": 1621170456
+      },
+      "held": [
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000",
+          "recoding": 625356306
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 172280673
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "1000",
+          "recoding": 4147904057
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "1100",
+          "recoding": 3254265655
+        }
+      ]
+    },
+    {
+      "id": "H4-2",
+      "horizon": 4,
+      "reference_bits": "000100100111100111011011110100",
+      "reference_recoding": 1929616274,
+      "donor": {
+        "edit": "1011",
+        "recoding": 3203946015
+      },
+      "held": [
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000",
+          "recoding": 2878215691
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "1010",
+          "recoding": 680570488
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 1957561387
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "1011",
+          "recoding": 3004849461
+        }
+      ]
+    },
+    {
+      "id": "H4-3",
+      "horizon": 4,
+      "reference_bits": "001011000001001001110101110000",
+      "reference_recoding": 2566833292,
+      "donor": {
+        "edit": "1001",
+        "recoding": 3324162172
+      },
+      "held": [
+        {
+          "scenario": "aligned-edit",
+          "edit": "1001",
+          "recoding": 3828269674
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "0110",
+          "recoding": 404618885
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 2351055711
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000",
+          "recoding": 4207595822
+        }
+      ]
+    },
+    {
+      "id": "H5-1",
+      "horizon": 5,
+      "reference_bits": "10100001100010001101100110001010100011001000011110101110001010",
+      "reference_recoding": 454612301,
+      "donor": {
+        "edit": "10010",
+        "recoding": 533643348
+      },
+      "held": [
+        {
+          "scenario": "different-edit",
+          "edit": "01001",
+          "recoding": 2505855925
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "10010",
+          "recoding": 3192212282
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "00000",
+          "recoding": 2607587502
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 2745027918
+        }
+      ]
+    },
+    {
+      "id": "H5-2",
+      "horizon": 5,
+      "reference_bits": "10010010010100110110001110010000010010110010110111011101000010",
+      "reference_recoding": 2018430685,
+      "donor": {
+        "edit": "10110",
+        "recoding": 1623792558
+      },
+      "held": [
+        {
+          "scenario": "different-edit",
+          "edit": "01101",
+          "recoding": 4130307053
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "00000",
+          "recoding": 2736327103
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 104281684
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "10110",
+          "recoding": 1512232934
+        }
+      ]
+    },
+    {
+      "id": "H5-3",
+      "horizon": 5,
+      "reference_bits": "00100111001100001111110110100111010000001100110100010000101101",
+      "reference_recoding": 310270212,
+      "donor": {
+        "edit": "11000",
+        "recoding": 1958308348
+      },
+      "held": [
+        {
+          "scenario": "misleading-donor",
+          "edit": "00000",
+          "recoding": 2055955356
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "10000",
+          "recoding": 1601149382
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "11000",
+          "recoding": 398191958
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 2035728446
+        }
+      ]
+    },
+    {
+      "id": "H6-1",
+      "horizon": 6,
+      "reference_bits": "010010101001001010101001111100110110011010110011110101100110100111001100100100011000001000110011010111000010001110010001111110",
+      "reference_recoding": 225207935,
+      "donor": {
+        "edit": "101101",
+        "recoding": 3480986376
+      },
+      "held": [
+        {
+          "scenario": "different-edit",
+          "edit": "111101",
+          "recoding": 2812054699
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "101101",
+          "recoding": 2177667270
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "000000",
+          "recoding": 3173973093
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 1128831915
+        }
+      ]
+    },
+    {
+      "id": "H6-2",
+      "horizon": 6,
+      "reference_bits": "000001001001011001111101110000001011111110110100001000001100000100111010110110000000111100101011101101010010100111101101000100",
+      "reference_recoding": 3932173798,
+      "donor": {
+        "edit": "111110",
+        "recoding": 2826536003
+      },
+      "held": [
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 1977566027
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "111110",
+          "recoding": 1787410107
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "000000",
+          "recoding": 4134028352
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "010001",
+          "recoding": 2854050314
+        }
+      ]
+    },
+    {
+      "id": "H6-3",
+      "horizon": 6,
+      "reference_bits": "011100000001111010000101100110101110101111000110110101010011110100010110001001010011100111101000010010001000100000011101101110",
+      "reference_recoding": 2907242939,
+      "donor": {
+        "edit": "111001",
+        "recoding": 2825316967
+      },
+      "held": [
+        {
+          "scenario": "different-edit",
+          "edit": "111100",
+          "recoding": 3348583464
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 3889028288
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "000000",
+          "recoding": 3586265635
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "111001",
+          "recoding": 4273194035
+        }
+      ]
+    },
+    {
+      "id": "H7-1",
+      "horizon": 7,
+      "reference_bits": "10010000010001000011101110111000011000111001110010101011001101010101000001111101000100100010111011101101101110111010001110000110001110010110010010111010010010000101011100010010011110000110100000010001001111100001110111110000001110000110011001111001010010",
+      "reference_recoding": 938915359,
+      "donor": {
+        "edit": "1111010",
+        "recoding": 4285624544
+      },
+      "held": [
+        {
+          "scenario": "aligned-edit",
+          "edit": "1111010",
+          "recoding": 97998053
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "1011001",
+          "recoding": 1205856415
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000000",
+          "recoding": 603411266
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 2582488671
+        }
+      ]
+    },
+    {
+      "id": "H7-2",
+      "horizon": 7,
+      "reference_bits": "00111101100100101011101011000111110011011110111100001111010110111101011101011100010111000101010000001000110101001100000111001001110100011111111111111110011101110000010101001101011011001101001001000100101110001110100000000011001011100110001100011110011110",
+      "reference_recoding": 2255082177,
+      "donor": {
+        "edit": "1100001",
+        "recoding": 1901508765
+      },
+      "held": [
+        {
+          "scenario": "aligned-edit",
+          "edit": "1100001",
+          "recoding": 2486262879
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "0011101",
+          "recoding": 2936483348
+        },
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 773178121
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000000",
+          "recoding": 1159757904
+        }
+      ]
+    },
+    {
+      "id": "H7-3",
+      "horizon": 7,
+      "reference_bits": "00101101100001000110100010000011111001011010010111010000001011111001101100100100111101100111100110010010000011100110100110011111100101111001111100010000000010110100010111100000110010110010001001000100000001100011111011111110101000111000000001111101100000",
+      "reference_recoding": 1587222540,
+      "donor": {
+        "edit": "1100010",
+        "recoding": 2649450543
+      },
+      "held": [
+        {
+          "scenario": "renamed-equivalent",
+          "edit": null,
+          "recoding": 2221744113
+        },
+        {
+          "scenario": "different-edit",
+          "edit": "1000111",
+          "recoding": 478829615
+        },
+        {
+          "scenario": "aligned-edit",
+          "edit": "1100010",
+          "recoding": 3105051411
+        },
+        {
+          "scenario": "misleading-donor",
+          "edit": "0000000",
+          "recoding": 1331928677
+        }
+      ]
+    }
+  ]
+}
