@@ -1,0 +1,3 @@
+144 partitioned direct-inversion cases matched. Timely-payoff checks include 48 cases with zero first-channel correlation.
+Matched raw-sensitive deadline laws reproduce 5/4096 versus zero. Raw-only selection is invertible given the unconditional pair law.
+Two-law discrimination, Pinsker necessary counts: [8192, 128]. Affinity/TV necessary counts: [9427, 148].

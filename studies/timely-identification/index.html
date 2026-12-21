@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What do timely counts tell us? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-80">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 80</p>
+    <h1 id="title">What do timely counts tell us?</h1>
+    <p class="intro-copy">Counting every timely signal pair can identify the value of a decision when noise is calibrated and independent of the deadline. If readiness can also depend on the noisy readings, exactly the same counts can conceal a different decision.</p>
+  </section>
+  <section class="workbench" aria-label="Matched-observation decision experiment">
+    <section class="source" aria-labelledby="counts-title">
+      <h2 id="counts-title">What an observer records</h2>
+      <p class="hint">Shares of all offered episodes. Both first signs occur in half of episodes, and half of second reads miss the deadline.</p>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="Observed signal and deadline counts">
+        <table>
+          <thead><tr><th scope="col">First read</th><th scope="col">Timely negative</th><th scope="col">Timely positive</th><th scope="col">Miss</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Negative</th><td id="minus-minus">12.65%</td><td id="minus-plus">12.35%</td><td id="miss-minus">25.00%</td></tr>
+            <tr><th scope="row">Positive</th><td id="plus-minus">12.35%</td><td id="plus-plus">12.65%</td><td id="miss-plus">25.00%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">The table stays the same under both readiness rules.</p>
+    </section>
+    <section class="work" aria-labelledby="decision-title">
+      <h2 id="decision-title">What the data can hide</h2>
+      <fieldset id="world-control" disabled>
+        <label for="world">Select the rule that generates readiness</label>
+        <select id="world">
+          <option value="independent">An independent coin</option>
+          <option value="selected">Selection using raw and hidden signs</option>
+        </select>
+      </fieldset>
+      <dl class="results" aria-live="polite">
+        <div><dt>Actual chance of a negative state after two timely negatives</dt><dd id="posterior">60.81%</dd></div>
+        <div><dt>Optimal expected gain with read charge 1/128</dt><dd id="payoff">+0.001221</dd></div>
+      </dl>
+      <p class="event" id="decision" role="status">Buy the second read after a first negative. Act after two timely negatives.</p>
+      <p class="hint">The true probabilities are known in this demonstration because the two generators are specified. A reader of the observation table alone cannot choose between them.</p>
+    </section>
+  </section>
+
+  <section class="notes sensitivity" aria-labelledby="sensitivity-title">
+    <h2 id="sensitivity-title">Weak signals amplify counting error</h2>
+    <p>For this calculation only, assume calibrated noise independent of readiness after conditioning on the hidden states. Change either channel’s correlation without changing the matched-count example above.</p>
+    <fieldset id="signal-controls" disabled>
+      <label for="first">First channel correlation <output id="first-value" for="first">1/8</output></label>
+      <input id="first" type="range" min="0" max="16" step="1" value="2">
+      <label for="second">Latest channel correlation <output id="second-value" for="second">1/8</output></label>
+      <input id="second" type="range" min="0" max="16" step="1" value="2">
+    </fieldset>
+    <dl class="results" aria-live="polite">
+      <div><dt>Amplification for the full timely pair’s interaction</dt><dd id="pair-error">64×</dd></div>
+      <div><dt>Amplification for the timely latest-state contrast</dt><dd id="latest-error">8×</dd></div>
+    </dl>
+    <p class="hint">The timely current-state payoff needs only the latest channel because the first raw sign is already observed. The full hidden pair and the payoff after a missed read are separate targets.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="evidence-title">
+    <h2 id="evidence-title">What the noise model identifies</h2>
+    <p>When readiness uses hidden states and both observation channels remain calibrated, the timely observed matrix is derived from the hidden matrix by one known channel on each side. Two nonzero correlations allow exact inversion. To value a decision about the latest state, group by the observed first sign and invert only the latest channel in each group.</p>
+    <p>The measured sample requirement depends on what is being estimated. Two specific hypothesis pairs at correlation 1/8 require at least 9,427 independent episodes to distinguish a hidden interaction and at least 148 to distinguish a latest-state bias, for 75% discrimination success in each law. These are necessary counts for two different experiments. <a href="review.md" download>Download the independent sample-count derivation</a>.</p>
+    <p>In the matched-count experiment above, both known unconditional noise channels have correlation 1/8 and the source reversal rate is 1/8. Allowing readiness to depend on both the hidden state and the two raw reads preserves the visible counts but changes whether acting can pay. If the unconditional source law is known and readiness depends solely on both raw readings, their full joint distribution determines the timely and missed payoffs. The matched-count witness needs dependence on hidden state as well. Application timing and channel calibration need independent measurements.</p>
+    <p><a href="proof.md" download>Download the derivation and model assumptions</a>.</p>
+  </section>
+  <section class="notes" aria-labelledby="replay-title">
+    <h2 id="replay-title">Reproduce the exact checks</h2>
+    <p>Download <a href="replay.py" download>replay.py</a> and <a href="check.txt" download>check.txt</a>. Run <code>python3 -IBS replay.py | diff -u check.txt -</code> to replay 384 settings and the finite-sample lower bounds.</p>
+    <p>Download <a href="witness.py" download>witness.py</a> and <a href="witness.txt" download>witness.txt</a>. Run <code>python3 -IBS witness.py | diff -u witness.txt -</code> for the independently enumerated matched-count witness.</p>
+    <p>Download <a href="independent.py" download>independent.py</a> and <a href="independent.txt" download>independent.txt</a>. Run <code>python3 -IBS independent.py | diff -u independent.txt -</code> for an independent inversion, boundary and sample-count check.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

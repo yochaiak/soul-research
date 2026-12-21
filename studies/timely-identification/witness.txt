@@ -1,0 +1,3 @@
+Identical four timely pair masses and two missed-by-first-sign masses.
+Independent deadline pays 5/4096; raw- and hidden-sensitive deadline pays 0.
+Second-channel deconvolution recovered timely current-state mass in both first-sign groups of the independent model.

@@ -1,0 +1,10 @@
+fieldset label { gap:.8rem; }
+fieldset select { width:100%; min-height:2.75rem; margin:.25rem 0 .65rem; padding:.35rem; border:1px solid var(--line); color:inherit; background:var(--paper); font:inherit; }
+fieldset input[type=range] { margin-bottom:1rem; }
+fieldset output, .results dd { font-variant-numeric:tabular-nums; color:var(--accent); }
+.results { margin:.5rem 0 .85rem; }
+.results div { display:flex; justify-content:space-between; gap:.75rem; align-items:baseline; padding-block:.54rem; border-bottom:1px solid var(--line); }
+.results dd { margin:0; font-weight:650; text-align:end; white-space:nowrap; }
+.event { margin-top:.95rem; }
+.sensitivity { border-left:2px solid var(--accent); padding-left:1rem; }
+.notes code { overflow-wrap:anywhere; }

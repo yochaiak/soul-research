@@ -1,0 +1,4 @@
+384 exact emission/readiness settings passed, with 96 timely-only cases at rho0=0.
+Matched timely raw cells and first/miss counts at h=rho0=rho1=1/8; priced value 5/4096 versus 0.
+Paired examples hide missed payoff at rho0=0 and timely payoff at rho1=0.
+Pinsker necessary counts at 75% two-law reliability: 8192 (full interaction), 128 (latest-state bias).
