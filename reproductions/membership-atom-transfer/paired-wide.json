@@ -1,0 +1,4988 @@
+{
+  "exact_small_queries": 7680,
+  "rebind": "prior authority refused, fresh recoding exactly re-learned",
+  "real": {
+    "documents": 17948,
+    "terms": 12,
+    "worker_citation_checks": 5,
+    "sqlite": "3.53.2",
+    "posting_sql_ns_by_scenario": {
+      "one_off": 80878750,
+      "overlap": 1327289837,
+      "permutation": 1228114830,
+      "disjoint": 99801250,
+      "wide_unseen": 3756647751,
+      "archived_one_off": 60734916,
+      "archived_permutations": 1457637984,
+      "archived_overlaps": 319366621
+    },
+    "one_read_per_term_sql_ns_by_scenario": {
+      "one_off": 80878750,
+      "overlap": 99801250,
+      "permutation": 80878750,
+      "disjoint": 99801250,
+      "wide_unseen": 99801250,
+      "archived_one_off": 60734916,
+      "archived_permutations": 60734916,
+      "archived_overlaps": 60734916
+    },
+    "query_replay": {
+      "one_off": {
+        "queries": 1,
+        "pairs": [
+          {
+            "bitplane_memo": {
+              "wall_ns": 7612000,
+              "cpu_ns": 7612000,
+              "retained_payload_bytes": 36293
+            },
+            "learned_partition": {
+              "wall_ns": 7610375,
+              "cpu_ns": 7611000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8197583,
+              "cpu_ns": 8198000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 9912083,
+              "cpu_ns": 9905000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 7649083,
+              "cpu_ns": 7649000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8345208,
+              "cpu_ns": 8339000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 9822750,
+              "cpu_ns": 9812000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7879333,
+              "cpu_ns": 7865000,
+              "retained_payload_bytes": 36293
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 9829250,
+              "cpu_ns": 9827000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8495750,
+              "cpu_ns": 8488000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7931375,
+              "cpu_ns": 7924000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7393084,
+              "cpu_ns": 7393000,
+              "retained_payload_bytes": 36293
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 7804333,
+              "cpu_ns": 7798000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7669916,
+              "cpu_ns": 7670000,
+              "retained_payload_bytes": 36293
+            },
+            "posting_walk": {
+              "wall_ns": 9649125,
+              "cpu_ns": 9650000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10847541,
+              "cpu_ns": 8696000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 10042500,
+              "cpu_ns": 10025000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7678750,
+              "cpu_ns": 7672000,
+              "retained_payload_bytes": 36293
+            },
+            "learned_partition": {
+              "wall_ns": 7992458,
+              "cpu_ns": 7983000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 7933500,
+              "cpu_ns": 7934000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7806125,
+              "cpu_ns": 7807000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 9594667,
+              "cpu_ns": 9595000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7604250,
+              "cpu_ns": 7605000,
+              "retained_payload_bytes": 36293
+            },
+            "learned_partition": {
+              "wall_ns": 7566417,
+              "cpu_ns": 7566000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 7561458,
+              "cpu_ns": 7549000,
+              "retained_payload_bytes": 36293
+            },
+            "posting_walk": {
+              "wall_ns": 9909875,
+              "cpu_ns": 9911000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7916875,
+              "cpu_ns": 7916000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7697834,
+              "cpu_ns": 7698000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7745000,
+              "cpu_ns": 7746000,
+              "retained_payload_bytes": 346929,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7807583,
+              "cpu_ns": 7802000,
+              "retained_payload_bytes": 345161,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7425583,
+              "cpu_ns": 7418000,
+              "retained_payload_bytes": 36293
+            },
+            "posting_walk": {
+              "wall_ns": 9989500,
+              "cpu_ns": 9977000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 9869562.5,
+            "cpu_ns": 9866000.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 7608125.0,
+            "cpu_ns": 7608500.0,
+            "retained_payload_bytes": 36293.0
+          },
+          "learned_partition": {
+            "wall_ns": 7751083.5,
+            "cpu_ns": 7748000.0,
+            "retained_payload_bytes": 345161.0,
+            "atoms": 161.0,
+            "peak_atoms": 161.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 8065541.5,
+            "cpu_ns": 8066000.0,
+            "retained_payload_bytes": 346929.0,
+            "atoms": 161.0,
+            "peak_atoms": 161.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "overlap": {
+        "queries": 34,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 11152583,
+              "cpu_ns": 11146000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 11628625,
+              "cpu_ns": 10786000,
+              "retained_payload_bytes": 377958
+            },
+            "posting_walk": {
+              "wall_ns": 194100708,
+              "cpu_ns": 193617000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11559375,
+              "cpu_ns": 11545000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 11091208,
+              "cpu_ns": 11092000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10892208,
+              "cpu_ns": 10892000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 190535083,
+              "cpu_ns": 190477000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 11036083,
+              "cpu_ns": 11037000,
+              "retained_payload_bytes": 377958
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 11450292,
+              "cpu_ns": 11450000,
+              "retained_payload_bytes": 377958
+            },
+            "posting_walk": {
+              "wall_ns": 190595958,
+              "cpu_ns": 190517000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10992417,
+              "cpu_ns": 10993000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11153125,
+              "cpu_ns": 11140000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 10339542,
+              "cpu_ns": 10340000,
+              "retained_payload_bytes": 377958
+            },
+            "learned_partition": {
+              "wall_ns": 10763417,
+              "cpu_ns": 10764000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10800125,
+              "cpu_ns": 10800000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 193203750,
+              "cpu_ns": 193099000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 192135583,
+              "cpu_ns": 192066000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11289416,
+              "cpu_ns": 11286000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11096500,
+              "cpu_ns": 11091000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 10961750,
+              "cpu_ns": 10956000,
+              "retained_payload_bytes": 377958
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10962875,
+              "cpu_ns": 10964000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11129583,
+              "cpu_ns": 11131000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 10838041,
+              "cpu_ns": 10823000,
+              "retained_payload_bytes": 377958
+            },
+            "posting_walk": {
+              "wall_ns": 195936292,
+              "cpu_ns": 195669000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 11556875,
+              "cpu_ns": 11555000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 194371834,
+              "cpu_ns": 193734000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 11425958,
+              "cpu_ns": 11404000,
+              "retained_payload_bytes": 377958
+            },
+            "learned_partition": {
+              "wall_ns": 10988875,
+              "cpu_ns": 10989000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 192636792,
+              "cpu_ns": 192539000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 10408584,
+              "cpu_ns": 10410000,
+              "retained_payload_bytes": 377958
+            },
+            "learned_partition": {
+              "wall_ns": 10762458,
+              "cpu_ns": 10757000,
+              "retained_payload_bytes": 377958,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 11102625,
+              "cpu_ns": 11089000,
+              "retained_payload_bytes": 367338,
+              "atoms": 316,
+              "peak_atoms": 316,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 192920271.0,
+            "cpu_ns": 192819000.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 10998916.5,
+            "cpu_ns": 10889500.0,
+            "retained_payload_bytes": 377958.0
+          },
+          "learned_partition": {
+            "wall_ns": 11093854.0,
+            "cpu_ns": 11091500.0,
+            "retained_payload_bytes": 377958.0,
+            "atoms": 316.0,
+            "peak_atoms": 316.0,
+            "fallback_plans": 33.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 11047521.0,
+            "cpu_ns": 11041000.0,
+            "retained_payload_bytes": 367338.0,
+            "atoms": 316.0,
+            "peak_atoms": 316.0,
+            "fallback_plans": 33.0,
+            "within_cap": 0.0
+          }
+        }
+      },
+      "permutation": {
+        "queries": 30,
+        "pairs": [
+          {
+            "posting_walk": {
+              "wall_ns": 172325041,
+              "cpu_ns": 172146000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10111750,
+              "cpu_ns": 10108000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 9387750,
+              "cpu_ns": 9388000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7995125,
+              "cpu_ns": 7996000,
+              "retained_payload_bytes": 256413
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 9773916,
+              "cpu_ns": 9772000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 10684416,
+              "cpu_ns": 10674000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 172569833,
+              "cpu_ns": 172521000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8068917,
+              "cpu_ns": 8070000,
+              "retained_payload_bytes": 256413
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8446375,
+              "cpu_ns": 8422000,
+              "retained_payload_bytes": 256413
+            },
+            "learned_partition": {
+              "wall_ns": 9518417,
+              "cpu_ns": 9519000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 10093500,
+              "cpu_ns": 10086000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 174014042,
+              "cpu_ns": 173849000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 9319750,
+              "cpu_ns": 9320000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7899584,
+              "cpu_ns": 7900000,
+              "retained_payload_bytes": 256413
+            },
+            "posting_walk": {
+              "wall_ns": 170691375,
+              "cpu_ns": 170648000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11060375,
+              "cpu_ns": 11029000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10956000,
+              "cpu_ns": 10918000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 9446041,
+              "cpu_ns": 9447000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 9332625,
+              "cpu_ns": 9209000,
+              "retained_payload_bytes": 256413
+            },
+            "posting_walk": {
+              "wall_ns": 174880334,
+              "cpu_ns": 174576000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10015417,
+              "cpu_ns": 10008000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 175840292,
+              "cpu_ns": 175462000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 9670458,
+              "cpu_ns": 8798000,
+              "retained_payload_bytes": 256413
+            },
+            "learned_partition": {
+              "wall_ns": 9858458,
+              "cpu_ns": 9835000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8130000,
+              "cpu_ns": 8130000,
+              "retained_payload_bytes": 256413
+            },
+            "posting_walk": {
+              "wall_ns": 180469625,
+              "cpu_ns": 178676000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10281000,
+              "cpu_ns": 10248000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 9659667,
+              "cpu_ns": 9654000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 175933875,
+              "cpu_ns": 175649000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8634542,
+              "cpu_ns": 8573000,
+              "retained_payload_bytes": 256413
+            },
+            "learned_partition": {
+              "wall_ns": 9311625,
+              "cpu_ns": 9309000,
+              "retained_payload_bytes": 565281,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 9994917,
+              "cpu_ns": 9991000,
+              "retained_payload_bytes": 360697,
+              "atoms": 161,
+              "peak_atoms": 161,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 174447188.0,
+            "cpu_ns": 174212500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 8288187.5,
+            "cpu_ns": 8276000.0,
+            "retained_payload_bytes": 256413.0
+          },
+          "learned_partition": {
+            "wall_ns": 9482229.0,
+            "cpu_ns": 9483000.0,
+            "retained_payload_bytes": 565281.0,
+            "atoms": 161.0,
+            "peak_atoms": 161.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 10196375.0,
+            "cpu_ns": 10178000.0,
+            "retained_payload_bytes": 360697.0,
+            "atoms": 161.0,
+            "peak_atoms": 161.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "disjoint": {
+        "queries": 3,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 9908000,
+              "cpu_ns": 9902000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 10100958,
+              "cpu_ns": 10054000,
+              "retained_payload_bytes": 54380
+            },
+            "posting_walk": {
+              "wall_ns": 14697709,
+              "cpu_ns": 14694000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10462292,
+              "cpu_ns": 10463000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10124458,
+              "cpu_ns": 10125000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 14845833,
+              "cpu_ns": 14840000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 9987042,
+              "cpu_ns": 9988000,
+              "retained_payload_bytes": 54380
+            },
+            "learned_partition": {
+              "wall_ns": 10123625,
+              "cpu_ns": 10115000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10087667,
+              "cpu_ns": 10084000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11227000,
+              "cpu_ns": 10589000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 9547291,
+              "cpu_ns": 9547000,
+              "retained_payload_bytes": 54380
+            },
+            "posting_walk": {
+              "wall_ns": 14866417,
+              "cpu_ns": 14856000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 9658250,
+              "cpu_ns": 9658000,
+              "retained_payload_bytes": 54380
+            },
+            "learned_partition": {
+              "wall_ns": 10045583,
+              "cpu_ns": 10046000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10245583,
+              "cpu_ns": 10245000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 14823708,
+              "cpu_ns": 14817000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 14598000,
+              "cpu_ns": 14592000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 9522625,
+              "cpu_ns": 9523000,
+              "retained_payload_bytes": 54380
+            },
+            "learned_partition": {
+              "wall_ns": 10200417,
+              "cpu_ns": 10191000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10164291,
+              "cpu_ns": 10165000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 9685750,
+              "cpu_ns": 9687000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10075917,
+              "cpu_ns": 10077000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 14907542,
+              "cpu_ns": 14908000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 9520625,
+              "cpu_ns": 9521000,
+              "retained_payload_bytes": 54380
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 14687833,
+              "cpu_ns": 14687000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10198958,
+              "cpu_ns": 10199000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 9646917,
+              "cpu_ns": 9647000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 9398542,
+              "cpu_ns": 9398000,
+              "retained_payload_bytes": 54380
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 9364792,
+              "cpu_ns": 9366000,
+              "retained_payload_bytes": 54380
+            },
+            "posting_walk": {
+              "wall_ns": 14479625,
+              "cpu_ns": 14475000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10069000,
+              "cpu_ns": 10069000,
+              "retained_payload_bytes": 37356,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 9678250,
+              "cpu_ns": 9679000,
+              "retained_payload_bytes": 54380,
+              "atoms": 270,
+              "peak_atoms": 270,
+              "fallback_plans": 1,
+              "within_cap": false
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 14760708.5,
+            "cpu_ns": 14755500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 9534958.0,
+            "cpu_ns": 9535000.0,
+            "retained_payload_bytes": 54380.0
+          },
+          "learned_partition": {
+            "wall_ns": 9976791.5,
+            "cpu_ns": 9974000.0,
+            "retained_payload_bytes": 54380.0,
+            "atoms": 270.0,
+            "peak_atoms": 270.0,
+            "fallback_plans": 1.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 10144374.5,
+            "cpu_ns": 10145000.0,
+            "retained_payload_bytes": 37356.0,
+            "atoms": 270.0,
+            "peak_atoms": 270.0,
+            "fallback_plans": 1.0,
+            "within_cap": 0.0
+          }
+        }
+      },
+      "wide_unseen": {
+        "queries": 48,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 14039875,
+              "cpu_ns": 14040000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 14358292,
+              "cpu_ns": 14339000,
+              "retained_payload_bytes": 1053256
+            },
+            "posting_walk": {
+              "wall_ns": 495325042,
+              "cpu_ns": 494620000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 14871875,
+              "cpu_ns": 14872000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 14755833,
+              "cpu_ns": 14756000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 15414667,
+              "cpu_ns": 15405000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 498875209,
+              "cpu_ns": 498502000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 14101083,
+              "cpu_ns": 14090000,
+              "retained_payload_bytes": 1053256
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 14035125,
+              "cpu_ns": 14029000,
+              "retained_payload_bytes": 1053256
+            },
+            "learned_partition": {
+              "wall_ns": 14194583,
+              "cpu_ns": 14196000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 14750625,
+              "cpu_ns": 14742000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 492922541,
+              "cpu_ns": 492687000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 14633000,
+              "cpu_ns": 14610000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 500623417,
+              "cpu_ns": 498628000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 15345958,
+              "cpu_ns": 14762000,
+              "retained_payload_bytes": 1053256
+            },
+            "learned_partition": {
+              "wall_ns": 14744542,
+              "cpu_ns": 14729000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 498327750,
+              "cpu_ns": 497705000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 14305167,
+              "cpu_ns": 14290000,
+              "retained_payload_bytes": 1053256
+            },
+            "learned_partition": {
+              "wall_ns": 14172500,
+              "cpu_ns": 14167000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 14710167,
+              "cpu_ns": 14710000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 13905208,
+              "cpu_ns": 13901000,
+              "retained_payload_bytes": 1053256
+            },
+            "posting_walk": {
+              "wall_ns": 497735584,
+              "cpu_ns": 494377000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 15668458,
+              "cpu_ns": 15638000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 14956250,
+              "cpu_ns": 14731000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 500185917,
+              "cpu_ns": 498599000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 15123791,
+              "cpu_ns": 15103000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 14387375,
+              "cpu_ns": 14388000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 13919208,
+              "cpu_ns": 13918000,
+              "retained_payload_bytes": 1053256
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 14763708,
+              "cpu_ns": 14760000,
+              "retained_payload_bytes": 1036856,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 14654917,
+              "cpu_ns": 14630000,
+              "retained_payload_bytes": 1053256,
+              "atoms": 320,
+              "peak_atoms": 320,
+              "fallback_plans": 47,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 13836167,
+              "cpu_ns": 13836000,
+              "retained_payload_bytes": 1053256
+            },
+            "posting_walk": {
+              "wall_ns": 501865875,
+              "cpu_ns": 501488000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 498601479.5,
+            "cpu_ns": 498103500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 14068104.0,
+            "cpu_ns": 14059500.0,
+            "retained_payload_bytes": 1053256.0
+          },
+          "learned_partition": {
+            "wall_ns": 14521146.0,
+            "cpu_ns": 14509000.0,
+            "retained_payload_bytes": 1053256.0,
+            "atoms": 320.0,
+            "peak_atoms": 320.0,
+            "fallback_plans": 47.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 14817791.5,
+            "cpu_ns": 14816000.0,
+            "retained_payload_bytes": 1036856.0,
+            "atoms": 320.0,
+            "peak_atoms": 320.0,
+            "fallback_plans": 47.0,
+            "within_cap": 0.0
+          }
+        }
+      },
+      "archived_one_off": {
+        "queries": 1,
+        "pairs": [
+          {
+            "representatives": {
+              "wall_ns": 5974125,
+              "cpu_ns": 5975000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 8278250,
+              "cpu_ns": 8279000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 5865916,
+              "cpu_ns": 5866000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 5843958,
+              "cpu_ns": 5844000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 8222292,
+              "cpu_ns": 8222000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6060458,
+              "cpu_ns": 6060000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 5828584,
+              "cpu_ns": 5829000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 5923958,
+              "cpu_ns": 5924000,
+              "retained_payload_bytes": 18184
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 8217958,
+              "cpu_ns": 8216000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 5946500,
+              "cpu_ns": 5948000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 5864708,
+              "cpu_ns": 5865000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 5956583,
+              "cpu_ns": 5949000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 5911458,
+              "cpu_ns": 5912000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 5944375,
+              "cpu_ns": 5944000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 8112834,
+              "cpu_ns": 8114000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 5968750,
+              "cpu_ns": 5969000,
+              "retained_payload_bytes": 18184
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 5860583,
+              "cpu_ns": 5862000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 6100208,
+              "cpu_ns": 6096000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 8513750,
+              "cpu_ns": 8469000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6113708,
+              "cpu_ns": 6109000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 6013417,
+              "cpu_ns": 6013000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 8140375,
+              "cpu_ns": 8141000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6003125,
+              "cpu_ns": 6003000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 5935416,
+              "cpu_ns": 5935000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 5940541,
+              "cpu_ns": 5941000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6110000,
+              "cpu_ns": 6105000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 5840875,
+              "cpu_ns": 5840000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 8216667,
+              "cpu_ns": 8210000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 6099000,
+              "cpu_ns": 6098000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 5995792,
+              "cpu_ns": 5996000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6448041,
+              "cpu_ns": 6434000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 8412125,
+              "cpu_ns": 8412000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 8220125.0,
+            "cpu_ns": 8219000.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 5957625.0,
+            "cpu_ns": 5958500.0,
+            "retained_payload_bytes": 18184.0
+          },
+          "learned_partition": {
+            "wall_ns": 5888083.0,
+            "cpu_ns": 5888500.0,
+            "retained_payload_bytes": 54280.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 5988625.0,
+            "cpu_ns": 5989000.0,
+            "retained_payload_bytes": 46712.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "archived_permutations": {
+        "queries": 24,
+        "pairs": [
+          {
+            "bitplane_memo": {
+              "wall_ns": 6196000,
+              "cpu_ns": 6196000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 6143041,
+              "cpu_ns": 6144000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6044750,
+              "cpu_ns": 6046000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 199911542,
+              "cpu_ns": 199691000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 6230333,
+              "cpu_ns": 6231000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 202960833,
+              "cpu_ns": 201860000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6206500,
+              "cpu_ns": 6207000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6052959,
+              "cpu_ns": 6053000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 204092167,
+              "cpu_ns": 202571000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6217083,
+              "cpu_ns": 6203000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 6327250,
+              "cpu_ns": 6325000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6622167,
+              "cpu_ns": 6597000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 6296625,
+              "cpu_ns": 6276000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 205684583,
+              "cpu_ns": 203601000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6253541,
+              "cpu_ns": 6249000,
+              "retained_payload_bytes": 18184
+            },
+            "learned_partition": {
+              "wall_ns": 6294708,
+              "cpu_ns": 6269000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 6354042,
+              "cpu_ns": 6337000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 6181375,
+              "cpu_ns": 6176000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 202300167,
+              "cpu_ns": 201723000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6664250,
+              "cpu_ns": 6653000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 6146458,
+              "cpu_ns": 6146000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6209208,
+              "cpu_ns": 6209000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 6128459,
+              "cpu_ns": 6130000,
+              "retained_payload_bytes": 18184
+            },
+            "posting_walk": {
+              "wall_ns": 201618542,
+              "cpu_ns": 201514000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 202273875,
+              "cpu_ns": 202149000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6160708,
+              "cpu_ns": 6160000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6017334,
+              "cpu_ns": 6017000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 6087292,
+              "cpu_ns": 6087000,
+              "retained_payload_bytes": 18184
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 5975875,
+              "cpu_ns": 5976000,
+              "retained_payload_bytes": 54280,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6138000,
+              "cpu_ns": 6137000,
+              "retained_payload_bytes": 46712,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 204246000,
+              "cpu_ns": 201833000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6348166,
+              "cpu_ns": 6339000,
+              "retained_payload_bytes": 18184
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 202630500.0,
+            "cpu_ns": 201846500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 6206541.5,
+            "cpu_ns": 6199500.0,
+            "retained_payload_bytes": 18184.0
+          },
+          "learned_partition": {
+            "wall_ns": 6176124.5,
+            "cpu_ns": 6176500.0,
+            "retained_payload_bytes": 54280.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 6183604.0,
+            "cpu_ns": 6183500.0,
+            "retained_payload_bytes": 46712.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "archived_overlaps": {
+        "queries": 7,
+        "pairs": [
+          {
+            "representatives": {
+              "wall_ns": 6944375,
+              "cpu_ns": 6617000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6465333,
+              "cpu_ns": 6318000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 6272917,
+              "cpu_ns": 6273000,
+              "retained_payload_bytes": 47988
+            },
+            "posting_walk": {
+              "wall_ns": 46228958,
+              "cpu_ns": 46223000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 46796083,
+              "cpu_ns": 46788000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6017917,
+              "cpu_ns": 6019000,
+              "retained_payload_bytes": 47988
+            },
+            "learned_partition": {
+              "wall_ns": 6203750,
+              "cpu_ns": 6191000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6143750,
+              "cpu_ns": 6139000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 6313166,
+              "cpu_ns": 6300000,
+              "retained_payload_bytes": 47988
+            },
+            "learned_partition": {
+              "wall_ns": 6039417,
+              "cpu_ns": 6040000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6060792,
+              "cpu_ns": 6062000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 45762333,
+              "cpu_ns": 45763000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 6251292,
+              "cpu_ns": 6247000,
+              "retained_payload_bytes": 47988
+            },
+            "posting_walk": {
+              "wall_ns": 46346042,
+              "cpu_ns": 46339000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6164041,
+              "cpu_ns": 6164000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 5999000,
+              "cpu_ns": 5999000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 6057750,
+              "cpu_ns": 6058000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 5981875,
+              "cpu_ns": 5982000,
+              "retained_payload_bytes": 47988
+            },
+            "posting_walk": {
+              "wall_ns": 45432709,
+              "cpu_ns": 45413000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6041792,
+              "cpu_ns": 6043000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 6250375,
+              "cpu_ns": 6243000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 45703916,
+              "cpu_ns": 45702000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6135541,
+              "cpu_ns": 6135000,
+              "retained_payload_bytes": 47988
+            },
+            "learned_partition": {
+              "wall_ns": 6105750,
+              "cpu_ns": 6106000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 6082625,
+              "cpu_ns": 6077000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6161250,
+              "cpu_ns": 6162000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 45982417,
+              "cpu_ns": 45977000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 6162292,
+              "cpu_ns": 6162000,
+              "retained_payload_bytes": 47988
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 45929042,
+              "cpu_ns": 45886000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 6120167,
+              "cpu_ns": 6120000,
+              "retained_payload_bytes": 48184,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 5948250,
+              "cpu_ns": 5950000,
+              "retained_payload_bytes": 84084,
+              "atoms": 16,
+              "peak_atoms": 16,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 5944292,
+              "cpu_ns": 5944000,
+              "retained_payload_bytes": 47988
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 45955729.5,
+            "cpu_ns": 45931500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 6148916.5,
+            "cpu_ns": 6148500.0,
+            "retained_payload_bytes": 47988.0
+          },
+          "learned_partition": {
+            "wall_ns": 6070187.5,
+            "cpu_ns": 6067500.0,
+            "retained_payload_bytes": 84084.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 6152500.0,
+            "cpu_ns": 6150500.0,
+            "retained_payload_bytes": 48184.0,
+            "atoms": 16.0,
+            "peak_atoms": 16.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "shared_atoms": {
+      "one_off": {
+        "queries": 1,
+        "pairs": [
+          {
+            "bitplane_memo": {
+              "wall_ns": 3975959,
+              "cpu_ns": 3976000,
+              "retained_payload_bytes": 17054
+            },
+            "learned_partition": {
+              "wall_ns": 4805958,
+              "cpu_ns": 4418000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4832166,
+              "cpu_ns": 4375000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 4995750,
+              "cpu_ns": 4947000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4201583,
+              "cpu_ns": 4188000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4543000,
+              "cpu_ns": 4416000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 4767000,
+              "cpu_ns": 4761000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4033500,
+              "cpu_ns": 4034000,
+              "retained_payload_bytes": 17054
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 4678834,
+              "cpu_ns": 4679000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 3999958,
+              "cpu_ns": 4000000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 3967083,
+              "cpu_ns": 3964000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 3987250,
+              "cpu_ns": 3982000,
+              "retained_payload_bytes": 17054
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4078875,
+              "cpu_ns": 4076000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 3965042,
+              "cpu_ns": 3966000,
+              "retained_payload_bytes": 17054
+            },
+            "posting_walk": {
+              "wall_ns": 4709000,
+              "cpu_ns": 4708000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4045917,
+              "cpu_ns": 4046000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 4831625,
+              "cpu_ns": 4828000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4088209,
+              "cpu_ns": 4084000,
+              "retained_payload_bytes": 17054
+            },
+            "learned_partition": {
+              "wall_ns": 4257250,
+              "cpu_ns": 4255000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4078791,
+              "cpu_ns": 4077000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 4098625,
+              "cpu_ns": 4099000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 5092000,
+              "cpu_ns": 5033000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 3861750,
+              "cpu_ns": 3861000,
+              "retained_payload_bytes": 17054
+            },
+            "learned_partition": {
+              "wall_ns": 4093708,
+              "cpu_ns": 4081000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 3850709,
+              "cpu_ns": 3851000,
+              "retained_payload_bytes": 17054
+            },
+            "posting_walk": {
+              "wall_ns": 4814458,
+              "cpu_ns": 4809000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4081250,
+              "cpu_ns": 4081000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 3995041,
+              "cpu_ns": 3995000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 3998875,
+              "cpu_ns": 3999000,
+              "retained_payload_bytes": 37017,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 3942083,
+              "cpu_ns": 3939000,
+              "retained_payload_bytes": 41103,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 3908334,
+              "cpu_ns": 3905000,
+              "retained_payload_bytes": 17054
+            },
+            "posting_walk": {
+              "wall_ns": 4674208,
+              "cpu_ns": 4674000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 4790729.0,
+            "cpu_ns": 4785000.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 3970500.5,
+            "cpu_ns": 3971000.0,
+            "retained_payload_bytes": 17054.0
+          },
+          "learned_partition": {
+            "wall_ns": 4086291.5,
+            "cpu_ns": 4078500.0,
+            "retained_payload_bytes": 41103.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 4080020.5,
+            "cpu_ns": 4079000.0,
+            "retained_payload_bytes": 37017.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "overlap": {
+        "queries": 34,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 8524959,
+              "cpu_ns": 8515000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 8210500,
+              "cpu_ns": 8211000,
+              "retained_payload_bytes": 194833
+            },
+            "posting_walk": {
+              "wall_ns": 112026750,
+              "cpu_ns": 111726000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8749958,
+              "cpu_ns": 8749000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 8299208,
+              "cpu_ns": 8299000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8527458,
+              "cpu_ns": 8529000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 111627500,
+              "cpu_ns": 111559000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8432750,
+              "cpu_ns": 8434000,
+              "retained_payload_bytes": 194833
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8402125,
+              "cpu_ns": 8402000,
+              "retained_payload_bytes": 194833
+            },
+            "posting_walk": {
+              "wall_ns": 111622333,
+              "cpu_ns": 111535000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 9284417,
+              "cpu_ns": 9167000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 8643792,
+              "cpu_ns": 8637000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8507291,
+              "cpu_ns": 8506000,
+              "retained_payload_bytes": 194833
+            },
+            "learned_partition": {
+              "wall_ns": 8611167,
+              "cpu_ns": 8608000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8863166,
+              "cpu_ns": 8863000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 113128958,
+              "cpu_ns": 113028000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 111341500,
+              "cpu_ns": 111277000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8822375,
+              "cpu_ns": 8823000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 8358541,
+              "cpu_ns": 8359000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 8525750,
+              "cpu_ns": 8514000,
+              "retained_payload_bytes": 194833
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8894000,
+              "cpu_ns": 8884000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 8693834,
+              "cpu_ns": 8655000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 8619750,
+              "cpu_ns": 8621000,
+              "retained_payload_bytes": 194833
+            },
+            "posting_walk": {
+              "wall_ns": 111541166,
+              "cpu_ns": 111498000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8907917,
+              "cpu_ns": 8874000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 112315667,
+              "cpu_ns": 112048000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8476208,
+              "cpu_ns": 8477000,
+              "retained_payload_bytes": 194833
+            },
+            "learned_partition": {
+              "wall_ns": 8587334,
+              "cpu_ns": 8560000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 112760416,
+              "cpu_ns": 112171000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8286250,
+              "cpu_ns": 8286000,
+              "retained_payload_bytes": 194833
+            },
+            "learned_partition": {
+              "wall_ns": 8707667,
+              "cpu_ns": 8684000,
+              "retained_payload_bytes": 218882,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8513750,
+              "cpu_ns": 8513000,
+              "retained_payload_bytes": 76673,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 111827125.0,
+            "cpu_ns": 111642500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 8454479.0,
+            "cpu_ns": 8455500.0,
+            "retained_payload_bytes": 194833.0
+          },
+          "learned_partition": {
+            "wall_ns": 8599250.5,
+            "cpu_ns": 8584000.0,
+            "retained_payload_bytes": 218882.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 8842770.5,
+            "cpu_ns": 8843000.0,
+            "retained_payload_bytes": 76673.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "permutation": {
+        "queries": 30,
+        "pairs": [
+          {
+            "posting_walk": {
+              "wall_ns": 85294208,
+              "cpu_ns": 85121000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4471167,
+              "cpu_ns": 4472000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4256208,
+              "cpu_ns": 4257000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4501958,
+              "cpu_ns": 4468000,
+              "retained_payload_bytes": 107520
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4388625,
+              "cpu_ns": 4388000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4618459,
+              "cpu_ns": 4612000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 82386500,
+              "cpu_ns": 82387000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4429208,
+              "cpu_ns": 4429000,
+              "retained_payload_bytes": 107520
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 4240750,
+              "cpu_ns": 4241000,
+              "retained_payload_bytes": 107520
+            },
+            "learned_partition": {
+              "wall_ns": 4310375,
+              "cpu_ns": 4310000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4373500,
+              "cpu_ns": 4374000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 85432833,
+              "cpu_ns": 85411000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4507041,
+              "cpu_ns": 4508000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4307709,
+              "cpu_ns": 4308000,
+              "retained_payload_bytes": 107520
+            },
+            "posting_walk": {
+              "wall_ns": 85681042,
+              "cpu_ns": 85636000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4557583,
+              "cpu_ns": 4558000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 4616500,
+              "cpu_ns": 4609000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4400417,
+              "cpu_ns": 4400000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4537792,
+              "cpu_ns": 4531000,
+              "retained_payload_bytes": 107520
+            },
+            "posting_walk": {
+              "wall_ns": 85975667,
+              "cpu_ns": 85827000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 5511417,
+              "cpu_ns": 4917000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 86737958,
+              "cpu_ns": 86519000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4396875,
+              "cpu_ns": 4397000,
+              "retained_payload_bytes": 107520
+            },
+            "learned_partition": {
+              "wall_ns": 4284041,
+              "cpu_ns": 4284000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 4195542,
+              "cpu_ns": 4195000,
+              "retained_payload_bytes": 107520
+            },
+            "posting_walk": {
+              "wall_ns": 83268792,
+              "cpu_ns": 83269000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4411125,
+              "cpu_ns": 4412000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4377250,
+              "cpu_ns": 4370000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 86315292,
+              "cpu_ns": 86067000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4307666,
+              "cpu_ns": 4307000,
+              "retained_payload_bytes": 107520
+            },
+            "learned_partition": {
+              "wall_ns": 4300750,
+              "cpu_ns": 4301000,
+              "retained_payload_bytes": 131569,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4472917,
+              "cpu_ns": 4473000,
+              "retained_payload_bytes": 48985,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 85556937.5,
+            "cpu_ns": 85523500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 4352292.0,
+            "cpu_ns": 4352500.0,
+            "retained_payload_bytes": 107520.0
+          },
+          "learned_partition": {
+            "wall_ns": 4343812.5,
+            "cpu_ns": 4340000.0,
+            "retained_payload_bytes": 131569.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 4515250.0,
+            "cpu_ns": 4515500.0,
+            "retained_payload_bytes": 48985.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "disjoint": {
+        "queries": 4,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 7722500,
+              "cpu_ns": 7722000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7577666,
+              "cpu_ns": 7571000,
+              "retained_payload_bytes": 33648
+            },
+            "posting_walk": {
+              "wall_ns": 11605875,
+              "cpu_ns": 11602000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7935625,
+              "cpu_ns": 7935000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7862458,
+              "cpu_ns": 7864000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 11789875,
+              "cpu_ns": 11790000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7544250,
+              "cpu_ns": 7545000,
+              "retained_payload_bytes": 33648
+            },
+            "learned_partition": {
+              "wall_ns": 7726917,
+              "cpu_ns": 7727000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7707792,
+              "cpu_ns": 7708000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7768916,
+              "cpu_ns": 7762000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7774292,
+              "cpu_ns": 7770000,
+              "retained_payload_bytes": 33648
+            },
+            "posting_walk": {
+              "wall_ns": 11743083,
+              "cpu_ns": 11744000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 7771958,
+              "cpu_ns": 7756000,
+              "retained_payload_bytes": 33648
+            },
+            "learned_partition": {
+              "wall_ns": 7880583,
+              "cpu_ns": 7857000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8183167,
+              "cpu_ns": 8176000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 12120667,
+              "cpu_ns": 12110000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 11920000,
+              "cpu_ns": 11907000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7819125,
+              "cpu_ns": 7794000,
+              "retained_payload_bytes": 33648
+            },
+            "learned_partition": {
+              "wall_ns": 7863416,
+              "cpu_ns": 7859000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8276792,
+              "cpu_ns": 8264000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 7996292,
+              "cpu_ns": 7977000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 8168250,
+              "cpu_ns": 8151000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 11940583,
+              "cpu_ns": 11915000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7999167,
+              "cpu_ns": 7978000,
+              "retained_payload_bytes": 33648
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 11725584,
+              "cpu_ns": 11712000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7991458,
+              "cpu_ns": 7989000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7876542,
+              "cpu_ns": 7877000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 7646500,
+              "cpu_ns": 7635000,
+              "retained_payload_bytes": 33648
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 7628417,
+              "cpu_ns": 7622000,
+              "retained_payload_bytes": 33648
+            },
+            "posting_walk": {
+              "wall_ns": 11870041,
+              "cpu_ns": 11857000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8043167,
+              "cpu_ns": 8037000,
+              "retained_payload_bytes": 47825,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 7913333,
+              "cpu_ns": 7910000,
+              "retained_payload_bytes": 57697,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 11829958.0,
+            "cpu_ns": 11823500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 7709229.0,
+            "cpu_ns": 7695500.0,
+            "retained_payload_bytes": 33648.0
+          },
+          "learned_partition": {
+            "wall_ns": 7869979.0,
+            "cpu_ns": 7858000.0,
+            "retained_payload_bytes": 57697.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 8017312.5,
+            "cpu_ns": 8013000.0,
+            "retained_payload_bytes": 47825.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "wide_unseen": {
+        "queries": 48,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 9531250,
+              "cpu_ns": 9531000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 10487000,
+              "cpu_ns": 10487000,
+              "retained_payload_bytes": 598223
+            },
+            "posting_walk": {
+              "wall_ns": 323467125,
+              "cpu_ns": 323021000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10155041,
+              "cpu_ns": 10155000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 9415375,
+              "cpu_ns": 9415000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 9947000,
+              "cpu_ns": 9948000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 326880875,
+              "cpu_ns": 323036000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 10698542,
+              "cpu_ns": 10676000,
+              "retained_payload_bytes": 598223
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 10827042,
+              "cpu_ns": 10797000,
+              "retained_payload_bytes": 598223
+            },
+            "learned_partition": {
+              "wall_ns": 9269958,
+              "cpu_ns": 9250000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 10205625,
+              "cpu_ns": 10190000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 323247917,
+              "cpu_ns": 322280000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 9863333,
+              "cpu_ns": 9864000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 313643000,
+              "cpu_ns": 313614000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 10219916,
+              "cpu_ns": 10221000,
+              "retained_payload_bytes": 598223
+            },
+            "learned_partition": {
+              "wall_ns": 9134583,
+              "cpu_ns": 9135000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 312631333,
+              "cpu_ns": 312504000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 11090125,
+              "cpu_ns": 11045000,
+              "retained_payload_bytes": 598223
+            },
+            "learned_partition": {
+              "wall_ns": 9501792,
+              "cpu_ns": 9503000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 9900250,
+              "cpu_ns": 9901000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 10284000,
+              "cpu_ns": 10272000,
+              "retained_payload_bytes": 598223
+            },
+            "posting_walk": {
+              "wall_ns": 316790417,
+              "cpu_ns": 316625000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 10085708,
+              "cpu_ns": 10046000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 9924333,
+              "cpu_ns": 9904000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 315456000,
+              "cpu_ns": 315027000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11163500,
+              "cpu_ns": 11133000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 10195125,
+              "cpu_ns": 10064000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 10665000,
+              "cpu_ns": 10654000,
+              "retained_payload_bytes": 598223
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 10505959,
+              "cpu_ns": 10473000,
+              "retained_payload_bytes": 234745,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 10355250,
+              "cpu_ns": 9983000,
+              "retained_payload_bytes": 622272,
+              "atoms": 23,
+              "peak_atoms": 23,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 10830417,
+              "cpu_ns": 10814000,
+              "retained_payload_bytes": 598223
+            },
+            "posting_walk": {
+              "wall_ns": 318592041,
+              "cpu_ns": 318120000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 317691229.0,
+            "cpu_ns": 317372500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 10681771.0,
+            "cpu_ns": 10665000.0,
+            "retained_payload_bytes": 598223.0
+          },
+          "learned_partition": {
+            "wall_ns": 9516521.0,
+            "cpu_ns": 9517000.0,
+            "retained_payload_bytes": 622272.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 10120374.5,
+            "cpu_ns": 10100500.0,
+            "retained_payload_bytes": 234745.0,
+            "atoms": 23.0,
+            "peak_atoms": 23.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      }
+    },
+    "unstructured": {
+      "one_off": {
+        "queries": 1,
+        "pairs": [
+          {
+            "bitplane_memo": {
+              "wall_ns": 4093500,
+              "cpu_ns": 4093000,
+              "retained_payload_bytes": 16960
+            },
+            "learned_partition": {
+              "wall_ns": 4578958,
+              "cpu_ns": 4574000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4665417,
+              "cpu_ns": 4662000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 4963542,
+              "cpu_ns": 4956000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4495209,
+              "cpu_ns": 4487000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4596416,
+              "cpu_ns": 4597000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 5257541,
+              "cpu_ns": 5237000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 3924625,
+              "cpu_ns": 3925000,
+              "retained_payload_bytes": 16960
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 4979250,
+              "cpu_ns": 4974000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4762167,
+              "cpu_ns": 4727000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4772042,
+              "cpu_ns": 4772000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4323959,
+              "cpu_ns": 4325000,
+              "retained_payload_bytes": 16960
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 4503459,
+              "cpu_ns": 4498000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4430709,
+              "cpu_ns": 4425000,
+              "retained_payload_bytes": 16960
+            },
+            "posting_walk": {
+              "wall_ns": 5293541,
+              "cpu_ns": 5289000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 5064042,
+              "cpu_ns": 5013000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 5399208,
+              "cpu_ns": 5308000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4293959,
+              "cpu_ns": 4291000,
+              "retained_payload_bytes": 16960
+            },
+            "learned_partition": {
+              "wall_ns": 4577542,
+              "cpu_ns": 4558000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 4724708,
+              "cpu_ns": 4725000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 4565208,
+              "cpu_ns": 4566000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 4949708,
+              "cpu_ns": 4941000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 3958042,
+              "cpu_ns": 3959000,
+              "retained_payload_bytes": 16960
+            },
+            "learned_partition": {
+              "wall_ns": 4487083,
+              "cpu_ns": 4464000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 4249250,
+              "cpu_ns": 4244000,
+              "retained_payload_bytes": 16960
+            },
+            "posting_walk": {
+              "wall_ns": 5035208,
+              "cpu_ns": 5032000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 4604917,
+              "cpu_ns": 4605000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4408416,
+              "cpu_ns": 4407000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 4612625,
+              "cpu_ns": 4613000,
+              "retained_payload_bytes": 299123,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 4234208,
+              "cpu_ns": 4234000,
+              "retained_payload_bytes": 276971,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 3996625,
+              "cpu_ns": 3996000,
+              "retained_payload_bytes": 16960
+            },
+            "posting_walk": {
+              "wall_ns": 5003792,
+              "cpu_ns": 5003000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 5019500.0,
+            "cpu_ns": 5017500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 4171375.0,
+            "cpu_ns": 4168500.0,
+            "retained_payload_bytes": 16960.0
+          },
+          "learned_partition": {
+            "wall_ns": 4499334.0,
+            "cpu_ns": 4492500.0,
+            "retained_payload_bytes": 276971.0,
+            "atoms": 256.0,
+            "peak_atoms": 256.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 4639021.0,
+            "cpu_ns": 4637500.0,
+            "retained_payload_bytes": 299123.0,
+            "atoms": 256.0,
+            "peak_atoms": 256.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "overlap": {
+        "queries": 34,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 8963583,
+              "cpu_ns": 8957000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 8301250,
+              "cpu_ns": 8305000,
+              "retained_payload_bytes": 194215
+            },
+            "posting_walk": {
+              "wall_ns": 114925250,
+              "cpu_ns": 114904000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8668458,
+              "cpu_ns": 8669000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 8513167,
+              "cpu_ns": 8513000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8536583,
+              "cpu_ns": 8537000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 116745250,
+              "cpu_ns": 116495000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8694958,
+              "cpu_ns": 8666000,
+              "retained_payload_bytes": 194215
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8404459,
+              "cpu_ns": 8399000,
+              "retained_payload_bytes": 194215
+            },
+            "posting_walk": {
+              "wall_ns": 115038458,
+              "cpu_ns": 115029000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8621292,
+              "cpu_ns": 8622000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 8497500,
+              "cpu_ns": 8498000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 8164500,
+              "cpu_ns": 8164000,
+              "retained_payload_bytes": 194215
+            },
+            "learned_partition": {
+              "wall_ns": 8698375,
+              "cpu_ns": 8695000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8759334,
+              "cpu_ns": 8760000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 114746042,
+              "cpu_ns": 114733000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 115247959,
+              "cpu_ns": 115097000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8603708,
+              "cpu_ns": 8604000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 8502375,
+              "cpu_ns": 8503000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 8222917,
+              "cpu_ns": 8222000,
+              "retained_payload_bytes": 194215
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8717000,
+              "cpu_ns": 8717000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 8635834,
+              "cpu_ns": 8635000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 8300375,
+              "cpu_ns": 8300000,
+              "retained_payload_bytes": 194215
+            },
+            "posting_walk": {
+              "wall_ns": 114279541,
+              "cpu_ns": 114244000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8663958,
+              "cpu_ns": 8663000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 113882209,
+              "cpu_ns": 113860000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8348375,
+              "cpu_ns": 8336000,
+              "retained_payload_bytes": 194215
+            },
+            "learned_partition": {
+              "wall_ns": 8747666,
+              "cpu_ns": 8738000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 115439458,
+              "cpu_ns": 115392000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 8668959,
+              "cpu_ns": 8667000,
+              "retained_payload_bytes": 194215
+            },
+            "learned_partition": {
+              "wall_ns": 9018791,
+              "cpu_ns": 8968000,
+              "retained_payload_bytes": 194215,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8777042,
+              "cpu_ns": 8774000,
+              "retained_payload_bytes": 189695,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 33,
+              "within_cap": false
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 114981854.0,
+            "cpu_ns": 114966500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 8324812.5,
+            "cpu_ns": 8320500.0,
+            "retained_payload_bytes": 194215.0
+          },
+          "learned_partition": {
+            "wall_ns": 8667104.5,
+            "cpu_ns": 8665000.0,
+            "retained_payload_bytes": 194215.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 33.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 8666208.0,
+            "cpu_ns": 8666000.0,
+            "retained_payload_bytes": 189695.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 33.0,
+            "within_cap": 0.0
+          }
+        }
+      },
+      "permutation": {
+        "queries": 30,
+        "pairs": [
+          {
+            "posting_walk": {
+              "wall_ns": 90917500,
+              "cpu_ns": 90742000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7172750,
+              "cpu_ns": 7165000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6325333,
+              "cpu_ns": 6323000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4566500,
+              "cpu_ns": 4538000,
+              "retained_payload_bytes": 107588
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 6376875,
+              "cpu_ns": 6368000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 7369250,
+              "cpu_ns": 7357000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 88472833,
+              "cpu_ns": 88459000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4344459,
+              "cpu_ns": 4345000,
+              "retained_payload_bytes": 107588
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 4233541,
+              "cpu_ns": 4234000,
+              "retained_payload_bytes": 107588
+            },
+            "learned_partition": {
+              "wall_ns": 6032000,
+              "cpu_ns": 6032000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 6824250,
+              "cpu_ns": 6824000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 89616166,
+              "cpu_ns": 89578000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 6208083,
+              "cpu_ns": 6209000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 5302042,
+              "cpu_ns": 4906000,
+              "retained_payload_bytes": 107588
+            },
+            "posting_walk": {
+              "wall_ns": 91965333,
+              "cpu_ns": 91897000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7017625,
+              "cpu_ns": 7012000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7456292,
+              "cpu_ns": 7451000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6700500,
+              "cpu_ns": 6680000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "bitplane_memo": {
+              "wall_ns": 4471833,
+              "cpu_ns": 4472000,
+              "retained_payload_bytes": 107588
+            },
+            "posting_walk": {
+              "wall_ns": 91098917,
+              "cpu_ns": 91014000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 7215334,
+              "cpu_ns": 7215000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "posting_walk": {
+              "wall_ns": 92544958,
+              "cpu_ns": 92195000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4526125,
+              "cpu_ns": 4526000,
+              "retained_payload_bytes": 107588
+            },
+            "learned_partition": {
+              "wall_ns": 6285792,
+              "cpu_ns": 6287000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 4481375,
+              "cpu_ns": 4481000,
+              "retained_payload_bytes": 107588
+            },
+            "posting_walk": {
+              "wall_ns": 90451834,
+              "cpu_ns": 90275000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 7082292,
+              "cpu_ns": 7083000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "learned_partition": {
+              "wall_ns": 6343084,
+              "cpu_ns": 6336000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 90645958,
+              "cpu_ns": 90564000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 4422125,
+              "cpu_ns": 4422000,
+              "retained_payload_bytes": 107588
+            },
+            "learned_partition": {
+              "wall_ns": 6334625,
+              "cpu_ns": 6335000,
+              "retained_payload_bytes": 367599,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            },
+            "representatives": {
+              "wall_ns": 7049125,
+              "cpu_ns": 7049000,
+              "retained_payload_bytes": 311043,
+              "atoms": 256,
+              "peak_atoms": 256,
+              "fallback_plans": 0,
+              "within_cap": true
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 90781729.0,
+            "cpu_ns": 90653000.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 4476604.0,
+            "cpu_ns": 4476500.0,
+            "retained_payload_bytes": 107588.0
+          },
+          "learned_partition": {
+            "wall_ns": 6329979.0,
+            "cpu_ns": 6329000.0,
+            "retained_payload_bytes": 367599.0,
+            "atoms": 256.0,
+            "peak_atoms": 256.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          },
+          "representatives": {
+            "wall_ns": 7127521.0,
+            "cpu_ns": 7124000.0,
+            "retained_payload_bytes": 311043.0,
+            "atoms": 256.0,
+            "peak_atoms": 256.0,
+            "fallback_plans": 0.0,
+            "within_cap": 1.0
+          }
+        }
+      },
+      "disjoint": {
+        "queries": 4,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 8364917,
+              "cpu_ns": 8236000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 7824583,
+              "cpu_ns": 7817000,
+              "retained_payload_bytes": 33688
+            },
+            "posting_walk": {
+              "wall_ns": 12494166,
+              "cpu_ns": 12468000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8468750,
+              "cpu_ns": 8460000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8639125,
+              "cpu_ns": 8619000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 12007584,
+              "cpu_ns": 12003000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7659542,
+              "cpu_ns": 7660000,
+              "retained_payload_bytes": 33688
+            },
+            "learned_partition": {
+              "wall_ns": 7921291,
+              "cpu_ns": 7922000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 8214917,
+              "cpu_ns": 8216000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 7993500,
+              "cpu_ns": 7994000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 7497625,
+              "cpu_ns": 7497000,
+              "retained_payload_bytes": 33688
+            },
+            "posting_walk": {
+              "wall_ns": 12022000,
+              "cpu_ns": 12023000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 7639542,
+              "cpu_ns": 7641000,
+              "retained_payload_bytes": 33688
+            },
+            "learned_partition": {
+              "wall_ns": 8107500,
+              "cpu_ns": 8109000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8444541,
+              "cpu_ns": 8445000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 11986375,
+              "cpu_ns": 11986000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 11972334,
+              "cpu_ns": 11972000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7979792,
+              "cpu_ns": 7911000,
+              "retained_payload_bytes": 33688
+            },
+            "learned_partition": {
+              "wall_ns": 8278208,
+              "cpu_ns": 8259000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8340625,
+              "cpu_ns": 8342000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 8258833,
+              "cpu_ns": 8256000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 8432459,
+              "cpu_ns": 8433000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 11850375,
+              "cpu_ns": 11846000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 7667208,
+              "cpu_ns": 7667000,
+              "retained_payload_bytes": 33688
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 11879792,
+              "cpu_ns": 11879000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8360917,
+              "cpu_ns": 8361000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 8285084,
+              "cpu_ns": 8275000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 7892750,
+              "cpu_ns": 7891000,
+              "retained_payload_bytes": 33688
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 7694958,
+              "cpu_ns": 7695000,
+              "retained_payload_bytes": 33688
+            },
+            "posting_walk": {
+              "wall_ns": 12072416,
+              "cpu_ns": 12064000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 8431292,
+              "cpu_ns": 8431000,
+              "retained_payload_bytes": 26268,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 7978917,
+              "cpu_ns": 7979000,
+              "retained_payload_bytes": 33688,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 2,
+              "within_cap": false
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 11996979.5,
+            "cpu_ns": 11994500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 7681083.0,
+            "cpu_ns": 7681000.0,
+            "retained_payload_bytes": 33688.0
+          },
+          "learned_partition": {
+            "wall_ns": 8183166.5,
+            "cpu_ns": 8172500.0,
+            "retained_payload_bytes": 33688.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 2.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 8431875.5,
+            "cpu_ns": 8432000.0,
+            "retained_payload_bytes": 26268.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 2.0,
+            "within_cap": 0.0
+          }
+        }
+      },
+      "wide_unseen": {
+        "queries": 48,
+        "pairs": [
+          {
+            "learned_partition": {
+              "wall_ns": 11173250,
+              "cpu_ns": 11173000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 10636500,
+              "cpu_ns": 10637000,
+              "retained_payload_bytes": 492741
+            },
+            "posting_walk": {
+              "wall_ns": 325269500,
+              "cpu_ns": 324911000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11934417,
+              "cpu_ns": 11871000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            }
+          },
+          {
+            "learned_partition": {
+              "wall_ns": 13347791,
+              "cpu_ns": 12917000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 12782500,
+              "cpu_ns": 12171000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 332677667,
+              "cpu_ns": 329883000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 11101417,
+              "cpu_ns": 11079000,
+              "retained_payload_bytes": 492741
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 10872750,
+              "cpu_ns": 10867000,
+              "retained_payload_bytes": 492741
+            },
+            "learned_partition": {
+              "wall_ns": 11240583,
+              "cpu_ns": 11241000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 11188041,
+              "cpu_ns": 11181000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 337744417,
+              "cpu_ns": 337490000,
+              "retained_payload_bytes": 0
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 11295333,
+              "cpu_ns": 11295000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "posting_walk": {
+              "wall_ns": 327522541,
+              "cpu_ns": 327350000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 10901916,
+              "cpu_ns": 10902000,
+              "retained_payload_bytes": 492741
+            },
+            "learned_partition": {
+              "wall_ns": 11330250,
+              "cpu_ns": 11322000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 326153000,
+              "cpu_ns": 325766000,
+              "retained_payload_bytes": 0
+            },
+            "bitplane_memo": {
+              "wall_ns": 10599791,
+              "cpu_ns": 10600000,
+              "retained_payload_bytes": 492741
+            },
+            "learned_partition": {
+              "wall_ns": 11035250,
+              "cpu_ns": 11035000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "representatives": {
+              "wall_ns": 10793541,
+              "cpu_ns": 10794000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            }
+          },
+          {
+            "bitplane_memo": {
+              "wall_ns": 10497500,
+              "cpu_ns": 10498000,
+              "retained_payload_bytes": 492741
+            },
+            "posting_walk": {
+              "wall_ns": 325830458,
+              "cpu_ns": 325653000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11369959,
+              "cpu_ns": 11370000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11300083,
+              "cpu_ns": 11300000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            }
+          },
+          {
+            "posting_walk": {
+              "wall_ns": 326304875,
+              "cpu_ns": 325319000,
+              "retained_payload_bytes": 0
+            },
+            "representatives": {
+              "wall_ns": 11226250,
+              "cpu_ns": 11222000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11557625,
+              "cpu_ns": 11550000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 11128791,
+              "cpu_ns": 11118000,
+              "retained_payload_bytes": 492741
+            }
+          },
+          {
+            "representatives": {
+              "wall_ns": 11855209,
+              "cpu_ns": 11589000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "learned_partition": {
+              "wall_ns": 11118583,
+              "cpu_ns": 11114000,
+              "retained_payload_bytes": 492741,
+              "atoms": 512,
+              "peak_atoms": 512,
+              "fallback_plans": 48,
+              "within_cap": false
+            },
+            "bitplane_memo": {
+              "wall_ns": 10808833,
+              "cpu_ns": 10807000,
+              "retained_payload_bytes": 492741
+            },
+            "posting_walk": {
+              "wall_ns": 327320042,
+              "cpu_ns": 327007000,
+              "retained_payload_bytes": 0
+            }
+          }
+        ],
+        "median": {
+          "posting_walk": {
+            "wall_ns": 326812458.5,
+            "cpu_ns": 326386500.0,
+            "retained_payload_bytes": 0.0
+          },
+          "bitplane_memo": {
+            "wall_ns": 10840791.5,
+            "cpu_ns": 10837000.0,
+            "retained_payload_bytes": 492741.0
+          },
+          "learned_partition": {
+            "wall_ns": 11270333.0,
+            "cpu_ns": 11270500.0,
+            "retained_payload_bytes": 492741.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 48.0,
+            "within_cap": 0.0
+          },
+          "representatives": {
+            "wall_ns": 11332646.0,
+            "cpu_ns": 11332500.0,
+            "retained_payload_bytes": 492741.0,
+            "atoms": 512.0,
+            "peak_atoms": 512.0,
+            "fallback_plans": 48.0,
+            "within_cap": 0.0
+          }
+        }
+      }
+    }
+  }
+}
