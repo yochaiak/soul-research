@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When is a queue report worth buying? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-88">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 88</p>
+    <h1 id="title">When is a queue report worth buying?</h1>
+    <p class="intro-copy">Before updating a verified subtotal, a writer can pay to check whether a query is pending. The response can arrive, go missing, or confirm that the request ended. Whether it changes the maintenance decision determines its value.</p>
+  </section>
+
+  <section class="workbench" aria-label="Report cost and retention decision">
+    <section class="source" aria-labelledby="setup">
+      <h2 id="setup">Choose the report conditions</h2>
+      <fieldset id="controls" disabled>
+        <label for="delivery">When reports arrive</label>
+        <select id="delivery">
+          <option value="independent">Delivery independent of return</option>
+          <option value="dependent">Pending requests get fewer reports</option>
+        </select>
+        <label for="fee">Work to check the queue <output id="fee-value" for="fee">1</output></label>
+        <input type="range" id="fee" min="0" max="3" step=".25" value="1">
+      </fieldset>
+      <p class="hint">One third of requests return. Each of the two updates costs 4 work units. Rebuilding at the query costs 15.</p>
+      <p class="hint" id="delivery-note">A report arrives for three quarters of both pending and ended requests. Silence leaves the prior probability unchanged.</p>
+      <dl class="costs">
+        <div><dt>Rebuild on demand</dt><dd id="cold">5</dd></div>
+        <div><dt>Maintain without a report</dt><dd id="blind">16/3</dd></div>
+        <div><dt>Check the queue, then choose</dt><dd id="checked">17/4</dd></div>
+      </dl>
+    </section>
+    <section class="work" aria-labelledby="answer">
+      <h2 id="answer">What the writer should do</h2>
+      <p id="decision" class="decision" role="status">Check the queue. It saves 3/4 of a work unit on average.</p>
+      <table>
+        <caption>Decision after a paid report</caption>
+        <thead><tr><th scope="col">Outcome</th><th scope="col">Chance of return</th><th scope="col">First update</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pending</th><td>1</td><td>Maintain</td></tr>
+          <tr><th scope="row">Ended</th><td>0</td><td>Wait for query</td></tr>
+          <tr><th scope="row">No report</th><td id="missing-posterior">1/3</td><td id="missing-action">Wait for query</td></tr>
+        </tbody>
+      </table>
+      <p class="hint result-hint">The report changes a forecast. The reader still checks current source identity, revision and authorization at execution.</p>
+    </section>
+  </section>
+
+  <section class="notes" aria-labelledby="bound">
+    <h2 id="bound">An upper limit on the report price</h2>
+    <p>If the next warm subtotal can save at most 11 and updating now costs 4, even an ideal report can be worth at most 28/11 work units. The strongest conventional policy uses the same queue information, pays the same fees and buys the report only when it improves the decision.</p>
+    <p>A guaranteed query can still justify discarding the subtotal. When a later unavoidable update costs 11 and rebuilding costs 10, paying an earlier update of 2 cannot help. The next useful value already fell to zero.</p>
+  </section>
+
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the decision</h2>
+    <p>The <a href="../aggregate-upkeep/index.html">previous cycle</a> derived how long blind upkeep can pay. This model assumes a controlled writer, equal exact answers and calibrated report delivery. It measures expected work on a finite synthetic tree.</p>
+    <p>Download the <a href="proof.md" download>proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3.11 -IBS replay.py</code> or use a newer Python release.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for the explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

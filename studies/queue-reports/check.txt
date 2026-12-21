@@ -1,0 +1,7 @@
+Independent delivery: cold 5, inspect-and-condition 17/4, gross information value 7/4.
+Fixed cutoffs 0, 1 and 2+: costs 5, 9 and 16/3. Inspection at fee 2: optional 5, compulsory 21/4.
+Budgeted example: optional-work cap 8 yields 5, cap 9 yields 17/4.
+Informative silence: posterior 3/5 given missing, optimum cost 13/3, maintain on missing.
+Guaranteed return with an intervening update priced 11 and rebuild 10: abandon before paying the first 2.
+Independent complete policy enumeration and information bound matched across 17280 cases.
+Sharp gross inspection bound with maximum next value 11 and upkeep 4: 28/11.

@@ -1,0 +1,8 @@
+#delivery { width: 100%; min-height: 2.65rem; margin: .3rem 0 .85rem; padding: .3rem; border: 1px solid var(--line); color: inherit; background: var(--paper); font: inherit; }
+#fee-value, .costs dd { font-variant-numeric: tabular-nums; }
+.costs { margin: 1rem 0 0; }
+.costs div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; align-items: baseline; padding: .4rem 0; border-bottom: 1px solid var(--line); }
+.costs dd { margin: 0; color: var(--accent); font-size: 1.3rem; font-weight: 650; }
+.decision { margin: 0 0 1rem; padding: .65rem .8rem; background: #e9eee4; border-left: 2px solid var(--accent); }
+table caption { padding: .4rem .38rem 0; text-align: left; font-size: .9rem; font-weight: 650; }
+.result-hint { margin-top: .6rem; }
