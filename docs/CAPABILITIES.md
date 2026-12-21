@@ -1,6 +1,6 @@
 # What can you run, and what has only been reported?
 
-**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 43 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
+**SOUL Research and SOUL Engine ship the controlled transfer experiment.** SOULDEX remains private. The studies through Cycle 44 combine archived reports and recorded examples. The portable API is still v0.1.0. None of those findings changes the scores of the switch-panel demonstration.
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
@@ -8,6 +8,7 @@
 
 | Capability | Portable Engine | Research package | SOULDEX |
 | --- | --- | --- | --- |
+| Cycle 44 · Can an early advantage survive the next task? | Outside the portable API | [Recorded comparison](../cycle-44.html) · [Data](../catalog/cycle44.json) | No product claim |
 | Cycle 43 · When does a shortcut change the answer? | Outside the portable API | [Recorded comparison](../cycle-43.html) · [Data](../catalog/cycle43.json) | No product claim |
 | Cycle 42 · Can a faster reaction change more bonds? | Outside the portable API | [Recorded comparison](../cycle-42.html) · [Data](../catalog/cycle42.json) | No product claim |
 | Cycle 41 · Can yesterday’s setting save energy today? | Outside the portable API | [Recorded comparison](../cycle-41.html) · [Data](../catalog/cycle41.json) | No product claim |
@@ -54,6 +55,18 @@
 | Quote eligible literal Word records | Application code | [Four selected requests](../retrieval.html) | Qualified deterministic lookup in 0.72.0 |
 
 A **replay** lets a reader run supplied inputs locally. A **report** summarizes observations from a separate archive. The [report catalog](../catalog/cycle11.json) names the version, path and SHA-256 of each source report. Those reports, private inputs, language-model transcripts and underlying research harnesses are outside this package. The quoted independent checks are checks recorded by the project. External replication has not been established.
+
+## Cycle 44
+
+**[Can an early advantage survive the next task?](../cycle-44.html)** In all 12 comparisons in this model, the two histories finished the first task with the same intermediate. A head start still affected the total, but the entire difference came from that first stage.
+
+In the moderate example, one ready catalyst saved 79/64 of a modeled second per collected product and added 45/16 expected bond changes. Even two ready catalysts left the bond count above the baseline.
+
+The model leaves preparation, access, retention, binding, release and reset time unpriced. Bond changes cannot establish an energy saving. A conventional starting state with the same structures gives the same conditional behavior.
+
+The extreme case improves both counted measures only with both compatible catalysts ready. No physical material, energy benefit or autonomous discovery of new rules was demonstrated.
+
+This analytical study changes no product or public software. Public software remains at version 0.1.0.
 
 ## Cycle 43
 

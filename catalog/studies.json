@@ -273,7 +273,7 @@
       }
     }
   ],
-  "latest_cycle": 43,
+  "latest_cycle": 44,
   "record": [
     {
       "cycle": 11,
@@ -563,6 +563,15 @@
       "date": "2026-12-21",
       "level": "recorded",
       "sha256": "e90e0b0792ecd68a61afaa263eaff40ccc073299fb83e287e890747ed6f487dc"
+    },
+    {
+      "cycle": 44,
+      "source": "catalog/cycle44.json",
+      "page": "cycle-44.html",
+      "question": "Can an early advantage survive the next task?",
+      "date": "2026-12-21",
+      "level": "recorded",
+      "sha256": "0d1008229ed10ca5ae424308c713ec3719c3005634399625e2c28be8cadd2459"
     }
   ]
 }
