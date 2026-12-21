@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Compare repeated reads, an exact-answer cache, and a planner that combines exact subtotals.">
+  <title>Reuse a verified subtotal · SOUL</title>
+  <link rel="stylesheet" href="cycle-67.css">
+  <script defer src="cycle-67.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="updates.html#cycle-67">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 67</p>
+    <h1 id="title">Reuse a verified subtotal.</h1>
+    <p class="intro-copy">Start with rows 2–4, then ask for the full sum. A planner can reuse the middle subtotal and read only the two outside rows. Raise the price of starting a read to see when a single larger read costs less.</p>
+  </section>
+
+  <section class="workbench" aria-label="Interval totals experiment">
+    <div class="source">
+      <div class="heading">
+        <h2>Source rows</h2>
+        <p class="state"><span id="version">Source v1</span><span id="grant">Access allowed</span></p>
+      </div>
+      <ol id="source" class="rows" aria-label="Synthetic signed row values">
+        <li><span>Row 1</span><strong>12</strong></li>
+        <li><span>Row 2</span><strong>−4</strong></li>
+        <li><span>Row 3</span><strong>7</strong></li>
+        <li><span>Row 4</span><strong>18</strong></li>
+        <li><span>Row 5</span><strong>26</strong></li>
+      </ol>
+      <h3>Request sequence</h3>
+      <ol id="requests" class="sequence">
+        <li aria-current="step">Rows 2–4</li><li>Rows 1–5</li><li>Rows 2–5</li><li>Rows 1–4</li><li>Rows 1–5</li>
+      </ol>
+      <fieldset disabled id="controls">
+        <legend class="visually-hidden">Experiment controls</legend>
+        <label for="launch-cost">Price per read start <output id="launch-price" for="launch-cost">0</output></label>
+        <input id="launch-cost" type="range" min="0" max="12" step="1" value="0" aria-describedby="price-explanation">
+        <p class="hint" id="price-explanation">A row costs 1. The planner also charges this price each time it starts reading an interval.</p>
+        <button class="primary" id="run" type="button">Request rows 2–4</button>
+        <div class="buttons">
+          <button id="forget" type="button">Forget subtotals</button>
+          <button id="replace" type="button">Change source</button>
+          <button id="access" type="button">Revoke access</button>
+          <button id="reset" type="button">Reset experiment</button>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="work">
+      <h2>Work so far</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Cumulative work table">
+        <table>
+          <thead><tr><th scope="col">Method</th><th scope="col">Rows read</th><th scope="col">Read starts</th><th scope="col">Proofs reused</th><th scope="col">Terms combined</th><th scope="col">Totals kept</th></tr></thead>
+          <tbody id="totals">
+            <tr><th scope="row">Read again</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><th scope="row">Exact-answer cache</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><th scope="row">Combine subtotals</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="event" class="event" role="status">Start with the first request to save a subtotal.</p>
+      <ul id="route" class="route" aria-label="How the planner combined the latest answer"></ul>
+      <noscript><p>With free read starts and no interruptions, the five requests read 21 rows from scratch, 16 with an exact-answer cache, and 5 by combining subtotals.</p></noscript>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="limits">
+    <h2 id="limits">What the comparison measures</h2>
+    <p>These signed values are synthetic. The controls count simulated reads, starts, saved proofs and terms combined. Disk I/O, total runtime and independent verification costs remain unmeasured here.</p>
+    <p>A conventional shortest-path planner with the same subtotals and access can find the same answer at the same read cost. Changing the source or revoking access clears this demo’s retained proofs.</p>
+  </section>
+</main>
+</body>
+</html>
