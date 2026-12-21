@@ -1,0 +1,5 @@
+.result { margin: .55rem 0 .85rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }
+.work th:first-child { text-align: left; }
+.work thead th { white-space: nowrap; }
+.work td { min-width: 4.7rem; }
+#controls + .hint { margin-top: .75rem; }

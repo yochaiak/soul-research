@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>When can counts replace individual histories? · SOUL</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../updates.html#cycle-92">SOUL · Study timeline</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">Research · Cycle 92</p>
+    <h1 id="title">When can counts replace individual histories?</h1>
+    <p class="intro-copy">Six authorized tasks share one reusable computation. They respond to a common cause. When tasks of the same type have identical conditional rates, an exact policy can use a count of negative results from each type instead of remembering every subset.</p>
+  </section>
+  <section class="workbench" aria-label="Shared-cause calculation">
+    <section class="source" aria-labelledby="setup">
+      <h2 id="setup">Vary the prior probability</h2>
+      <fieldset id="controls" disabled>
+        <label for="prior">Higher-demand state <output for="prior" id="prior-value">50%</output></label>
+        <input type="range" id="prior" min="0" max="100" value="50">
+      </fieldset>
+      <table>
+        <thead><tr><th scope="col">Type</th><th scope="col">Lower state</th><th scope="col">Higher state</th></tr></thead>
+        <tbody><tr><th scope="row">A</th><td>5%</td><td>90%</td></tr>
+        <tr><th scope="row">B</th><td>20%</td><td>80%</td></tr></tbody>
+      </table>
+      <p class="hint">Each type has three tests priced 0.50, 0.75 and 1.00. Upkeep costs 7. A cold rebuild costs 12 and serves every compatible request.</p>
+    </section>
+    <section class="work" aria-labelledby="outcome">
+      <h2 id="outcome">Choose the whole policy</h2>
+      <p class="state-description">16 count states versus 64 individual subsets</p>
+      <dl class="results">
+        <div><dt>Rebuild on demand</dt><dd id="cold">9.366096</dd></div>
+        <div><dt>Maintain without checking</dt><dd id="blind">7.000000</dd></div>
+        <div><dt>Greedy fee per positive</dt><dd id="greedy">6.932596</dd></div>
+        <div><dt>Exact grouped policy</dt><dd id="exact">6.881096</dd></div>
+      </dl>
+      <p class="result" role="status" id="policy">Exact path on negatives · B → B → B</p>
+      <p class="hint">A positive stops the search. The exact policy can also choose either blind action. Costs are expected work units in the model.</p>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="limits">
+    <h2 id="limits">What makes the count sufficient?</h2>
+    <p>Once the shared cause is fixed, each task's demand is independent. Within a type, the tasks have the same conditional rates, and the policy checks them in ascending fee order. The negative counts therefore determine both the posterior and the next fees.</p>
+    <p>If tasks respond in opposite directions to the cause, an unpromising first test can make a second useful. The replay includes that counterexample. The model requires current verified scope and real checks before an application can reuse a result.</p>
+  </section>
+  <section class="notes" aria-labelledby="method">
+    <h2 id="method">Reproduce the comparison</h2>
+    <p>The <a href="../many-reports/index.html">previous study</a> shows why arbitrary dependence defeats greedy ordering. Download the <a href="proof.md" download>proof</a>, <a href="replay.py" download>standalone replay</a> and <a href="check.txt" download>reference output</a>. Run <code>python3.11 -IBS replay.py</code> or use a newer Python release.</p>
+    <p>Code uses <a href="../../LICENSE">AGPL-3.0-only</a>. See <a href="../../RIGHTS.md.html">rights and attribution</a> for explanatory material.</p>
+  </section>
+</main>
+</body>
+</html>

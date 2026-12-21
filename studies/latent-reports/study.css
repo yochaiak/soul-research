@@ -1,0 +1,7 @@
+#prior-value,.results dd { font-variant-numeric: tabular-nums; }
+.source table { margin: .7rem 0 .75rem; }
+.results { margin: 0; }
+.results div { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .65rem; align-items: baseline; border-bottom: 1px solid var(--line); padding: .45rem 0; }
+.results dd { color: var(--accent); font-weight: 650; margin: 0; }
+.state-description { color: var(--muted); font-size: .92rem; }
+.result { margin: .9rem 0 .65rem; padding: .6rem .75rem; border-left: 2px solid var(--accent); background: #e9eee4; }

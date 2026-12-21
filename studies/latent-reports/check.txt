@@ -1,0 +1,5 @@
+Typed example: optimal B→B→B, cost 860137/125000, gain 497/200.
+Greedy B→A→B→B gains 4867/2000, spends 103/2000 more than the exact optimum.
+Two types with 3 items each: at most 16 count states versus 64 individual subsets.
+Opposite loads: each first standalone net is -1/8; two tests net 81/160 versus blind 1/4.
+Exact independent individual-cost solver agrees across 216 latent cases; pruning agrees in 96 aligned-load cases.

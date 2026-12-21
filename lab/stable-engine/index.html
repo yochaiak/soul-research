@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Run stable SOUL Engine in the browser</title>
+  <link rel="icon" href="../../site/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../cycle-67.css">
+  <link rel="stylesheet" href="lab.css">
+  <script type="module" src="lab.mjs"></script>
+</head>
+<body>
+<main>
+  <header><a href="../../build.html#wasm-js">SOUL Engine · Developer guide</a></header>
+  <section class="intro" aria-labelledby="title">
+    <p class="eyebrow">SOUL Engine · Stable 0.3.0</p>
+    <h1 id="title">Run the published Engine in the browser.</h1>
+    <p class="intro-copy">Give one learner a fact, try to contradict it, then transfer an interaction profile to a separate learner. The lab runs the exact WebAssembly binary from the stable release.</p>
+  </section>
+  <section class="workbench" aria-label="WebAssembly commands and two isolated learners">
+    <section class="source" aria-labelledby="commands">
+      <h2 id="commands">Run an Engine command</h2>
+      <fieldset id="controls" disabled>
+        <legend class="visually-hidden">Commands</legend>
+        <div class="buttons"><button type="button" class="primary" id="observe">Observe row 0 = 1 in A</button>
+        <button type="button" id="contradict" disabled>Try row 0 = 0 in A</button></div>
+        <div class="buttons"><button type="button" id="train">Train a nine-lesson donor</button>
+        <button type="button" id="transfer" disabled>Load the donor profile into B</button></div>
+        <div class="buttons"><button type="button" id="reset">Reset both learners</button></div>
+      </fieldset>
+      <p class="hint">The donor sees complete alternating-bit tables. Its four-byte profile carries interaction order. Its observations stay with the donor.</p>
+      <p id="profile" hidden>Donor profile <code id="wire"></code></p>
+    </section>
+    <section class="work" aria-labelledby="result">
+      <h2 id="result">Inspect what each learner knows</h2>
+      <p class="result" id="status" role="status">Loading the exact stable Engine module.</p>
+      <table>
+        <thead><tr><th scope="col">State</th><th scope="col">Learner A</th><th scope="col">Learner B</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Prediction · row 0</th><td id="a-zero">—</td><td id="b-zero">—</td></tr>
+          <tr><th scope="row">Prediction · row 1</th><td id="a-one">—</td><td id="b-one">—</td></tr>
+          <tr><th scope="row">Profile loaded in this lab</th><td>None</td><td><code id="b-profile">None</code></td></tr>
+        </tbody>
+      </table>
+      <noscript><p>JavaScript and WebAssembly are required to run the Engine here.</p></noscript>
+    </section>
+  </section>
+  <section class="notes" aria-labelledby="verify">
+    <h2 id="verify">Verify the release interface</h2>
+    <p>Both learners use the same compiled module with separate instance memory. The browser verifies the module against the published SHA-256 before compiling it. The example calls the <a href="https://github.com/yochaiak/soul-engine/tree/73be3c2cdb00d8774a7f3e891fba8c343fba6df4/examples/legacy-wasm">upstream JavaScript interface</a> directly.</p>
+    <p><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">Stable release and checksums</a> · <a href="../../artifacts/soul_wasm.wasm" download>Wasm module</a> · <a href="../../LICENSE">AGPL-3.0-only license</a></p>
+  </section>
+</main>
+</body>
+</html>
