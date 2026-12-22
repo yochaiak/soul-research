@@ -1,0 +1,109 @@
+{
+  "miniatureBundle": {
+    "miniatureBundleOnly": true,
+    "quotaFixture": true,
+    "signedLibraryBytes": 52816,
+    "durationMilliseconds": 149.19,
+    "metadata": {
+      "abi": 1,
+      "compiler": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+      "identifier": "ai.souldex.data.native-postings",
+      "minimumMacOS": "26.0",
+      "sdk": "26.2",
+      "sha256": "9e5fdeade759023d0f1303334ee2683ad89a77f20d6489915fa931a20fe6eca0",
+      "sourceSha256": "d7659b991db082249f7c087e4575924c1a255c98e7a6cee5c59f74104d5a3672",
+      "sqliteHeaderSha256": "9e69a1353a4288450b0d5239ede11fc7f1f4c8e5eb07491fc8317eacb5b7de7e",
+      "sqliteLibrarySha256": "9e4ab895749ed559870520a40e4c0ead0ecffb27678e5186b30a6076e6de0b35",
+      "sqliteMinimumMacOS": "26.0",
+      "sqliteSourceId": "2026-06-03 19:12:13 d6e03d8c777cfa2d35e3b60d8ec3e0187f3e9f99d8e2ee9cac695fd6fcdf1a24",
+      "target": "arm64-apple-macos26.0"
+    },
+    "actualMachOBuild": [
+      "Load command 9",
+      "      cmd LC_BUILD_VERSION",
+      "  cmdsize 32",
+      " platform MACOS",
+      "    minos 26.0",
+      "      sdk 26.2",
+      "   ntools 1",
+      "     tool LD",
+      "  version 1230.1"
+    ],
+    "postSealManifest": {
+      "SmallFixture.app/Contents/Resources/DataRuntime/apps/desktop/scripts/native-postings.c": "d7659b991db082249f7c087e4575924c1a255c98e7a6cee5c59f74104d5a3672",
+      "SmallFixture.app/Contents/Resources/DataRuntime/apps/desktop/scripts/native-postings.dylib": "9e5fdeade759023d0f1303334ee2683ad89a77f20d6489915fa931a20fe6eca0",
+      "SmallFixture.app/Contents/Resources/DataRuntime/apps/desktop/scripts/native-postings.json": "1f1bcf893b7941cdc19f1e36cddbf32b990c61b59ea877fdb87b50f4bfe72cf3"
+    },
+    "finalOuterSignatureVerified": true,
+    "exactSignedProviderBytesPreserved": true,
+    "nativeApplicationStaged": false,
+    "appFloor": "13.0"
+  },
+  "packageTestsPassed": 6,
+  "brokerUnitTestsPassed": 4,
+  "brokerUnitTestsIgnored": 1,
+  "compiledBrokerContainsPin": true,
+  "protectedWorkerCases": {
+    "pinned": {
+      "compiledAcquisitions": 2,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    },
+    "changed-digest": {
+      "compiledAcquisitions": 0,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    },
+    "no-provider": {
+      "compiledAcquisitions": 0,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    },
+    "other-sqlite": {
+      "compiledAcquisitions": 0,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    },
+    "other-abi": {
+      "compiledAcquisitions": 0,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    },
+    "changed-file": {
+      "compiledAcquisitions": 0,
+      "groupedReceiptComparisons": 16,
+      "noAcquisitionOnAllCachedGroup": true,
+      "partialPdfDocuments": 3,
+      "nativeGateExercised": false
+    }
+  },
+  "sameStampCommittedChange": {
+    "sameStamp": true,
+    "committedChange": true,
+    "groupedResultWithheld": true,
+    "savedAnswerFiles": 0,
+    "productionWorkerProfile": true,
+    "nativeBroker": false
+  },
+  "fullRelocatedApplicationQualified": false,
+  "relocatedBrokerFixture": {
+    "signedRelocatedFixture": true,
+    "strictVerification": true,
+    "actualCompiledResolver": true,
+    "librarySha256": "9e5fdeade759023d0f1303334ee2683ad89a77f20d6489915fa931a20fe6eca0",
+    "brokerResourceTestsPassed": 1,
+    "fullApplicationStaged": false,
+    "installed": false,
+    "groupedDispatchTested": false
+  }
+}

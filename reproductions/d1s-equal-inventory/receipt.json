@@ -1,0 +1,70 @@
+{
+  "census": {
+    "blocks_with_sightings": 13,
+    "distinct_absolute_ticks": 10,
+    "distinct_aligned_slots_per_sighting": [
+      8
+    ],
+    "distinct_positions": 3,
+    "equal_inventory_sightings": 17,
+    "ordered_aligned_payload_pair_multiplicities": [
+      7,
+      10
+    ],
+    "paired_source_ticks_in_window": 46662,
+    "sightings_by_position_multiplicity": {
+      "11": 1,
+      "2": 1,
+      "4": 1
+    },
+    "sightings_by_tick_multiplicity": {
+      "1": 6,
+      "2": 2,
+      "3": 1,
+      "4": 1
+    },
+    "sightings_per_block": {
+      "A": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "sightings_requiring_global_old_name_swap": 17,
+    "source_blocks": 16,
+    "source_world_ticks_in_window": 93324,
+    "source_world_ticks_with_two_disjoint_matching_words": 0
+  },
+  "reception": {
+    "additional_covariant_alignment_recipient_matches": 34,
+    "covariant_same_slot_sham_donor_matches": 68,
+    "exact_restoration_donor_matches": 68,
+    "independently_replayed_intact_donor_arms": 68,
+    "intact_donor_arms_completing": 68,
+    "matched_recipient_pairs": 34,
+    "merge_damage_donor_arms_completing": 68,
+    "pairs_with_different_complete_receiving_state": 34,
+    "pairs_with_functional_endpoint_difference": 0,
+    "pairs_with_identical_arrival_time_site_and_emitted_packet": 34,
+    "pairs_with_identical_complete_sterile_state": 34,
+    "pairs_with_identical_sterile_record": 34,
+    "pairs_with_only_control_lane_identical_at_receive_stop": 34,
+    "recipient_conditions_per_sighting": 2,
+    "separate_intact_and_control_donor_arms": 272
+  }
+}
