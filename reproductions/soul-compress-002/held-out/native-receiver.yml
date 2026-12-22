@@ -31,14 +31,13 @@ jobs:
           work="$RUNNER_TEMP/paid-residual-held"
           mkdir -p "$work/receipts"
           git init -q "$work/research"
-          git -C "$work/research" fetch --depth=2 https://github.com/yochaiak/soul-research.git "$revision"
+          git -C "$work/research" fetch --no-tags https://github.com/yochaiak/soul-research.git "$revision"
           git -C "$work/research" checkout -q --detach FETCH_HEAD
           test "$(git -C "$work/research" rev-parse HEAD)" = "$revision"
           cmp .github/workflows/research-58-held-receiver.yml "$work/research/reproductions/soul-compress-002/held-out/native-receiver.yml"
           evaluator=$(sed -n 's/^Evaluator commit: //p' "$work/research/reproductions/soul-compress-002/held-out/review.md")
           [[ "$evaluator" =~ ^[a-f0-9]{40}$ ]]
-          git -C "$work/research" fetch --depth=1 https://github.com/yochaiak/soul-research.git "$evaluator"
-          git -C "$work/research" fetch --depth=1 https://github.com/yochaiak/soul-research.git f0f85e4f7a11f6f79caafa5c2faff6fa88b8c6ca
+          git -C "$work/research" cat-file -e "$evaluator^{commit}"
           git -C "$work/research" diff --exit-code f0f85e4f7a11f6f79caafa5c2faff6fa88b8c6ca "$revision" -- \
             reproductions/soul-compress-002/paid-residual/Cargo.toml \
             reproductions/soul-compress-002/paid-residual/Cargo.lock \
