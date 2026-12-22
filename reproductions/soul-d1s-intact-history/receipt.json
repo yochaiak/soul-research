@@ -1,0 +1,53 @@
+{
+  "original": {
+    "covariant_compatibility_classes": 2194,
+    "covariant_opposite_classes": 4,
+    "covariant_opposite_cross_world_pairs": 192,
+    "covariant_opposite_same_world_pairs": 0,
+    "decisive_transported_reads": 8863,
+    "exact_witness": {
+      "both_reference_routes_identical": true,
+      "both_reference_values_identical": true,
+      "control_fields_equal_through_update": 35,
+      "differing_gate_inputs": 1,
+      "first_different_control_update": 36,
+      "reference_rightward_hops": [
+        9,
+        9
+      ],
+      "routing_fork_update": 14,
+      "same_control_output_at_routing_fork": true,
+      "standing_middle_horizontal_hops": 0,
+      "transported_middle_rightward_hops": 9
+    },
+    "exposed_source_blocks": 16,
+    "independently_replayed_representatives": 4,
+    "literal_compatibility_classes": 2226,
+    "literal_different_transported_value_classes": 4,
+    "literal_opposite_classes": 0,
+    "literal_same_outcome_cross_world_pairs": 61896,
+    "literal_same_outcome_different_pigment_cross_world_pairs": 323,
+    "literal_same_outcome_same_world_pairs": 26,
+    "paired_updates": 46678,
+    "representatives_with_identical_complete_prior_control": 1,
+    "unchanged_worlds": 32,
+    "verified_archived_endpoints": 32
+  },
+  "proposed_founder_family": {
+    "blocks_with_qualified": 5,
+    "designed_seed_assignments": 512,
+    "first_divergences": 302,
+    "nonhistorical_seed_pairs": 496,
+    "qualified_initialization_difference_counts": {
+      "5": 4,
+      "6": 14
+    },
+    "qualifying_by_tick": {
+      "36": 18
+    },
+    "qualifying_seed_pairs": 18,
+    "source_blocks": 16,
+    "unaltered_seed_controls": 16,
+    "verified_64_update_endpoint_pairs": 18
+  }
+}
