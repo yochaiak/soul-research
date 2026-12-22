@@ -1,0 +1,424 @@
+{
+  "protocolSha256": "e14727b77092d50b28f9cc22540399c67c8bbb8c3fe5a51ab19a1e0019746c98",
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "researchSourceSha256": "ce2d8ef46915848257d9af5200529144a73d1719a7245c603ff23f5cd7946dea",
+  "distinctPriorWords": 3968,
+  "receiverSourcesSha256": {
+    "run.py": "4e4acc23ed9678e47e42c042ad495d8f8896066fb724bc7b8a200de4a5e775fc",
+    "freeze.py": "23b7569ef1808b2499410599524b3b9c797a471e198a63ff53086fe869b9cae9",
+    "receiver.rs": "ef5a5f3946a9cd54c28c5cdb0a272acec79f9726ca299c5b12ea97e52b7b3f20"
+  },
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "python": "Python 3.11.13",
+  "countsOrder": [
+    "candidateCertificateCalls",
+    "affineIntervalPredicates",
+    "dyadicIntegralityPredicates",
+    "affineIntervalSourceMultiplications",
+    "affineIntervalSourceAdditions",
+    "regionSearchComparisons"
+  ],
+  "completedContinuationClassificationSourceOperations": {
+    "multiplications": 9,
+    "additions": 9,
+    "subtractions": 1,
+    "shifts": 3,
+    "bitAnds": 4,
+    "exactnessComparisons": 4
+  },
+  "indexBuildPerAcquisition": {
+    "compileTimeRecipesRead": 48,
+    "secondClassMaskBitsSet": 48,
+    "maskWords": 50,
+    "extraNativeTrainingPushes": 0,
+    "perChannelUpdates": 0
+  },
+  "panels": {
+    "fresh-recurring53.txt": {
+      "sha256": "9239831c02d58d06c9b1203b8adc01d6ab0df0f718aaf87fda829d6b076564c1",
+      "uniqueWords": 384
+    },
+    "fresh-changing53.txt": {
+      "sha256": "722f77598e1426c6bb5e0015169944aa3d2a54415fffe54945ac5c4139037472",
+      "uniqueWords": 384
+    }
+  },
+  "bothAcquisitions": [
+    {
+      "acquisition": {
+        "learnedAtoms": 17,
+        "certifiedPairFragments": 134,
+        "observedLongSignaturesExcluded": 2361,
+        "nativeReadoutsInCompositionPilot": 0,
+        "emittedUnobservedSignatures": 48,
+        "emittedLengths": {
+          "4": 9,
+          "6": 39
+        },
+        "discovery": {
+          "unlabeledPilotPushes": 6144,
+          "candidateSignatures": 3089,
+          "recurringUnobservedSignatures": 455,
+          "rejectedBounds": 0,
+          "emitted": 48
+        },
+        "dispatch": {
+          "firstCommandPairs": 1024,
+          "populatedCommandPairs": 1018,
+          "projectedInequalities": 662,
+          "eligiblePairAndProgramSlots": 16510,
+          "prefixMaskBytes": 8584
+        }
+      },
+      "recipesDigest": "0a73f715b3e9345a3ae42a11a685c562d04421b50ca698554ab6e96cbb75be2b",
+      "results": [
+        {
+          "panel": "fresh-recurring53.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "opportunityPartition": {
+            "horizonExcluded": 85248,
+            "commandExcluded": 141030,
+            "firstPushExcluded": 34226,
+            "laterPushExcluded": 34332,
+            "eligible": 76
+          },
+          "eligibleStarts": 74,
+          "additionalEligibleAtSameStart": 2,
+          "eligibleStartsSkippedByOverlap": 15,
+          "incumbentAttemptFailures": {
+            "horizon": 11429,
+            "laterItinerary": 34025
+          },
+          "allStartsOld": [
+            45528,
+            178255,
+            189,
+            490562,
+            417728,
+            45968
+          ],
+          "allStartsNew": [
+            27356,
+            157233,
+            189,
+            447663,
+            382237,
+            63016
+          ],
+          "committedOld": [
+            43312,
+            168803,
+            148,
+            464406,
+            395496,
+            43864
+          ],
+          "committedNew": [
+            25928,
+            148978,
+            148,
+            424015,
+            362076,
+            59824
+          ],
+          "allStartsExtraClassifications": 3210,
+          "committedExtraClassifications": 3039,
+          "allStartsNewFirstClassifications": 4667,
+          "committedNewFirstClassifications": 4439,
+          "allStartsNewPairLookups": 4992,
+          "committedNewPairLookups": 4745,
+          "horizonSkippedDispatches": 1152,
+          "secondMaskCandidateRemovals": 6827,
+          "spanMaskCandidateRemovals": 10454,
+          "uncertifiedLookaheads": 0,
+          "fusedCalls": 59,
+          "fusedPushes": 326,
+          "fallbackPushes": 5818,
+          "terminalNativeExactFields": 592,
+          "committedNativeExactFields": 47016,
+          "refusalControlsPerVersion": 10
+        },
+        {
+          "panel": "fresh-changing53.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "opportunityPartition": {
+            "horizonExcluded": 85248,
+            "commandExcluded": 140329,
+            "firstPushExcluded": 35285,
+            "laterPushExcluded": 33963,
+            "eligible": 87
+          },
+          "eligibleStarts": 85,
+          "additionalEligibleAtSameStart": 2,
+          "eligibleStartsSkippedByOverlap": 28,
+          "incumbentAttemptFailures": {
+            "horizon": 12687,
+            "laterItinerary": 33638
+          },
+          "allStartsOld": [
+            46410,
+            174411,
+            225,
+            477221,
+            405838,
+            45920
+          ],
+          "allStartsNew": [
+            26577,
+            152058,
+            225,
+            431397,
+            367923,
+            64320
+          ],
+          "committedOld": [
+            44251,
+            167010,
+            149,
+            456765,
+            388446,
+            43800
+          ],
+          "committedNew": [
+            25491,
+            145687,
+            149,
+            413071,
+            352293,
+            61288
+          ],
+          "allStartsExtraClassifications": 3257,
+          "committedExtraClassifications": 3106,
+          "allStartsNewFirstClassifications": 4783,
+          "committedNewFirstClassifications": 4555,
+          "allStartsNewPairLookups": 4992,
+          "committedNewPairLookups": 4747,
+          "horizonSkippedDispatches": 1152,
+          "secondMaskCandidateRemovals": 7199,
+          "spanMaskCandidateRemovals": 11882,
+          "uncertifiedLookaheads": 0,
+          "fusedCalls": 57,
+          "fusedPushes": 326,
+          "fallbackPushes": 5818,
+          "terminalNativeExactFields": 680,
+          "committedNativeExactFields": 47000,
+          "refusalControlsPerVersion": 10
+        },
+        {
+          "secondClassIndexBytes": 400,
+          "indexedRecipes": 48
+        }
+      ],
+      "selectionArithmetic": [
+        {
+          "panel": "fresh-recurring53.txt",
+          "fullScanRegionComparisonsInExtraClassifications": 25680,
+          "committedRegionComparisonsInExtraClassifications": 24312,
+          "fullScanLookaheadEntryChecks": 4667,
+          "committedLookaheadEntryChecks": 4439,
+          "fullScanLookaheadsWithoutCandidateSavings": 1890,
+          "committedLookaheadsWithoutCandidateSavings": 1788
+        },
+        {
+          "panel": "fresh-changing53.txt",
+          "fullScanRegionComparisonsInExtraClassifications": 26056,
+          "committedRegionComparisonsInExtraClassifications": 24848,
+          "fullScanLookaheadEntryChecks": 4783,
+          "committedLookaheadEntryChecks": 4555,
+          "fullScanLookaheadsWithoutCandidateSavings": 1874,
+          "committedLookaheadsWithoutCandidateSavings": 1793
+        }
+      ]
+    },
+    {
+      "acquisition": {
+        "learnedAtoms": 18,
+        "certifiedPairFragments": 126,
+        "observedLongSignaturesExcluded": 2408,
+        "nativeReadoutsInCompositionPilot": 0,
+        "emittedUnobservedSignatures": 48,
+        "emittedLengths": {
+          "4": 18,
+          "6": 30
+        },
+        "discovery": {
+          "unlabeledPilotPushes": 6144,
+          "candidateSignatures": 3148,
+          "recurringUnobservedSignatures": 476,
+          "rejectedBounds": 0,
+          "emitted": 48
+        },
+        "dispatch": {
+          "firstCommandPairs": 1024,
+          "populatedCommandPairs": 1024,
+          "projectedInequalities": 632,
+          "eligiblePairAndProgramSlots": 17029,
+          "prefixMaskBytes": 8584
+        }
+      },
+      "recipesDigest": "4d422406b71c3c7667629c0a94f05e4aa25eb3254fb69b33c488c39a86955c22",
+      "results": [
+        {
+          "panel": "fresh-recurring53.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "opportunityPartition": {
+            "horizonExcluded": 78336,
+            "commandExcluded": 142375,
+            "firstPushExcluded": 35702,
+            "laterPushExcluded": 38421,
+            "eligible": 78
+          },
+          "eligibleStarts": 76,
+          "additionalEligibleAtSameStart": 2,
+          "eligibleStartsSkippedByOverlap": 19,
+          "incumbentAttemptFailures": {
+            "horizon": 11222,
+            "laterItinerary": 38131
+          },
+          "allStartsOld": [
+            49429,
+            209610,
+            211,
+            596190,
+            511576,
+            46080
+          ],
+          "allStartsNew": [
+            30902,
+            186613,
+            211,
+            548883,
+            472490,
+            67320
+          ],
+          "committedOld": [
+            47254,
+            199077,
+            155,
+            565509,
+            485117,
+            44112
+          ],
+          "committedNew": [
+            29321,
+            176822,
+            155,
+            519768,
+            447320,
+            64136
+          ],
+          "allStartsExtraClassifications": 3423,
+          "committedExtraClassifications": 3253,
+          "allStartsNewFirstClassifications": 4992,
+          "committedNewFirstClassifications": 4764,
+          "allStartsNewPairLookups": 4992,
+          "committedNewPairLookups": 4764,
+          "horizonSkippedDispatches": 1152,
+          "secondMaskCandidateRemovals": 7406,
+          "spanMaskCandidateRemovals": 8967,
+          "uncertifiedLookaheads": 0,
+          "fusedCalls": 57,
+          "fusedPushes": 304,
+          "fallbackPushes": 5840,
+          "terminalNativeExactFields": 608,
+          "committedNativeExactFields": 47176,
+          "refusalControlsPerVersion": 10
+        },
+        {
+          "panel": "fresh-changing53.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "opportunityPartition": {
+            "horizonExcluded": 78336,
+            "commandExcluded": 143304,
+            "firstPushExcluded": 35499,
+            "laterPushExcluded": 37699,
+            "eligible": 74
+          },
+          "eligibleStarts": 71,
+          "additionalEligibleAtSameStart": 3,
+          "eligibleStartsSkippedByOverlap": 14,
+          "incumbentAttemptFailures": {
+            "horizon": 12725,
+            "laterItinerary": 37456
+          },
+          "allStartsOld": [
+            50252,
+            202464,
+            197,
+            572541,
+            490001,
+            46080
+          ],
+          "allStartsNew": [
+            29648,
+            177642,
+            197,
+            521348,
+            447699,
+            66456
+          ],
+          "committedOld": [
+            48626,
+            195672,
+            156,
+            553297,
+            473577,
+            44272
+          ],
+          "committedNew": [
+            28658,
+            171680,
+            156,
+            503966,
+            432791,
+            63760
+          ],
+          "allStartsExtraClassifications": 3315,
+          "committedExtraClassifications": 3182,
+          "allStartsNewFirstClassifications": 4992,
+          "committedNewFirstClassifications": 4788,
+          "allStartsNewPairLookups": 4992,
+          "committedNewPairLookups": 4788,
+          "horizonSkippedDispatches": 1152,
+          "secondMaskCandidateRemovals": 7947,
+          "spanMaskCandidateRemovals": 10290,
+          "uncertifiedLookaheads": 0,
+          "fusedCalls": 57,
+          "fusedPushes": 288,
+          "fallbackPushes": 5856,
+          "terminalNativeExactFields": 568,
+          "committedNativeExactFields": 47304,
+          "refusalControlsPerVersion": 10
+        },
+        {
+          "secondClassIndexBytes": 400,
+          "indexedRecipes": 48
+        }
+      ],
+      "selectionArithmetic": [
+        {
+          "panel": "fresh-recurring53.txt",
+          "fullScanRegionComparisonsInExtraClassifications": 27384,
+          "committedRegionComparisonsInExtraClassifications": 26024,
+          "fullScanLookaheadEntryChecks": 4992,
+          "committedLookaheadEntryChecks": 4764,
+          "fullScanLookaheadsWithoutCandidateSavings": 1810,
+          "committedLookaheadsWithoutCandidateSavings": 1698
+        },
+        {
+          "panel": "fresh-changing53.txt",
+          "fullScanRegionComparisonsInExtraClassifications": 26520,
+          "committedRegionComparisonsInExtraClassifications": 25456,
+          "fullScanLookaheadEntryChecks": 4992,
+          "committedLookaheadEntryChecks": 4788,
+          "fullScanLookaheadsWithoutCandidateSavings": 1651,
+          "committedLookaheadsWithoutCandidateSavings": 1583
+        }
+      ]
+    }
+  ]
+}
