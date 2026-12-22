@@ -1,0 +1,5411 @@
+{
+  "frozen_commit": "05f3b38728a0584e026d23718c3af50c41b53479",
+  "held_data_scored": false,
+  "cases": {
+    "offsets-64": {
+      "source_bytes": 252,
+      "source_sha256": "689a2e855b3be62ee93a83de818f740295ab123c7125c70219ee3e2c094e5f91",
+      "selected": {
+        "wire_bytes": 63,
+        "archive_sha256": "7df4a8586f72ddcb27647243a3d73ffa234e1253e5aaa16b771c5b6d36685984",
+        "layers": [
+          {
+            "mode": "monotone_delta_pack",
+            "input_bytes": 252,
+            "mode_id": 14,
+            "output_bytes": 45
+          }
+        ],
+        "payload_bytes": 45,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          12458,
+          11291,
+          10875,
+          10667,
+          10375
+        ],
+        "archive_restore_ns": [
+          13542,
+          12375,
+          12250,
+          11750,
+          11791
+        ],
+        "median_encode_ns": 10875,
+        "median_restore_ns": 12250
+      },
+      "best_single_layer": {
+        "wire_bytes": 63,
+        "archive_sha256": "7df4a8586f72ddcb27647243a3d73ffa234e1253e5aaa16b771c5b6d36685984",
+        "layers": [
+          {
+            "mode": "monotone_delta_pack",
+            "input_bytes": 252,
+            "mode_id": 14,
+            "output_bytes": 45
+          }
+        ],
+        "payload_bytes": 45,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          10375,
+          10250,
+          10416,
+          10292,
+          10375
+        ],
+        "archive_restore_ns": [
+          11750,
+          11750,
+          11750,
+          11625,
+          11583
+        ],
+        "median_encode_ns": 10375,
+        "median_restore_ns": 11750
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 319,
+            "archive_sha256": "4e7c998f0129be485a6a6eafca5230d86b6dcf159ba16eac55353c45c2ffe81d",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 252,
+                "mode_id": 7,
+                "output_bytes": 2016
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 2016,
+                "mode_id": 1,
+                "output_bytes": 296
+              }
+            ],
+            "payload_bytes": 296,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              56916,
+              55667,
+              55042,
+              56167,
+              56541
+            ],
+            "archive_restore_ns": [
+              144292,
+              144583,
+              145458,
+              145042,
+              142417
+            ],
+            "median_encode_ns": 56167,
+            "median_restore_ns": 144583
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 311,
+            "archive_sha256": "21543f6e3be762c7212861ab9b2ca2fbe9299a75ee55226825035ed2ee4a9f49",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 252,
+                "mode_id": 7,
+                "output_bytes": 2016
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 2016,
+                "mode_id": 3,
+                "output_bytes": 1354
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1354,
+                "mode_id": 1,
+                "output_bytes": 283
+              }
+            ],
+            "payload_bytes": 283,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              218791,
+              224375,
+              221166,
+              216416,
+              221250
+            ],
+            "archive_restore_ns": [
+              231459,
+              233959,
+              232459,
+              236292,
+              236250
+            ],
+            "median_encode_ns": 221166,
+            "median_restore_ns": 233959
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 280,
+            "archive_sha256": "2c1804e3c973ea5c43ef4b3bd08aaf6c9873e7d647acdaff5410f8015e4cb798",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 252,
+                "mode_id": 4,
+                "output_bytes": 252
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 252,
+                "mode_id": 9,
+                "output_bytes": 257
+              }
+            ],
+            "payload_bytes": 257,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              21875,
+              21166,
+              20667,
+              20833,
+              20666
+            ],
+            "archive_restore_ns": [
+              35291,
+              35000,
+              34166,
+              34084,
+              34375
+            ],
+            "median_encode_ns": 20833,
+            "median_restore_ns": 34375
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 81,
+            "archive_sha256": "14d8e6b54737ca289166a651227f88bef5f29cc0ee8dca904ca18ee2081d17f1",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 252,
+                "mode_id": 5,
+                "output_bytes": 252
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 252,
+                "mode_id": 6,
+                "output_bytes": 252
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 252,
+                "mode_id": 8,
+                "output_bytes": 53
+              }
+            ],
+            "payload_bytes": 53,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              21834,
+              21416,
+              21417,
+              21417,
+              21208
+            ],
+            "archive_restore_ns": [
+              24916,
+              24750,
+              24500,
+              24416,
+              24333
+            ],
+            "median_encode_ns": 21417,
+            "median_restore_ns": 24500
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        265,
+        63,
+        77,
+        91
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 74,
+        "expanded_layers": 52,
+        "inapplicable_or_bounded": 62
+      },
+      "search_ns": 4096917,
+      "failures": []
+    },
+    "restart-words-64": {
+      "source_bytes": 252,
+      "source_sha256": "64b8537858b4a73e8bce459a5187c122e44635fe2981c86adf78881b3da9f573",
+      "selected": {
+        "wire_bytes": 142,
+        "archive_sha256": "b9c15c28c0a655ed49bbbf2e2cbd8aafb17bda0ec60a4c1dc4c2a409b5208569",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 252,
+            "mode_id": 8,
+            "output_bytes": 124
+          }
+        ],
+        "payload_bytes": 124,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          9250,
+          8792,
+          8625,
+          8625,
+          8583
+        ],
+        "archive_restore_ns": [
+          11375,
+          11250,
+          11042,
+          11042,
+          11042
+        ],
+        "median_encode_ns": 8625,
+        "median_restore_ns": 11042
+      },
+      "best_single_layer": {
+        "wire_bytes": 142,
+        "archive_sha256": "b9c15c28c0a655ed49bbbf2e2cbd8aafb17bda0ec60a4c1dc4c2a409b5208569",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 252,
+            "mode_id": 8,
+            "output_bytes": 124
+          }
+        ],
+        "payload_bytes": 124,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          8625,
+          8500,
+          8542,
+          8333,
+          8667
+        ],
+        "archive_restore_ns": [
+          11208,
+          11250,
+          11000,
+          11167,
+          11083
+        ],
+        "median_encode_ns": 8542,
+        "median_restore_ns": 11167
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 338,
+            "archive_sha256": "6af31bda366721adbd07462d7cf6c864db2a1a881d510d49cd48f86eed978894",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 252,
+                "mode_id": 7,
+                "output_bytes": 2016
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 2016,
+                "mode_id": 1,
+                "output_bytes": 315
+              }
+            ],
+            "payload_bytes": 315,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              66917,
+              57416,
+              82583,
+              58208,
+              63917
+            ],
+            "archive_restore_ns": [
+              132291,
+              146459,
+              144417,
+              153833,
+              144625
+            ],
+            "median_encode_ns": 63917,
+            "median_restore_ns": 144625
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 384,
+            "archive_sha256": "fa31de652cccec162930af6608b4cc2dcb952d704932d6656658342ad8fc71d4",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 252,
+                "mode_id": 7,
+                "output_bytes": 2016
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 2016,
+                "mode_id": 3,
+                "output_bytes": 1774
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1774,
+                "mode_id": 1,
+                "output_bytes": 356
+              }
+            ],
+            "payload_bytes": 356,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              241625,
+              239042,
+              240333,
+              240833,
+              244208
+            ],
+            "archive_restore_ns": [
+              248250,
+              247833,
+              249208,
+              248542,
+              248459
+            ],
+            "median_encode_ns": 240833,
+            "median_restore_ns": 248459
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 280,
+            "archive_sha256": "795955fc918992f971db31ca7017cb93ea9fc03b8ef0c83862bfb499a281f4bf",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 252,
+                "mode_id": 4,
+                "output_bytes": 252
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 252,
+                "mode_id": 9,
+                "output_bytes": 257
+              }
+            ],
+            "payload_bytes": 257,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              23125,
+              22500,
+              22167,
+              21959,
+              20292
+            ],
+            "archive_restore_ns": [
+              35542,
+              35125,
+              35541,
+              35083,
+              32833
+            ],
+            "median_encode_ns": 22167,
+            "median_restore_ns": 35125
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 183,
+            "archive_sha256": "769ba4711fb70333f85cdfc67307f3af3271d474ab0c720c9acb63479726beff",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 252,
+                "mode_id": 5,
+                "output_bytes": 252
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 252,
+                "mode_id": 6,
+                "output_bytes": 252
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 252,
+                "mode_id": 8,
+                "output_bytes": 155
+              }
+            ],
+            "payload_bytes": 155,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              26500,
+              26208,
+              25958,
+              25708,
+              25542
+            ],
+            "archive_restore_ns": [
+              30667,
+              30250,
+              29792,
+              29625,
+              29333
+            ],
+            "median_encode_ns": 25958,
+            "median_restore_ns": 29792
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        265,
+        142,
+        147,
+        152
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 85,
+        "expanded_layers": 58,
+        "inapplicable_or_bounded": 51
+      },
+      "search_ns": 5003000,
+      "failures": []
+    },
+    "frame-lengths-64": {
+      "source_bytes": 256,
+      "source_sha256": "9890f62302585347ce44cf14624489468ed306e79205e262797bb376490cd741",
+      "selected": {
+        "wire_bytes": 63,
+        "archive_sha256": "d89565cb17418b8c68c9830c8ebf80cef35e73b626ddfb35ccd77e0856ec5315",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 256,
+            "mode_id": 8,
+            "output_bytes": 45
+          }
+        ],
+        "payload_bytes": 45,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          7541,
+          7209,
+          6708,
+          6875,
+          6833
+        ],
+        "archive_restore_ns": [
+          9459,
+          9375,
+          9333,
+          9250,
+          9209
+        ],
+        "median_encode_ns": 6875,
+        "median_restore_ns": 9333
+      },
+      "best_single_layer": {
+        "wire_bytes": 63,
+        "archive_sha256": "d89565cb17418b8c68c9830c8ebf80cef35e73b626ddfb35ccd77e0856ec5315",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 256,
+            "mode_id": 8,
+            "output_bytes": 45
+          }
+        ],
+        "payload_bytes": 45,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          6875,
+          6917,
+          6875,
+          6667,
+          6916
+        ],
+        "archive_restore_ns": [
+          9125,
+          9167,
+          9125,
+          9167,
+          9042
+        ],
+        "median_encode_ns": 6875,
+        "median_restore_ns": 9125
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 255,
+            "archive_sha256": "73bfb48fdc11dabb5b7dd649c63e5ad112eb9aee716d746c5f0d5e8d888865d4",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 256,
+                "mode_id": 7,
+                "output_bytes": 2048
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 2048,
+                "mode_id": 1,
+                "output_bytes": 232
+              }
+            ],
+            "payload_bytes": 232,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              64958,
+              54084,
+              56625,
+              56208,
+              57292
+            ],
+            "archive_restore_ns": [
+              136375,
+              141125,
+              135208,
+              137500,
+              137375
+            ],
+            "median_encode_ns": 56625,
+            "median_restore_ns": 137375
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 211,
+            "archive_sha256": "b8e4cd376fb3db22abdd59b0d454214de58ebc77ac131c4800957c23d8a34b60",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 256,
+                "mode_id": 7,
+                "output_bytes": 2048
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 2048,
+                "mode_id": 3,
+                "output_bytes": 1170
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1170,
+                "mode_id": 1,
+                "output_bytes": 183
+              }
+            ],
+            "payload_bytes": 183,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              209875,
+              208750,
+              210917,
+              209750,
+              209125
+            ],
+            "archive_restore_ns": [
+              211875,
+              212458,
+              211208,
+              211542,
+              212000
+            ],
+            "median_encode_ns": 209750,
+            "median_restore_ns": 211875
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 284,
+            "archive_sha256": "c1551759355af1fdd93f3b9b33a1030d42e21953f1f08182af7af3c451eb8ab8",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 256,
+                "mode_id": 4,
+                "output_bytes": 256
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 256,
+                "mode_id": 9,
+                "output_bytes": 261
+              }
+            ],
+            "payload_bytes": 261,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              19916,
+              19625,
+              18958,
+              19000,
+              18834
+            ],
+            "archive_restore_ns": [
+              33459,
+              32833,
+              32750,
+              32667,
+              32250
+            ],
+            "median_encode_ns": 19000,
+            "median_restore_ns": 32750
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 105,
+            "archive_sha256": "d22de8711a6a5c1ec3de6aab1fc9f421da139cc8ab843a4c0997e86cf3f05114",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 256,
+                "mode_id": 5,
+                "output_bytes": 256
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 256,
+                "mode_id": 6,
+                "output_bytes": 256
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 256,
+                "mode_id": 8,
+                "output_bytes": 77
+              }
+            ],
+            "payload_bytes": 77,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              23792,
+              23375,
+              23042,
+              22958,
+              23000
+            ],
+            "archive_restore_ns": [
+              26792,
+              26459,
+              26167,
+              26000,
+              26042
+            ],
+            "median_encode_ns": 23042,
+            "median_restore_ns": 26167
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        269,
+        63,
+        77,
+        91
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 68,
+        "expanded_layers": 45,
+        "inapplicable_or_bounded": 68
+      },
+      "search_ns": 3134083,
+      "failures": []
+    },
+    "compressed-frames-64": {
+      "source_bytes": 12130,
+      "source_sha256": "7f2dc22f3b9d382c0428cc86124b05d79f9cfa2206efdbf688e142e21966c204",
+      "selected": {
+        "wire_bytes": 11546,
+        "archive_sha256": "3a62650f0774f92ef12cc542b910f6fe837114288404daf4490a92035a6606a1",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 12130,
+            "mode_id": 2,
+            "output_bytes": 11528
+          }
+        ],
+        "payload_bytes": 11528,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          142500,
+          120667,
+          117875,
+          124708,
+          118500
+        ],
+        "archive_restore_ns": [
+          25292,
+          24750,
+          24500,
+          24417,
+          24542
+        ],
+        "median_encode_ns": 120667,
+        "median_restore_ns": 24542
+      },
+      "best_single_layer": {
+        "wire_bytes": 11546,
+        "archive_sha256": "3a62650f0774f92ef12cc542b910f6fe837114288404daf4490a92035a6606a1",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 12130,
+            "mode_id": 2,
+            "output_bytes": 11528
+          }
+        ],
+        "payload_bytes": 11528,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          129541,
+          200667,
+          138750,
+          131333,
+          111917
+        ],
+        "archive_restore_ns": [
+          24292,
+          33250,
+          27584,
+          26000,
+          24458
+        ],
+        "median_encode_ns": 131333,
+        "median_restore_ns": 26000
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 18216,
+            "archive_sha256": "ef2914177a0fc351def318ffa5c850218156a9c37ec1037e278efde34c2118a7",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12130,
+                "mode_id": 7,
+                "output_bytes": 97040
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 97040,
+                "mode_id": 1,
+                "output_bytes": 18193
+              }
+            ],
+            "payload_bytes": 18193,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              2797458,
+              2759416,
+              2722042,
+              2804875,
+              2858542
+            ],
+            "archive_restore_ns": [
+              6836917,
+              6853292,
+              7088292,
+              7051042,
+              7129291
+            ],
+            "median_encode_ns": 2797458,
+            "median_restore_ns": 7051042
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 21600,
+            "archive_sha256": "81d9920ae65e43e95721f2eb8d0b625629bf1306087be8572eae7061ef20a5d2",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12130,
+                "mode_id": 7,
+                "output_bytes": 97040
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 97040,
+                "mode_id": 3,
+                "output_bytes": 98834
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 98834,
+                "mode_id": 1,
+                "output_bytes": 21572
+              }
+            ],
+            "payload_bytes": 21572,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              12110000,
+              12086416,
+              12161375,
+              12215416,
+              12354458
+            ],
+            "archive_restore_ns": [
+              13569958,
+              13615959,
+              13618791,
+              13683959,
+              13532250
+            ],
+            "median_encode_ns": 12161375,
+            "median_restore_ns": 13615959
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        12143,
+        11546,
+        11551,
+        11556
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 75,
+        "expanded_layers": 54,
+        "inapplicable_or_bounded": 58
+      },
+      "search_ns": 260530333,
+      "failures": []
+    },
+    "complete-archive-64": {
+      "source_bytes": 12903,
+      "source_sha256": "40376036605f128063aeacb0cc93685f93df88ddf2beaa605a636a6cd3eeedf2",
+      "selected": {
+        "wire_bytes": 12249,
+        "archive_sha256": "4bbe475db7d96cf985f4d1efae66ad150f5bcf600b1cd9eb560659744e2c30bf",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 12903,
+            "mode_id": 2,
+            "output_bytes": 12231
+          }
+        ],
+        "payload_bytes": 12231,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          132166,
+          137709,
+          131000,
+          137375,
+          140708
+        ],
+        "archive_restore_ns": [
+          29959,
+          26958,
+          31667,
+          26916,
+          26667
+        ],
+        "median_encode_ns": 137375,
+        "median_restore_ns": 26958
+      },
+      "best_single_layer": {
+        "wire_bytes": 12249,
+        "archive_sha256": "4bbe475db7d96cf985f4d1efae66ad150f5bcf600b1cd9eb560659744e2c30bf",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 12903,
+            "mode_id": 2,
+            "output_bytes": 12231
+          }
+        ],
+        "payload_bytes": 12231,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          134417,
+          149583,
+          127417,
+          136542,
+          109125
+        ],
+        "archive_restore_ns": [
+          26417,
+          26084,
+          30833,
+          26917,
+          26875
+        ],
+        "median_encode_ns": 134417,
+        "median_restore_ns": 26875
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 19277,
+            "archive_sha256": "a844c6a56ec6d090d53f9a0a522f58a3ccff3340a58636c5ae30f8897740d9e4",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12903,
+                "mode_id": 7,
+                "output_bytes": 103224
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 103224,
+                "mode_id": 1,
+                "output_bytes": 19254
+              }
+            ],
+            "payload_bytes": 19254,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              3051125,
+              3025500,
+              2992834,
+              2982000,
+              2988959
+            ],
+            "archive_restore_ns": [
+              7725166,
+              7755792,
+              7474916,
+              7334750,
+              7365791
+            ],
+            "median_encode_ns": 2992834,
+            "median_restore_ns": 7474916
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 22749,
+            "archive_sha256": "e2102899ce2e524aca5d1cc8e3eaa58ab1c77f5548b950c613f8878b0aa4e938",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12903,
+                "mode_id": 7,
+                "output_bytes": 103224
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 103224,
+                "mode_id": 3,
+                "output_bytes": 104058
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 104058,
+                "mode_id": 1,
+                "output_bytes": 22721
+              }
+            ],
+            "payload_bytes": 22721,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              12970125,
+              12854708,
+              13461292,
+              12800500,
+              12782458
+            ],
+            "archive_restore_ns": [
+              14281416,
+              14819917,
+              14538500,
+              14262583,
+              14561084
+            ],
+            "median_encode_ns": 12854708,
+            "median_restore_ns": 14538500
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        12916,
+        12249,
+        12264,
+        12279
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 63,
+        "expanded_layers": 47,
+        "inapplicable_or_bounded": 70
+      },
+      "search_ns": 261299541,
+      "failures": []
+    },
+    "offsets-256": {
+      "source_bytes": 60,
+      "source_sha256": "59def8b7d13eea87caf7aa12088a8bbb4b7e162425eba2eb3561a514a9c443a6",
+      "selected": {
+        "wire_bytes": 37,
+        "archive_sha256": "d10d036424b8e8f830695200fa7d621c1e86575ae3468fcb2d0e141f0a7c6d54",
+        "layers": [
+          {
+            "mode": "monotone_delta_pack",
+            "input_bytes": 60,
+            "mode_id": 14,
+            "output_bytes": 19
+          }
+        ],
+        "payload_bytes": 19,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          4834,
+          4334,
+          4291,
+          4125,
+          3958
+        ],
+        "archive_restore_ns": [
+          4583,
+          4458,
+          4459,
+          4250,
+          4208
+        ],
+        "median_encode_ns": 4291,
+        "median_restore_ns": 4458
+      },
+      "best_single_layer": {
+        "wire_bytes": 37,
+        "archive_sha256": "d10d036424b8e8f830695200fa7d621c1e86575ae3468fcb2d0e141f0a7c6d54",
+        "layers": [
+          {
+            "mode": "monotone_delta_pack",
+            "input_bytes": 60,
+            "mode_id": 14,
+            "output_bytes": 19
+          }
+        ],
+        "payload_bytes": 19,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          4292,
+          4167,
+          4083,
+          3875,
+          4000
+        ],
+        "archive_restore_ns": [
+          4250,
+          4417,
+          4167,
+          4167,
+          4042
+        ],
+        "median_encode_ns": 4083,
+        "median_restore_ns": 4167
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 154,
+            "archive_sha256": "a887604cd528d9113b8c39530fb92ff3fb38610fe0f84753b5f58dbd6b95399f",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 60,
+                "mode_id": 7,
+                "output_bytes": 480
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 480,
+                "mode_id": 1,
+                "output_bytes": 131
+              }
+            ],
+            "payload_bytes": 131,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              16542,
+              16792,
+              19083,
+              16500,
+              16458
+            ],
+            "archive_restore_ns": [
+              42250,
+              39541,
+              41459,
+              39042,
+              38708
+            ],
+            "median_encode_ns": 16542,
+            "median_restore_ns": 39541
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 158,
+            "archive_sha256": "aafc7c57d750ab02d8792c047b462ce6a7b4679d250a38a9ad12a5b35fe549ad",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 60,
+                "mode_id": 7,
+                "output_bytes": 480
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 480,
+                "mode_id": 3,
+                "output_bytes": 292
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 292,
+                "mode_id": 1,
+                "output_bytes": 130
+              }
+            ],
+            "payload_bytes": 130,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              53208,
+              51834,
+              52500,
+              52209,
+              53125
+            ],
+            "archive_restore_ns": [
+              57792,
+              58000,
+              57625,
+              57333,
+              58458
+            ],
+            "median_encode_ns": 52500,
+            "median_restore_ns": 57792
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 88,
+            "archive_sha256": "5748dbc1fca2a5af870cd56e76ba7ebee106cee0aaa56f5147dd2965ce623156",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 60,
+                "mode_id": 4,
+                "output_bytes": 60
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 60,
+                "mode_id": 9,
+                "output_bytes": 65
+              }
+            ],
+            "payload_bytes": 65,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              7542,
+              7292,
+              6792,
+              6875,
+              6792
+            ],
+            "archive_restore_ns": [
+              10792,
+              10542,
+              10250,
+              10250,
+              10208
+            ],
+            "median_encode_ns": 6875,
+            "median_restore_ns": 10250
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 48,
+            "archive_sha256": "96a3bba6cff4472b5f09f341fff17c413a363a9d27958a0d5e38c6bd5ec63432",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 60,
+                "mode_id": 5,
+                "output_bytes": 60
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 60,
+                "mode_id": 6,
+                "output_bytes": 60
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 60,
+                "mode_id": 8,
+                "output_bytes": 20
+              }
+            ],
+            "payload_bytes": 20,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              7417,
+              7333,
+              7167,
+              7167,
+              7084
+            ],
+            "archive_restore_ns": [
+              8375,
+              8208,
+              7958,
+              7917,
+              8250
+            ],
+            "median_encode_ns": 7167,
+            "median_restore_ns": 8208
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        73,
+        37,
+        43,
+        48
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 92,
+        "expanded_layers": 63,
+        "inapplicable_or_bounded": 44
+      },
+      "search_ns": 1539334,
+      "failures": []
+    },
+    "restart-words-256": {
+      "source_bytes": 60,
+      "source_sha256": "560c0ecf217fea43ef2bedf5d520c4b9215283ceaa1b98c99c38df9bc7a59c98",
+      "selected": {
+        "wire_bytes": 52,
+        "archive_sha256": "64538a3f96fe5b98fcc6b344044a4463454eef5c1907215aa8de3cf4d1c7736e",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 60,
+            "mode_id": 8,
+            "output_bytes": 34
+          }
+        ],
+        "payload_bytes": 34,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          3667,
+          3500,
+          3542,
+          3375,
+          3334
+        ],
+        "archive_restore_ns": [
+          4458,
+          4333,
+          4292,
+          4250,
+          4291
+        ],
+        "median_encode_ns": 3500,
+        "median_restore_ns": 4292
+      },
+      "best_single_layer": {
+        "wire_bytes": 52,
+        "archive_sha256": "64538a3f96fe5b98fcc6b344044a4463454eef5c1907215aa8de3cf4d1c7736e",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 60,
+            "mode_id": 8,
+            "output_bytes": 34
+          }
+        ],
+        "payload_bytes": 34,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          3458,
+          3375,
+          3250,
+          3375,
+          3292
+        ],
+        "archive_restore_ns": [
+          4292,
+          4292,
+          4292,
+          4416,
+          4166
+        ],
+        "median_encode_ns": 3375,
+        "median_restore_ns": 4292
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 172,
+            "archive_sha256": "f1d19f36e305dca664aff246b3ef4e2fc36ddb742cdbb008a6fc77a5d18a399f",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 60,
+                "mode_id": 7,
+                "output_bytes": 480
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 480,
+                "mode_id": 1,
+                "output_bytes": 149
+              }
+            ],
+            "payload_bytes": 149,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              18750,
+              18333,
+              17708,
+              17542,
+              17583
+            ],
+            "archive_restore_ns": [
+              40959,
+              40500,
+              39334,
+              39250,
+              39333
+            ],
+            "median_encode_ns": 17708,
+            "median_restore_ns": 39334
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 182,
+            "archive_sha256": "66255d8886297ec11b70ea7a52ddbed862d375997c1b594258dc61b290cc59a6",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 60,
+                "mode_id": 7,
+                "output_bytes": 480
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 480,
+                "mode_id": 3,
+                "output_bytes": 426
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 426,
+                "mode_id": 1,
+                "output_bytes": 154
+              }
+            ],
+            "payload_bytes": 154,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              60209,
+              60125,
+              60333,
+              60208,
+              62458
+            ],
+            "archive_restore_ns": [
+              71583,
+              68708,
+              70500,
+              68500,
+              68292
+            ],
+            "median_encode_ns": 60209,
+            "median_restore_ns": 68708
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 88,
+            "archive_sha256": "62331f07b4ace045d08fd60f063e838a7ec5aa7c19ad89c172308ad36ccdbb60",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 60,
+                "mode_id": 4,
+                "output_bytes": 60
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 60,
+                "mode_id": 9,
+                "output_bytes": 65
+              }
+            ],
+            "payload_bytes": 65,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              8167,
+              8625,
+              7625,
+              7875,
+              7375
+            ],
+            "archive_restore_ns": [
+              11458,
+              12334,
+              11625,
+              11375,
+              10875
+            ],
+            "median_encode_ns": 7875,
+            "median_restore_ns": 11458
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 69,
+            "archive_sha256": "737c3eac123dc1d4c170484c82538901f6d9a2d07c972aff5f8a349f04367999",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 60,
+                "mode_id": 5,
+                "output_bytes": 60
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 60,
+                "mode_id": 6,
+                "output_bytes": 60
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 60,
+                "mode_id": 8,
+                "output_bytes": 41
+              }
+            ],
+            "payload_bytes": 41,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              9167,
+              8833,
+              8458,
+              8292,
+              8250
+            ],
+            "archive_restore_ns": [
+              10083,
+              10125,
+              9792,
+              9708,
+              9709
+            ],
+            "median_encode_ns": 8458,
+            "median_restore_ns": 9792
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        73,
+        52,
+        66,
+        80
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 68,
+        "expanded_layers": 48,
+        "inapplicable_or_bounded": 68
+      },
+      "search_ns": 1699416,
+      "failures": []
+    },
+    "frame-lengths-256": {
+      "source_bytes": 64,
+      "source_sha256": "967553df0fe54ad54943cfce6124de2c9342d4610d98c3bcc1c7ad83fe8e038f",
+      "selected": {
+        "wire_bytes": 37,
+        "archive_sha256": "622957dae257c6b1cd6e27fb679a9b39121124bc94f62a6a0699c70c5197bb40",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 64,
+            "mode_id": 8,
+            "output_bytes": 19
+          }
+        ],
+        "payload_bytes": 19,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          3209,
+          3041,
+          2917,
+          2750,
+          2791
+        ],
+        "archive_restore_ns": [
+          4041,
+          3875,
+          3750,
+          3750,
+          3667
+        ],
+        "median_encode_ns": 2917,
+        "median_restore_ns": 3750
+      },
+      "best_single_layer": {
+        "wire_bytes": 37,
+        "archive_sha256": "622957dae257c6b1cd6e27fb679a9b39121124bc94f62a6a0699c70c5197bb40",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 64,
+            "mode_id": 8,
+            "output_bytes": 19
+          }
+        ],
+        "payload_bytes": 19,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          2916,
+          2833,
+          2875,
+          2834,
+          2667
+        ],
+        "archive_restore_ns": [
+          3750,
+          3834,
+          3625,
+          3583,
+          3583
+        ],
+        "median_encode_ns": 2834,
+        "median_restore_ns": 3625
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 137,
+            "archive_sha256": "25885af452e64bb39a07f41c5235b9b8556b1e93ab8ef9f94a69a89411161e95",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 64,
+                "mode_id": 7,
+                "output_bytes": 512
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 512,
+                "mode_id": 1,
+                "output_bytes": 114
+              }
+            ],
+            "payload_bytes": 114,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              16875,
+              16459,
+              16667,
+              16375,
+              16542
+            ],
+            "archive_restore_ns": [
+              40291,
+              39833,
+              39833,
+              39916,
+              39666
+            ],
+            "median_encode_ns": 16542,
+            "median_restore_ns": 39833
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 128,
+            "archive_sha256": "c47d61400730b1f9faf878da132f7d1abc4ac1f7ed7c001823649f50476cc10a",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 64,
+                "mode_id": 7,
+                "output_bytes": 512
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 512,
+                "mode_id": 3,
+                "output_bytes": 276
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 276,
+                "mode_id": 1,
+                "output_bytes": 100
+              }
+            ],
+            "payload_bytes": 100,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              54291,
+              54375,
+              53958,
+              54250,
+              54500
+            ],
+            "archive_restore_ns": [
+              59334,
+              59042,
+              58375,
+              59125,
+              58917
+            ],
+            "median_encode_ns": 54291,
+            "median_restore_ns": 59042
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 92,
+            "archive_sha256": "1b4991bca7be1807a54cd0fe4103cded2cb3f5e3792d0702e5689cb2f1274365",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 64,
+                "mode_id": 4,
+                "output_bytes": 64
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 64,
+                "mode_id": 9,
+                "output_bytes": 69
+              }
+            ],
+            "payload_bytes": 69,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              8084,
+              7333,
+              7084,
+              6917,
+              6917
+            ],
+            "archive_restore_ns": [
+              11416,
+              11459,
+              10916,
+              14000,
+              10792
+            ],
+            "median_encode_ns": 7084,
+            "median_restore_ns": 11416
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 55,
+            "archive_sha256": "f5fb7b230fbddc9c8236010cb2772f1a423f7d2a9aa4672b9a94d3a406284b87",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 64,
+                "mode_id": 5,
+                "output_bytes": 64
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 64,
+                "mode_id": 6,
+                "output_bytes": 64
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 64,
+                "mode_id": 8,
+                "output_bytes": 27
+              }
+            ],
+            "payload_bytes": 27,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              9459,
+              8584,
+              8375,
+              8416,
+              8167
+            ],
+            "archive_restore_ns": [
+              9791,
+              9583,
+              9708,
+              9375,
+              9167
+            ],
+            "median_encode_ns": 8416,
+            "median_restore_ns": 9583
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        77,
+        37,
+        50,
+        56
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 73,
+        "expanded_layers": 52,
+        "inapplicable_or_bounded": 63
+      },
+      "search_ns": 1660875,
+      "failures": []
+    },
+    "compressed-frames-256": {
+      "source_bytes": 9876,
+      "source_sha256": "4b7bea6bc1f11bd83ff819439ccff7ba1abca1edbfe7b02d41a04e58fc7a4cdb",
+      "selected": {
+        "wire_bytes": 9829,
+        "archive_sha256": "92793e882e5d7bf6c650dd7c2c1fa43678bd99966346de28a19e76be92a27e3a",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 9876,
+            "mode_id": 2,
+            "output_bytes": 9811
+          }
+        ],
+        "payload_bytes": 9811,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          89500,
+          97958,
+          136125,
+          104875,
+          102709
+        ],
+        "archive_restore_ns": [
+          23041,
+          22125,
+          28875,
+          24333,
+          25791
+        ],
+        "median_encode_ns": 102709,
+        "median_restore_ns": 24333
+      },
+      "best_single_layer": {
+        "wire_bytes": 9829,
+        "archive_sha256": "92793e882e5d7bf6c650dd7c2c1fa43678bd99966346de28a19e76be92a27e3a",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 9876,
+            "mode_id": 2,
+            "output_bytes": 9811
+          }
+        ],
+        "payload_bytes": 9811,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          96166,
+          100750,
+          99167,
+          101084,
+          82792
+        ],
+        "archive_restore_ns": [
+          21792,
+          21792,
+          22583,
+          21791,
+          21667
+        ],
+        "median_encode_ns": 99167,
+        "median_restore_ns": 21792
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 14854,
+            "archive_sha256": "f951c0ae2d7788975693aac66858dac3949855e77494bb24345bb90e1cb6c4d6",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 9876,
+                "mode_id": 7,
+                "output_bytes": 79008
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 79008,
+                "mode_id": 1,
+                "output_bytes": 14831
+              }
+            ],
+            "payload_bytes": 14831,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              2302166,
+              2251250,
+              2182458,
+              2239583,
+              2238084
+            ],
+            "archive_restore_ns": [
+              5891750,
+              5754584,
+              5677584,
+              5739250,
+              5808833
+            ],
+            "median_encode_ns": 2239583,
+            "median_restore_ns": 5754584
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 17690,
+            "archive_sha256": "6dd81c16417bc7b264c513c3ae6d22e8cf7940c68ca61ca78ff174102a2fa464",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 9876,
+                "mode_id": 7,
+                "output_bytes": 79008
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 79008,
+                "mode_id": 3,
+                "output_bytes": 79586
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 79586,
+                "mode_id": 1,
+                "output_bytes": 17662
+              }
+            ],
+            "payload_bytes": 17662,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              9986084,
+              9755250,
+              9761917,
+              9520500,
+              9673167
+            ],
+            "archive_restore_ns": [
+              10798958,
+              10718875,
+              10917333,
+              10787084,
+              10971125
+            ],
+            "median_encode_ns": 9755250,
+            "median_restore_ns": 10798958
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 9904,
+            "archive_sha256": "154bb6e65b5eb45f91137b972d51d8ac345c93ac9ddbc64a6c49144af37f2aa6",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 9876,
+                "mode_id": 4,
+                "output_bytes": 9876
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 9876,
+                "mode_id": 9,
+                "output_bytes": 9881
+              }
+            ],
+            "payload_bytes": 9881,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              950875,
+              925250,
+              1024000,
+              987125,
+              966541
+            ],
+            "archive_restore_ns": [
+              1482750,
+              1582958,
+              1518250,
+              1543708,
+              1525375
+            ],
+            "median_encode_ns": 966541,
+            "median_restore_ns": 1525375
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 9909,
+            "archive_sha256": "1182d1edbe18f449afbe6cf6953e79472485cbdde08e9be9e3600013269cf77e",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 9876,
+                "mode_id": 5,
+                "output_bytes": 9876
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 9876,
+                "mode_id": 6,
+                "output_bytes": 9876
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 9876,
+                "mode_id": 8,
+                "output_bytes": 9881
+              }
+            ],
+            "payload_bytes": 9881,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              1381250,
+              1386667,
+              1284125,
+              1415917,
+              1295916
+            ],
+            "archive_restore_ns": [
+              1541334,
+              1467583,
+              1447583,
+              1559750,
+              1443834
+            ],
+            "median_encode_ns": 1381250,
+            "median_restore_ns": 1467583
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        9889,
+        9829,
+        9844,
+        9859
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 82,
+        "expanded_layers": 62,
+        "inapplicable_or_bounded": 54
+      },
+      "search_ns": 239147667,
+      "failures": []
+    },
+    "complete-archive-256": {
+      "source_bytes": 10073,
+      "source_sha256": "f3fd1ef40b1d3c874920b58c8d9f72237e46cba479db40e8be736853a4cf402e",
+      "selected": {
+        "wire_bytes": 10015,
+        "archive_sha256": "edc2f46d83e178730983beecf3de82e8a92fc153910bc8ab11b4e2588809e829",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 10073,
+            "mode_id": 2,
+            "output_bytes": 9997
+          }
+        ],
+        "payload_bytes": 9997,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          96833,
+          87958,
+          101292,
+          99833,
+          90833
+        ],
+        "archive_restore_ns": [
+          23709,
+          23209,
+          26041,
+          22875,
+          22625
+        ],
+        "median_encode_ns": 96833,
+        "median_restore_ns": 23209
+      },
+      "best_single_layer": {
+        "wire_bytes": 10015,
+        "archive_sha256": "edc2f46d83e178730983beecf3de82e8a92fc153910bc8ab11b4e2588809e829",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 10073,
+            "mode_id": 2,
+            "output_bytes": 9997
+          }
+        ],
+        "payload_bytes": 9997,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          111583,
+          114208,
+          105792,
+          85875,
+          102417
+        ],
+        "archive_restore_ns": [
+          22709,
+          24958,
+          22500,
+          22542,
+          22625
+        ],
+        "median_encode_ns": 105792,
+        "median_restore_ns": 22625
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 15175,
+            "archive_sha256": "53c93f26b7b5d6886e33c75dab7e09469159d05b284eeb0c408160597a1c0b2f",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 10073,
+                "mode_id": 7,
+                "output_bytes": 80584
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 80584,
+                "mode_id": 1,
+                "output_bytes": 15152
+              }
+            ],
+            "payload_bytes": 15152,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              2434459,
+              2260542,
+              2259083,
+              2307167,
+              2331708
+            ],
+            "archive_restore_ns": [
+              6109125,
+              5868333,
+              5728167,
+              5890333,
+              5883625
+            ],
+            "median_encode_ns": 2307167,
+            "median_restore_ns": 5883625
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 17994,
+            "archive_sha256": "5160757d67b47c2c2ba478b8f018b798d9db9500fdfb002b0882e8bd476813f1",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 10073,
+                "mode_id": 7,
+                "output_bytes": 80584
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 80584,
+                "mode_id": 3,
+                "output_bytes": 80862
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 80862,
+                "mode_id": 1,
+                "output_bytes": 17966
+              }
+            ],
+            "payload_bytes": 17966,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              9759500,
+              9761291,
+              9988541,
+              10047584,
+              10187709
+            ],
+            "archive_restore_ns": [
+              11125334,
+              11169625,
+              11126834,
+              11260708,
+              11240583
+            ],
+            "median_encode_ns": 9988541,
+            "median_restore_ns": 11169625
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        10086,
+        10015,
+        10030,
+        10036
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 65,
+        "expanded_layers": 54,
+        "inapplicable_or_bounded": 68
+      },
+      "search_ns": 240336334,
+      "failures": []
+    },
+    "offsets-1024": {
+      "source_bytes": 12,
+      "source_sha256": "7c944cc25de077f659df84c8feeab45d2c4d445006b9501938bfe407a58f8644",
+      "selected": {
+        "wire_bytes": 25,
+        "archive_sha256": "76df37994ad6743f7be8048db86267f2d383871f46c9613a69a9a017306ff90d",
+        "layers": [],
+        "payload_bytes": 12,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          709,
+          625,
+          542,
+          500,
+          542
+        ],
+        "archive_restore_ns": [
+          666,
+          583,
+          583,
+          584,
+          542
+        ],
+        "median_encode_ns": 542,
+        "median_restore_ns": 583
+      },
+      "best_single_layer": {
+        "wire_bytes": 25,
+        "archive_sha256": "76df37994ad6743f7be8048db86267f2d383871f46c9613a69a9a017306ff90d",
+        "layers": [],
+        "payload_bytes": 12,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          625,
+          583,
+          541,
+          584,
+          500
+        ],
+        "archive_restore_ns": [
+          541,
+          625,
+          542,
+          583,
+          542
+        ],
+        "median_encode_ns": 583,
+        "median_restore_ns": 542
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 65,
+            "archive_sha256": "78f078ceaf94c1dd3f01e3402e5cc489a6205073986c0a68f3fd11a56d49255b",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12,
+                "mode_id": 7,
+                "output_bytes": 96
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 96,
+                "mode_id": 1,
+                "output_bytes": 42
+              }
+            ],
+            "payload_bytes": 42,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              6375,
+              6125,
+              6000,
+              6000,
+              8792
+            ],
+            "archive_restore_ns": [
+              11084,
+              18375,
+              11125,
+              10875,
+              10791
+            ],
+            "median_encode_ns": 6125,
+            "median_restore_ns": 11084
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 74,
+            "archive_sha256": "c86ac303094b82a1a4dd92efefb3cf5434654a67b726e030375ab07f434fa415",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12,
+                "mode_id": 7,
+                "output_bytes": 96
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 96,
+                "mode_id": 3,
+                "output_bytes": 70
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 70,
+                "mode_id": 1,
+                "output_bytes": 46
+              }
+            ],
+            "payload_bytes": 46,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              14041,
+              13958,
+              13583,
+              13542,
+              20750
+            ],
+            "archive_restore_ns": [
+              16000,
+              16125,
+              15959,
+              15875,
+              16250
+            ],
+            "median_encode_ns": 13958,
+            "median_restore_ns": 16000
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 39,
+            "archive_sha256": "6319ff7c3ad7bdcb78ddb983a254c4d8ff506771e226f9f7aed9637343757024",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 12,
+                "mode_id": 4,
+                "output_bytes": 12
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 12,
+                "mode_id": 9,
+                "output_bytes": 16
+              }
+            ],
+            "payload_bytes": 16,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              3708,
+              3167,
+              3000,
+              3084,
+              2875
+            ],
+            "archive_restore_ns": [
+              4042,
+              3958,
+              3708,
+              3666,
+              3792
+            ],
+            "median_encode_ns": 3084,
+            "median_restore_ns": 3792
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 37,
+            "archive_sha256": "8cebc50086b01f23959e5be140007cccc40a7eae2e48b5d8014ba40fff505d15",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 12,
+                "mode_id": 5,
+                "output_bytes": 12
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 12,
+                "mode_id": 6,
+                "output_bytes": 12
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 12,
+                "mode_id": 8,
+                "output_bytes": 9
+              }
+            ],
+            "payload_bytes": 9,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              3458,
+              3333,
+              3125,
+              3083,
+              2959
+            ],
+            "archive_restore_ns": [
+              4000,
+              3875,
+              3625,
+              3708,
+              3625
+            ],
+            "median_encode_ns": 3125,
+            "median_restore_ns": 3708
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        25,
+        26,
+        31,
+        36
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 98,
+        "expanded_layers": 70,
+        "inapplicable_or_bounded": 38
+      },
+      "search_ns": 995583,
+      "failures": []
+    },
+    "restart-words-1024": {
+      "source_bytes": 12,
+      "source_sha256": "d1408cfcbc4f74a70462d7fae588a71bade2aee96e1b5de02bb632e30ffdab92",
+      "selected": {
+        "wire_bytes": 25,
+        "archive_sha256": "14e4dde4fb6ee18a56d561d2f532d7343f91b72fa03abd7810eba3deaa78dd11",
+        "layers": [],
+        "payload_bytes": 12,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          750,
+          625,
+          542,
+          583,
+          541
+        ],
+        "archive_restore_ns": [
+          584,
+          542,
+          500,
+          542,
+          500
+        ],
+        "median_encode_ns": 583,
+        "median_restore_ns": 542
+      },
+      "best_single_layer": {
+        "wire_bytes": 25,
+        "archive_sha256": "14e4dde4fb6ee18a56d561d2f532d7343f91b72fa03abd7810eba3deaa78dd11",
+        "layers": [],
+        "payload_bytes": 12,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          541,
+          541,
+          541,
+          542,
+          541
+        ],
+        "archive_restore_ns": [
+          542,
+          500,
+          542,
+          541,
+          500
+        ],
+        "median_encode_ns": 541,
+        "median_restore_ns": 541
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 80,
+            "archive_sha256": "736f12df310012a7b33e475c76dce927d6af20ad5ff6cd9921af5bcd86247ddf",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12,
+                "mode_id": 7,
+                "output_bytes": 96
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 96,
+                "mode_id": 1,
+                "output_bytes": 57
+              }
+            ],
+            "payload_bytes": 57,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              6542,
+              6333,
+              6334,
+              6167,
+              6250
+            ],
+            "archive_restore_ns": [
+              11041,
+              11167,
+              10958,
+              10875,
+              10625
+            ],
+            "median_encode_ns": 6333,
+            "median_restore_ns": 10958
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 85,
+            "archive_sha256": "b924b5b193a64d1d0f287f255d3a295797fd6a9f9c79972bb161e8cd8e93ec39",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 12,
+                "mode_id": 7,
+                "output_bytes": 96
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 96,
+                "mode_id": 3,
+                "output_bytes": 86
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 86,
+                "mode_id": 1,
+                "output_bytes": 57
+              }
+            ],
+            "payload_bytes": 57,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              17833,
+              18083,
+              14541,
+              14708,
+              14500
+            ],
+            "archive_restore_ns": [
+              17250,
+              17250,
+              17125,
+              16750,
+              16917
+            ],
+            "median_encode_ns": 14708,
+            "median_restore_ns": 17125
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 40,
+            "archive_sha256": "365a49c11098ededbc70598b3179dd807f652804f2fd876207ee0ae569b532e6",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 12,
+                "mode_id": 4,
+                "output_bytes": 12
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 12,
+                "mode_id": 9,
+                "output_bytes": 17
+              }
+            ],
+            "payload_bytes": 17,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              3834,
+              3333,
+              3167,
+              3166,
+              3042
+            ],
+            "archive_restore_ns": [
+              4041,
+              3958,
+              3792,
+              3875,
+              3875
+            ],
+            "median_encode_ns": 3167,
+            "median_restore_ns": 3875
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 41,
+            "archive_sha256": "2756c951733c83c07b1c6afc3931bff9943099d631f36bece68bde525194c70d",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 12,
+                "mode_id": 5,
+                "output_bytes": 12
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 12,
+                "mode_id": 6,
+                "output_bytes": 12
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 12,
+                "mode_id": 8,
+                "output_bytes": 13
+              }
+            ],
+            "payload_bytes": 13,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              3917,
+              3500,
+              3209,
+              3250,
+              3416
+            ],
+            "archive_restore_ns": [
+              4250,
+              4000,
+              3833,
+              4167,
+              3959
+            ],
+            "median_encode_ns": 3416,
+            "median_restore_ns": 4000
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        25,
+        29,
+        34,
+        40
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 104,
+        "expanded_layers": 75,
+        "inapplicable_or_bounded": 32
+      },
+      "search_ns": 855500,
+      "failures": []
+    },
+    "frame-lengths-1024": {
+      "source_bytes": 16,
+      "source_sha256": "84e94ca3c7495317942ee20d43544c6e6ff1c75593b0a9757ead9401758bebce",
+      "selected": {
+        "wire_bytes": 27,
+        "archive_sha256": "f2418aa2124b4bed22bc2b2c32d9d84b76bf3935de2900f5e62c6b2353fbe53f",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 16,
+            "mode_id": 8,
+            "output_bytes": 9
+          }
+        ],
+        "payload_bytes": 9,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          1833,
+          1625,
+          1583,
+          1500,
+          1542
+        ],
+        "archive_restore_ns": [
+          2125,
+          2041,
+          2000,
+          2042,
+          2000
+        ],
+        "median_encode_ns": 1583,
+        "median_restore_ns": 2041
+      },
+      "best_single_layer": {
+        "wire_bytes": 27,
+        "archive_sha256": "f2418aa2124b4bed22bc2b2c32d9d84b76bf3935de2900f5e62c6b2353fbe53f",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 16,
+            "mode_id": 8,
+            "output_bytes": 9
+          }
+        ],
+        "payload_bytes": 9,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          1458,
+          1417,
+          1542,
+          1459,
+          1459
+        ],
+        "archive_restore_ns": [
+          1875,
+          1833,
+          1833,
+          1833,
+          1833
+        ],
+        "median_encode_ns": 1459,
+        "median_restore_ns": 1833
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 71,
+            "archive_sha256": "1a970e6d49c9b5e4deeeb5e48d5e4d199fa027a74b1d3011960d079b350c5f34",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 16,
+                "mode_id": 7,
+                "output_bytes": 128
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 128,
+                "mode_id": 1,
+                "output_bytes": 48
+              }
+            ],
+            "payload_bytes": 48,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              6958,
+              6833,
+              6667,
+              6791,
+              6625
+            ],
+            "archive_restore_ns": [
+              13125,
+              13125,
+              17666,
+              13042,
+              13000
+            ],
+            "median_encode_ns": 6791,
+            "median_restore_ns": 13125
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 75,
+            "archive_sha256": "726ebaa68f7141a397f4c056d4d860a468e9ee1977f6fbecd3ad269fe02a76dc",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 16,
+                "mode_id": 7,
+                "output_bytes": 128
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 128,
+                "mode_id": 3,
+                "output_bytes": 82
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 82,
+                "mode_id": 1,
+                "output_bytes": 47
+              }
+            ],
+            "payload_bytes": 47,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              16209,
+              16667,
+              16250,
+              16375,
+              16375
+            ],
+            "archive_restore_ns": [
+              19166,
+              26208,
+              21958,
+              18792,
+              18625
+            ],
+            "median_encode_ns": 16375,
+            "median_restore_ns": 19166
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 44,
+            "archive_sha256": "a01603c66eb1d12a36bde7c9558e8ded7a58fcb634116d66c1677b39ff85ae1d",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 16,
+                "mode_id": 4,
+                "output_bytes": 16
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 16,
+                "mode_id": 9,
+                "output_bytes": 21
+              }
+            ],
+            "payload_bytes": 21,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              4375,
+              3750,
+              3500,
+              3417,
+              3333
+            ],
+            "archive_restore_ns": [
+              4917,
+              4542,
+              4250,
+              4375,
+              4250
+            ],
+            "median_encode_ns": 3500,
+            "median_restore_ns": 4375
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 40,
+            "archive_sha256": "88c5f903fba2bfb77f9d0874902762bf3b7ff80a34ad26818e2f396df151ccaf",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 16,
+                "mode_id": 5,
+                "output_bytes": 16
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 16,
+                "mode_id": 6,
+                "output_bytes": 16
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 16,
+                "mode_id": 8,
+                "output_bytes": 12
+              }
+            ],
+            "payload_bytes": 12,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              4208,
+              3833,
+              4041,
+              3833,
+              3542
+            ],
+            "archive_restore_ns": [
+              4625,
+              4292,
+              4542,
+              4792,
+              4333
+            ],
+            "median_encode_ns": 3833,
+            "median_restore_ns": 4542
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        29,
+        27,
+        35,
+        40
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 110,
+        "expanded_layers": 74,
+        "inapplicable_or_bounded": 26
+      },
+      "search_ns": 915500,
+      "failures": []
+    },
+    "compressed-frames-1024": {
+      "source_bytes": 7964,
+      "source_sha256": "636ce05df83d12dd638ec68f0049d0bd6ee31b7abd6515a0d1fab686b3c30c55",
+      "selected": {
+        "wire_bytes": 7977,
+        "archive_sha256": "dd5c7964cc7b08ac9824353f1a00a518cd0dd423eb4d8dc46b75a547a7b74a01",
+        "layers": [],
+        "payload_bytes": 7964,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1125,
+          958,
+          917,
+          958,
+          916
+        ],
+        "archive_restore_ns": [
+          1000,
+          959,
+          958,
+          917,
+          917
+        ],
+        "median_encode_ns": 958,
+        "median_restore_ns": 958
+      },
+      "best_single_layer": {
+        "wire_bytes": 7977,
+        "archive_sha256": "dd5c7964cc7b08ac9824353f1a00a518cd0dd423eb4d8dc46b75a547a7b74a01",
+        "layers": [],
+        "payload_bytes": 7964,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          959,
+          917,
+          875,
+          1000,
+          875
+        ],
+        "archive_restore_ns": [
+          916,
+          875,
+          917,
+          917,
+          916
+        ],
+        "median_encode_ns": 917,
+        "median_restore_ns": 916
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 11989,
+            "archive_sha256": "8ce458b515c79e823c7fd245f65bd1f3c2ef6e5e52e9d7d0ded8bc59eaeed2d3",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7964,
+                "mode_id": 7,
+                "output_bytes": 63712
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 63712,
+                "mode_id": 1,
+                "output_bytes": 11966
+              }
+            ],
+            "payload_bytes": 11966,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              1742083,
+              1729208,
+              1796750,
+              1869334,
+              1857667
+            ],
+            "archive_restore_ns": [
+              4575917,
+              4541333,
+              4870750,
+              4741666,
+              4732125
+            ],
+            "median_encode_ns": 1796750,
+            "median_restore_ns": 4732125
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 14238,
+            "archive_sha256": "5a75ff6bf64739558b73f6bcda6e10abbf20fb38f78a2d36e83ab29a3478a849",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7964,
+                "mode_id": 7,
+                "output_bytes": 63712
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 63712,
+                "mode_id": 3,
+                "output_bytes": 63946
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 63946,
+                "mode_id": 1,
+                "output_bytes": 14210
+              }
+            ],
+            "payload_bytes": 14210,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              8068625,
+              7928959,
+              7894584,
+              7573792,
+              7661750
+            ],
+            "archive_restore_ns": [
+              9006917,
+              8892000,
+              8571291,
+              8576625,
+              8907916
+            ],
+            "median_encode_ns": 7894584,
+            "median_restore_ns": 8892000
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 7992,
+            "archive_sha256": "dde666aac5e03cb913a8bbeeabfa8f5ac9c4029266a56e4fa3705f04d7861f3d",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 7964,
+                "mode_id": 4,
+                "output_bytes": 7964
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 7964,
+                "mode_id": 9,
+                "output_bytes": 7969
+              }
+            ],
+            "payload_bytes": 7969,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              793416,
+              814167,
+              787834,
+              794834,
+              730250
+            ],
+            "archive_restore_ns": [
+              1242917,
+              1243708,
+              1229333,
+              1256125,
+              1178416
+            ],
+            "median_encode_ns": 793416,
+            "median_restore_ns": 1242917
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 7997,
+            "archive_sha256": "0410eb2bf1aeeba2f159c687a855c2dea934c9eb6771308975b62e7cbc6e0363",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 7964,
+                "mode_id": 5,
+                "output_bytes": 7964
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 7964,
+                "mode_id": 6,
+                "output_bytes": 7964
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 7964,
+                "mode_id": 8,
+                "output_bytes": 7969
+              }
+            ],
+            "payload_bytes": 7969,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              970250,
+              995208,
+              1019333,
+              1007084,
+              1117791
+            ],
+            "archive_restore_ns": [
+              1107833,
+              1120292,
+              1130000,
+              1125791,
+              1223250
+            ],
+            "median_encode_ns": 1007084,
+            "median_restore_ns": 1125791
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        7977,
+        7982,
+        7987,
+        7992
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 104,
+        "expanded_layers": 75,
+        "inapplicable_or_bounded": 32
+      },
+      "search_ns": 207778917,
+      "failures": []
+    },
+    "complete-archive-1024": {
+      "source_bytes": 8017,
+      "source_sha256": "e6c9369a4c0b9586822a9af94fb2ea74e9b77ea2031b5ad1cabcadc5126e1e08",
+      "selected": {
+        "wire_bytes": 8030,
+        "archive_sha256": "0a625931842a777409134d1c6607a54bb7031541dd2a9ba15716d7d075b77d83",
+        "layers": [],
+        "payload_bytes": 8017,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1292,
+          1084,
+          1041,
+          1042,
+          1041
+        ],
+        "archive_restore_ns": [
+          1166,
+          1083,
+          1000,
+          1042,
+          1042
+        ],
+        "median_encode_ns": 1042,
+        "median_restore_ns": 1042
+      },
+      "best_single_layer": {
+        "wire_bytes": 8030,
+        "archive_sha256": "0a625931842a777409134d1c6607a54bb7031541dd2a9ba15716d7d075b77d83",
+        "layers": [],
+        "payload_bytes": 8017,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1000,
+          1042,
+          1000,
+          1042,
+          1042
+        ],
+        "archive_restore_ns": [
+          1042,
+          1041,
+          1042,
+          1000,
+          1042
+        ],
+        "median_encode_ns": 1042,
+        "median_restore_ns": 1042
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 12056,
+            "archive_sha256": "8720837d66b1e878f8248430e090720c5386ea53a3b9423fb3f0c0b22381be3b",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 8017,
+                "mode_id": 7,
+                "output_bytes": 64136
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 64136,
+                "mode_id": 1,
+                "output_bytes": 12033
+              }
+            ],
+            "payload_bytes": 12033,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              1943584,
+              1945334,
+              1804750,
+              1765042,
+              1810958
+            ],
+            "archive_restore_ns": [
+              4736708,
+              4699083,
+              4783250,
+              5048792,
+              4548000
+            ],
+            "median_encode_ns": 1810958,
+            "median_restore_ns": 4736708
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 14363,
+            "archive_sha256": "a815dee0ebdf75c6264cb12d1438b84b67b10196720d82685f386896b7e9831a",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 8017,
+                "mode_id": 7,
+                "output_bytes": 64136
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 64136,
+                "mode_id": 3,
+                "output_bytes": 64298
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 64298,
+                "mode_id": 1,
+                "output_bytes": 14335
+              }
+            ],
+            "payload_bytes": 14335,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              7923041,
+              7855000,
+              8035084,
+              8002625,
+              7961125
+            ],
+            "archive_restore_ns": [
+              8806834,
+              9061500,
+              8810125,
+              8687125,
+              8947000
+            ],
+            "median_encode_ns": 7961125,
+            "median_restore_ns": 8810125
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        8030,
+        8045,
+        8051,
+        8056
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 79,
+        "expanded_layers": 65,
+        "inapplicable_or_bounded": 54
+      },
+      "search_ns": 200189958,
+      "failures": []
+    },
+    "frame-lengths-4096": {
+      "source_bytes": 4,
+      "source_sha256": "3c05fdd2c58ac30673647fb0670cdd78dbf5123e9cd384463736d4e5c90fd704",
+      "selected": {
+        "wire_bytes": 17,
+        "archive_sha256": "127ac1411ff57cd9ce988c075005046471e31e9284a01865e2fd27264ee7f1d1",
+        "layers": [],
+        "payload_bytes": 4,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          708,
+          583,
+          542,
+          458,
+          542
+        ],
+        "archive_restore_ns": [
+          625,
+          625,
+          542,
+          542,
+          541
+        ],
+        "median_encode_ns": 542,
+        "median_restore_ns": 542
+      },
+      "best_single_layer": {
+        "wire_bytes": 17,
+        "archive_sha256": "127ac1411ff57cd9ce988c075005046471e31e9284a01865e2fd27264ee7f1d1",
+        "layers": [],
+        "payload_bytes": 4,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          541,
+          500,
+          500,
+          541,
+          542
+        ],
+        "archive_restore_ns": [
+          500,
+          500,
+          583,
+          542,
+          541
+        ],
+        "median_encode_ns": 541,
+        "median_restore_ns": 541
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 53,
+            "archive_sha256": "c38a7cce33323bd3abbefd7b4296a057695065b1d64843af71613c37c3e42388",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 4,
+                "mode_id": 7,
+                "output_bytes": 32
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 32,
+                "mode_id": 1,
+                "output_bytes": 30
+              }
+            ],
+            "payload_bytes": 30,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              4667,
+              4417,
+              4250,
+              4167,
+              4125
+            ],
+            "archive_restore_ns": [
+              6625,
+              6666,
+              6459,
+              6125,
+              6541
+            ],
+            "median_encode_ns": 4250,
+            "median_restore_ns": 6541
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 59,
+            "archive_sha256": "5d425192dcbe287f5965bbb08f5355ca35f466a684ed04f1366243565c46d992",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 4,
+                "mode_id": 7,
+                "output_bytes": 32
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 32,
+                "mode_id": 3,
+                "output_bytes": 22
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 22,
+                "mode_id": 1,
+                "output_bytes": 31
+              }
+            ],
+            "payload_bytes": 31,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              7041,
+              7000,
+              6875,
+              8542,
+              8583
+            ],
+            "archive_restore_ns": [
+              8417,
+              8125,
+              10208,
+              9875,
+              10042
+            ],
+            "median_encode_ns": 7041,
+            "median_restore_ns": 9875
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 28,
+            "archive_sha256": "bada9b79a82e13225ce1b64890d763196f78523fc1b24cc204fae631934385b0",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 4,
+                "mode_id": 4,
+                "output_bytes": 4
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 4,
+                "mode_id": 9,
+                "output_bytes": 5
+              }
+            ],
+            "payload_bytes": 5,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              2542,
+              2292,
+              2000,
+              2208,
+              2125
+            ],
+            "archive_restore_ns": [
+              2541,
+              2625,
+              2209,
+              2375,
+              2250
+            ],
+            "median_encode_ns": 2208,
+            "median_restore_ns": 2375
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 33,
+            "archive_sha256": "f30e3ed9973550f5687849fe91ae60a1ace7cd4cbf43a25cf3539fa011a388d1",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 4,
+                "mode_id": 5,
+                "output_bytes": 4
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 4,
+                "mode_id": 6,
+                "output_bytes": 4
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 4,
+                "mode_id": 8,
+                "output_bytes": 5
+              }
+            ],
+            "payload_bytes": 5,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              2542,
+              2542,
+              2292,
+              2375,
+              2291
+            ],
+            "archive_restore_ns": [
+              3125,
+              2875,
+              2833,
+              2750,
+              2792
+            ],
+            "median_encode_ns": 2375,
+            "median_restore_ns": 2833
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        17,
+        22,
+        27,
+        32
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 97,
+        "expanded_layers": 74,
+        "inapplicable_or_bounded": 39
+      },
+      "search_ns": 1120417,
+      "failures": []
+    },
+    "compressed-frames-4096": {
+      "source_bytes": 7040,
+      "source_sha256": "f64329acd3f7c39e11db87f78a3f8cbb70760fca2491a163b42e84377b15b59c",
+      "selected": {
+        "wire_bytes": 7053,
+        "archive_sha256": "13c6e15efc388a75f9056689ef16381e31400c7d9b0bc07b11e73ea246418aa4",
+        "layers": [],
+        "payload_bytes": 7040,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1417,
+          1125,
+          1083,
+          1084,
+          1083
+        ],
+        "archive_restore_ns": [
+          1166,
+          1125,
+          1167,
+          1083,
+          1000
+        ],
+        "median_encode_ns": 1084,
+        "median_restore_ns": 1125
+      },
+      "best_single_layer": {
+        "wire_bytes": 7053,
+        "archive_sha256": "13c6e15efc388a75f9056689ef16381e31400c7d9b0bc07b11e73ea246418aa4",
+        "layers": [],
+        "payload_bytes": 7040,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1041,
+          1000,
+          917,
+          959,
+          1000
+        ],
+        "archive_restore_ns": [
+          1000,
+          1042,
+          1083,
+          1083,
+          1000
+        ],
+        "median_encode_ns": 1000,
+        "median_restore_ns": 1042
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 10576,
+            "archive_sha256": "8b500c6b81949e19309d59e4f057464f617fe7e611bae9426cf9dbca07a4a5f8",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7040,
+                "mode_id": 7,
+                "output_bytes": 56320
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 56320,
+                "mode_id": 1,
+                "output_bytes": 10553
+              }
+            ],
+            "payload_bytes": 10553,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              1677958,
+              1707208,
+              1621583,
+              1630250,
+              1654083
+            ],
+            "archive_restore_ns": [
+              4227417,
+              4190333,
+              4357084,
+              4237833,
+              4232625
+            ],
+            "median_encode_ns": 1654083,
+            "median_restore_ns": 4232625
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 12662,
+            "archive_sha256": "8034be20133f9eafcf50878253b0ca36c50181a2f1dc0b39257126033aec7ad9",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7040,
+                "mode_id": 7,
+                "output_bytes": 56320
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 56320,
+                "mode_id": 3,
+                "output_bytes": 56854
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 56854,
+                "mode_id": 1,
+                "output_bytes": 12634
+              }
+            ],
+            "payload_bytes": 12634,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              7014417,
+              6951958,
+              7134500,
+              7116958,
+              6976708
+            ],
+            "archive_restore_ns": [
+              7957166,
+              8026209,
+              7968958,
+              7984250,
+              7888542
+            ],
+            "median_encode_ns": 7014417,
+            "median_restore_ns": 7968958
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 7068,
+            "archive_sha256": "a4236efb4a804831d5197818cd57e5ed7892e44349d026f87a59278308b2cd0f",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 7040,
+                "mode_id": 4,
+                "output_bytes": 7040
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 7040,
+                "mode_id": 9,
+                "output_bytes": 7045
+              }
+            ],
+            "payload_bytes": 7045,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              683208,
+              672625,
+              666958,
+              738625,
+              701750
+            ],
+            "archive_restore_ns": [
+              1069042,
+              1083125,
+              1138375,
+              1127375,
+              1102500
+            ],
+            "median_encode_ns": 683208,
+            "median_restore_ns": 1102500
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 7073,
+            "archive_sha256": "0e481333eb5d2b962096b5b785b98b48e250fbe5834a818bd064368b52f188d0",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 7040,
+                "mode_id": 5,
+                "output_bytes": 7040
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 7040,
+                "mode_id": 6,
+                "output_bytes": 7040
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 7040,
+                "mode_id": 8,
+                "output_bytes": 7045
+              }
+            ],
+            "payload_bytes": 7045,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              926458,
+              921750,
+              1002833,
+              924000,
+              914917
+            ],
+            "archive_restore_ns": [
+              1023542,
+              1103625,
+              1041125,
+              1031041,
+              1030625
+            ],
+            "median_encode_ns": 924000,
+            "median_restore_ns": 1031041
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        7053,
+        7058,
+        7063,
+        7068
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 103,
+        "expanded_layers": 74,
+        "inapplicable_or_bounded": 33
+      },
+      "search_ns": 188476917,
+      "failures": []
+    },
+    "complete-archive-4096": {
+      "source_bytes": 7057,
+      "source_sha256": "1ac08756e93d545808cc8dbf18deda7b194fd965db52b1ff6a4fad4a98f56666",
+      "selected": {
+        "wire_bytes": 7070,
+        "archive_sha256": "79d70b27dfe172bf84bd1696fc30ef87810a250e7f926ea06393e8f7f2f1e63f",
+        "layers": [],
+        "payload_bytes": 7057,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1291,
+          1125,
+          1083,
+          1084,
+          1125
+        ],
+        "archive_restore_ns": [
+          1209,
+          1083,
+          1125,
+          1041,
+          1084
+        ],
+        "median_encode_ns": 1125,
+        "median_restore_ns": 1084
+      },
+      "best_single_layer": {
+        "wire_bytes": 7070,
+        "archive_sha256": "79d70b27dfe172bf84bd1696fc30ef87810a250e7f926ea06393e8f7f2f1e63f",
+        "layers": [],
+        "payload_bytes": 7057,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 0,
+        "exact": true,
+        "archive_encode_ns": [
+          1084,
+          1000,
+          1042,
+          1000,
+          958
+        ],
+        "archive_restore_ns": [
+          1083,
+          1083,
+          1041,
+          1042,
+          1042
+        ],
+        "median_encode_ns": 1000,
+        "median_restore_ns": 1042
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 10635,
+            "archive_sha256": "cd495e15d5026dc63c220ab94a9eef80a51f23293cd70e85227157ad02dc3332",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7057,
+                "mode_id": 7,
+                "output_bytes": 56456
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 56456,
+                "mode_id": 1,
+                "output_bytes": 10612
+              }
+            ],
+            "payload_bytes": 10612,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              1558750,
+              1542625,
+              1695750,
+              1663541,
+              1649958
+            ],
+            "archive_restore_ns": [
+              4014250,
+              4174667,
+              4384375,
+              4213625,
+              4074833
+            ],
+            "median_encode_ns": 1649958,
+            "median_restore_ns": 4174667
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 12653,
+            "archive_sha256": "c2d045cf4a509f8186ee4b961388217f58708959f359b302c68a391cd4e4d0fd",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 7057,
+                "mode_id": 7,
+                "output_bytes": 56456
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 56456,
+                "mode_id": 3,
+                "output_bytes": 56950
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 56950,
+                "mode_id": 1,
+                "output_bytes": 12625
+              }
+            ],
+            "payload_bytes": 12625,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              6887083,
+              6948083,
+              7046750,
+              6812959,
+              7265792
+            ],
+            "archive_restore_ns": [
+              7826917,
+              7894750,
+              7851875,
+              7808166,
+              7903875
+            ],
+            "median_encode_ns": 6948083,
+            "median_restore_ns": 7851875
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        7070,
+        7085,
+        7091,
+        7096
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 87,
+        "expanded_layers": 64,
+        "inapplicable_or_bounded": 46
+      },
+      "search_ns": 202210125,
+      "failures": []
+    },
+    "carried-residual-stream": {
+      "source_bytes": 16384,
+      "source_sha256": "7810468f0668d8c420a2337bbeea769298dc7ab45fae310453d5da626650e8cd",
+      "selected": {
+        "wire_bytes": 7058,
+        "archive_sha256": "15fd4e9cb26cd10de0637bf18cae78aec2cb78ff121313e7bdb48b36e1db51a0",
+        "layers": [
+          {
+            "mode": "zstd",
+            "input_bytes": 16384,
+            "mode_id": 1,
+            "output_bytes": 7040
+          }
+        ],
+        "payload_bytes": 7040,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          63375,
+          63333,
+          59459,
+          61083,
+          63042
+        ],
+        "archive_restore_ns": [
+          27375,
+          27292,
+          32291,
+          29125,
+          29458
+        ],
+        "median_encode_ns": 63042,
+        "median_restore_ns": 29125
+      },
+      "best_single_layer": {
+        "wire_bytes": 7058,
+        "archive_sha256": "15fd4e9cb26cd10de0637bf18cae78aec2cb78ff121313e7bdb48b36e1db51a0",
+        "layers": [
+          {
+            "mode": "zstd",
+            "input_bytes": 16384,
+            "mode_id": 1,
+            "output_bytes": 7040
+          }
+        ],
+        "payload_bytes": 7040,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          63417,
+          57875,
+          59458,
+          59292,
+          65625
+        ],
+        "archive_restore_ns": [
+          26625,
+          29125,
+          29459,
+          29125,
+          30833
+        ],
+        "median_encode_ns": 59458,
+        "median_restore_ns": 29125
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 20719,
+            "archive_sha256": "0fef292d7f2ad2e1eaa0f527b4a6725e27ca382c1c8723c9b1ebbea4c992f7f6",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 16384,
+                "mode_id": 7,
+                "output_bytes": 131072
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 131072,
+                "mode_id": 1,
+                "output_bytes": 20696
+              }
+            ],
+            "payload_bytes": 20696,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              3962541,
+              3765584,
+              3666333,
+              3698500,
+              3772125
+            ],
+            "archive_restore_ns": [
+              9618959,
+              9735708,
+              9817083,
+              9365166,
+              10045708
+            ],
+            "median_encode_ns": 3765584,
+            "median_restore_ns": 9735708
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 17736,
+            "archive_sha256": "2a672fa536cda90bb330d13a3d75e4bd4ee332f9b17575b57ea7ef8cca71ba47",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 16384,
+                "mode_id": 7,
+                "output_bytes": 131072
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 131072,
+                "mode_id": 3,
+                "output_bytes": 72910
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 72910,
+                "mode_id": 1,
+                "output_bytes": 17708
+              }
+            ],
+            "payload_bytes": 17708,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              13519209,
+              13680791,
+              13676375,
+              13701750,
+              13729417
+            ],
+            "archive_restore_ns": [
+              14116500,
+              14517125,
+              14324958,
+              14663208,
+              14698542
+            ],
+            "median_encode_ns": 13680791,
+            "median_restore_ns": 14517125
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 16412,
+            "archive_sha256": "e5ca160c82eb5a584d045ed8056d03b7ede9710f28e7a16072f0474b9f955aa8",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 16384,
+                "mode_id": 4,
+                "output_bytes": 16384
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 16384,
+                "mode_id": 9,
+                "output_bytes": 16389
+              }
+            ],
+            "payload_bytes": 16389,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              1390583,
+              1380167,
+              1522292,
+              1470250,
+              1389209
+            ],
+            "archive_restore_ns": [
+              2282709,
+              2285375,
+              2363708,
+              2330375,
+              2329166
+            ],
+            "median_encode_ns": 1390583,
+            "median_restore_ns": 2329166
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 9761,
+            "archive_sha256": "9486d270be027ab18782c4709b3d60013be60aa88f5dd6ed7bd83d7bbd77711c",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 16384,
+                "mode_id": 5,
+                "output_bytes": 16384
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 16384,
+                "mode_id": 6,
+                "output_bytes": 16384
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 16384,
+                "mode_id": 8,
+                "output_bytes": 9733
+              }
+            ],
+            "payload_bytes": 9733,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              1612500,
+              1675208,
+              1789250,
+              1677292,
+              1673000
+            ],
+            "archive_restore_ns": [
+              1841958,
+              1883500,
+              1933250,
+              1923208,
+              1920916
+            ],
+            "median_encode_ns": 1675208,
+            "median_restore_ns": 1920916
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        16397,
+        7058,
+        7063,
+        7068
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 93,
+        "expanded_layers": 62,
+        "inapplicable_or_bounded": 43
+      },
+      "search_ns": 241321791,
+      "failures": []
+    },
+    "engine-proposal-parameters": {
+      "source_bytes": 82,
+      "source_sha256": "0b5732dc55f753cefcda4fb0ef395cc594172912725e7226d968627cc03aa948",
+      "selected": {
+        "wire_bytes": 74,
+        "archive_sha256": "960c1014aecee6b61ededecefeec10e6cb46089cc2cd4a9c5520a280358f4b87",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 82,
+            "mode_id": 2,
+            "output_bytes": 56
+          }
+        ],
+        "payload_bytes": 56,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          7917,
+          6417,
+          6208,
+          6084,
+          6083
+        ],
+        "archive_restore_ns": [
+          1708,
+          1667,
+          1542,
+          1416,
+          1500
+        ],
+        "median_encode_ns": 6208,
+        "median_restore_ns": 1542
+      },
+      "best_single_layer": {
+        "wire_bytes": 74,
+        "archive_sha256": "960c1014aecee6b61ededecefeec10e6cb46089cc2cd4a9c5520a280358f4b87",
+        "layers": [
+          {
+            "mode": "zlib",
+            "input_bytes": 82,
+            "mode_id": 2,
+            "output_bytes": 56
+          }
+        ],
+        "payload_bytes": 56,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          6125,
+          6083,
+          6042,
+          6084,
+          6083
+        ],
+        "archive_restore_ns": [
+          1375,
+          1417,
+          1958,
+          1458,
+          1334
+        ],
+        "median_encode_ns": 6083,
+        "median_restore_ns": 1417
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 173,
+            "archive_sha256": "0cf6c01bd52925b41085a917f15c171e31e3d202844bb9a260a1ab76f12e195c",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 82,
+                "mode_id": 7,
+                "output_bytes": 656
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 656,
+                "mode_id": 1,
+                "output_bytes": 150
+              }
+            ],
+            "payload_bytes": 150,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              23042,
+              22917,
+              22375,
+              22459,
+              22792
+            ],
+            "archive_restore_ns": [
+              51458,
+              52708,
+              52084,
+              51416,
+              52000
+            ],
+            "median_encode_ns": 22792,
+            "median_restore_ns": 52000
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 165,
+            "archive_sha256": "b30a0ad72fcad59f57d98bb90672b8a58090ec04c3594518d8f899d716225f09",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 82,
+                "mode_id": 7,
+                "output_bytes": 656
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 656,
+                "mode_id": 3,
+                "output_bytes": 258
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 258,
+                "mode_id": 1,
+                "output_bytes": 137
+              }
+            ],
+            "payload_bytes": 137,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              67583,
+              71083,
+              77500,
+              73917,
+              68000
+            ],
+            "archive_restore_ns": [
+              73167,
+              83208,
+              78083,
+              67875,
+              63875
+            ],
+            "median_encode_ns": 71083,
+            "median_restore_ns": 73167
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        95,
+        74,
+        79,
+        84
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 84,
+        "expanded_layers": 58,
+        "inapplicable_or_bounded": 49
+      },
+      "search_ns": 2428667,
+      "failures": []
+    },
+    "synthetic-law-parameter-control": {
+      "source_bytes": 650,
+      "source_sha256": "8fb73a052dbbcd91815be6bf06f5932eb135066d279964cbdbfe5bcf10b41cc9",
+      "selected": {
+        "wire_bytes": 162,
+        "archive_sha256": "4dd830019d8453412cb9093f8ce5c2e49bf29f13f06a7ec80b14ea397c31cdde",
+        "layers": [
+          {
+            "mode": "zstd",
+            "input_bytes": 650,
+            "mode_id": 1,
+            "output_bytes": 144
+          }
+        ],
+        "payload_bytes": 144,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          7125,
+          7041,
+          6666,
+          6709,
+          6666
+        ],
+        "archive_restore_ns": [
+          3834,
+          3709,
+          3500,
+          3625,
+          3542
+        ],
+        "median_encode_ns": 6709,
+        "median_restore_ns": 3625
+      },
+      "best_single_layer": {
+        "wire_bytes": 162,
+        "archive_sha256": "4dd830019d8453412cb9093f8ce5c2e49bf29f13f06a7ec80b14ea397c31cdde",
+        "layers": [
+          {
+            "mode": "zstd",
+            "input_bytes": 650,
+            "mode_id": 1,
+            "output_bytes": 144
+          }
+        ],
+        "payload_bytes": 144,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          6666,
+          6625,
+          6666,
+          6500,
+          6583
+        ],
+        "archive_restore_ns": [
+          3625,
+          3625,
+          3500,
+          3500,
+          3459
+        ],
+        "median_encode_ns": 6625,
+        "median_restore_ns": 3500
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 395,
+            "archive_sha256": "e43e52d5aa92fdae29789ca5f961858b0a1050cbf54d7e4126956445d0a31763",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 650,
+                "mode_id": 7,
+                "output_bytes": 5200
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 5200,
+                "mode_id": 1,
+                "output_bytes": 372
+              }
+            ],
+            "payload_bytes": 372,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              192292,
+              146458,
+              144750,
+              146875,
+              144666
+            ],
+            "archive_restore_ns": [
+              379583,
+              371125,
+              372542,
+              374292,
+              369375
+            ],
+            "median_encode_ns": 146458,
+            "median_restore_ns": 372542
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 422,
+            "archive_sha256": "fd50e50407fe7611d9042d61803ad680e1552e60016841ab0a904aeab2c7add4",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 650,
+                "mode_id": 7,
+                "output_bytes": 5200
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 5200,
+                "mode_id": 3,
+                "output_bytes": 1986
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1986,
+                "mode_id": 1,
+                "output_bytes": 394
+              }
+            ],
+            "payload_bytes": 394,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              495542,
+              492833,
+              537500,
+              493959,
+              496334
+            ],
+            "archive_restore_ns": [
+              502000,
+              513667,
+              509958,
+              500166,
+              498000
+            ],
+            "median_encode_ns": 495542,
+            "median_restore_ns": 502000
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": null
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": null
+        }
+      ],
+      "depth_best_complete_bytes": [
+        663,
+        162,
+        167,
+        172
+      ],
+      "candidates": {
+        "attempted": 133,
+        "verified_layers": 88,
+        "expanded_layers": 58,
+        "inapplicable_or_bounded": 45
+      },
+      "search_ns": 8164000,
+      "failures": []
+    },
+    "synthetic-repeated-phrase-control": {
+      "source_bytes": 128,
+      "source_sha256": "6256130f3bdb9d6270c81989061b532114dd644fae0aea8c20c51c209f3387b0",
+      "selected": {
+        "wire_bytes": 23,
+        "archive_sha256": "2a1324df553a56f649406a6ff8ec449e661477b265e00cd3a540a94867d86374",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 128,
+            "mode_id": 8,
+            "output_bytes": 5
+          }
+        ],
+        "payload_bytes": 5,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          3625,
+          3292,
+          3125,
+          3166,
+          3125
+        ],
+        "archive_restore_ns": [
+          4959,
+          4792,
+          4792,
+          4709,
+          4708
+        ],
+        "median_encode_ns": 3166,
+        "median_restore_ns": 4792
+      },
+      "best_single_layer": {
+        "wire_bytes": 23,
+        "archive_sha256": "2a1324df553a56f649406a6ff8ec449e661477b265e00cd3a540a94867d86374",
+        "layers": [
+          {
+            "mode": "centered_word_pack",
+            "input_bytes": 128,
+            "mode_id": 8,
+            "output_bytes": 5
+          }
+        ],
+        "payload_bytes": 5,
+        "outer_bytes": 13,
+        "layer_descriptor_bytes": 5,
+        "exact": true,
+        "archive_encode_ns": [
+          3166,
+          3125,
+          3000,
+          3083,
+          3042
+        ],
+        "archive_restore_ns": [
+          4667,
+          4666,
+          4583,
+          4667,
+          4625
+        ],
+        "median_encode_ns": 3083,
+        "median_restore_ns": 4666
+      },
+      "recursive_saves_bytes": 0,
+      "forced": [
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 80,
+            "archive_sha256": "b4dcee4d25d799b886b0f7c24b0c713f1a4808b9bb61a1ae5437472b68b6745e",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 128,
+                "mode_id": 7,
+                "output_bytes": 1024
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1024,
+                "mode_id": 1,
+                "output_bytes": 57
+              }
+            ],
+            "payload_bytes": 57,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              32084,
+              31375,
+              31584,
+              31584,
+              31625
+            ],
+            "archive_restore_ns": [
+              77333,
+              78042,
+              77500,
+              77416,
+              76833
+            ],
+            "median_encode_ns": 31584,
+            "median_restore_ns": 77416
+          }
+        },
+        {
+          "modes": [
+            "expanded_bitplanes",
+            "byte_runs",
+            "zstd"
+          ],
+          "result": {
+            "wire_bytes": 87,
+            "archive_sha256": "c34f12880adfa3fc466bf2909a349ad479a99de0e24e9f5bb49e718ff5fbf60a",
+            "layers": [
+              {
+                "mode": "expanded_bitplanes",
+                "input_bytes": 128,
+                "mode_id": 7,
+                "output_bytes": 1024
+              },
+              {
+                "mode": "byte_runs",
+                "input_bytes": 1024,
+                "mode_id": 3,
+                "output_bytes": 1152
+              },
+              {
+                "mode": "zstd",
+                "input_bytes": 1152,
+                "mode_id": 1,
+                "output_bytes": 59
+              }
+            ],
+            "payload_bytes": 59,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              132875,
+              138125,
+              135042,
+              159166,
+              131291
+            ],
+            "archive_restore_ns": [
+              150667,
+              151334,
+              158292,
+              162292,
+              149125
+            ],
+            "median_encode_ns": 135042,
+            "median_restore_ns": 151334
+          }
+        },
+        {
+          "modes": [
+            "word_byte_shuffle",
+            "fused_delta_zigzag_pack"
+          ],
+          "result": {
+            "wire_bytes": 156,
+            "archive_sha256": "413821b054afac849040175537357bda73fb522b2c30e0d9fc18c6df9eb54bc1",
+            "layers": [
+              {
+                "mode": "word_byte_shuffle",
+                "input_bytes": 128,
+                "mode_id": 4,
+                "output_bytes": 128
+              },
+              {
+                "mode": "fused_delta_zigzag_pack",
+                "input_bytes": 128,
+                "mode_id": 9,
+                "output_bytes": 133
+              }
+            ],
+            "payload_bytes": 133,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 10,
+            "exact": true,
+            "archive_encode_ns": [
+              12750,
+              11584,
+              11334,
+              11125,
+              11333
+            ],
+            "archive_restore_ns": [
+              19958,
+              18875,
+              18541,
+              26542,
+              18375
+            ],
+            "median_encode_ns": 11334,
+            "median_restore_ns": 18875
+          }
+        },
+        {
+          "modes": [
+            "word_delta",
+            "zigzag",
+            "centered_word_pack"
+          ],
+          "result": {
+            "wire_bytes": 141,
+            "archive_sha256": "c0d69f284272abf8de3e609f63c5bbe4105f4be7926514e131bf9aa943f51faa",
+            "layers": [
+              {
+                "mode": "word_delta",
+                "input_bytes": 128,
+                "mode_id": 5,
+                "output_bytes": 128
+              },
+              {
+                "mode": "zigzag",
+                "input_bytes": 128,
+                "mode_id": 6,
+                "output_bytes": 128
+              },
+              {
+                "mode": "centered_word_pack",
+                "input_bytes": 128,
+                "mode_id": 8,
+                "output_bytes": 113
+              }
+            ],
+            "payload_bytes": 113,
+            "outer_bytes": 13,
+            "layer_descriptor_bytes": 15,
+            "exact": true,
+            "archive_encode_ns": [
+              14000,
+              13458,
+              13375,
+              13375,
+              13250
+            ],
+            "archive_restore_ns": [
+              16333,
+              22667,
+              15875,
+              15875,
+              15791
+            ],
+            "median_encode_ns": 13375,
+            "median_restore_ns": 15875
+          }
+        }
+      ],
+      "depth_best_complete_bytes": [
+        141,
+        23,
+        33,
+        40
+      ],
+      "candidates": {
+        "attempted": 136,
+        "verified_layers": 77,
+        "expanded_layers": 51,
+        "inapplicable_or_bounded": 59
+      },
+      "search_ns": 1684500,
+      "failures": []
+    }
+  },
+  "failures": [],
+  "protocol_sha256": "69733893b46f58c0d3b77f542956c48576048b57f334e3b99101e3efed36e100",
+  "law_parameters": {
+    "actual_bytes": 82,
+    "synthetic_control_bytes": 650,
+    "probe_receipt_sha256": "45f8263f8e92d80ef412d86584a2a5c2395583a86d127b649d3d58f98d582f4d"
+  },
+  "source_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+  "missing_voltage": 0,
+  "source_rows": 4096,
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "process_peak_rss_bytes": 40009728
+}
