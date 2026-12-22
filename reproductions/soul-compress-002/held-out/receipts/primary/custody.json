@@ -1,0 +1,85 @@
+{
+  "reviewed_commit": "2220b8369812525e3ea730167571ba8f89b670ae",
+  "evaluator_commit": "db37f7d9b87d8e42fbd54563a688f3f702c5d9c6",
+  "protocol_sha256": "8c72ceae869faa69002a728669d98015275b768b80d97b4e3e391783413e0284",
+  "review_sha256": "cfecd5abfd90823b28d5c406ab69bc66fc156195e0cc738e800d5dc0faa696d7",
+  "receiver": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "run_id": "51045500503",
+    "run_attempt": "1",
+    "role": "primary"
+  },
+  "source_member": "household_power_consumption.txt",
+  "pinned_source_zip_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "source_failure": null,
+  "development_reference": {
+    "rows": 4096,
+    "voltage_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+    "clock_sha256": "8c855f3b0d09012c31bc9c763c399a83b71fb6582983c2bef1c246a828526f69",
+    "earliest_label": "2006-12-16T17:24",
+    "latest_label": "2006-12-19T13:39"
+  },
+  "frozen_cohort_input_bytes": 65536,
+  "panels": {
+    "2009-01-15": {
+      "status": "ready",
+      "first_minute_inclusive": "2009-01-15T00:00",
+      "end_minute_exclusive": "2009-01-17T20:16",
+      "expected_minutes": 4096,
+      "observed_rows": 4096,
+      "distinct_minutes": 4096,
+      "missing_voltage_sentinels": 0,
+      "source_row_first_1_based": 1094797,
+      "source_row_last_1_based": 1098892,
+      "input_bytes": 16384,
+      "input_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+      "membership_sha256": "ee38e2053d2601a0f7360b22bb8cb2f08051c9cea416a66214e9a6e66c6444cd",
+      "failures": {}
+    },
+    "2009-04-15": {
+      "status": "ready",
+      "first_minute_inclusive": "2009-04-15T00:00",
+      "end_minute_exclusive": "2009-04-17T20:16",
+      "expected_minutes": 4096,
+      "observed_rows": 4096,
+      "distinct_minutes": 4096,
+      "missing_voltage_sentinels": 0,
+      "source_row_first_1_based": 1224397,
+      "source_row_last_1_based": 1228492,
+      "input_bytes": 16384,
+      "input_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+      "membership_sha256": "d8bd01ede50460837e84ea6211a56f8a3bd23defca9c2dbdeaaae53ccc579a69",
+      "failures": {}
+    },
+    "2009-07-15": {
+      "status": "ready",
+      "first_minute_inclusive": "2009-07-15T00:00",
+      "end_minute_exclusive": "2009-07-17T20:16",
+      "expected_minutes": 4096,
+      "observed_rows": 4096,
+      "distinct_minutes": 4096,
+      "missing_voltage_sentinels": 0,
+      "source_row_first_1_based": 1355437,
+      "source_row_last_1_based": 1359532,
+      "input_bytes": 16384,
+      "input_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+      "membership_sha256": "95a0277cf744b880b505d8fd19902e24caa2db5e2671f51f098a5773efc27378",
+      "failures": {}
+    },
+    "2009-10-15": {
+      "status": "ready",
+      "first_minute_inclusive": "2009-10-15T00:00",
+      "end_minute_exclusive": "2009-10-17T20:16",
+      "expected_minutes": 4096,
+      "observed_rows": 4096,
+      "distinct_minutes": 4096,
+      "missing_voltage_sentinels": 0,
+      "source_row_first_1_based": 1487917,
+      "source_row_last_1_based": 1492012,
+      "input_bytes": 16384,
+      "input_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+      "membership_sha256": "00f5d59a1c0dad82f6293b3da9652172de9a37b9588464f7c638780011b13f2a",
+      "failures": {}
+    }
+  }
+}

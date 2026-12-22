@@ -1,0 +1,475 @@
+{
+  "receiver": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "processor": "AMD EPYC 9V74 80-Core Processor",
+    "cpu_affinity": [
+      0
+    ]
+  },
+  "controls": {
+    "bit_boundaries": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+        "archive_sha256": "6293461f1cf8c488af12a65baeb7a071305167b0b48dd1a3b2cd58679af0a0a0",
+        "native_bytes": 16890,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16882,
+        "wire_bytes": 16894,
+        "normalized_bytes": 16898,
+        "native_word_count": 8445,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+        "archive_sha256": "4415c95e69a29ab8eb9a2424ce37aa1551ddc75a635147945e5da332ae40579d",
+        "native_bytes": 16890,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16882,
+        "wire_bytes": 16894,
+        "normalized_bytes": 16898,
+        "native_word_count": 8445,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "partial_tail": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 548,
+        "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+        "archive_sha256": "94302bd5e4ddde24f0de9ca617038145b259fb7ef8f49f5131b8008b8a38720d",
+        "native_bytes": 558,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 550,
+        "wire_bytes": 562,
+        "normalized_bytes": 566,
+        "native_word_count": 279,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 548,
+        "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+        "archive_sha256": "af5e82c812c4ec370b8e918faa1c48bbc8b625bfb1fc08aeeb546fbc69067104",
+        "native_bytes": 558,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 550,
+        "wire_bytes": 562,
+        "normalized_bytes": 566,
+        "native_word_count": 279,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "missing_sentinel": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+        "archive_sha256": "8897c50d6f3100f5ee3a8a93b849ad32fe427160d63efb6fa3783f0d528f4f9e",
+        "native_bytes": 63,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 55,
+        "wire_bytes": 67,
+        "normalized_bytes": 71,
+        "native_word_count": 31,
+        "extra_native_byte": true,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+        "archive_sha256": "ce06fb3a9d64439082ebc49446f21ad6594225fa9a47040b68d3f815cbba4495",
+        "native_bytes": 63,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 55,
+        "wire_bytes": 67,
+        "normalized_bytes": 71,
+        "native_word_count": 31,
+        "extra_native_byte": true,
+        "repetitions": 2
+      }
+    },
+    "negative_ramp": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 388,
+        "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+        "archive_sha256": "08692da1ac1ea98f3c7648b9cbc91cbcf2eff348d02788465c54445abbce3ff3",
+        "native_bytes": 56,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 48,
+        "wire_bytes": 60,
+        "normalized_bytes": 64,
+        "native_word_count": 28,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 388,
+        "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+        "archive_sha256": "bb3bd3e7079f866eda11fcd9810432b5f79fb6b491a510e1b232923cde25917c",
+        "native_bytes": 67,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 59,
+        "wire_bytes": 71,
+        "normalized_bytes": 75,
+        "native_word_count": 33,
+        "extra_native_byte": true,
+        "repetitions": 2
+      }
+    },
+    "zero_0": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 0,
+        "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "archive_sha256": "4ba57aee2c08e8131016d46861308ed0b2da7692d85ccb1206147a3bfa114ea3",
+        "native_bytes": 8,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 0,
+        "wire_bytes": 12,
+        "normalized_bytes": 16,
+        "native_word_count": 4,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 0,
+        "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "archive_sha256": "af0836f356bed87e91b521590bfbef3226914e74ddbd4371ceb5663bc573735f",
+        "native_bytes": 8,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 0,
+        "wire_bytes": 12,
+        "normalized_bytes": 16,
+        "native_word_count": 4,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_1": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 4,
+        "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "archive_sha256": "0b9e28593691bf9ad1ff3decefd68ad25656eb127a8e05fc62d1a6c1be334125",
+        "native_bytes": 12,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 4,
+        "wire_bytes": 16,
+        "normalized_bytes": 20,
+        "native_word_count": 6,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 4,
+        "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "archive_sha256": "ebe40841174ed2ffc6dae8b327b94a139d33a0cce3cd3138858f11dc89f55ab4",
+        "native_bytes": 12,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 4,
+        "wire_bytes": 16,
+        "normalized_bytes": 20,
+        "native_word_count": 6,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_15": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 60,
+        "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "archive_sha256": "3f6e518266a40e0c24954649c773377656182f61a034a43c015b66fbd0928817",
+        "native_bytes": 68,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 60,
+        "wire_bytes": 72,
+        "normalized_bytes": 76,
+        "native_word_count": 34,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 60,
+        "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "archive_sha256": "74fe09d53abf7d464679fe7389acff994548cbbba47fb928e97d13595bd4e703",
+        "native_bytes": 68,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 60,
+        "wire_bytes": 72,
+        "normalized_bytes": 76,
+        "native_word_count": 34,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_16": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 64,
+        "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+        "archive_sha256": "eb11c294032dda11b0b945e66ac8ddccc4f10f688948db749fc538428d336c11",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 64,
+        "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+        "archive_sha256": "1c3a3ea985d7ebfe25b4260b88d0a9323da8a6cc25831b61b098c221a991ed1f",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_17": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 68,
+        "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+        "archive_sha256": "0a4dbedf0e2e42822318a03e3d03fd7bf4373901272b70852021dd0798186d96",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 68,
+        "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+        "archive_sha256": "b5df96f9b087648a66a8dfe794067cc5c21d96a71aaa0228121fcf3950613c45",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_63": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 252,
+        "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+        "archive_sha256": "8f83e9bcaea51bef7426a2f36f3388f0eaa75342513374101b4508cdc039ff68",
+        "native_bytes": 260,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 252,
+        "wire_bytes": 264,
+        "normalized_bytes": 268,
+        "native_word_count": 130,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 252,
+        "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+        "archive_sha256": "dc0a0d540c44aa213a264acfb565e9398c3c5a948aa781fa74e3ae2f1c46b966",
+        "native_bytes": 260,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 252,
+        "wire_bytes": 264,
+        "normalized_bytes": 268,
+        "native_word_count": 130,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_64": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 256,
+        "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "archive_sha256": "ab6882c4cefef41c464ac98b12273e9f0b13724558aad01e496ca69b2eb51c4d",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 256,
+        "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "archive_sha256": "0ece79bc5893b0852e5d0326bcef6bf8af90a1e15fad6ae9240225a9e6e0e5bc",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_65": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 260,
+        "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+        "archive_sha256": "5d3b1388a518942a7e7420467367b2be518aa409c983404f921a07fdb0f2c001",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 260,
+        "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+        "archive_sha256": "acf5d28e4a07a0d24d8337d7c9054318b2b19b4760fb2f801103dc23c5227222",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_127": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 508,
+        "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+        "archive_sha256": "581e25aa9ca50df69c19245621e466d0c94ceb1005ffa0ea43a2baff0aa469f1",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 508,
+        "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+        "archive_sha256": "2c252b8f8497d5646d77764c254ca4639ae35fb46d58f883df4d852c9b62affa",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_128": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 512,
+        "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "archive_sha256": "56d1ba9ca91ee45526eac97cdaf15153026e8ea80896ae6be81091232facb45d",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 512,
+        "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "archive_sha256": "e9e2e224d840b233182d644f04c846a231af75c5d7a536ba3165614fc60df797",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    },
+    "zero_129": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+        "archive_sha256": "b8a3edd9f488bcf38fa596d82b9e62f7c67fc0d914d2b0b2d1c74646452e5382",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+        "archive_sha256": "28a9e427ce88d55bdc7575968017508d851d74925ed9ca58916305e857c92a33",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 2
+      }
+    }
+  },
+  "failures": [],
+  "build": {
+    "source": "https://github.com/dblalock/sprintz.git",
+    "commit": "a056cdb67d049669875ab5487359aca99ae873ea",
+    "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+    "flags": [
+      "-O3",
+      "-std=c++14",
+      "-march=haswell",
+      "-fno-strict-aliasing"
+    ],
+    "binary_sha256": "050c6243fa0438a23662a3b4e84392a46f0ff10f27b043d58b985eb73e9919a4"
+  },
+  "qualified": true
+}

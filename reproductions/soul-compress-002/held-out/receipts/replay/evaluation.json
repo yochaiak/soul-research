@@ -1,0 +1,3639 @@
+{
+  "reviewed_commit": "2220b8369812525e3ea730167571ba8f89b670ae",
+  "evaluator_commit": "db37f7d9b87d8e42fbd54563a688f3f702c5d9c6",
+  "protocol_sha256": "8c72ceae869faa69002a728669d98015275b768b80d97b4e3e391783413e0284",
+  "review_sha256": "cfecd5abfd90823b28d5c406ab69bc66fc156195e0cc738e800d5dc0faa696d7",
+  "custody_receipt_sha256": "42f3373ed1539ad6fd1f5ee10d23df5c6aaad88dfa93b180a186290d36daa7af",
+  "receiver": {
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "processor": "Intel(R) Xeon(R) 6975P-C",
+    "cpu_affinity": [
+      0
+    ],
+    "role": "replay"
+  },
+  "rust_binary_sha256": "7b73d9877294a2092bf07e5879adbdc7801ad63ff314f4524842c74206b28ef7",
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)\nbinary: rustc\ncommit-hash: 8bab26f4f68e0e26f0bb7960be334d5b520ea452\ncommit-date: 2026-07-14\nhost: x86_64-unknown-linux-gnu\nrelease: 1.97.1\nLLVM version: 22.1.6",
+  "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+  "qualification": {
+    "receiver": {
+      "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+      "processor": "Intel(R) Xeon(R) 6975P-C",
+      "cpu_affinity": [
+        0
+      ]
+    },
+    "controls": {
+      "bit_boundaries": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+          "archive_sha256": "6293461f1cf8c488af12a65baeb7a071305167b0b48dd1a3b2cd58679af0a0a0",
+          "native_bytes": 16890,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 16882,
+          "wire_bytes": 16894,
+          "normalized_bytes": 16898,
+          "native_word_count": 8445,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+          "archive_sha256": "4415c95e69a29ab8eb9a2424ce37aa1551ddc75a635147945e5da332ae40579d",
+          "native_bytes": 16890,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 16882,
+          "wire_bytes": 16894,
+          "normalized_bytes": 16898,
+          "native_word_count": 8445,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "partial_tail": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 548,
+          "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+          "archive_sha256": "94302bd5e4ddde24f0de9ca617038145b259fb7ef8f49f5131b8008b8a38720d",
+          "native_bytes": 558,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 550,
+          "wire_bytes": 562,
+          "normalized_bytes": 566,
+          "native_word_count": 279,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 548,
+          "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+          "archive_sha256": "af5e82c812c4ec370b8e918faa1c48bbc8b625bfb1fc08aeeb546fbc69067104",
+          "native_bytes": 558,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 550,
+          "wire_bytes": 562,
+          "normalized_bytes": 566,
+          "native_word_count": 279,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "missing_sentinel": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 516,
+          "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+          "archive_sha256": "8897c50d6f3100f5ee3a8a93b849ad32fe427160d63efb6fa3783f0d528f4f9e",
+          "native_bytes": 63,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 55,
+          "wire_bytes": 67,
+          "normalized_bytes": 71,
+          "native_word_count": 31,
+          "extra_native_byte": true,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 516,
+          "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+          "archive_sha256": "ce06fb3a9d64439082ebc49446f21ad6594225fa9a47040b68d3f815cbba4495",
+          "native_bytes": 63,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 55,
+          "wire_bytes": 67,
+          "normalized_bytes": 71,
+          "native_word_count": 31,
+          "extra_native_byte": true,
+          "repetitions": 2
+        }
+      },
+      "negative_ramp": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 388,
+          "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+          "archive_sha256": "08692da1ac1ea98f3c7648b9cbc91cbcf2eff348d02788465c54445abbce3ff3",
+          "native_bytes": 56,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 48,
+          "wire_bytes": 60,
+          "normalized_bytes": 64,
+          "native_word_count": 28,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 388,
+          "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+          "archive_sha256": "bb3bd3e7079f866eda11fcd9810432b5f79fb6b491a510e1b232923cde25917c",
+          "native_bytes": 67,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 59,
+          "wire_bytes": 71,
+          "normalized_bytes": 75,
+          "native_word_count": 33,
+          "extra_native_byte": true,
+          "repetitions": 2
+        }
+      },
+      "zero_0": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 0,
+          "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_sha256": "4ba57aee2c08e8131016d46861308ed0b2da7692d85ccb1206147a3bfa114ea3",
+          "native_bytes": 8,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 0,
+          "wire_bytes": 12,
+          "normalized_bytes": 16,
+          "native_word_count": 4,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 0,
+          "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_sha256": "af0836f356bed87e91b521590bfbef3226914e74ddbd4371ceb5663bc573735f",
+          "native_bytes": 8,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 0,
+          "wire_bytes": 12,
+          "normalized_bytes": 16,
+          "native_word_count": 4,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_1": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 4,
+          "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "archive_sha256": "0b9e28593691bf9ad1ff3decefd68ad25656eb127a8e05fc62d1a6c1be334125",
+          "native_bytes": 12,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 4,
+          "wire_bytes": 16,
+          "normalized_bytes": 20,
+          "native_word_count": 6,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 4,
+          "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "archive_sha256": "ebe40841174ed2ffc6dae8b327b94a139d33a0cce3cd3138858f11dc89f55ab4",
+          "native_bytes": 12,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 4,
+          "wire_bytes": 16,
+          "normalized_bytes": 20,
+          "native_word_count": 6,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_15": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 60,
+          "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+          "archive_sha256": "3f6e518266a40e0c24954649c773377656182f61a034a43c015b66fbd0928817",
+          "native_bytes": 68,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 60,
+          "wire_bytes": 72,
+          "normalized_bytes": 76,
+          "native_word_count": 34,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 60,
+          "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+          "archive_sha256": "74fe09d53abf7d464679fe7389acff994548cbbba47fb928e97d13595bd4e703",
+          "native_bytes": 68,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 60,
+          "wire_bytes": 72,
+          "normalized_bytes": 76,
+          "native_word_count": 34,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_16": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 64,
+          "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+          "archive_sha256": "eb11c294032dda11b0b945e66ac8ddccc4f10f688948db749fc538428d336c11",
+          "native_bytes": 72,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 64,
+          "wire_bytes": 76,
+          "normalized_bytes": 80,
+          "native_word_count": 36,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 64,
+          "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+          "archive_sha256": "1c3a3ea985d7ebfe25b4260b88d0a9323da8a6cc25831b61b098c221a991ed1f",
+          "native_bytes": 72,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 64,
+          "wire_bytes": 76,
+          "normalized_bytes": 80,
+          "native_word_count": 36,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_17": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 68,
+          "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+          "archive_sha256": "0a4dbedf0e2e42822318a03e3d03fd7bf4373901272b70852021dd0798186d96",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 68,
+          "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+          "archive_sha256": "b5df96f9b087648a66a8dfe794067cc5c21d96a71aaa0228121fcf3950613c45",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_63": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 252,
+          "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+          "archive_sha256": "8f83e9bcaea51bef7426a2f36f3388f0eaa75342513374101b4508cdc039ff68",
+          "native_bytes": 260,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 252,
+          "wire_bytes": 264,
+          "normalized_bytes": 268,
+          "native_word_count": 130,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 252,
+          "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+          "archive_sha256": "dc0a0d540c44aa213a264acfb565e9398c3c5a948aa781fa74e3ae2f1c46b966",
+          "native_bytes": 260,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 252,
+          "wire_bytes": 264,
+          "normalized_bytes": 268,
+          "native_word_count": 130,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_64": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 256,
+          "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+          "archive_sha256": "ab6882c4cefef41c464ac98b12273e9f0b13724558aad01e496ca69b2eb51c4d",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 256,
+          "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+          "archive_sha256": "0ece79bc5893b0852e5d0326bcef6bf8af90a1e15fad6ae9240225a9e6e0e5bc",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_65": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 260,
+          "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+          "archive_sha256": "5d3b1388a518942a7e7420467367b2be518aa409c983404f921a07fdb0f2c001",
+          "native_bytes": 48,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 40,
+          "wire_bytes": 52,
+          "normalized_bytes": 56,
+          "native_word_count": 24,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 260,
+          "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+          "archive_sha256": "acf5d28e4a07a0d24d8337d7c9054318b2b19b4760fb2f801103dc23c5227222",
+          "native_bytes": 48,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 40,
+          "wire_bytes": 52,
+          "normalized_bytes": 56,
+          "native_word_count": 24,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_127": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 508,
+          "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+          "archive_sha256": "581e25aa9ca50df69c19245621e466d0c94ceb1005ffa0ea43a2baff0aa469f1",
+          "native_bytes": 72,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 64,
+          "wire_bytes": 76,
+          "normalized_bytes": 80,
+          "native_word_count": 36,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 508,
+          "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+          "archive_sha256": "2c252b8f8497d5646d77764c254ca4639ae35fb46d58f883df4d852c9b62affa",
+          "native_bytes": 72,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 64,
+          "wire_bytes": 76,
+          "normalized_bytes": 80,
+          "native_word_count": 36,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_128": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 512,
+          "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+          "archive_sha256": "56d1ba9ca91ee45526eac97cdaf15153026e8ea80896ae6be81091232facb45d",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 512,
+          "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+          "archive_sha256": "e9e2e224d840b233182d644f04c846a231af75c5d7a536ba3165614fc60df797",
+          "native_bytes": 76,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 68,
+          "wire_bytes": 80,
+          "normalized_bytes": 84,
+          "native_word_count": 38,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      },
+      "zero_129": {
+        "delta": {
+          "exact": true,
+          "input_bytes": 516,
+          "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+          "archive_sha256": "b8a3edd9f488bcf38fa596d82b9e62f7c67fc0d914d2b0b2d1c74646452e5382",
+          "native_bytes": 48,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 40,
+          "wire_bytes": 52,
+          "normalized_bytes": 56,
+          "native_word_count": 24,
+          "extra_native_byte": false,
+          "repetitions": 2
+        },
+        "xff": {
+          "exact": true,
+          "input_bytes": 516,
+          "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+          "archive_sha256": "28a9e427ce88d55bdc7575968017508d851d74925ed9ca58916305e857c92a33",
+          "native_bytes": 48,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 40,
+          "wire_bytes": 52,
+          "normalized_bytes": 56,
+          "native_word_count": 24,
+          "extra_native_byte": false,
+          "repetitions": 2
+        }
+      }
+    },
+    "failures": [],
+    "build": {
+      "source": "https://github.com/dblalock/sprintz.git",
+      "commit": "a056cdb67d049669875ab5487359aca99ae873ea",
+      "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+      "flags": [
+        "-O3",
+        "-std=c++14",
+        "-march=haswell",
+        "-fno-strict-aliasing"
+      ],
+      "binary_sha256": "050c6243fa0438a23662a3b4e84392a46f0ff10f27b043d58b985eb73e9919a4"
+    },
+    "qualified": true
+  },
+  "panels": {
+    "2009-01-15": {
+      "status": "verified",
+      "source_bytes": 16384,
+      "source_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+      "attribution_parity": true,
+      "methods": {
+        "literal": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16588,
+          "normalized_bytes": 16588,
+          "native_sha256": "7fcd87631955af8cbc5447b53525387b0c1d971c8e1a437a01e9d926442ed0e3",
+          "normalized_sha256": "7fcd87631955af8cbc5447b53525387b0c1d971c8e1a437a01e9d926442ed0e3",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 48439296,
+          "timings": {
+            "encode": {
+              "median_ms": 1.189611,
+              "min_ms": 1.125245,
+              "max_ms": 1.244492,
+              "samples_ns": [
+                1228128,
+                1189611,
+                1131175,
+                1244492,
+                1125245
+              ]
+            },
+            "decode": {
+              "median_ms": 0.802923,
+              "min_ms": 0.787895,
+              "max_ms": 0.84281,
+              "samples_ns": [
+                842810,
+                805985,
+                787895,
+                802923,
+                792639
+              ]
+            },
+            "total": {
+              "median_ms": 1.995596,
+              "min_ms": 1.917884,
+              "max_ms": 2.070938,
+              "samples_ns": [
+                2070938,
+                1995596,
+                1919070,
+                2047415,
+                1917884
+              ]
+            }
+          },
+          "selected_modes": {
+            "0": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 0,
+            "literal_payload_bytes": 16384,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 0,
+          "independent_exact": true,
+          "proposal_sha256": "84a0d56b72362888c795a7928aac4106f56cfe4bfbe6b2656e1ae43f2408f5dc",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001543,
+            "min_ms": 0.001503,
+            "max_ms": 0.001566,
+            "samples_ns": [
+              1503,
+              1543,
+              1517,
+              1566,
+              1550
+            ]
+          },
+          "selection": {
+            "median_ms": 0.021836,
+            "min_ms": 0.021067,
+            "max_ms": 0.024114,
+            "samples_ns": [
+              21508,
+              21836,
+              21067,
+              22795,
+              24114
+            ]
+          }
+        },
+        "delta": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12244,
+          "normalized_bytes": 12244,
+          "native_sha256": "43e90aa3472b7d265e37ffc79ed534af37f79ddeb2d23c9f1351129b84963d7b",
+          "normalized_sha256": "43e90aa3472b7d265e37ffc79ed534af37f79ddeb2d23c9f1351129b84963d7b",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 48701440,
+          "timings": {
+            "encode": {
+              "median_ms": 1.518447,
+              "min_ms": 1.50414,
+              "max_ms": 1.609875,
+              "samples_ns": [
+                1567005,
+                1504140,
+                1517038,
+                1609875,
+                1518447
+              ]
+            },
+            "decode": {
+              "median_ms": 0.985668,
+              "min_ms": 0.958549,
+              "max_ms": 1.019701,
+              "samples_ns": [
+                988213,
+                1019701,
+                958549,
+                975099,
+                985668
+              ]
+            },
+            "total": {
+              "median_ms": 2.523841,
+              "min_ms": 2.475587,
+              "max_ms": 2.584974,
+              "samples_ns": [
+                2555218,
+                2523841,
+                2475587,
+                2584974,
+                2504115
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 12040,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 64,
+          "independent_exact": true,
+          "proposal_sha256": "9a01ca7ef5024a2a11c8a8698a7e6e7e1d1a50c41dfa1d4c2101f797a3d10fd1",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001511,
+            "min_ms": 0.001481,
+            "max_ms": 0.001594,
+            "samples_ns": [
+              1513,
+              1511,
+              1506,
+              1594,
+              1481
+            ]
+          },
+          "selection": {
+            "median_ms": 0.362437,
+            "min_ms": 0.354415,
+            "max_ms": 0.521407,
+            "samples_ns": [
+              359357,
+              483408,
+              362437,
+              521407,
+              354415
+            ]
+          }
+        },
+        "delta2": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12241,
+          "normalized_bytes": 12241,
+          "native_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "normalized_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 50200576,
+          "timings": {
+            "encode": {
+              "median_ms": 1.943547,
+              "min_ms": 1.898566,
+              "max_ms": 1.958435,
+              "samples_ns": [
+                1948692,
+                1942429,
+                1958435,
+                1898566,
+                1943547
+              ]
+            },
+            "decode": {
+              "median_ms": 1.010347,
+              "min_ms": 0.989976,
+              "max_ms": 1.036551,
+              "samples_ns": [
+                1036551,
+                989976,
+                1011244,
+                990588,
+                1010347
+              ]
+            },
+            "total": {
+              "median_ms": 2.953894,
+              "min_ms": 2.889154,
+              "max_ms": 2.985243,
+              "samples_ns": [
+                2985243,
+                2932405,
+                2969679,
+                2889154,
+                2953894
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 62,
+            "2": 2
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 12037,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "bbda214fda92637c6e464013602065e036d9ef7cf8b83ad53ad4da67776a00ff",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001546,
+            "min_ms": 0.00153,
+            "max_ms": 0.001576,
+            "samples_ns": [
+              1546,
+              1537,
+              1554,
+              1530,
+              1576
+            ]
+          },
+          "selection": {
+            "median_ms": 0.722787,
+            "min_ms": 0.711223,
+            "max_ms": 0.816583,
+            "samples_ns": [
+              716925,
+              740584,
+              711223,
+              722787,
+              816583
+            ]
+          }
+        },
+        "engine": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12241,
+          "normalized_bytes": 12241,
+          "native_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "normalized_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52035584,
+          "timings": {
+            "encode": {
+              "median_ms": 2.608909,
+              "min_ms": 2.484112,
+              "max_ms": 2.89289,
+              "samples_ns": [
+                2491921,
+                2484112,
+                2892890,
+                2608909,
+                2657901
+              ]
+            },
+            "decode": {
+              "median_ms": 1.005948,
+              "min_ms": 1.001179,
+              "max_ms": 1.041657,
+              "samples_ns": [
+                1004979,
+                1024016,
+                1041657,
+                1001179,
+                1005948
+              ]
+            },
+            "total": {
+              "median_ms": 3.610088,
+              "min_ms": 3.4969,
+              "max_ms": 3.934547,
+              "samples_ns": [
+                3496900,
+                3508128,
+                3934547,
+                3610088,
+                3663849
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 62,
+            "2": 2
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 12037,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "e0aeffe9ebd01eae0ff881c3faca5c83303caf9e9d91a4dc0ae999b3d323ae93",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.206649,
+            "min_ms": 0.204318,
+            "max_ms": 0.235774,
+            "samples_ns": [
+              204959,
+              206649,
+              204318,
+              235774,
+              216394
+            ]
+          },
+          "selection": {
+            "median_ms": 0.722555,
+            "min_ms": 0.721262,
+            "max_ms": 0.746316,
+            "samples_ns": [
+              721262,
+              722555,
+              721286,
+              746316,
+              733141
+            ]
+          }
+        },
+        "conventional": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12241,
+          "normalized_bytes": 12241,
+          "native_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "normalized_sha256": "94a6911be8d50d04199427e4009f10b16993c617c755222653ec3b5aebd51c03",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52035584,
+          "timings": {
+            "encode": {
+              "median_ms": 2.335111,
+              "min_ms": 2.272928,
+              "max_ms": 2.3646,
+              "samples_ns": [
+                2364600,
+                2274431,
+                2335111,
+                2272928,
+                2339618
+              ]
+            },
+            "decode": {
+              "median_ms": 0.985769,
+              "min_ms": 0.976832,
+              "max_ms": 1.009975,
+              "samples_ns": [
+                980626,
+                995373,
+                1009975,
+                985769,
+                976832
+              ]
+            },
+            "total": {
+              "median_ms": 3.31645,
+              "min_ms": 3.258697,
+              "max_ms": 3.345226,
+              "samples_ns": [
+                3345226,
+                3269804,
+                3345086,
+                3258697,
+                3316450
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 62,
+            "2": 2
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 12037,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "e0aeffe9ebd01eae0ff881c3faca5c83303caf9e9d91a4dc0ae999b3d323ae93",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.027051,
+            "min_ms": 0.025643,
+            "max_ms": 0.045144,
+            "samples_ns": [
+              28242,
+              27051,
+              26166,
+              45144,
+              25643
+            ]
+          },
+          "selection": {
+            "median_ms": 0.710788,
+            "min_ms": 0.692619,
+            "max_ms": 0.724397,
+            "samples_ns": [
+              716330,
+              706436,
+              724397,
+              692619,
+              710788
+            ]
+          }
+        },
+        "raw": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16384,
+          "normalized_bytes": 16388,
+          "native_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "normalized_sha256": "9b01429c946d33b4e283cb8fcb4c88faa9e95452d44a5f3c3b8d676d381bd48d",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 26017792,
+          "timings": {
+            "encode": {
+              "median_ms": 0.004377,
+              "min_ms": 0.004137,
+              "max_ms": 0.005778,
+              "samples_ns": [
+                5778,
+                4827,
+                4377,
+                4179,
+                4137
+              ]
+            },
+            "decode": {
+              "median_ms": 0.003943,
+              "min_ms": 0.003921,
+              "max_ms": 0.004521,
+              "samples_ns": [
+                4521,
+                4084,
+                3935,
+                3943,
+                3921
+              ]
+            },
+            "total": {
+              "median_ms": 0.008312,
+              "min_ms": 0.008058,
+              "max_ms": 0.010299,
+              "samples_ns": [
+                10299,
+                8911,
+                8312,
+                8122,
+                8058
+              ]
+            }
+          }
+        },
+        "zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 8474,
+          "normalized_bytes": 8474,
+          "native_sha256": "d50a870b8ada865f850d50ea24b28ec778fdd41c95e73411955657b7bfa94cb0",
+          "normalized_sha256": "d50a870b8ada865f850d50ea24b28ec778fdd41c95e73411955657b7bfa94cb0",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52035584,
+          "timings": {
+            "encode": {
+              "median_ms": 1.915291,
+              "min_ms": 1.398925,
+              "max_ms": 1.953783,
+              "samples_ns": [
+                1841764,
+                1918758,
+                1953783,
+                1915291,
+                1398925
+              ]
+            },
+            "decode": {
+              "median_ms": 1.307553,
+              "min_ms": 0.961164,
+              "max_ms": 1.339448,
+              "samples_ns": [
+                1306649,
+                1307553,
+                1327354,
+                1339448,
+                961164
+              ]
+            },
+            "total": {
+              "median_ms": 3.226311,
+              "min_ms": 2.360089,
+              "max_ms": 3.281137,
+              "samples_ns": [
+                3148413,
+                3226311,
+                3281137,
+                3254739,
+                2360089
+              ]
+            }
+          }
+        },
+        "delta_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7294,
+          "normalized_bytes": 7298,
+          "native_sha256": "edf7c846c5ca750eaabe4521dc579508e73c3aaaedc84b12f9a14eaf90d92a9d",
+          "normalized_sha256": "48ef64aec3f7e286991f96bbaea5863d2338a3accf3e0f432fd88490bdf13613",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52035584,
+          "timings": {
+            "encode": {
+              "median_ms": 2.017659,
+              "min_ms": 1.997397,
+              "max_ms": 2.128648,
+              "samples_ns": [
+                2017659,
+                2047664,
+                2014081,
+                1997397,
+                2128648
+              ]
+            },
+            "decode": {
+              "median_ms": 1.5731,
+              "min_ms": 1.533257,
+              "max_ms": 1.635955,
+              "samples_ns": [
+                1568161,
+                1599676,
+                1573100,
+                1533257,
+                1635955
+              ]
+            },
+            "total": {
+              "median_ms": 3.587181,
+              "min_ms": 3.530654,
+              "max_ms": 3.764603,
+              "samples_ns": [
+                3585820,
+                3647340,
+                3587181,
+                3530654,
+                3764603
+              ]
+            }
+          }
+        },
+        "delta2_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7588,
+          "normalized_bytes": 7592,
+          "native_sha256": "90cb0e70547cd0337f4ec7ff57cf08fd46614f0fce6579a4e42a1f5796c7300d",
+          "normalized_sha256": "1720133473487a02f2f83e804cbd53165b623afbbbbe2ec6764834cb3f1c5ee8",
+          "restored_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52035584,
+          "timings": {
+            "encode": {
+              "median_ms": 2.105984,
+              "min_ms": 2.066403,
+              "max_ms": 2.108449,
+              "samples_ns": [
+                2104839,
+                2107276,
+                2066403,
+                2105984,
+                2108449
+              ]
+            },
+            "decode": {
+              "median_ms": 1.695263,
+              "min_ms": 1.670387,
+              "max_ms": 1.75084,
+              "samples_ns": [
+                1671116,
+                1670387,
+                1725885,
+                1750840,
+                1695263
+              ]
+            },
+            "total": {
+              "median_ms": 3.792288,
+              "min_ms": 3.775955,
+              "max_ms": 3.856824,
+              "samples_ns": [
+                3775955,
+                3777663,
+                3792288,
+                3856824,
+                3803712
+              ]
+            }
+          }
+        },
+        "sprintz_delta": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "archive_sha256": "0f5b89109bdfec809e276a896a7867a33006bc25ba8009ab394c7eab456c5433",
+          "native_bytes": 6480,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6468,
+          "wire_bytes": 6480,
+          "normalized_bytes": 6484,
+          "native_word_count": 3238,
+          "extra_native_byte": false,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3276060,
+              "decode_and_exactness_ns": 3203050,
+              "total_ns": 6479110
+            },
+            {
+              "encode_ns": 3215588,
+              "decode_and_exactness_ns": 3146811,
+              "total_ns": 6362399
+            },
+            {
+              "encode_ns": 3199203,
+              "decode_and_exactness_ns": 3088304,
+              "total_ns": 6287507
+            },
+            {
+              "encode_ns": 3177034,
+              "decode_and_exactness_ns": 3083493,
+              "total_ns": 6260527
+            },
+            {
+              "encode_ns": 3130985,
+              "decode_and_exactness_ns": 3077475,
+              "total_ns": 6208460
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3130985,
+              "median_ns": 3199203,
+              "max_ns": 3276060
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3077475,
+              "median_ns": 3088304,
+              "max_ns": 3203050
+            },
+            "total_ns": {
+              "min_ns": 6208460,
+              "median_ns": 6287507,
+              "max_ns": 6479110
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6476,
+          "normalized_sha256": "0f5b89109bdfec809e276a896a7867a33006bc25ba8009ab394c7eab456c5433"
+        },
+        "sprintz_xff": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "4f37955be6a844c34c645722c15d7f553a031c056f65bb3510dde578e069349f",
+          "archive_sha256": "9a6cf6ecc855d023e330a53624613d742d649cd4a7333cc2d8ede7f265021004",
+          "native_bytes": 6480,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6468,
+          "wire_bytes": 6480,
+          "normalized_bytes": 6484,
+          "native_word_count": 3238,
+          "extra_native_byte": false,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3813255,
+              "decode_and_exactness_ns": 3956125,
+              "total_ns": 7769380
+            },
+            {
+              "encode_ns": 3883895,
+              "decode_and_exactness_ns": 3138542,
+              "total_ns": 7022437
+            },
+            {
+              "encode_ns": 3127936,
+              "decode_and_exactness_ns": 3063641,
+              "total_ns": 6191577
+            },
+            {
+              "encode_ns": 3188226,
+              "decode_and_exactness_ns": 3071809,
+              "total_ns": 6260035
+            },
+            {
+              "encode_ns": 3117472,
+              "decode_and_exactness_ns": 4625318,
+              "total_ns": 7742790
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3117472,
+              "median_ns": 3188226,
+              "max_ns": 3883895
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3063641,
+              "median_ns": 3138542,
+              "max_ns": 4625318
+            },
+            "total_ns": {
+              "min_ns": 6191577,
+              "median_ns": 7022437,
+              "max_ns": 7769380
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6476,
+          "normalized_sha256": "9a6cf6ecc855d023e330a53624613d742d649cd4a7333cc2d8ede7f265021004"
+        }
+      }
+    },
+    "2009-04-15": {
+      "status": "verified",
+      "source_bytes": 16384,
+      "source_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+      "attribution_parity": true,
+      "methods": {
+        "literal": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16588,
+          "normalized_bytes": 16588,
+          "native_sha256": "58b95b99a77c209a474b53c852e595ef312255c70f8e8d8fbc11834f66681b80",
+          "normalized_sha256": "58b95b99a77c209a474b53c852e595ef312255c70f8e8d8fbc11834f66681b80",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52297728,
+          "timings": {
+            "encode": {
+              "median_ms": 1.181716,
+              "min_ms": 1.128502,
+              "max_ms": 1.193124,
+              "samples_ns": [
+                1181716,
+                1128650,
+                1184152,
+                1193124,
+                1128502
+              ]
+            },
+            "decode": {
+              "median_ms": 0.801819,
+              "min_ms": 0.786337,
+              "max_ms": 0.815494,
+              "samples_ns": [
+                807221,
+                801819,
+                786337,
+                815494,
+                791932
+              ]
+            },
+            "total": {
+              "median_ms": 1.970489,
+              "min_ms": 1.920434,
+              "max_ms": 2.008618,
+              "samples_ns": [
+                1988937,
+                1930469,
+                1970489,
+                2008618,
+                1920434
+              ]
+            }
+          },
+          "selected_modes": {
+            "0": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 0,
+            "literal_payload_bytes": 16384,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 0,
+          "independent_exact": true,
+          "proposal_sha256": "84a0d56b72362888c795a7928aac4106f56cfe4bfbe6b2656e1ae43f2408f5dc",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001537,
+            "min_ms": 0.001505,
+            "max_ms": 0.001548,
+            "samples_ns": [
+              1547,
+              1511,
+              1537,
+              1505,
+              1548
+            ]
+          },
+          "selection": {
+            "median_ms": 0.021501,
+            "min_ms": 0.020799,
+            "max_ms": 0.021852,
+            "samples_ns": [
+              21695,
+              21329,
+              21852,
+              20799,
+              21501
+            ]
+          }
+        },
+        "delta": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11954,
+          "normalized_bytes": 11954,
+          "native_sha256": "72654bc1e47533c7184e53ed73985a45f52e627d326dcd3ee7968a7808621b95",
+          "normalized_sha256": "72654bc1e47533c7184e53ed73985a45f52e627d326dcd3ee7968a7808621b95",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52297728,
+          "timings": {
+            "encode": {
+              "median_ms": 1.578805,
+              "min_ms": 1.519606,
+              "max_ms": 1.586182,
+              "samples_ns": [
+                1578805,
+                1535272,
+                1519606,
+                1585246,
+                1586182
+              ]
+            },
+            "decode": {
+              "median_ms": 0.987898,
+              "min_ms": 0.950542,
+              "max_ms": 0.999779,
+              "samples_ns": [
+                950542,
+                987898,
+                999779,
+                995079,
+                979008
+              ]
+            },
+            "total": {
+              "median_ms": 2.529347,
+              "min_ms": 2.519385,
+              "max_ms": 2.580325,
+              "samples_ns": [
+                2529347,
+                2523170,
+                2519385,
+                2580325,
+                2565190
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11750,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 64,
+          "independent_exact": true,
+          "proposal_sha256": "5b8d24c45a8c9bc27ccd91e36eb9b07943ea46053b59b541d4bbfcd92e4077b8",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.00155,
+            "min_ms": 0.001495,
+            "max_ms": 0.001578,
+            "samples_ns": [
+              1553,
+              1495,
+              1578,
+              1537,
+              1550
+            ]
+          },
+          "selection": {
+            "median_ms": 0.374492,
+            "min_ms": 0.365008,
+            "max_ms": 0.413093,
+            "samples_ns": [
+              413093,
+              366010,
+              395353,
+              365008,
+              374492
+            ]
+          }
+        },
+        "delta2": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11942,
+          "normalized_bytes": 11942,
+          "native_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "normalized_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52297728,
+          "timings": {
+            "encode": {
+              "median_ms": 1.940865,
+              "min_ms": 1.918525,
+              "max_ms": 1.964294,
+              "samples_ns": [
+                1964294,
+                1918525,
+                1940865,
+                1954286,
+                1928066
+              ]
+            },
+            "decode": {
+              "median_ms": 0.974574,
+              "min_ms": 0.972902,
+              "max_ms": 1.069185,
+              "samples_ns": [
+                974574,
+                999579,
+                973143,
+                972902,
+                1069185
+              ]
+            },
+            "total": {
+              "median_ms": 2.927188,
+              "min_ms": 2.914008,
+              "max_ms": 2.997251,
+              "samples_ns": [
+                2938868,
+                2918104,
+                2914008,
+                2927188,
+                2997251
+              ]
+            }
+          },
+          "selected_modes": {
+            "2": 6,
+            "1": 58
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11738,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "bf7922b9acf7c3fa9d80f7028012d6b4e5024f59f405c91ad02e40af4db042db",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001513,
+            "min_ms": 0.001487,
+            "max_ms": 0.001551,
+            "samples_ns": [
+              1508,
+              1513,
+              1487,
+              1551,
+              1532
+            ]
+          },
+          "selection": {
+            "median_ms": 0.698659,
+            "min_ms": 0.689295,
+            "max_ms": 0.72707,
+            "samples_ns": [
+              698659,
+              689295,
+              691017,
+              727070,
+              707426
+            ]
+          }
+        },
+        "engine": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11942,
+          "normalized_bytes": 11942,
+          "native_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "normalized_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52297728,
+          "timings": {
+            "encode": {
+              "median_ms": 2.5628,
+              "min_ms": 2.541914,
+              "max_ms": 2.619994,
+              "samples_ns": [
+                2541914,
+                2562800,
+                2600022,
+                2542550,
+                2619994
+              ]
+            },
+            "decode": {
+              "median_ms": 0.996089,
+              "min_ms": 0.978237,
+              "max_ms": 1.026842,
+              "samples_ns": [
+                996089,
+                1016692,
+                1026842,
+                978237,
+                993654
+              ]
+            },
+            "total": {
+              "median_ms": 3.579492,
+              "min_ms": 3.520787,
+              "max_ms": 3.626864,
+              "samples_ns": [
+                3538003,
+                3579492,
+                3626864,
+                3520787,
+                3613648
+              ]
+            }
+          },
+          "selected_modes": {
+            "2": 6,
+            "1": 58
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11738,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "c3f7a1e3954b226f04d21883d8ef916eb9c5bfa0719e490c0f41c73b0193d076",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.204986,
+            "min_ms": 0.203211,
+            "max_ms": 0.242882,
+            "samples_ns": [
+              204986,
+              242882,
+              204896,
+              206357,
+              203211
+            ]
+          },
+          "selection": {
+            "median_ms": 0.727604,
+            "min_ms": 0.716582,
+            "max_ms": 0.745485,
+            "samples_ns": [
+              726401,
+              716582,
+              745485,
+              730701,
+              727604
+            ]
+          }
+        },
+        "conventional": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11942,
+          "normalized_bytes": 11942,
+          "native_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "normalized_sha256": "080e16fef0b6912670b1587ee205a275a70e651bc05b5d388fa81a960e83ab76",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.341218,
+              "min_ms": 2.305894,
+              "max_ms": 2.441936,
+              "samples_ns": [
+                2351170,
+                2330273,
+                2341218,
+                2305894,
+                2441936
+              ]
+            },
+            "decode": {
+              "median_ms": 0.990294,
+              "min_ms": 0.977324,
+              "max_ms": 1.00286,
+              "samples_ns": [
+                985113,
+                993064,
+                1002860,
+                977324,
+                990294
+              ]
+            },
+            "total": {
+              "median_ms": 3.336283,
+              "min_ms": 3.283218,
+              "max_ms": 3.43223,
+              "samples_ns": [
+                3336283,
+                3323337,
+                3344078,
+                3283218,
+                3432230
+              ]
+            }
+          },
+          "selected_modes": {
+            "2": 6,
+            "1": 58
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11738,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "c3f7a1e3954b226f04d21883d8ef916eb9c5bfa0719e490c0f41c73b0193d076",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.024147,
+            "min_ms": 0.023504,
+            "max_ms": 0.024995,
+            "samples_ns": [
+              24995,
+              24383,
+              24147,
+              23971,
+              23504
+            ]
+          },
+          "selection": {
+            "median_ms": 0.711434,
+            "min_ms": 0.695105,
+            "max_ms": 0.831989,
+            "samples_ns": [
+              695105,
+              752835,
+              831989,
+              697521,
+              711434
+            ]
+          }
+        },
+        "raw": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16384,
+          "normalized_bytes": 16388,
+          "native_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "normalized_sha256": "778c1b35591ab6e20b5cfdde01542da77dcea3ba7f1f946bf80a7107b3d4998c",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 26279936,
+          "timings": {
+            "encode": {
+              "median_ms": 0.004129,
+              "min_ms": 0.003962,
+              "max_ms": 0.004748,
+              "samples_ns": [
+                4748,
+                4643,
+                3962,
+                4085,
+                4129
+              ]
+            },
+            "decode": {
+              "median_ms": 0.003674,
+              "min_ms": 0.003644,
+              "max_ms": 0.003883,
+              "samples_ns": [
+                3883,
+                3663,
+                3644,
+                3674,
+                3861
+              ]
+            },
+            "total": {
+              "median_ms": 0.00799,
+              "min_ms": 0.007606,
+              "max_ms": 0.008631,
+              "samples_ns": [
+                8631,
+                8306,
+                7606,
+                7759,
+                7990
+              ]
+            }
+          }
+        },
+        "zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7892,
+          "normalized_bytes": 7892,
+          "native_sha256": "f948cce9ea0e19bdd8bbd6e0176096f632b68e5859961e76fce6c23a35c53110",
+          "normalized_sha256": "f948cce9ea0e19bdd8bbd6e0176096f632b68e5859961e76fce6c23a35c53110",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.356677,
+              "min_ms": 1.333648,
+              "max_ms": 1.430809,
+              "samples_ns": [
+                1430809,
+                1374111,
+                1353015,
+                1356677,
+                1333648
+              ]
+            },
+            "decode": {
+              "median_ms": 0.971991,
+              "min_ms": 0.928839,
+              "max_ms": 1.026567,
+              "samples_ns": [
+                1008915,
+                971991,
+                1026567,
+                943674,
+                928839
+              ]
+            },
+            "total": {
+              "median_ms": 2.346102,
+              "min_ms": 2.262487,
+              "max_ms": 2.439724,
+              "samples_ns": [
+                2439724,
+                2346102,
+                2379582,
+                2300351,
+                2262487
+              ]
+            }
+          }
+        },
+        "delta_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 6902,
+          "normalized_bytes": 6906,
+          "native_sha256": "40d86a7b02022ece9dd39f718d2051487b8cf7a2d3ece4d24b9a585c5131f235",
+          "normalized_sha256": "e1edf5279011ad8dfd6404a02bacd5f81ff6123c5802f6985a7a15ce382fb54e",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.016467,
+              "min_ms": 1.979533,
+              "max_ms": 2.041266,
+              "samples_ns": [
+                2041266,
+                1979533,
+                2020355,
+                2016467,
+                1989509
+              ]
+            },
+            "decode": {
+              "median_ms": 1.58477,
+              "min_ms": 1.514835,
+              "max_ms": 1.632623,
+              "samples_ns": [
+                1584770,
+                1632623,
+                1514835,
+                1578271,
+                1625427
+              ]
+            },
+            "total": {
+              "median_ms": 3.612156,
+              "min_ms": 3.53519,
+              "max_ms": 3.626036,
+              "samples_ns": [
+                3626036,
+                3612156,
+                3535190,
+                3594738,
+                3614936
+              ]
+            }
+          }
+        },
+        "delta2_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7190,
+          "normalized_bytes": 7194,
+          "native_sha256": "649dcb1d130b5392dc6f0441dd4f00e444e7ef6666b869baad734eda306c0582",
+          "normalized_sha256": "954e1779cafe61b7380170b4e22bff6d524df23403d3a9031bbff2c77c91609a",
+          "restored_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.123549,
+              "min_ms": 2.06066,
+              "max_ms": 2.152867,
+              "samples_ns": [
+                2060660,
+                2123549,
+                2152867,
+                2141013,
+                2086913
+              ]
+            },
+            "decode": {
+              "median_ms": 1.721306,
+              "min_ms": 1.676869,
+              "max_ms": 1.747959,
+              "samples_ns": [
+                1735077,
+                1747959,
+                1721306,
+                1715499,
+                1676869
+              ]
+            },
+            "total": {
+              "median_ms": 3.856512,
+              "min_ms": 3.763782,
+              "max_ms": 3.874173,
+              "samples_ns": [
+                3795737,
+                3871508,
+                3874173,
+                3856512,
+                3763782
+              ]
+            }
+          }
+        },
+        "sprintz_delta": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "archive_sha256": "b0f931d2c09c372b8329f902150444b2daf88812e78f11cd68e41c59eeb45943",
+          "native_bytes": 6203,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6191,
+          "wire_bytes": 6203,
+          "normalized_bytes": 6207,
+          "native_word_count": 3099,
+          "extra_native_byte": true,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3285748,
+              "decode_and_exactness_ns": 3141002,
+              "total_ns": 6426750
+            },
+            {
+              "encode_ns": 3138480,
+              "decode_and_exactness_ns": 3115530,
+              "total_ns": 6254010
+            },
+            {
+              "encode_ns": 3160269,
+              "decode_and_exactness_ns": 3080129,
+              "total_ns": 6240398
+            },
+            {
+              "encode_ns": 3133258,
+              "decode_and_exactness_ns": 3074764,
+              "total_ns": 6208022
+            },
+            {
+              "encode_ns": 3115536,
+              "decode_and_exactness_ns": 3106645,
+              "total_ns": 6222181
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3115536,
+              "median_ns": 3138480,
+              "max_ns": 3285748
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3074764,
+              "median_ns": 3106645,
+              "max_ns": 3141002
+            },
+            "total_ns": {
+              "min_ns": 6208022,
+              "median_ns": 6240398,
+              "max_ns": 6426750
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6199,
+          "normalized_sha256": "b0f931d2c09c372b8329f902150444b2daf88812e78f11cd68e41c59eeb45943"
+        },
+        "sprintz_xff": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "af4f6de7339852e71eb2ab030fdfa2855d192940b0bee70484a361a465531e8c",
+          "archive_sha256": "5d83ae37ed7baf4ba00c76bfd2ac33ac0fdc251c7d0e0620652ff1a9b485cd0c",
+          "native_bytes": 6203,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6191,
+          "wire_bytes": 6203,
+          "normalized_bytes": 6207,
+          "native_word_count": 3099,
+          "extra_native_byte": true,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3115935,
+              "decode_and_exactness_ns": 3052265,
+              "total_ns": 6168200
+            },
+            {
+              "encode_ns": 3136402,
+              "decode_and_exactness_ns": 3079111,
+              "total_ns": 6215513
+            },
+            {
+              "encode_ns": 3118443,
+              "decode_and_exactness_ns": 3054750,
+              "total_ns": 6173193
+            },
+            {
+              "encode_ns": 3096614,
+              "decode_and_exactness_ns": 3088558,
+              "total_ns": 6185172
+            },
+            {
+              "encode_ns": 3132494,
+              "decode_and_exactness_ns": 3102472,
+              "total_ns": 6234966
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3096614,
+              "median_ns": 3118443,
+              "max_ns": 3136402
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3052265,
+              "median_ns": 3079111,
+              "max_ns": 3102472
+            },
+            "total_ns": {
+              "min_ns": 6168200,
+              "median_ns": 6185172,
+              "max_ns": 6234966
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6199,
+          "normalized_sha256": "5d83ae37ed7baf4ba00c76bfd2ac33ac0fdc251c7d0e0620652ff1a9b485cd0c"
+        }
+      }
+    },
+    "2009-07-15": {
+      "status": "verified",
+      "source_bytes": 16384,
+      "source_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+      "attribution_parity": true,
+      "methods": {
+        "literal": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16588,
+          "normalized_bytes": 16588,
+          "native_sha256": "53d124ed38907b27657c7b25c839d8f1f31d8b1cb887d7a7d0ed9b1e13ec1c9d",
+          "normalized_sha256": "53d124ed38907b27657c7b25c839d8f1f31d8b1cb887d7a7d0ed9b1e13ec1c9d",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.130684,
+              "min_ms": 1.104213,
+              "max_ms": 1.222181,
+              "samples_ns": [
+                1184089,
+                1104213,
+                1130684,
+                1222181,
+                1109532
+              ]
+            },
+            "decode": {
+              "median_ms": 0.796711,
+              "min_ms": 0.792271,
+              "max_ms": 0.80731,
+              "samples_ns": [
+                807310,
+                794720,
+                800969,
+                796711,
+                792271
+              ]
+            },
+            "total": {
+              "median_ms": 1.931653,
+              "min_ms": 1.898933,
+              "max_ms": 2.018892,
+              "samples_ns": [
+                1991399,
+                1898933,
+                1931653,
+                2018892,
+                1901803
+              ]
+            }
+          },
+          "selected_modes": {
+            "0": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 0,
+            "literal_payload_bytes": 16384,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 0,
+          "independent_exact": true,
+          "proposal_sha256": "84a0d56b72362888c795a7928aac4106f56cfe4bfbe6b2656e1ae43f2408f5dc",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001514,
+            "min_ms": 0.001486,
+            "max_ms": 0.001629,
+            "samples_ns": [
+              1629,
+              1511,
+              1514,
+              1545,
+              1486
+            ]
+          },
+          "selection": {
+            "median_ms": 0.020959,
+            "min_ms": 0.020566,
+            "max_ms": 0.023001,
+            "samples_ns": [
+              20938,
+              21038,
+              20566,
+              23001,
+              20959
+            ]
+          }
+        },
+        "delta": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11833,
+          "normalized_bytes": 11833,
+          "native_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "normalized_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.546199,
+              "min_ms": 1.500588,
+              "max_ms": 1.59406,
+              "samples_ns": [
+                1561850,
+                1500588,
+                1521139,
+                1594060,
+                1546199
+              ]
+            },
+            "decode": {
+              "median_ms": 0.975093,
+              "min_ms": 0.967428,
+              "max_ms": 1.014482,
+              "samples_ns": [
+                967428,
+                1014482,
+                975093,
+                971133,
+                986719
+              ]
+            },
+            "total": {
+              "median_ms": 2.529278,
+              "min_ms": 2.496232,
+              "max_ms": 2.565193,
+              "samples_ns": [
+                2529278,
+                2515070,
+                2496232,
+                2565193,
+                2532918
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11629,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 64,
+          "independent_exact": true,
+          "proposal_sha256": "74df14017f17bc4cd884bbc60042d10549d2ba22af46bf96cb694a47dd2e0b00",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001521,
+            "min_ms": 0.001507,
+            "max_ms": 0.001528,
+            "samples_ns": [
+              1516,
+              1523,
+              1521,
+              1507,
+              1528
+            ]
+          },
+          "selection": {
+            "median_ms": 0.367892,
+            "min_ms": 0.363623,
+            "max_ms": 0.370738,
+            "samples_ns": [
+              370738,
+              367892,
+              363623,
+              367996,
+              367487
+            ]
+          }
+        },
+        "delta2": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11833,
+          "normalized_bytes": 11833,
+          "native_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "normalized_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.930979,
+              "min_ms": 1.90397,
+              "max_ms": 1.999285,
+              "samples_ns": [
+                1981411,
+                1903970,
+                1999285,
+                1930979,
+                1910092
+              ]
+            },
+            "decode": {
+              "median_ms": 0.976264,
+              "min_ms": 0.968112,
+              "max_ms": 1.020514,
+              "samples_ns": [
+                996512,
+                976264,
+                968112,
+                974964,
+                1020514
+              ]
+            },
+            "total": {
+              "median_ms": 2.930606,
+              "min_ms": 2.880234,
+              "max_ms": 2.977923,
+              "samples_ns": [
+                2977923,
+                2880234,
+                2967397,
+                2905943,
+                2930606
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11629,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "8b7bd5f75927d07e55cddc134cf10619cd5b44b4090521c510592893b2f288b8",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001514,
+            "min_ms": 0.001504,
+            "max_ms": 0.001547,
+            "samples_ns": [
+              1547,
+              1514,
+              1509,
+              1522,
+              1504
+            ]
+          },
+          "selection": {
+            "median_ms": 0.711403,
+            "min_ms": 0.6861,
+            "max_ms": 0.823483,
+            "samples_ns": [
+              823483,
+              735583,
+              711403,
+              686100,
+              705898
+            ]
+          }
+        },
+        "engine": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11833,
+          "normalized_bytes": 11833,
+          "native_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "normalized_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.629932,
+              "min_ms": 2.502725,
+              "max_ms": 3.182243,
+              "samples_ns": [
+                2672891,
+                2502725,
+                2629932,
+                2579119,
+                3182243
+              ]
+            },
+            "decode": {
+              "median_ms": 1.025439,
+              "min_ms": 1.00266,
+              "max_ms": 1.035208,
+              "samples_ns": [
+                1026236,
+                1025439,
+                1017832,
+                1002660,
+                1035208
+              ]
+            },
+            "total": {
+              "median_ms": 3.647764,
+              "min_ms": 3.528164,
+              "max_ms": 4.217451,
+              "samples_ns": [
+                3699127,
+                3528164,
+                3647764,
+                3581779,
+                4217451
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11629,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 129,
+          "independent_exact": true,
+          "proposal_sha256": "c7b74be5b8fdf7099d391a69dd358c257179de6663fc0e2ff88ebd2a93cb68d4",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 511,
+            "eligible": 1
+          },
+          "acquisition": {
+            "median_ms": 0.207994,
+            "min_ms": 0.203978,
+            "max_ms": 0.26697,
+            "samples_ns": [
+              205501,
+              203978,
+              208207,
+              207994,
+              266970
+            ]
+          },
+          "selection": {
+            "median_ms": 0.748209,
+            "min_ms": 0.721382,
+            "max_ms": 0.877803,
+            "samples_ns": [
+              721382,
+              741588,
+              748209,
+              760560,
+              877803
+            ]
+          }
+        },
+        "conventional": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 11833,
+          "normalized_bytes": 11833,
+          "native_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "normalized_sha256": "42eae52fc93d3549711ca2a42154a046c270354af344d9e5502621a7372f3b8d",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.35386,
+              "min_ms": 2.328369,
+              "max_ms": 2.423759,
+              "samples_ns": [
+                2423759,
+                2353860,
+                2328369,
+                2350014,
+                2358901
+              ]
+            },
+            "decode": {
+              "median_ms": 0.999732,
+              "min_ms": 0.992639,
+              "max_ms": 1.027535,
+              "samples_ns": [
+                992639,
+                1006982,
+                995764,
+                1027535,
+                999732
+              ]
+            },
+            "total": {
+              "median_ms": 3.360842,
+              "min_ms": 3.324133,
+              "max_ms": 3.416398,
+              "samples_ns": [
+                3416398,
+                3360842,
+                3324133,
+                3377549,
+                3358633
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11629,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 129,
+          "independent_exact": true,
+          "proposal_sha256": "c7b74be5b8fdf7099d391a69dd358c257179de6663fc0e2ff88ebd2a93cb68d4",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 511,
+            "eligible": 1
+          },
+          "acquisition": {
+            "median_ms": 0.024508,
+            "min_ms": 0.023202,
+            "max_ms": 0.054242,
+            "samples_ns": [
+              24948,
+              24042,
+              24508,
+              23202,
+              54242
+            ]
+          },
+          "selection": {
+            "median_ms": 0.731205,
+            "min_ms": 0.704323,
+            "max_ms": 0.747235,
+            "samples_ns": [
+              704323,
+              747235,
+              731205,
+              739062,
+              724326
+            ]
+          }
+        },
+        "raw": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16384,
+          "normalized_bytes": 16388,
+          "native_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "normalized_sha256": "30a6c6802f1a1ce6d9f465b43c7a4df1d240a2ab6612ce32924d2b74e39af853",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 26279936,
+          "timings": {
+            "encode": {
+              "median_ms": 0.004845,
+              "min_ms": 0.004033,
+              "max_ms": 0.005057,
+              "samples_ns": [
+                5057,
+                4779,
+                5017,
+                4845,
+                4033
+              ]
+            },
+            "decode": {
+              "median_ms": 0.003807,
+              "min_ms": 0.003689,
+              "max_ms": 0.003925,
+              "samples_ns": [
+                3925,
+                3807,
+                3909,
+                3689,
+                3704
+              ]
+            },
+            "total": {
+              "median_ms": 0.008586,
+              "min_ms": 0.007737,
+              "max_ms": 0.008982,
+              "samples_ns": [
+                8982,
+                8586,
+                8926,
+                8534,
+                7737
+              ]
+            }
+          }
+        },
+        "zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7679,
+          "normalized_bytes": 7679,
+          "native_sha256": "67d8f81cdd05b951a89554b19294983d61caa3e5ac30cfc02c1359e730d40291",
+          "normalized_sha256": "67d8f81cdd05b951a89554b19294983d61caa3e5ac30cfc02c1359e730d40291",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.4055,
+              "min_ms": 1.335639,
+              "max_ms": 1.421486,
+              "samples_ns": [
+                1421486,
+                1405500,
+                1408486,
+                1388553,
+                1335639
+              ]
+            },
+            "decode": {
+              "median_ms": 0.959241,
+              "min_ms": 0.926912,
+              "max_ms": 0.967588,
+              "samples_ns": [
+                959241,
+                961456,
+                955523,
+                967588,
+                926912
+              ]
+            },
+            "total": {
+              "median_ms": 2.364009,
+              "min_ms": 2.262551,
+              "max_ms": 2.380727,
+              "samples_ns": [
+                2380727,
+                2366956,
+                2364009,
+                2356141,
+                2262551
+              ]
+            }
+          }
+        },
+        "delta_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 6901,
+          "normalized_bytes": 6905,
+          "native_sha256": "8eb7d8945b175e9e519608de3b09497c554b6b9dfa65d1ba43268c621ffd4938",
+          "normalized_sha256": "45c35660e655bafe3dff477229a2e602ce7fa1ed8c9651e2c4d4afba574b3c5f",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.002165,
+              "min_ms": 1.986681,
+              "max_ms": 2.034566,
+              "samples_ns": [
+                2034566,
+                1999416,
+                2002165,
+                1986681,
+                2003044
+              ]
+            },
+            "decode": {
+              "median_ms": 1.59293,
+              "min_ms": 1.538306,
+              "max_ms": 1.599272,
+              "samples_ns": [
+                1538306,
+                1599272,
+                1561110,
+                1593394,
+                1592930
+              ]
+            },
+            "total": {
+              "median_ms": 3.580075,
+              "min_ms": 3.563275,
+              "max_ms": 3.598688,
+              "samples_ns": [
+                3572872,
+                3598688,
+                3563275,
+                3580075,
+                3595974
+              ]
+            }
+          }
+        },
+        "delta2_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7249,
+          "normalized_bytes": 7253,
+          "native_sha256": "11ab40a87bbada3528462dc42e4b7207a764a629d7aec04aeb47b50161985883",
+          "normalized_sha256": "44eaae6789e601ef11fd19a845cc5ccabfdd980be72fcd07b7c4e5d12f24f6ac",
+          "restored_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.091336,
+              "min_ms": 2.087041,
+              "max_ms": 2.149735,
+              "samples_ns": [
+                2149735,
+                2087041,
+                2119668,
+                2091336,
+                2090074
+              ]
+            },
+            "decode": {
+              "median_ms": 1.685451,
+              "min_ms": 1.636715,
+              "max_ms": 1.69413,
+              "samples_ns": [
+                1636715,
+                1685451,
+                1694130,
+                1687395,
+                1674966
+              ]
+            },
+            "total": {
+              "median_ms": 3.778731,
+              "min_ms": 3.76504,
+              "max_ms": 3.813798,
+              "samples_ns": [
+                3786450,
+                3772492,
+                3813798,
+                3778731,
+                3765040
+              ]
+            }
+          }
+        },
+        "sprintz_delta": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "archive_sha256": "7994398601335c9d874408b51c3ce7954bd90c01505b83dd52f132378c21664b",
+          "native_bytes": 6186,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6174,
+          "wire_bytes": 6186,
+          "normalized_bytes": 6190,
+          "native_word_count": 3091,
+          "extra_native_byte": false,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 2165808,
+              "decode_and_exactness_ns": 3160435,
+              "total_ns": 5326243
+            },
+            {
+              "encode_ns": 3187687,
+              "decode_and_exactness_ns": 2128407,
+              "total_ns": 5316094
+            },
+            {
+              "encode_ns": 3148990,
+              "decode_and_exactness_ns": 3106631,
+              "total_ns": 6255621
+            },
+            {
+              "encode_ns": 3150712,
+              "decode_and_exactness_ns": 3080086,
+              "total_ns": 6230798
+            },
+            {
+              "encode_ns": 3124185,
+              "decode_and_exactness_ns": 3080428,
+              "total_ns": 6204613
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 2165808,
+              "median_ns": 3148990,
+              "max_ns": 3187687
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 2128407,
+              "median_ns": 3080428,
+              "max_ns": 3160435
+            },
+            "total_ns": {
+              "min_ns": 5316094,
+              "median_ns": 6204613,
+              "max_ns": 6255621
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6182,
+          "normalized_sha256": "7994398601335c9d874408b51c3ce7954bd90c01505b83dd52f132378c21664b"
+        },
+        "sprintz_xff": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "dbf33d8d0f6d33bf2d191cc4eaa458ca3c1c8cc2909b8d49f2e7fb2eded587d7",
+          "archive_sha256": "d51f64ee7f13b7f7785903c3e78a3235dc143d5f341b7009ecaae8ac0f898da7",
+          "native_bytes": 6187,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6175,
+          "wire_bytes": 6187,
+          "normalized_bytes": 6191,
+          "native_word_count": 3091,
+          "extra_native_byte": true,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3123305,
+              "decode_and_exactness_ns": 3088188,
+              "total_ns": 6211493
+            },
+            {
+              "encode_ns": 3130281,
+              "decode_and_exactness_ns": 3080359,
+              "total_ns": 6210640
+            },
+            {
+              "encode_ns": 3136016,
+              "decode_and_exactness_ns": 3120264,
+              "total_ns": 6256280
+            },
+            {
+              "encode_ns": 3143247,
+              "decode_and_exactness_ns": 3040829,
+              "total_ns": 6184076
+            },
+            {
+              "encode_ns": 3100557,
+              "decode_and_exactness_ns": 3144995,
+              "total_ns": 6245552
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3100557,
+              "median_ns": 3130281,
+              "max_ns": 3143247
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3040829,
+              "median_ns": 3088188,
+              "max_ns": 3144995
+            },
+            "total_ns": {
+              "min_ns": 6184076,
+              "median_ns": 6211493,
+              "max_ns": 6256280
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6183,
+          "normalized_sha256": "d51f64ee7f13b7f7785903c3e78a3235dc143d5f341b7009ecaae8ac0f898da7"
+        }
+      }
+    },
+    "2009-10-15": {
+      "status": "verified",
+      "source_bytes": 16384,
+      "source_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+      "attribution_parity": true,
+      "methods": {
+        "literal": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16588,
+          "normalized_bytes": 16588,
+          "native_sha256": "70acafea36e00f0c9d0094417098883d7b8094a2ae8809f3432e7c2012598a25",
+          "normalized_sha256": "70acafea36e00f0c9d0094417098883d7b8094a2ae8809f3432e7c2012598a25",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.164674,
+              "min_ms": 1.134987,
+              "max_ms": 1.22852,
+              "samples_ns": [
+                1228520,
+                1134987,
+                1164674,
+                1224228,
+                1161138
+              ]
+            },
+            "decode": {
+              "median_ms": 0.769184,
+              "min_ms": 0.756611,
+              "max_ms": 0.819621,
+              "samples_ns": [
+                819621,
+                757972,
+                782501,
+                769184,
+                756611
+              ]
+            },
+            "total": {
+              "median_ms": 1.947175,
+              "min_ms": 1.892959,
+              "max_ms": 2.048141,
+              "samples_ns": [
+                2048141,
+                1892959,
+                1947175,
+                1993412,
+                1917749
+              ]
+            }
+          },
+          "selected_modes": {
+            "0": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 0,
+            "literal_payload_bytes": 16384,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 0,
+          "independent_exact": true,
+          "proposal_sha256": "84a0d56b72362888c795a7928aac4106f56cfe4bfbe6b2656e1ae43f2408f5dc",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001505,
+            "min_ms": 0.001492,
+            "max_ms": 0.001623,
+            "samples_ns": [
+              1623,
+              1492,
+              1492,
+              1505,
+              1506
+            ]
+          },
+          "selection": {
+            "median_ms": 0.020978,
+            "min_ms": 0.02091,
+            "max_ms": 0.022186,
+            "samples_ns": [
+              20947,
+              20910,
+              22186,
+              21542,
+              20978
+            ]
+          }
+        },
+        "delta": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12138,
+          "normalized_bytes": 12138,
+          "native_sha256": "f9974d6a5e67d9592560d4607d0a474f1235eb06105ad03e3f730cbe7d16f4ba",
+          "normalized_sha256": "f9974d6a5e67d9592560d4607d0a474f1235eb06105ad03e3f730cbe7d16f4ba",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.553723,
+              "min_ms": 1.521422,
+              "max_ms": 1.574139,
+              "samples_ns": [
+                1574139,
+                1553723,
+                1559153,
+                1548415,
+                1521422
+              ]
+            },
+            "decode": {
+              "median_ms": 0.981428,
+              "min_ms": 0.976508,
+              "max_ms": 0.999147,
+              "samples_ns": [
+                988356,
+                999147,
+                981037,
+                981428,
+                976508
+              ]
+            },
+            "total": {
+              "median_ms": 2.54019,
+              "min_ms": 2.49793,
+              "max_ms": 2.562495,
+              "samples_ns": [
+                2562495,
+                2552870,
+                2540190,
+                2529843,
+                2497930
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 64
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11934,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 64,
+          "independent_exact": true,
+          "proposal_sha256": "f05644b4a837d01179e27d4e02c858bfe33eaa3738307abd843a57f7c23f7446",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001539,
+            "min_ms": 0.001511,
+            "max_ms": 0.001553,
+            "samples_ns": [
+              1549,
+              1539,
+              1553,
+              1511,
+              1526
+            ]
+          },
+          "selection": {
+            "median_ms": 0.374617,
+            "min_ms": 0.364218,
+            "max_ms": 0.408704,
+            "samples_ns": [
+              374617,
+              368364,
+              375670,
+              364218,
+              408704
+            ]
+          }
+        },
+        "delta2": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12137,
+          "normalized_bytes": 12137,
+          "native_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "normalized_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.945802,
+              "min_ms": 1.900778,
+              "max_ms": 2.003566,
+              "samples_ns": [
+                1942456,
+                1900778,
+                1973341,
+                1945802,
+                2003566
+              ]
+            },
+            "decode": {
+              "median_ms": 0.977983,
+              "min_ms": 0.974206,
+              "max_ms": 1.053362,
+              "samples_ns": [
+                974206,
+                977983,
+                1035314,
+                976065,
+                1053362
+              ]
+            },
+            "total": {
+              "median_ms": 2.921867,
+              "min_ms": 2.878761,
+              "max_ms": 3.056928,
+              "samples_ns": [
+                2916662,
+                2878761,
+                3008655,
+                2921867,
+                3056928
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 63,
+            "2": 1
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11933,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 0,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "dd27c1ebc231253f6a9dc4e2f9ca2f5bf1c9cadea071ce35d2b7dea509cae6ac",
+          "acquired_proposal_outcomes": {},
+          "acquisition": {
+            "median_ms": 0.001562,
+            "min_ms": 0.001546,
+            "max_ms": 0.001583,
+            "samples_ns": [
+              1562,
+              1549,
+              1579,
+              1546,
+              1583
+            ]
+          },
+          "selection": {
+            "median_ms": 0.739372,
+            "min_ms": 0.703216,
+            "max_ms": 0.85127,
+            "samples_ns": [
+              729008,
+              703216,
+              817423,
+              739372,
+              851270
+            ]
+          }
+        },
+        "engine": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12137,
+          "normalized_bytes": 12137,
+          "native_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "normalized_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.594343,
+              "min_ms": 2.512613,
+              "max_ms": 2.652119,
+              "samples_ns": [
+                2563055,
+                2512613,
+                2614515,
+                2652119,
+                2594343
+              ]
+            },
+            "decode": {
+              "median_ms": 1.001717,
+              "min_ms": 0.989969,
+              "max_ms": 1.006412,
+              "samples_ns": [
+                1001717,
+                1006412,
+                1002872,
+                989969,
+                991652
+              ]
+            },
+            "total": {
+              "median_ms": 3.585995,
+              "min_ms": 3.519025,
+              "max_ms": 3.642088,
+              "samples_ns": [
+                3564772,
+                3519025,
+                3617387,
+                3642088,
+                3585995
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 63,
+            "2": 1
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11933,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "0f47874354168a73099888ae84597159dcb8ce9f8dda61a5685ff75b17080a10",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.206353,
+            "min_ms": 0.202455,
+            "max_ms": 0.239787,
+            "samples_ns": [
+              205757,
+              206353,
+              239787,
+              208757,
+              202455
+            ]
+          },
+          "selection": {
+            "median_ms": 0.722273,
+            "min_ms": 0.696247,
+            "max_ms": 0.766008,
+            "samples_ns": [
+              725609,
+              722273,
+              696247,
+              766008,
+              697049
+            ]
+          }
+        },
+        "conventional": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 12137,
+          "normalized_bytes": 12137,
+          "native_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "normalized_sha256": "aadac851d06bcaae69a82b6ee66fe37068cdac160154d4e63220dd10a5151ec3",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 2.381433,
+              "min_ms": 2.328387,
+              "max_ms": 2.430101,
+              "samples_ns": [
+                2430101,
+                2328387,
+                2353041,
+                2381433,
+                2420152
+              ]
+            },
+            "decode": {
+              "median_ms": 1.008699,
+              "min_ms": 0.999168,
+              "max_ms": 1.028503,
+              "samples_ns": [
+                1028503,
+                1008699,
+                999747,
+                999168,
+                1016482
+              ]
+            },
+            "total": {
+              "median_ms": 3.380601,
+              "min_ms": 3.337086,
+              "max_ms": 3.458604,
+              "samples_ns": [
+                3458604,
+                3337086,
+                3352788,
+                3380601,
+                3436634
+              ]
+            }
+          },
+          "selected_modes": {
+            "1": 63,
+            "2": 1
+          },
+          "wire_bytes": {
+            "model_bytes": 0,
+            "residual_frame_bytes": 11933,
+            "literal_payload_bytes": 0,
+            "header_bytes": 204
+          },
+          "fit_attempts": 512,
+          "frame_evaluations": 128,
+          "independent_exact": true,
+          "proposal_sha256": "0f47874354168a73099888ae84597159dcb8ce9f8dda61a5685ff75b17080a10",
+          "acquired_proposal_outcomes": {
+            "inconsistent-anchor": 512
+          },
+          "acquisition": {
+            "median_ms": 0.025861,
+            "min_ms": 0.025636,
+            "max_ms": 0.026696,
+            "samples_ns": [
+              26696,
+              25636,
+              26231,
+              25838,
+              25861
+            ]
+          },
+          "selection": {
+            "median_ms": 0.734796,
+            "min_ms": 0.694823,
+            "max_ms": 0.743799,
+            "samples_ns": [
+              734796,
+              694823,
+              719455,
+              743799,
+              741870
+            ]
+          }
+        },
+        "raw": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 16384,
+          "normalized_bytes": 16388,
+          "native_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "normalized_sha256": "ceb19cb1cdeac98c8eddae4a32fd6dd1d90f5da35288bdfd19105813a44d5fd6",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 26279936,
+          "timings": {
+            "encode": {
+              "median_ms": 0.0067,
+              "min_ms": 0.005479,
+              "max_ms": 0.007058,
+              "samples_ns": [
+                7058,
+                6722,
+                6324,
+                6700,
+                5479
+              ]
+            },
+            "decode": {
+              "median_ms": 0.005832,
+              "min_ms": 0.005739,
+              "max_ms": 0.005998,
+              "samples_ns": [
+                5845,
+                5739,
+                5998,
+                5832,
+                5819
+              ]
+            },
+            "total": {
+              "median_ms": 0.012461,
+              "min_ms": 0.011298,
+              "max_ms": 0.012903,
+              "samples_ns": [
+                12903,
+                12461,
+                12322,
+                12532,
+                11298
+              ]
+            }
+          }
+        },
+        "zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 8229,
+          "normalized_bytes": 8229,
+          "native_sha256": "f60abeaa5105840934f2c4eebb8458ecfc1f8b73537de91b29207166dfe15d1a",
+          "normalized_sha256": "f60abeaa5105840934f2c4eebb8458ecfc1f8b73537de91b29207166dfe15d1a",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 0,
+          "rss_bound_bytes": 52559872,
+          "timings": {
+            "encode": {
+              "median_ms": 1.940612,
+              "min_ms": 1.562391,
+              "max_ms": 2.024395,
+              "samples_ns": [
+                2024395,
+                1975277,
+                1562391,
+                1815743,
+                1940612
+              ]
+            },
+            "decode": {
+              "median_ms": 1.35577,
+              "min_ms": 1.154456,
+              "max_ms": 1.436641,
+              "samples_ns": [
+                1436641,
+                1154456,
+                1229654,
+                1370704,
+                1355770
+              ]
+            },
+            "total": {
+              "median_ms": 3.186447,
+              "min_ms": 2.792045,
+              "max_ms": 3.461036,
+              "samples_ns": [
+                3461036,
+                3129733,
+                2792045,
+                3186447,
+                3296382
+              ]
+            }
+          }
+        },
+        "delta_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7172,
+          "normalized_bytes": 7176,
+          "native_sha256": "c9a25c4b9931f1cb1ab9bc7b4fdb62e9942f100af67a0186c37f56fa1e64a683",
+          "normalized_sha256": "7ccca9c4790537b1944e773cf935727a6646107d8a6ec5049844f6a0af1f4b97",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52822016,
+          "timings": {
+            "encode": {
+              "median_ms": 3.008497,
+              "min_ms": 2.876607,
+              "max_ms": 3.100082,
+              "samples_ns": [
+                3020909,
+                2876607,
+                3100082,
+                3008497,
+                2953769
+              ]
+            },
+            "decode": {
+              "median_ms": 2.430316,
+              "min_ms": 2.401066,
+              "max_ms": 2.455951,
+              "samples_ns": [
+                2455951,
+                2430316,
+                2401066,
+                2405275,
+                2449305
+              ]
+            },
+            "total": {
+              "median_ms": 5.413772,
+              "min_ms": 5.306923,
+              "max_ms": 5.501148,
+              "samples_ns": [
+                5476860,
+                5306923,
+                5501148,
+                5413772,
+                5403074
+              ]
+            }
+          }
+        },
+        "delta2_zstd": {
+          "status": "verified",
+          "exact": true,
+          "native_bytes": 7518,
+          "normalized_bytes": 7522,
+          "native_sha256": "2d27a8c8979e6b1414351d0acdf37adadd6b40b3afb012dc126763afbb521805",
+          "normalized_sha256": "c464682b16a9dc2bb241dcb53a4d97850c490db7c7a050bea1f3c0d86c3d4af1",
+          "restored_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "integrity_bytes_added": 4,
+          "rss_bound_bytes": 52822016,
+          "timings": {
+            "encode": {
+              "median_ms": 2.180972,
+              "min_ms": 2.139092,
+              "max_ms": 3.084893,
+              "samples_ns": [
+                3084893,
+                2210680,
+                2154726,
+                2180972,
+                2139092
+              ]
+            },
+            "decode": {
+              "median_ms": 1.720778,
+              "min_ms": 1.70465,
+              "max_ms": 1.741864,
+              "samples_ns": [
+                1716063,
+                1741864,
+                1720778,
+                1704650,
+                1737264
+              ]
+            },
+            "total": {
+              "median_ms": 3.885622,
+              "min_ms": 3.875504,
+              "max_ms": 4.800956,
+              "samples_ns": [
+                4800956,
+                3952544,
+                3875504,
+                3885622,
+                3876356
+              ]
+            }
+          }
+        },
+        "sprintz_delta": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "archive_sha256": "ce1bfd9823eb2c1ddfdee6119a7036f47ed2838cee8387fe6daa74bda3d6c419",
+          "native_bytes": 6381,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6369,
+          "wire_bytes": 6381,
+          "normalized_bytes": 6385,
+          "native_word_count": 3188,
+          "extra_native_byte": true,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3304852,
+              "decode_and_exactness_ns": 3171628,
+              "total_ns": 6476480
+            },
+            {
+              "encode_ns": 3214729,
+              "decode_and_exactness_ns": 3141130,
+              "total_ns": 6355859
+            },
+            {
+              "encode_ns": 3136504,
+              "decode_and_exactness_ns": 3096585,
+              "total_ns": 6233089
+            },
+            {
+              "encode_ns": 3135621,
+              "decode_and_exactness_ns": 3146653,
+              "total_ns": 6282274
+            },
+            {
+              "encode_ns": 3211598,
+              "decode_and_exactness_ns": 3116856,
+              "total_ns": 6328454
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3135621,
+              "median_ns": 3211598,
+              "max_ns": 3304852
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3096585,
+              "median_ns": 3141130,
+              "max_ns": 3171628
+            },
+            "total_ns": {
+              "min_ns": 6233089,
+              "median_ns": 6328454,
+              "max_ns": 6476480
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6377,
+          "normalized_sha256": "ce1bfd9823eb2c1ddfdee6119a7036f47ed2838cee8387fe6daa74bda3d6c419"
+        },
+        "sprintz_xff": {
+          "exact": true,
+          "input_bytes": 16384,
+          "input_sha256": "9ae07bc23cedbaf8d59aecb5772d97c4ce6e8705426506d0f0a845a8dd2fd467",
+          "archive_sha256": "489061d71652111ca661f6bdbe5effb850892680bdb30667a7c2761fbbc938e6",
+          "native_bytes": 6383,
+          "native_metadata_bytes": 8,
+          "native_payload_bytes": 6371,
+          "wire_bytes": 6383,
+          "normalized_bytes": 6387,
+          "native_word_count": 3189,
+          "extra_native_byte": true,
+          "repetitions": 5,
+          "timings": [
+            {
+              "encode_ns": 3142567,
+              "decode_and_exactness_ns": 3093659,
+              "total_ns": 6236226
+            },
+            {
+              "encode_ns": 3137589,
+              "decode_and_exactness_ns": 3591230,
+              "total_ns": 6728819
+            },
+            {
+              "encode_ns": 4002370,
+              "decode_and_exactness_ns": 3954816,
+              "total_ns": 7957186
+            },
+            {
+              "encode_ns": 4072873,
+              "decode_and_exactness_ns": 3463144,
+              "total_ns": 7536017
+            },
+            {
+              "encode_ns": 3174447,
+              "decode_and_exactness_ns": 3107987,
+              "total_ns": 6282434
+            }
+          ],
+          "timing_summary": {
+            "encode_ns": {
+              "min_ns": 3137589,
+              "median_ns": 3174447,
+              "max_ns": 4072873
+            },
+            "decode_and_exactness_ns": {
+              "min_ns": 3093659,
+              "median_ns": 3463144,
+              "max_ns": 3954816
+            },
+            "total_ns": {
+              "min_ns": 6236226,
+              "median_ns": 6728819,
+              "max_ns": 7957186
+            }
+          },
+          "status": "verified",
+          "codec_frame_bytes": 6379,
+          "normalized_sha256": "489061d71652111ca661f6bdbe5effb850892680bdb30667a7c2761fbbc938e6"
+        }
+      }
+    }
+  },
+  "cohort": {
+    "required_typed_source_bytes": 65536,
+    "one_percent_limit_bytes": 64880,
+    "totals": {
+      "literal": {
+        "native_bytes": 66352,
+        "normalized_bytes": 66352
+      },
+      "delta": {
+        "native_bytes": 48169,
+        "normalized_bytes": 48169
+      },
+      "delta2": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "engine": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "conventional": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "raw": {
+        "native_bytes": 65536,
+        "normalized_bytes": 65552
+      },
+      "zstd": {
+        "native_bytes": 32274,
+        "normalized_bytes": 32274
+      },
+      "delta_zstd": {
+        "native_bytes": 28269,
+        "normalized_bytes": 28285
+      },
+      "delta2_zstd": {
+        "native_bytes": 29545,
+        "normalized_bytes": 29561
+      },
+      "sprintz_delta": {
+        "native_bytes": 25250,
+        "normalized_bytes": 25266
+      },
+      "sprintz_xff": {
+        "native_bytes": 25253,
+        "normalized_bytes": 25269
+      }
+    },
+    "complete_evaluation": true,
+    "engine_bytes": 48153,
+    "strongest_established_arm": "sprintz_delta",
+    "strongest_established_bytes": 25266,
+    "acquired_blocks_selected": 0,
+    "engine_storage_savings": 0.2652435302734375,
+    "one_percent_storage_threshold_met": true,
+    "engine_competitive_advantage": -0.9058418427926858,
+    "engine_advantage_by_established_arm": {
+      "raw": 0.2654228703929704,
+      "zstd": -0.4920059490611637,
+      "delta_zstd": -0.7024217783277356,
+      "delta2_zstd": -0.6289367748046413,
+      "sprintz_delta": -0.9058418427926858,
+      "sprintz_xff": -0.9056155763979579
+    },
+    "paid_acquisition_improves_fixed_ablation": false,
+    "engine_bytes_vs_fixed_delta": -16,
+    "engine_bytes_vs_fixed_delta2": 0,
+    "engine_beats_whole_stream_delta_zstd": false,
+    "engine_beats_strongest_established": false,
+    "engine_specific_advantage": 0.0
+  },
+  "failures": []
+}

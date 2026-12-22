@@ -1,0 +1,82 @@
+{
+  "qualified": true,
+  "eligible_matching_windows": 4,
+  "exact_matching_panel_arm_rows": 44,
+  "cohort": {
+    "required_typed_source_bytes": 65536,
+    "one_percent_limit_bytes": 64880,
+    "totals": {
+      "literal": {
+        "native_bytes": 66352,
+        "normalized_bytes": 66352
+      },
+      "delta": {
+        "native_bytes": 48169,
+        "normalized_bytes": 48169
+      },
+      "delta2": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "engine": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "conventional": {
+        "native_bytes": 48153,
+        "normalized_bytes": 48153
+      },
+      "raw": {
+        "native_bytes": 65536,
+        "normalized_bytes": 65552
+      },
+      "zstd": {
+        "native_bytes": 32274,
+        "normalized_bytes": 32274
+      },
+      "delta_zstd": {
+        "native_bytes": 28269,
+        "normalized_bytes": 28285
+      },
+      "delta2_zstd": {
+        "native_bytes": 29545,
+        "normalized_bytes": 29561
+      },
+      "sprintz_delta": {
+        "native_bytes": 25250,
+        "normalized_bytes": 25266
+      },
+      "sprintz_xff": {
+        "native_bytes": 25253,
+        "normalized_bytes": 25269
+      }
+    },
+    "complete_evaluation": true,
+    "engine_bytes": 48153,
+    "strongest_established_arm": "sprintz_delta",
+    "strongest_established_bytes": 25266,
+    "acquired_blocks_selected": 0,
+    "engine_storage_savings": 0.2652435302734375,
+    "one_percent_storage_threshold_met": true,
+    "engine_competitive_advantage": -0.9058418427926858,
+    "engine_advantage_by_established_arm": {
+      "raw": 0.2654228703929704,
+      "zstd": -0.4920059490611637,
+      "delta_zstd": -0.7024217783277356,
+      "delta2_zstd": -0.6289367748046413,
+      "sprintz_delta": -0.9058418427926858,
+      "sprintz_xff": -0.9056155763979579
+    },
+    "paid_acquisition_improves_fixed_ablation": false,
+    "engine_bytes_vs_fixed_delta": -16,
+    "engine_bytes_vs_fixed_delta2": 0,
+    "engine_beats_whole_stream_delta_zstd": false,
+    "engine_beats_strongest_established": false,
+    "engine_specific_advantage": 0.0
+  },
+  "failures": [],
+  "receiver_failures": {
+    "primary": [],
+    "replay": []
+  }
+}
