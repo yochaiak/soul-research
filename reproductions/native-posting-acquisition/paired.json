@@ -1,0 +1,3249 @@
+{
+  "documents": 17948,
+  "sqlite": "3.53.2",
+  "panels": {
+    "reordered_set_8": {
+      "requests": 8,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 17664500,
+            "acquireNs": 29362583,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 41450292
+          },
+          "native_instance": {
+            "sqlNs": 42797833,
+            "acquireNs": 52325375,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 64517250
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 20101500,
+            "rustKernelNs": 659292,
+            "rustBoundaryNs": 7365834,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16388416,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11464834,
+            "wallNs": 61086500,
+            "witnessHits": 42
+          },
+          "python_document": {
+            "acquisitionNs": 29305500,
+            "projectionAndSqlNs": 16682417,
+            "receiptNs": 14828708,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 61817417
+          },
+          "native_phrase": {
+            "sqlNs": 31184125,
+            "acquireNs": 40751791,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 53248334
+          },
+          "ordinary": {
+            "wallNs": 416672708
+          },
+          "python_full": {
+            "acquisitionNs": 95473667,
+            "projectionAndSqlNs": 206999,
+            "receiptNs": 11052375,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 107835125
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 41569209,
+            "acquireNs": 50500167,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 62262584
+          },
+          "native_phrase": {
+            "sqlNs": 30700958,
+            "acquireNs": 39760500,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 51815292
+          },
+          "python_document": {
+            "acquisitionNs": 28245584,
+            "projectionAndSqlNs": 16028499,
+            "receiptNs": 10859751,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 56037500
+          },
+          "ordinary": {
+            "wallNs": 418344709
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 19739917,
+            "rustKernelNs": 722708,
+            "rustBoundaryNs": 6607042,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16929459,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11488667,
+            "wallNs": 60496541,
+            "witnessHits": 42
+          },
+          "python_full": {
+            "acquisitionNs": 96972875,
+            "projectionAndSqlNs": 203292,
+            "receiptNs": 10966250,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 109242750
+          },
+          "native_term": {
+            "sqlNs": 17059750,
+            "acquireNs": 26064916,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 38198334
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 96053166,
+            "projectionAndSqlNs": 196540,
+            "receiptNs": 11128418,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 108526166
+          },
+          "ordinary": {
+            "wallNs": 415034125
+          },
+          "native_instance": {
+            "sqlNs": 42108375,
+            "acquireNs": 51048167,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 63259125
+          },
+          "native_term": {
+            "sqlNs": 16981959,
+            "acquireNs": 26043084,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 38421584
+          },
+          "python_document": {
+            "acquisitionNs": 28785500,
+            "projectionAndSqlNs": 15748958,
+            "receiptNs": 11674624,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57292834
+          },
+          "native_phrase": {
+            "sqlNs": 31602625,
+            "acquireNs": 41208083,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 53317958
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 19515333,
+            "rustKernelNs": 842584,
+            "rustBoundaryNs": 7121209,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 18182875,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11684292,
+            "wallNs": 62313583,
+            "witnessHits": 42
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 16735916,
+            "acquireNs": 26012958,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 37997167
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 20365208,
+            "rustKernelNs": 734542,
+            "rustBoundaryNs": 6314708,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 15580125,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11577167,
+            "wallNs": 59870917,
+            "witnessHits": 42
+          },
+          "python_full": {
+            "acquisitionNs": 95961708,
+            "projectionAndSqlNs": 230290,
+            "receiptNs": 11357209,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 108869750
+          },
+          "ordinary": {
+            "wallNs": 418185666
+          },
+          "python_document": {
+            "acquisitionNs": 29111834,
+            "projectionAndSqlNs": 15652499,
+            "receiptNs": 10680250,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 56408459
+          },
+          "native_phrase": {
+            "sqlNs": 31406250,
+            "acquireNs": 40598542,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 52526750
+          },
+          "native_instance": {
+            "sqlNs": 42119416,
+            "acquireNs": 51346042,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 63516167
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 19890375,
+            "rustKernelNs": 515625,
+            "rustBoundaryNs": 9063875,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 17194125,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 12309208,
+            "wallNs": 64419333,
+            "witnessHits": 42
+          },
+          "ordinary": {
+            "wallNs": 416432625
+          },
+          "native_instance": {
+            "sqlNs": 42037542,
+            "acquireNs": 51030417,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 63191625
+          },
+          "native_phrase": {
+            "sqlNs": 30405791,
+            "acquireNs": 39181209,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 50902833
+          },
+          "python_document": {
+            "acquisitionNs": 28912333,
+            "projectionAndSqlNs": 16340873,
+            "receiptNs": 11176044,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57366500
+          },
+          "python_full": {
+            "acquisitionNs": 94507916,
+            "projectionAndSqlNs": 202582,
+            "receiptNs": 11205625,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 107009834
+          },
+          "native_term": {
+            "sqlNs": 16597625,
+            "acquireNs": 25524208,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 37451000
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 30778375,
+            "acquireNs": 39878500,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 51845791
+          },
+          "python_document": {
+            "acquisitionNs": 27814291,
+            "projectionAndSqlNs": 15452125,
+            "receiptNs": 10609750,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 54870041
+          },
+          "python_full": {
+            "acquisitionNs": 93247542,
+            "projectionAndSqlNs": 186875,
+            "receiptNs": 10766875,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 105313541
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 19983458,
+            "rustKernelNs": 714167,
+            "rustBoundaryNs": 6706291,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16709750,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 14087542,
+            "wallNs": 63225875,
+            "witnessHits": 42
+          },
+          "native_term": {
+            "sqlNs": 19870583,
+            "acquireNs": 30314167,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 45184083
+          },
+          "native_instance": {
+            "sqlNs": 55904417,
+            "acquireNs": 65921084,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 79347541
+          },
+          "ordinary": {
+            "wallNs": 412892833
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 16866333,
+            "acquireNs": 26349875,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 38436625
+          },
+          "ordinary": {
+            "wallNs": 406896958
+          },
+          "native_phrase": {
+            "sqlNs": 31262000,
+            "acquireNs": 39994917,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 51967333
+          },
+          "native_instance": {
+            "sqlNs": 41771666,
+            "acquireNs": 50705291,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 62681875
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 20459250,
+            "rustKernelNs": 714333,
+            "rustBoundaryNs": 6017333,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16388583,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 13088334,
+            "wallNs": 61721750,
+            "witnessHits": 42
+          },
+          "python_document": {
+            "acquisitionNs": 30393792,
+            "projectionAndSqlNs": 16169375,
+            "receiptNs": 11533917,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 59168375
+          },
+          "python_full": {
+            "acquisitionNs": 96775834,
+            "projectionAndSqlNs": 215000,
+            "receiptNs": 11202166,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 109319958
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 29923250,
+            "projectionAndSqlNs": 16358666,
+            "receiptNs": 10894876,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 58299875
+          },
+          "native_term": {
+            "sqlNs": 16850500,
+            "acquireNs": 26141209,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 38735625
+          },
+          "native_phrase": {
+            "sqlNs": 32037041,
+            "acquireNs": 41122542,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 53595709
+          },
+          "ordinary": {
+            "wallNs": 475132541
+          },
+          "python_full": {
+            "acquisitionNs": 95422625,
+            "projectionAndSqlNs": 202708,
+            "receiptNs": 10964752,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 107712333
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 21856917,
+            "rustKernelNs": 474458,
+            "rustBoundaryNs": 6948000,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16591833,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11946792,
+            "wallNs": 63555334,
+            "witnessHits": 42
+          },
+          "native_instance": {
+            "sqlNs": 42375750,
+            "acquireNs": 54003459,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 66013208
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 21145166,
+            "rustKernelNs": 729000,
+            "rustBoundaryNs": 6313500,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16152875,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11513084,
+            "wallNs": 61107084,
+            "witnessHits": 42
+          },
+          "native_instance": {
+            "sqlNs": 41626875,
+            "acquireNs": 50990000,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 63773375
+          },
+          "native_term": {
+            "sqlNs": 16717209,
+            "acquireNs": 25677500,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 37642584
+          },
+          "native_phrase": {
+            "sqlNs": 30379750,
+            "acquireNs": 39427625,
+            "logicalPostingRows": 335095,
+            "distinctTerms": 6,
+            "witnessHits": 42,
+            "wallNs": 51162167
+          },
+          "python_full": {
+            "acquisitionNs": 94974417,
+            "projectionAndSqlNs": 194208,
+            "receiptNs": 10683960,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 106995334
+          },
+          "python_document": {
+            "acquisitionNs": 28153500,
+            "projectionAndSqlNs": 16449749,
+            "receiptNs": 10954416,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 56577209
+          },
+          "ordinary": {
+            "wallNs": 417846708
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 416.672708,
+        "python_document": 57.292834,
+        "python_full": 107.835125,
+        "compiled_previous": 61.72175,
+        "native_term": 38.421584,
+        "native_phrase": 51.967333,
+        "native_instance": 63.516167
+      }
+    },
+    "overlap_8": {
+      "requests": 8,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 21446166,
+            "acquireNs": 30989666,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 55282125
+          },
+          "native_instance": {
+            "sqlNs": 69990833,
+            "acquireNs": 79586375,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 103734500
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27328667,
+            "rustKernelNs": 813375,
+            "rustBoundaryNs": 6923875,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107499917,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22917500,
+            "wallNs": 170644459,
+            "witnessHits": 13
+          },
+          "python_document": {
+            "acquisitionNs": 38738791,
+            "projectionAndSqlNs": 105820750,
+            "receiptNs": 24871961,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 170532708
+          },
+          "native_phrase": {
+            "sqlNs": 49054708,
+            "acquireNs": 58282250,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 81819334
+          },
+          "ordinary": {
+            "wallNs": 334854708
+          },
+          "python_full": {
+            "acquisitionNs": 119989458,
+            "projectionAndSqlNs": 580294,
+            "receiptNs": 21583124,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 143431125
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 68111875,
+            "acquireNs": 77667292,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 100429750
+          },
+          "native_phrase": {
+            "sqlNs": 48068041,
+            "acquireNs": 57104000,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 83293875
+          },
+          "python_document": {
+            "acquisitionNs": 37259167,
+            "projectionAndSqlNs": 103646168,
+            "receiptNs": 24022165,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 166084666
+          },
+          "ordinary": {
+            "wallNs": 338899917
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 28023666,
+            "rustKernelNs": 699125,
+            "rustBoundaryNs": 7698333,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 108935875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22248916,
+            "wallNs": 172779292,
+            "witnessHits": 13
+          },
+          "python_full": {
+            "acquisitionNs": 122365541,
+            "projectionAndSqlNs": 646124,
+            "receiptNs": 21710084,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 145952875
+          },
+          "native_term": {
+            "sqlNs": 21657250,
+            "acquireNs": 31308500,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 54161625
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 119939417,
+            "projectionAndSqlNs": 636584,
+            "receiptNs": 22247375,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 144008625
+          },
+          "ordinary": {
+            "wallNs": 341875334
+          },
+          "native_instance": {
+            "sqlNs": 70196417,
+            "acquireNs": 79656000,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 107337416
+          },
+          "native_term": {
+            "sqlNs": 21948583,
+            "acquireNs": 31439542,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 54909500
+          },
+          "python_document": {
+            "acquisitionNs": 38832375,
+            "projectionAndSqlNs": 106995666,
+            "receiptNs": 24804417,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 171824792
+          },
+          "native_phrase": {
+            "sqlNs": 48528458,
+            "acquireNs": 58429875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 81431834
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27974666,
+            "rustKernelNs": 841292,
+            "rustBoundaryNs": 8438083,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107908833,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22635334,
+            "wallNs": 172707917,
+            "witnessHits": 13
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 21435959,
+            "acquireNs": 31104292,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 55351000
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27195792,
+            "rustKernelNs": 689166,
+            "rustBoundaryNs": 6742417,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 109674667,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21725917,
+            "wallNs": 173268000,
+            "witnessHits": 13
+          },
+          "python_full": {
+            "acquisitionNs": 120767958,
+            "projectionAndSqlNs": 684208,
+            "receiptNs": 23342667,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 146067542
+          },
+          "ordinary": {
+            "wallNs": 344829917
+          },
+          "python_document": {
+            "acquisitionNs": 37646916,
+            "projectionAndSqlNs": 110261000,
+            "receiptNs": 25344626,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 174327750
+          },
+          "native_phrase": {
+            "sqlNs": 46646375,
+            "acquireNs": 56067834,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 79028833
+          },
+          "native_instance": {
+            "sqlNs": 71434208,
+            "acquireNs": 80658125,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 106079334
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 27548500,
+            "rustKernelNs": 744917,
+            "rustBoundaryNs": 7764417,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107401708,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22490000,
+            "wallNs": 170836292,
+            "witnessHits": 13
+          },
+          "ordinary": {
+            "wallNs": 404847292
+          },
+          "native_instance": {
+            "sqlNs": 72385708,
+            "acquireNs": 82628791,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 107371875
+          },
+          "native_phrase": {
+            "sqlNs": 47967417,
+            "acquireNs": 57292041,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 80668458
+          },
+          "python_document": {
+            "acquisitionNs": 37322667,
+            "projectionAndSqlNs": 109281834,
+            "receiptNs": 25123209,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 172797667
+          },
+          "python_full": {
+            "acquisitionNs": 121274459,
+            "projectionAndSqlNs": 575583,
+            "receiptNs": 24127751,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 147177917
+          },
+          "native_term": {
+            "sqlNs": 20866166,
+            "acquireNs": 30160708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 53394042
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 47314083,
+            "acquireNs": 56542583,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 79463584
+          },
+          "python_document": {
+            "acquisitionNs": 38805917,
+            "projectionAndSqlNs": 104192872,
+            "receiptNs": 23796295,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 167871375
+          },
+          "python_full": {
+            "acquisitionNs": 121964084,
+            "projectionAndSqlNs": 629917,
+            "receiptNs": 22494250,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 146379875
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 26700167,
+            "rustKernelNs": 685125,
+            "rustBoundaryNs": 7945791,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 129663208,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 28290875,
+            "wallNs": 198529250,
+            "witnessHits": 13
+          },
+          "native_term": {
+            "sqlNs": 22809208,
+            "acquireNs": 32611458,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 57021166
+          },
+          "native_instance": {
+            "sqlNs": 71337709,
+            "acquireNs": 81274625,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 104771042
+          },
+          "ordinary": {
+            "wallNs": 339390875
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 27309709,
+            "acquireNs": 37212834,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 61317750
+          },
+          "ordinary": {
+            "wallNs": 377933417
+          },
+          "native_phrase": {
+            "sqlNs": 52090167,
+            "acquireNs": 64564583,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 89354916
+          },
+          "native_instance": {
+            "sqlNs": 71537292,
+            "acquireNs": 81267625,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 105118042
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 28670500,
+            "rustKernelNs": 832250,
+            "rustBoundaryNs": 10213083,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 115626625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 31473125,
+            "wallNs": 191845416,
+            "witnessHits": 13
+          },
+          "python_document": {
+            "acquisitionNs": 40936000,
+            "projectionAndSqlNs": 112685001,
+            "receiptNs": 28341250,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 183105792
+          },
+          "python_full": {
+            "acquisitionNs": 121540333,
+            "projectionAndSqlNs": 573917,
+            "receiptNs": 22179457,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 145530250
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 37026875,
+            "projectionAndSqlNs": 108308292,
+            "receiptNs": 24899290,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 171454916
+          },
+          "native_term": {
+            "sqlNs": 21406250,
+            "acquireNs": 31067334,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 54710500
+          },
+          "native_phrase": {
+            "sqlNs": 49148750,
+            "acquireNs": 58422042,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 81625625
+          },
+          "ordinary": {
+            "wallNs": 342414500
+          },
+          "python_full": {
+            "acquisitionNs": 120412167,
+            "projectionAndSqlNs": 599542,
+            "receiptNs": 22080000,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 144340750
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27459959,
+            "rustKernelNs": 675625,
+            "rustBoundaryNs": 7114125,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107442667,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 24180125,
+            "wallNs": 172188917,
+            "witnessHits": 13
+          },
+          "native_instance": {
+            "sqlNs": 70136958,
+            "acquireNs": 80556083,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 106329083
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 27643416,
+            "rustKernelNs": 708250,
+            "rustBoundaryNs": 7001416,
+            "rustInputBytes": 338072,
+            "liveUnionNs": 107255750,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 24651375,
+            "wallNs": 172999208,
+            "witnessHits": 13
+          },
+          "native_instance": {
+            "sqlNs": 72230041,
+            "acquireNs": 81951166,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 105496250
+          },
+          "native_term": {
+            "sqlNs": 21429292,
+            "acquireNs": 30845875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 54732250
+          },
+          "native_phrase": {
+            "sqlNs": 47236208,
+            "acquireNs": 56819959,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 13,
+            "wallNs": 80494792
+          },
+          "python_full": {
+            "acquisitionNs": 122461958,
+            "projectionAndSqlNs": 605707,
+            "receiptNs": 22772543,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 147156917
+          },
+          "python_document": {
+            "acquisitionNs": 37551500,
+            "projectionAndSqlNs": 106490209,
+            "receiptNs": 27753540,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 13,
+            "wallNs": 172963958
+          },
+          "ordinary": {
+            "wallNs": 340572916
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 341.875334,
+        "python_document": 171.824792,
+        "python_full": 145.952875,
+        "compiled_previous": 172.779292,
+        "native_term": 54.9095,
+        "native_phrase": 81.431834,
+        "native_instance": 105.49625
+      }
+    },
+    "low_reuse_8": {
+      "requests": 8,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 21305375,
+            "acquireNs": 30817708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 51134250
+          },
+          "native_instance": {
+            "sqlNs": 70282625,
+            "acquireNs": 79467708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 99030333
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 28198208,
+            "rustKernelNs": 707250,
+            "rustBoundaryNs": 7048208,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 43267334,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18811875,
+            "wallNs": 103618708,
+            "witnessHits": 4
+          },
+          "python_document": {
+            "acquisitionNs": 37896666,
+            "projectionAndSqlNs": 42540750,
+            "receiptNs": 20298583,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 101878333
+          },
+          "native_phrase": {
+            "sqlNs": 47342334,
+            "acquireNs": 56576791,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 77786125
+          },
+          "ordinary": {
+            "wallNs": 206356500
+          },
+          "python_full": {
+            "acquisitionNs": 122322667,
+            "projectionAndSqlNs": 333752,
+            "receiptNs": 18638206,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 142481417
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 68613417,
+            "acquireNs": 77879541,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 97686958
+          },
+          "native_phrase": {
+            "sqlNs": 47167583,
+            "acquireNs": 56469667,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 76162958
+          },
+          "python_document": {
+            "acquisitionNs": 37219708,
+            "projectionAndSqlNs": 42390500,
+            "receiptNs": 20976707,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 101606917
+          },
+          "ordinary": {
+            "wallNs": 153278084
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 26652167,
+            "rustKernelNs": 666000,
+            "rustBoundaryNs": 7602250,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42543625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20021542,
+            "wallNs": 102927208,
+            "witnessHits": 4
+          },
+          "python_full": {
+            "acquisitionNs": 122232792,
+            "projectionAndSqlNs": 349127,
+            "receiptNs": 18305998,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 142207500
+          },
+          "native_term": {
+            "sqlNs": 21577917,
+            "acquireNs": 30890875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 51195250
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 119655750,
+            "projectionAndSqlNs": 323709,
+            "receiptNs": 18298792,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 139488958
+          },
+          "ordinary": {
+            "wallNs": 157585000
+          },
+          "native_instance": {
+            "sqlNs": 70871583,
+            "acquireNs": 83457875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 113080459
+          },
+          "native_term": {
+            "sqlNs": 24706042,
+            "acquireNs": 34016875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 54529584
+          },
+          "python_document": {
+            "acquisitionNs": 38401959,
+            "projectionAndSqlNs": 67979413,
+            "receiptNs": 22504543,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 129992875
+          },
+          "native_phrase": {
+            "sqlNs": 47666708,
+            "acquireNs": 57003667,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 77534625
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27332250,
+            "rustKernelNs": 788167,
+            "rustBoundaryNs": 7909375,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 43649417,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20148708,
+            "wallNs": 104859291,
+            "witnessHits": 4
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 20942459,
+            "acquireNs": 30491125,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 51565666
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27142625,
+            "rustKernelNs": 633333,
+            "rustBoundaryNs": 7213583,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42885416,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21345125,
+            "wallNs": 104319459,
+            "witnessHits": 4
+          },
+          "python_full": {
+            "acquisitionNs": 123599042,
+            "projectionAndSqlNs": 416206,
+            "receiptNs": 19875210,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 145232916
+          },
+          "ordinary": {
+            "wallNs": 165282833
+          },
+          "python_document": {
+            "acquisitionNs": 37312625,
+            "projectionAndSqlNs": 41745918,
+            "receiptNs": 20547373,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 100862625
+          },
+          "native_phrase": {
+            "sqlNs": 47730208,
+            "acquireNs": 57721583,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 78348750
+          },
+          "native_instance": {
+            "sqlNs": 70451584,
+            "acquireNs": 80061750,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 100815959
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 27749000,
+            "rustKernelNs": 725333,
+            "rustBoundaryNs": 7456375,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 43782042,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19598416,
+            "wallNs": 104560667,
+            "witnessHits": 4
+          },
+          "ordinary": {
+            "wallNs": 158210458
+          },
+          "native_instance": {
+            "sqlNs": 69848333,
+            "acquireNs": 79720417,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 99691500
+          },
+          "native_phrase": {
+            "sqlNs": 48493542,
+            "acquireNs": 60014541,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 80432500
+          },
+          "python_document": {
+            "acquisitionNs": 38634250,
+            "projectionAndSqlNs": 42881500,
+            "receiptNs": 21039501,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 103644583
+          },
+          "python_full": {
+            "acquisitionNs": 122487959,
+            "projectionAndSqlNs": 346416,
+            "receiptNs": 18962875,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 142987417
+          },
+          "native_term": {
+            "sqlNs": 22332958,
+            "acquireNs": 32508625,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 54153041
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 47346291,
+            "acquireNs": 56925000,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 77101083
+          },
+          "python_document": {
+            "acquisitionNs": 36909750,
+            "projectionAndSqlNs": 41969374,
+            "receiptNs": 20099459,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 100054334
+          },
+          "python_full": {
+            "acquisitionNs": 122308042,
+            "projectionAndSqlNs": 339919,
+            "receiptNs": 18724457,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 142668958
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27037958,
+            "rustKernelNs": 722167,
+            "rustBoundaryNs": 7199834,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 41666875,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18578666,
+            "wallNs": 100696584,
+            "witnessHits": 4
+          },
+          "native_term": {
+            "sqlNs": 21029834,
+            "acquireNs": 30739334,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 51258959
+          },
+          "native_instance": {
+            "sqlNs": 68816416,
+            "acquireNs": 78186083,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 100339542
+          },
+          "ordinary": {
+            "wallNs": 157643042
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 21128708,
+            "acquireNs": 30403875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 50353875
+          },
+          "ordinary": {
+            "wallNs": 157831250
+          },
+          "native_phrase": {
+            "sqlNs": 49132209,
+            "acquireNs": 58659333,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 80113459
+          },
+          "native_instance": {
+            "sqlNs": 70309792,
+            "acquireNs": 80687708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 100222542
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 28555167,
+            "rustKernelNs": 677208,
+            "rustBoundaryNs": 7393667,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 42075417,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18967042,
+            "wallNs": 102995208,
+            "witnessHits": 4
+          },
+          "python_document": {
+            "acquisitionNs": 40175500,
+            "projectionAndSqlNs": 42041083,
+            "receiptNs": 22789959,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 106123208
+          },
+          "python_full": {
+            "acquisitionNs": 123748708,
+            "projectionAndSqlNs": 352375,
+            "receiptNs": 19220710,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 144746708
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 37897625,
+            "projectionAndSqlNs": 42771165,
+            "receiptNs": 20628584,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 102409833
+          },
+          "native_term": {
+            "sqlNs": 21181500,
+            "acquireNs": 30721292,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 50342458
+          },
+          "native_phrase": {
+            "sqlNs": 47709333,
+            "acquireNs": 57679708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 78061125
+          },
+          "ordinary": {
+            "wallNs": 158235166
+          },
+          "python_full": {
+            "acquisitionNs": 122362792,
+            "projectionAndSqlNs": 360167,
+            "receiptNs": 19047583,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 143090500
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 27383583,
+            "rustKernelNs": 696500,
+            "rustBoundaryNs": 7328292,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 41943208,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18950584,
+            "wallNs": 101346667,
+            "witnessHits": 4
+          },
+          "native_instance": {
+            "sqlNs": 69404542,
+            "acquireNs": 78922250,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 99807500
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 27839250,
+            "rustKernelNs": 684458,
+            "rustBoundaryNs": 6854291,
+            "rustInputBytes": 338008,
+            "liveUnionNs": 43086584,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19797583,
+            "wallNs": 103441750,
+            "witnessHits": 4
+          },
+          "native_instance": {
+            "sqlNs": 68802541,
+            "acquireNs": 78254792,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 98240916
+          },
+          "native_term": {
+            "sqlNs": 21627667,
+            "acquireNs": 30998667,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 51089750
+          },
+          "native_phrase": {
+            "sqlNs": 47412375,
+            "acquireNs": 56697042,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 4,
+            "wallNs": 77114167
+          },
+          "python_full": {
+            "acquisitionNs": 120545125,
+            "projectionAndSqlNs": 331168,
+            "receiptNs": 18352375,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 140476584
+          },
+          "python_document": {
+            "acquisitionNs": 36069292,
+            "projectionAndSqlNs": 41777917,
+            "receiptNs": 19729709,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 4,
+            "wallNs": 98669500
+          },
+          "ordinary": {
+            "wallNs": 154831916
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 157.83125,
+        "python_document": 101.878333,
+        "python_full": 142.668958,
+        "compiled_previous": 103.44175,
+        "native_term": 51.19525,
+        "native_phrase": 77.786125,
+        "native_instance": 99.8075
+      }
+    },
+    "fixed_snapshot_32": {
+      "requests": 32,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 22386708,
+            "acquireNs": 32573584,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 82220625
+          },
+          "native_instance": {
+            "sqlNs": 70513500,
+            "acquireNs": 80135792,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 132169000
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 129854042,
+            "rustKernelNs": 904167,
+            "rustBoundaryNs": 20127583,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 47095917,
+            "wallNs": 203154125,
+            "witnessHits": 161
+          },
+          "python_document": {
+            "acquisitionNs": 38659667,
+            "projectionAndSqlNs": 355329415,
+            "receiptNs": 58997415,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 454184209
+          },
+          "native_phrase": {
+            "sqlNs": 49714708,
+            "acquireNs": 59634959,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 113992584
+          },
+          "ordinary": {
+            "wallNs": 1279902416
+          },
+          "python_full": {
+            "acquisitionNs": 123241167,
+            "projectionAndSqlNs": 2821666,
+            "receiptNs": 45450666,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 172833375
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 69483791,
+            "acquireNs": 79173541,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 127946750
+          },
+          "native_phrase": {
+            "sqlNs": 46418458,
+            "acquireNs": 56230166,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 105731041
+          },
+          "python_document": {
+            "acquisitionNs": 38412667,
+            "projectionAndSqlNs": 354581252,
+            "receiptNs": 57784916,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 452005667
+          },
+          "ordinary": {
+            "wallNs": 1196335791
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 133031167,
+            "rustKernelNs": 854000,
+            "rustBoundaryNs": 20080875,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 48253167,
+            "wallNs": 210637834,
+            "witnessHits": 161
+          },
+          "python_full": {
+            "acquisitionNs": 121031000,
+            "projectionAndSqlNs": 2739499,
+            "receiptNs": 44775123,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 169876583
+          },
+          "native_term": {
+            "sqlNs": 20992334,
+            "acquireNs": 30650708,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 79953500
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 126067334,
+            "projectionAndSqlNs": 2765623,
+            "receiptNs": 45843833,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 176012250
+          },
+          "ordinary": {
+            "wallNs": 1238204959
+          },
+          "native_instance": {
+            "sqlNs": 71780167,
+            "acquireNs": 82419125,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 132645000
+          },
+          "native_term": {
+            "sqlNs": 23324500,
+            "acquireNs": 33444250,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 84805209
+          },
+          "python_document": {
+            "acquisitionNs": 51353500,
+            "projectionAndSqlNs": 398040080,
+            "receiptNs": 65804961,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 516500667
+          },
+          "native_phrase": {
+            "sqlNs": 49053458,
+            "acquireNs": 58751667,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 110694292
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 127787750,
+            "rustKernelNs": 838709,
+            "rustBoundaryNs": 19126292,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 47429250,
+            "wallNs": 200566167,
+            "witnessHits": 161
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 21746833,
+            "acquireNs": 31824625,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 83308208
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 130352166,
+            "rustKernelNs": 796083,
+            "rustBoundaryNs": 20171667,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 45871791,
+            "wallNs": 202375000,
+            "witnessHits": 161
+          },
+          "python_full": {
+            "acquisitionNs": 122266667,
+            "projectionAndSqlNs": 2694164,
+            "receiptNs": 43763957,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 170090292
+          },
+          "ordinary": {
+            "wallNs": 1163058542
+          },
+          "python_document": {
+            "acquisitionNs": 39438042,
+            "projectionAndSqlNs": 355823040,
+            "receiptNs": 59551920,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 456031333
+          },
+          "native_phrase": {
+            "sqlNs": 47627500,
+            "acquireNs": 59219750,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 109193458
+          },
+          "native_instance": {
+            "sqlNs": 70736750,
+            "acquireNs": 80253458,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 128832625
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 126662416,
+            "rustKernelNs": 856708,
+            "rustBoundaryNs": 18904208,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 46272375,
+            "wallNs": 197820250,
+            "witnessHits": 161
+          },
+          "ordinary": {
+            "wallNs": 1158899208
+          },
+          "native_instance": {
+            "sqlNs": 69581833,
+            "acquireNs": 79478041,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 128693750
+          },
+          "native_phrase": {
+            "sqlNs": 48642333,
+            "acquireNs": 60673458,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 109333583
+          },
+          "python_document": {
+            "acquisitionNs": 37336333,
+            "projectionAndSqlNs": 351014000,
+            "receiptNs": 57446001,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 447033583
+          },
+          "python_full": {
+            "acquisitionNs": 124221375,
+            "projectionAndSqlNs": 2688292,
+            "receiptNs": 45946666,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 174212875
+          },
+          "native_term": {
+            "sqlNs": 21879125,
+            "acquireNs": 31778292,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 82020167
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 47891792,
+            "acquireNs": 57594750,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 107171000
+          },
+          "python_document": {
+            "acquisitionNs": 37689458,
+            "projectionAndSqlNs": 359028164,
+            "receiptNs": 59731088,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 457656750
+          },
+          "python_full": {
+            "acquisitionNs": 125908334,
+            "projectionAndSqlNs": 2707545,
+            "receiptNs": 45518667,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 175456000
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 128365708,
+            "rustKernelNs": 781333,
+            "rustBoundaryNs": 22035500,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 44741625,
+            "wallNs": 201218667,
+            "witnessHits": 161
+          },
+          "native_term": {
+            "sqlNs": 21060583,
+            "acquireNs": 30943041,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 79868500
+          },
+          "native_instance": {
+            "sqlNs": 66943250,
+            "acquireNs": 76530709,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 128205750
+          },
+          "ordinary": {
+            "wallNs": 1297988416
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 21419375,
+            "acquireNs": 33175792,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 82148334
+          },
+          "ordinary": {
+            "wallNs": 1176774500
+          },
+          "native_phrase": {
+            "sqlNs": 46703833,
+            "acquireNs": 56077542,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 105106750
+          },
+          "native_instance": {
+            "sqlNs": 67730417,
+            "acquireNs": 77350291,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 128058250
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 130918791,
+            "rustKernelNs": 770208,
+            "rustBoundaryNs": 22754292,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 49302000,
+            "wallNs": 209256834,
+            "witnessHits": 161
+          },
+          "python_document": {
+            "acquisitionNs": 39124917,
+            "projectionAndSqlNs": 354971371,
+            "receiptNs": 58124002,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 453419917
+          },
+          "python_full": {
+            "acquisitionNs": 123736917,
+            "projectionAndSqlNs": 2831249,
+            "receiptNs": 47683043,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 175525375
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 39900917,
+            "projectionAndSqlNs": 356691957,
+            "receiptNs": 58312374,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 456160708
+          },
+          "native_term": {
+            "sqlNs": 21867333,
+            "acquireNs": 31662875,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 82951500
+          },
+          "native_phrase": {
+            "sqlNs": 49051750,
+            "acquireNs": 58770583,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 106515708
+          },
+          "ordinary": {
+            "wallNs": 1159663167
+          },
+          "python_full": {
+            "acquisitionNs": 122423084,
+            "projectionAndSqlNs": 2723953,
+            "receiptNs": 45217124,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 171667500
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 125807792,
+            "rustKernelNs": 861292,
+            "rustBoundaryNs": 19866583,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 45038292,
+            "wallNs": 196758375,
+            "witnessHits": 161
+          },
+          "native_instance": {
+            "sqlNs": 84732917,
+            "acquireNs": 94916541,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 182452000
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 145648584,
+            "rustKernelNs": 771167,
+            "rustBoundaryNs": 19375042,
+            "rustInputBytes": 2032744,
+            "citationAndReceiptNs": 59725000,
+            "wallNs": 231092125,
+            "witnessHits": 161
+          },
+          "native_instance": {
+            "sqlNs": 87391750,
+            "acquireNs": 99976375,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 151786458
+          },
+          "native_term": {
+            "sqlNs": 22970167,
+            "acquireNs": 34204500,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 83583208
+          },
+          "native_phrase": {
+            "sqlNs": 46253916,
+            "acquireNs": 58212041,
+            "logicalPostingRows": 423494,
+            "distinctTerms": 12,
+            "witnessHits": 161,
+            "wallNs": 107404125
+          },
+          "python_full": {
+            "acquisitionNs": 120834333,
+            "projectionAndSqlNs": 2664956,
+            "receiptNs": 45688714,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 170593375
+          },
+          "python_document": {
+            "acquisitionNs": 37010375,
+            "projectionAndSqlNs": 352964374,
+            "receiptNs": 58561625,
+            "distinctPostings": 12,
+            "canonicalRequests": 32,
+            "witnessHits": 161,
+            "wallNs": 449702667
+          },
+          "ordinary": {
+            "wallNs": 1175798417
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 1176.7745,
+        "python_document": 454.184209,
+        "python_full": 172.833375,
+        "compiled_previous": 202.375,
+        "native_term": 82.220625,
+        "native_phrase": 107.404125,
+        "native_instance": 128.832625
+      }
+    },
+    "independent_mixed_8": {
+      "requests": 8,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 5010375,
+            "acquireNs": 16500333,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39539292
+          },
+          "native_instance": {
+            "sqlNs": 9199375,
+            "acquireNs": 18504000,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 41643833
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 5963250,
+            "rustKernelNs": 798083,
+            "rustBoundaryNs": 4900542,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 20006291,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21996333,
+            "wallNs": 58557167,
+            "witnessHits": 5
+          },
+          "python_document": {
+            "acquisitionNs": 13879792,
+            "projectionAndSqlNs": 20466040,
+            "receiptNs": 22447460,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 57925709
+          },
+          "native_phrase": {
+            "sqlNs": 9071167,
+            "acquireNs": 18898750,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 43467250
+          },
+          "ordinary": {
+            "wallNs": 80499667
+          },
+          "python_full": {
+            "acquisitionNs": 19690792,
+            "projectionAndSqlNs": 401667,
+            "receiptNs": 21532584,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 42775666
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 9492250,
+            "acquireNs": 18942166,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 42870375
+          },
+          "native_phrase": {
+            "sqlNs": 8582042,
+            "acquireNs": 18117833,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 40924750
+          },
+          "python_document": {
+            "acquisitionNs": 13592666,
+            "projectionAndSqlNs": 19781041,
+            "receiptNs": 21463792,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 55942291
+          },
+          "ordinary": {
+            "wallNs": 79246958
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6266833,
+            "rustKernelNs": 744584,
+            "rustBoundaryNs": 5322125,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 20602125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21975334,
+            "wallNs": 60541208,
+            "witnessHits": 5
+          },
+          "python_full": {
+            "acquisitionNs": 20779583,
+            "projectionAndSqlNs": 435457,
+            "receiptNs": 21983419,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 44387666
+          },
+          "native_term": {
+            "sqlNs": 5504042,
+            "acquireNs": 15441834,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39227084
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 20556625,
+            "projectionAndSqlNs": 400417,
+            "receiptNs": 21333292,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 43463166
+          },
+          "ordinary": {
+            "wallNs": 82228500
+          },
+          "native_instance": {
+            "sqlNs": 9109083,
+            "acquireNs": 18467667,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 41080209
+          },
+          "native_term": {
+            "sqlNs": 5231042,
+            "acquireNs": 15103209,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39253750
+          },
+          "python_document": {
+            "acquisitionNs": 14351792,
+            "projectionAndSqlNs": 21571125,
+            "receiptNs": 24377042,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 61395583
+          },
+          "native_phrase": {
+            "sqlNs": 8759417,
+            "acquireNs": 18466708,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 40741416
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6439708,
+            "rustKernelNs": 783917,
+            "rustBoundaryNs": 5023042,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19721917,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21051917,
+            "wallNs": 58467125,
+            "witnessHits": 5
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 4969792,
+            "acquireNs": 14796542,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 36726583
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6007375,
+            "rustKernelNs": 731708,
+            "rustBoundaryNs": 4911542,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19480042,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21369958,
+            "wallNs": 57662791,
+            "witnessHits": 5
+          },
+          "python_full": {
+            "acquisitionNs": 19284417,
+            "projectionAndSqlNs": 454417,
+            "receiptNs": 22656085,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 43554584
+          },
+          "ordinary": {
+            "wallNs": 78771834
+          },
+          "python_document": {
+            "acquisitionNs": 13076916,
+            "projectionAndSqlNs": 20113582,
+            "receiptNs": 21825708,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 56141708
+          },
+          "native_phrase": {
+            "sqlNs": 8412417,
+            "acquireNs": 17612875,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39581500
+          },
+          "native_instance": {
+            "sqlNs": 9639959,
+            "acquireNs": 18877250,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 40904834
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 6802750,
+            "rustKernelNs": 583667,
+            "rustBoundaryNs": 4692833,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19865167,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 22516000,
+            "wallNs": 60053083,
+            "witnessHits": 5
+          },
+          "ordinary": {
+            "wallNs": 81835333
+          },
+          "native_instance": {
+            "sqlNs": 9750667,
+            "acquireNs": 19112042,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 41980375
+          },
+          "native_phrase": {
+            "sqlNs": 8460000,
+            "acquireNs": 17824334,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 40150292
+          },
+          "python_document": {
+            "acquisitionNs": 13022541,
+            "projectionAndSqlNs": 19991709,
+            "receiptNs": 21879459,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 56000458
+          },
+          "python_full": {
+            "acquisitionNs": 19635167,
+            "projectionAndSqlNs": 415375,
+            "receiptNs": 22033624,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 43219292
+          },
+          "native_term": {
+            "sqlNs": 4901916,
+            "acquireNs": 14156958,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 36204000
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 8287959,
+            "acquireNs": 17789792,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39490709
+          },
+          "python_document": {
+            "acquisitionNs": 13030375,
+            "projectionAndSqlNs": 19515917,
+            "receiptNs": 21010750,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 54664750
+          },
+          "python_full": {
+            "acquisitionNs": 19168417,
+            "projectionAndSqlNs": 419709,
+            "receiptNs": 21060167,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 41820333
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6250000,
+            "rustKernelNs": 786167,
+            "rustBoundaryNs": 5228417,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19531042,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20768958,
+            "wallNs": 57726333,
+            "witnessHits": 5
+          },
+          "native_term": {
+            "sqlNs": 5280541,
+            "acquireNs": 15107875,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 38046042
+          },
+          "native_instance": {
+            "sqlNs": 9162584,
+            "acquireNs": 18373417,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 40430208
+          },
+          "ordinary": {
+            "wallNs": 76795083
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 4871417,
+            "acquireNs": 14137959,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 35765417
+          },
+          "ordinary": {
+            "wallNs": 79852333
+          },
+          "native_phrase": {
+            "sqlNs": 8115042,
+            "acquireNs": 18074125,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 39909667
+          },
+          "native_instance": {
+            "sqlNs": 9120209,
+            "acquireNs": 18557125,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 42124291
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6667750,
+            "rustKernelNs": 796458,
+            "rustBoundaryNs": 5008875,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 20226625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21675708,
+            "wallNs": 59856000,
+            "witnessHits": 5
+          },
+          "python_document": {
+            "acquisitionNs": 13671375,
+            "projectionAndSqlNs": 20431250,
+            "receiptNs": 22503749,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 57806958
+          },
+          "python_full": {
+            "acquisitionNs": 19647333,
+            "projectionAndSqlNs": 412709,
+            "receiptNs": 21479124,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 42755917
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 13175833,
+            "projectionAndSqlNs": 20514832,
+            "receiptNs": 22946792,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 57722458
+          },
+          "native_term": {
+            "sqlNs": 5267750,
+            "acquireNs": 14634708,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 37271500
+          },
+          "native_phrase": {
+            "sqlNs": 8607042,
+            "acquireNs": 18305916,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 42500416
+          },
+          "ordinary": {
+            "wallNs": 82172875
+          },
+          "python_full": {
+            "acquisitionNs": 19737209,
+            "projectionAndSqlNs": 401334,
+            "receiptNs": 20737042,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 42071083
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6129709,
+            "rustKernelNs": 806084,
+            "rustBoundaryNs": 4885458,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19801375,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 23983958,
+            "wallNs": 60821125,
+            "witnessHits": 5
+          },
+          "native_instance": {
+            "sqlNs": 9705250,
+            "acquireNs": 19879875,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 42230250
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 6055875,
+            "rustKernelNs": 761208,
+            "rustBoundaryNs": 4677750,
+            "rustInputBytes": 31884,
+            "liveUnionNs": 19347584,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21971292,
+            "wallNs": 57888792,
+            "witnessHits": 5
+          },
+          "native_instance": {
+            "sqlNs": 9686250,
+            "acquireNs": 19917709,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 41862083
+          },
+          "native_term": {
+            "sqlNs": 4820458,
+            "acquireNs": 13853583,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 37426625
+          },
+          "native_phrase": {
+            "sqlNs": 8240875,
+            "acquireNs": 17638583,
+            "logicalPostingRows": 26227,
+            "distinctTerms": 11,
+            "witnessHits": 5,
+            "wallNs": 41066584
+          },
+          "python_full": {
+            "acquisitionNs": 20771334,
+            "projectionAndSqlNs": 413125,
+            "receiptNs": 21360959,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 43750167
+          },
+          "python_document": {
+            "acquisitionNs": 13987375,
+            "projectionAndSqlNs": 20666751,
+            "receiptNs": 22682458,
+            "distinctPostings": 11,
+            "canonicalRequests": 8,
+            "witnessHits": 5,
+            "wallNs": 58453083
+          },
+          "ordinary": {
+            "wallNs": 79785292
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 79.852333,
+        "python_document": 57.722458,
+        "python_full": 43.219292,
+        "compiled_previous": 58.557167,
+        "native_term": 37.426625,
+        "native_phrase": 40.741416,
+        "native_instance": 41.862083
+      }
+    },
+    "independent_disjoint_4": {
+      "requests": 4,
+      "pairs": [
+        {
+          "native_term": {
+            "sqlNs": 5276833,
+            "acquireNs": 14783500,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 25477875
+          },
+          "native_instance": {
+            "sqlNs": 10904875,
+            "acquireNs": 20153500,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 34568541
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 7474667,
+            "rustKernelNs": 745125,
+            "rustBoundaryNs": 5412541,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 6214125,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 13675334,
+            "wallNs": 38968042,
+            "witnessHits": 0
+          },
+          "python_document": {
+            "acquisitionNs": 14568416,
+            "projectionAndSqlNs": 5513665,
+            "receiptNs": 9754626,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 31066584
+          },
+          "native_phrase": {
+            "sqlNs": 9991875,
+            "acquireNs": 19518208,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30264333
+          },
+          "ordinary": {
+            "wallNs": 28092709
+          },
+          "python_full": {
+            "acquisitionNs": 21798625,
+            "projectionAndSqlNs": 186458,
+            "receiptNs": 10519542,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 33682125
+          }
+        },
+        {
+          "native_instance": {
+            "sqlNs": 10808792,
+            "acquireNs": 20312458,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31284541
+          },
+          "native_phrase": {
+            "sqlNs": 9359750,
+            "acquireNs": 18786791,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 29810708
+          },
+          "python_document": {
+            "acquisitionNs": 13877250,
+            "projectionAndSqlNs": 5476750,
+            "receiptNs": 10002000,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 30487541
+          },
+          "ordinary": {
+            "wallNs": 28905459
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 7550666,
+            "rustKernelNs": 885667,
+            "rustBoundaryNs": 5411417,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 6070250,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 12124666,
+            "wallNs": 37420208,
+            "witnessHits": 0
+          },
+          "python_full": {
+            "acquisitionNs": 21261875,
+            "projectionAndSqlNs": 175959,
+            "receiptNs": 9926792,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32592833
+          },
+          "native_term": {
+            "sqlNs": 5317208,
+            "acquireNs": 14626750,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 25250667
+          }
+        },
+        {
+          "python_full": {
+            "acquisitionNs": 20875875,
+            "projectionAndSqlNs": 172084,
+            "receiptNs": 10141000,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32392750
+          },
+          "ordinary": {
+            "wallNs": 27272958
+          },
+          "native_instance": {
+            "sqlNs": 10532500,
+            "acquireNs": 19901667,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30669959
+          },
+          "native_term": {
+            "sqlNs": 5449334,
+            "acquireNs": 16844834,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 28254958
+          },
+          "python_document": {
+            "acquisitionNs": 14018417,
+            "projectionAndSqlNs": 5532458,
+            "receiptNs": 10376292,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 31119916
+          },
+          "native_phrase": {
+            "sqlNs": 9697417,
+            "acquireNs": 19658750,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30288916
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6581875,
+            "rustKernelNs": 873125,
+            "rustBoundaryNs": 5021958,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5818833,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 10414583,
+            "wallNs": 33799333,
+            "witnessHits": 0
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 5338458,
+            "acquireNs": 14862792,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 26181959
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6568709,
+            "rustKernelNs": 827333,
+            "rustBoundaryNs": 4816875,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5561958,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 9995583,
+            "wallNs": 32787250,
+            "witnessHits": 0
+          },
+          "python_full": {
+            "acquisitionNs": 20851791,
+            "projectionAndSqlNs": 171166,
+            "receiptNs": 10249418,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32574292
+          },
+          "ordinary": {
+            "wallNs": 26977417
+          },
+          "python_document": {
+            "acquisitionNs": 13834625,
+            "projectionAndSqlNs": 5520999,
+            "receiptNs": 9580334,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 30030666
+          },
+          "native_phrase": {
+            "sqlNs": 9472916,
+            "acquireNs": 18887333,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 29397584
+          },
+          "native_instance": {
+            "sqlNs": 10523292,
+            "acquireNs": 19919500,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31462166
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 7135916,
+            "rustKernelNs": 857666,
+            "rustBoundaryNs": 4867250,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5692500,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 10544250,
+            "wallNs": 34345125,
+            "witnessHits": 0
+          },
+          "ordinary": {
+            "wallNs": 28111958
+          },
+          "native_instance": {
+            "sqlNs": 10791750,
+            "acquireNs": 20304667,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31481084
+          },
+          "native_phrase": {
+            "sqlNs": 9588292,
+            "acquireNs": 19103959,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30327125
+          },
+          "python_document": {
+            "acquisitionNs": 13871416,
+            "projectionAndSqlNs": 5501501,
+            "receiptNs": 9889166,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 30335375
+          },
+          "python_full": {
+            "acquisitionNs": 20633166,
+            "projectionAndSqlNs": 175082,
+            "receiptNs": 9994250,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32005750
+          },
+          "native_term": {
+            "sqlNs": 5127666,
+            "acquireNs": 14229208,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 24709375
+          }
+        },
+        {
+          "native_phrase": {
+            "sqlNs": 9075125,
+            "acquireNs": 18222250,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 29823042
+          },
+          "python_document": {
+            "acquisitionNs": 14492000,
+            "projectionAndSqlNs": 5721292,
+            "receiptNs": 10474709,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 31938875
+          },
+          "python_full": {
+            "acquisitionNs": 22096041,
+            "projectionAndSqlNs": 153376,
+            "receiptNs": 9686624,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 33151167
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 7296500,
+            "rustKernelNs": 848500,
+            "rustBoundaryNs": 5012917,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5637458,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 10587625,
+            "wallNs": 34401333,
+            "witnessHits": 0
+          },
+          "native_term": {
+            "sqlNs": 5494917,
+            "acquireNs": 15481291,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 26596000
+          },
+          "native_instance": {
+            "sqlNs": 10520250,
+            "acquireNs": 19748667,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30465542
+          },
+          "ordinary": {
+            "wallNs": 26915208
+          }
+        },
+        {
+          "native_term": {
+            "sqlNs": 5307834,
+            "acquireNs": 14597708,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 24954041
+          },
+          "ordinary": {
+            "wallNs": 27086750
+          },
+          "native_phrase": {
+            "sqlNs": 9537916,
+            "acquireNs": 19097542,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30012708
+          },
+          "native_instance": {
+            "sqlNs": 10932333,
+            "acquireNs": 20365500,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31722500
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 7272834,
+            "rustKernelNs": 731667,
+            "rustBoundaryNs": 5140875,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5958750,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 48561500,
+            "wallNs": 73035417,
+            "witnessHits": 0
+          },
+          "python_document": {
+            "acquisitionNs": 16262541,
+            "projectionAndSqlNs": 5524958,
+            "receiptNs": 9732292,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32641666
+          },
+          "python_full": {
+            "acquisitionNs": 21215375,
+            "projectionAndSqlNs": 150917,
+            "receiptNs": 9923292,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 32475000
+          }
+        },
+        {
+          "python_document": {
+            "acquisitionNs": 13408458,
+            "projectionAndSqlNs": 5524583,
+            "receiptNs": 9609375,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 29615208
+          },
+          "native_term": {
+            "sqlNs": 5322334,
+            "acquireNs": 14876167,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 25884833
+          },
+          "native_phrase": {
+            "sqlNs": 9563250,
+            "acquireNs": 19029250,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 29865250
+          },
+          "ordinary": {
+            "wallNs": 26853875
+          },
+          "python_full": {
+            "acquisitionNs": 21204958,
+            "projectionAndSqlNs": 174542,
+            "receiptNs": 10565875,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 33182209
+          },
+          "compiled_previous": {
+            "completeAcquisitionNs": 6899666,
+            "rustKernelNs": 808792,
+            "rustBoundaryNs": 5056125,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5575500,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 9722458,
+            "wallNs": 33256250,
+            "witnessHits": 0
+          },
+          "native_instance": {
+            "sqlNs": 10626125,
+            "acquireNs": 20630042,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31222958
+          }
+        },
+        {
+          "compiled_previous": {
+            "completeAcquisitionNs": 6477625,
+            "rustKernelNs": 804708,
+            "rustBoundaryNs": 4857875,
+            "rustInputBytes": 38596,
+            "liveUnionNs": 5587625,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 10169750,
+            "wallNs": 32670084,
+            "witnessHits": 0
+          },
+          "native_instance": {
+            "sqlNs": 10709417,
+            "acquireNs": 20285792,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 31108666
+          },
+          "native_term": {
+            "sqlNs": 5393875,
+            "acquireNs": 15151375,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 26375584
+          },
+          "native_phrase": {
+            "sqlNs": 9218750,
+            "acquireNs": 18766666,
+            "logicalPostingRows": 30945,
+            "distinctTerms": 12,
+            "witnessHits": 0,
+            "wallNs": 30087333
+          },
+          "python_full": {
+            "acquisitionNs": 20680042,
+            "projectionAndSqlNs": 164126,
+            "receiptNs": 9678917,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 31713166
+          },
+          "python_document": {
+            "acquisitionNs": 13456375,
+            "projectionAndSqlNs": 5284791,
+            "receiptNs": 9291876,
+            "distinctPostings": 12,
+            "canonicalRequests": 4,
+            "witnessHits": 0,
+            "wallNs": 29060542
+          },
+          "ordinary": {
+            "wallNs": 28023042
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 27.272958,
+        "python_document": 30.487541,
+        "python_full": 32.574292,
+        "compiled_previous": 34.345125,
+        "native_term": 25.884833,
+        "native_phrase": 30.012708,
+        "native_instance": 31.284541
+      }
+    }
+  }
+}

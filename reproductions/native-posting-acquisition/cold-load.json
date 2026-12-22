@@ -1,0 +1,90 @@
+{
+  "samples": [
+    {
+      "ctypesImportNs": 15338708,
+      "libraryLoadAndVersionNs": 4832625
+    },
+    {
+      "ctypesImportNs": 1765000,
+      "libraryLoadAndVersionNs": 241000
+    },
+    {
+      "ctypesImportNs": 1779417,
+      "libraryLoadAndVersionNs": 240708
+    },
+    {
+      "ctypesImportNs": 1740584,
+      "libraryLoadAndVersionNs": 242250
+    },
+    {
+      "ctypesImportNs": 1614625,
+      "libraryLoadAndVersionNs": 259750
+    },
+    {
+      "ctypesImportNs": 2067125,
+      "libraryLoadAndVersionNs": 274084
+    },
+    {
+      "ctypesImportNs": 2175500,
+      "libraryLoadAndVersionNs": 371125
+    },
+    {
+      "ctypesImportNs": 3371791,
+      "libraryLoadAndVersionNs": 283375
+    },
+    {
+      "ctypesImportNs": 1931542,
+      "libraryLoadAndVersionNs": 311500
+    },
+    {
+      "ctypesImportNs": 1871625,
+      "libraryLoadAndVersionNs": 379667
+    },
+    {
+      "ctypesImportNs": 1803333,
+      "libraryLoadAndVersionNs": 252583
+    },
+    {
+      "ctypesImportNs": 1822042,
+      "libraryLoadAndVersionNs": 420916
+    },
+    {
+      "ctypesImportNs": 1680625,
+      "libraryLoadAndVersionNs": 236375
+    },
+    {
+      "ctypesImportNs": 1608709,
+      "libraryLoadAndVersionNs": 246833
+    },
+    {
+      "ctypesImportNs": 1604959,
+      "libraryLoadAndVersionNs": 251333
+    },
+    {
+      "ctypesImportNs": 1566542,
+      "libraryLoadAndVersionNs": 255500
+    },
+    {
+      "ctypesImportNs": 1649250,
+      "libraryLoadAndVersionNs": 261208
+    },
+    {
+      "ctypesImportNs": 1697208,
+      "libraryLoadAndVersionNs": 236334
+    },
+    {
+      "ctypesImportNs": 1843750,
+      "libraryLoadAndVersionNs": 303000
+    },
+    {
+      "ctypesImportNs": 1619792,
+      "libraryLoadAndVersionNs": 241625
+    },
+    {
+      "ctypesImportNs": 2209000,
+      "libraryLoadAndVersionNs": 273250
+    }
+  ],
+  "medianTotalMs": 2.020125,
+  "medianLibraryLoadMs": 0.25975
+}

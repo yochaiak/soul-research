@@ -1,0 +1,14 @@
+{
+  "narrow": {
+    "contacts": 1536,
+    "exactLinearEligible": 1536,
+    "directFallbacks": 0,
+    "wrongWithoutGuard": 0
+  },
+  "wide": {
+    "contacts": 1536,
+    "exactLinearEligible": 920,
+    "directFallbacks": 616,
+    "wrongWithoutGuard": 616
+  }
+}
