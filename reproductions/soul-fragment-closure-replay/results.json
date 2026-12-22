@@ -1,0 +1,433 @@
+{
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "python": "Python 3.11.13",
+  "rustCompilerInvocations": 5,
+  "researchArchiveSha256": "ce2d8ef46915848257d9af5200529144a73d1719a7245c603ff23f5cd7946dea",
+  "nativeArchiveSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "protocolSha256": "be76815c9832230f65c011b2b095233531d9bd9c76a410b83337025974a998ae",
+  "novelty": {
+    "priorUniqueChannels": 3200,
+    "panels": {
+      "uniform": {
+        "channels": 384,
+        "uniqueChannels": 384,
+        "overlappingPriorUniqueChannels": 0,
+        "overlappingEarlierPanelUniqueChannels": 0,
+        "sha256": "cd050510f8c42c447990f01d1ba596492149ccae4c39db35e8a003682b54bb5f"
+      },
+      "recurring": {
+        "channels": 384,
+        "uniqueChannels": 384,
+        "overlappingPriorUniqueChannels": 0,
+        "overlappingEarlierPanelUniqueChannels": 0,
+        "sha256": "30ae61798aac86b011fe28a8a9dbc5ecf9b461443622449ab2a3afee7dd003e5"
+      }
+    }
+  },
+  "trials": [
+    {
+      "acquisition": {
+        "learnedAtoms": 17,
+        "certifiedPairFragments": 134,
+        "observedLongSignaturesExcluded": 2361,
+        "nativeReadoutsInCompositionPilot": 0,
+        "emittedUnobservedSignatures": 48,
+        "emittedLengths": {
+          "4": 9,
+          "6": 39
+        },
+        "discovery": {
+          "unlabeledPilotPushes": 6144,
+          "candidateSignatures": 3089,
+          "recurringUnobservedSignatures": 455,
+          "rejectedBounds": 0,
+          "emitted": 48
+        },
+        "dispatch": {
+          "firstCommandPairs": 1024,
+          "populatedCommandPairs": 1018,
+          "projectedInequalities": 662,
+          "eligiblePairAndProgramSlots": 16510,
+          "prefixMaskBytes": 8584
+        }
+      },
+      "acquisitionWork": {
+        "atomic": 17,
+        "commandRecipeFeasibilityChecks": 49152,
+        "compile_motion": 1,
+        "compose": 221,
+        "emit_dispatch": 1,
+        "emit_ledger": 1,
+        "grade_domain_and_ledger": 1,
+        "inequalityEvaluations": 317298,
+        "lower": 48,
+        "validate_example": 3206,
+        "verify_energy": 238
+      },
+      "learning": {
+        "ledgerObservedPushes": 128,
+        "firstObservedPushes": 320,
+        "sharedObservedPushes": 1792,
+        "firstDistinctCoordinates": 286,
+        "secondDistinctCoordinates": 1620,
+        "firstDirectionWitnessGroups": 2,
+        "secondDirectionWitnessGroups": 2,
+        "monomialRanks": [
+          1,
+          6,
+          21
+        ],
+        "eventDesignRank": 7
+      },
+      "learningSourceNativeChannels": 512,
+      "learningSourceNativePushes": 8192,
+      "exposureNativeChannels": 192,
+      "exposureNativePushes": 3072,
+      "exposureLongWindows": 4608,
+      "pilotPredictedPushes": 6144,
+      "generatedRustSourceBytes": 274979,
+      "frozen": {
+        "acquisition-work.json": "f5fc47b1ba5f9ac4123907e47ad37292be779b029a56ccdf969641eb4e5d0840",
+        "audit_words.rs": "a92b089f5461ea3c41bfb322b9bf7eb594a2614f5c6e4685682d8256923370b9",
+        "dispatch_index.rs": "c5e89ab6161c525b7127a8ea8c9a50ee34ffc4397db0bc5f27bc36ae92b1ab96",
+        "generated.rs": "d00cdffff711294ca204c60d60c37042673127525e948c230184513a5e22aec5",
+        "itineraries.rs": "90a41837fa8e09d22f14306a11dc761b93ce932ca1c297f7dfb05460c1620ce2",
+        "learning.json": "ffa621eb6cdb306e16236c8adbc47e208e8c0ec087ff5ed1ac86f8c13e27b9af",
+        "programs.rs": "0a73f715b3e9345a3ae42a11a685c562d04421b50ca698554ab6e96cbb75be2b",
+        "tables.rs": "565b99eedb03819fe49577e263e9d595635a98dfe12fefbfb9cd77389cf3668b"
+      },
+      "grades": [
+        {
+          "pilot": {
+            "channels": 384,
+            "nativePushes": 6144,
+            "certificateChecks": 276480,
+            "eligibleCertificates": 305,
+            "declinedCertificates": 276175,
+            "recipesCovered": 48,
+            "exactFields": 2440,
+            "recipeAndDispatchDataBytes": 12640
+          }
+        },
+        {
+          "verifiedRefusals": {
+            "recipe": 13,
+            "indexedDispatch": 3,
+            "nativeAtomic": 4,
+            "witnessSearchChannels": 1,
+            "witnessCertificateChecks": 306,
+            "positiveRecipeControls": 1,
+            "refusalDispatchCandidateChecks": 15,
+            "nativeAcceptedPushes": 32
+          }
+        },
+        {
+          "historical": "held.csv",
+          "channels": 512,
+          "nativePushes": 8192,
+          "fusedCalls": 169,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            42,
+            0,
+            127
+          ],
+          "fusedPushes": 930,
+          "fusedCallsWithWordAbsentFromExposure": 169,
+          "fallbackCalls": 7262,
+          "committedBlocks": 7431,
+          "committedExactFields": 59448,
+          "committedDispatchCandidateChecks": 57083
+        },
+        {
+          "historical": "held-second.csv",
+          "channels": 256,
+          "nativePushes": 4096,
+          "fusedCalls": 38,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            33
+          ],
+          "fusedPushes": 218,
+          "fusedCallsWithWordAbsentFromExposure": 38,
+          "fallbackCalls": 3878,
+          "committedBlocks": 3916,
+          "committedExactFields": 31328,
+          "committedDispatchCandidateChecks": 27882
+        },
+        {
+          "fresh": "fresh-uniform.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "reachableStarts": 6144,
+          "certificateChecks": 294912,
+          "eligibleCertificates": 108,
+          "declinedCertificates": 294804,
+          "recipesCovered": 34,
+          "certificateExactFields": 864,
+          "dispatchAdmits": 107,
+          "dispatchDeclines": 6037,
+          "dispatchExactFields": 856,
+          "dispatchCandidateChecks": 46197,
+          "fusedCalls": 75,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            65
+          ],
+          "fusedPushes": 430,
+          "fusedCallsWithWordAbsentFromExposure": 75,
+          "fallbackCalls": 5714,
+          "committedBlocks": 5789,
+          "committedExactFields": 46312,
+          "committedDispatchCandidateChecks": 43188
+        },
+        {
+          "fresh": "fresh-recurring.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "reachableStarts": 6144,
+          "certificateChecks": 294912,
+          "eligibleCertificates": 97,
+          "declinedCertificates": 294815,
+          "recipesCovered": 37,
+          "certificateExactFields": 776,
+          "dispatchAdmits": 96,
+          "dispatchDeclines": 6048,
+          "dispatchExactFields": 768,
+          "dispatchCandidateChecks": 46681,
+          "fusedCalls": 64,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            60
+          ],
+          "fusedPushes": 376,
+          "fusedCallsWithWordAbsentFromExposure": 64,
+          "fallbackCalls": 5768,
+          "committedBlocks": 5832,
+          "committedExactFields": 46656,
+          "committedDispatchCandidateChecks": 44095
+        }
+      ]
+    },
+    {
+      "acquisition": {
+        "learnedAtoms": 18,
+        "certifiedPairFragments": 126,
+        "observedLongSignaturesExcluded": 2408,
+        "nativeReadoutsInCompositionPilot": 0,
+        "emittedUnobservedSignatures": 48,
+        "emittedLengths": {
+          "4": 18,
+          "6": 30
+        },
+        "discovery": {
+          "unlabeledPilotPushes": 6144,
+          "candidateSignatures": 3148,
+          "recurringUnobservedSignatures": 476,
+          "rejectedBounds": 0,
+          "emitted": 48
+        },
+        "dispatch": {
+          "firstCommandPairs": 1024,
+          "populatedCommandPairs": 1024,
+          "projectedInequalities": 632,
+          "eligiblePairAndProgramSlots": 17029,
+          "prefixMaskBytes": 8584
+        }
+      },
+      "acquisitionWork": {
+        "atomic": 18,
+        "commandRecipeFeasibilityChecks": 49152,
+        "compile_motion": 1,
+        "compose": 204,
+        "emit_dispatch": 1,
+        "emit_ledger": 1,
+        "grade_domain_and_ledger": 1,
+        "inequalityEvaluations": 310599,
+        "lower": 48,
+        "validate_example": 3198,
+        "verify_energy": 222
+      },
+      "learning": {
+        "ledgerObservedPushes": 128,
+        "firstObservedPushes": 320,
+        "sharedObservedPushes": 1792,
+        "firstDistinctCoordinates": 286,
+        "secondDistinctCoordinates": 1620,
+        "firstDirectionWitnessGroups": 2,
+        "secondDirectionWitnessGroups": 2,
+        "monomialRanks": [
+          1,
+          6,
+          21
+        ],
+        "eventDesignRank": 7
+      },
+      "learningSourceNativeChannels": 512,
+      "learningSourceNativePushes": 8192,
+      "exposureNativeChannels": 192,
+      "exposureNativePushes": 3072,
+      "exposureLongWindows": 4608,
+      "pilotPredictedPushes": 6144,
+      "generatedRustSourceBytes": 260771,
+      "frozen": {
+        "acquisition-work.json": "40b17a63a7ddb9e87c38915831cfad772c74951c6f548d056a1fc578da41cc21",
+        "audit_words.rs": "5d97820094a5b1e90f983f878d3a491e3dfb75a662b6ccc97450fb0fd6161327",
+        "dispatch_index.rs": "4012d745c5fd49e91433ceef552c320815a562f933a8ad7243830f7e523bf0a8",
+        "generated.rs": "d00cdffff711294ca204c60d60c37042673127525e948c230184513a5e22aec5",
+        "itineraries.rs": "37c317ea91745da84315e6bf0daeaf661bdc7b9687288344c0fb376009c47dfa",
+        "learning.json": "ffa621eb6cdb306e16236c8adbc47e208e8c0ec087ff5ed1ac86f8c13e27b9af",
+        "programs.rs": "4d422406b71c3c7667629c0a94f05e4aa25eb3254fb69b33c488c39a86955c22",
+        "tables.rs": "565b99eedb03819fe49577e263e9d595635a98dfe12fefbfb9cd77389cf3668b"
+      },
+      "grades": [
+        {
+          "pilot": {
+            "channels": 384,
+            "nativePushes": 6144,
+            "certificateChecks": 276480,
+            "eligibleCertificates": 335,
+            "declinedCertificates": 276145,
+            "recipesCovered": 48,
+            "exactFields": 2680,
+            "recipeAndDispatchDataBytes": 12640
+          }
+        },
+        {
+          "verifiedRefusals": {
+            "recipe": 13,
+            "indexedDispatch": 3,
+            "nativeAtomic": 4,
+            "witnessSearchChannels": 1,
+            "witnessCertificateChecks": 614,
+            "positiveRecipeControls": 1,
+            "refusalDispatchCandidateChecks": 8,
+            "nativeAcceptedPushes": 32
+          }
+        },
+        {
+          "historical": "held.csv",
+          "channels": 512,
+          "nativePushes": 8192,
+          "fusedCalls": 240,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            110,
+            0,
+            130
+          ],
+          "fusedPushes": 1220,
+          "fusedCallsWithWordAbsentFromExposure": 240,
+          "fallbackCalls": 6972,
+          "committedBlocks": 7212,
+          "committedExactFields": 57696,
+          "committedDispatchCandidateChecks": 58999
+        },
+        {
+          "historical": "held-second.csv",
+          "channels": 256,
+          "nativePushes": 4096,
+          "fusedCalls": 49,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            27
+          ],
+          "fusedPushes": 250,
+          "fusedCallsWithWordAbsentFromExposure": 49,
+          "fallbackCalls": 3846,
+          "committedBlocks": 3895,
+          "committedExactFields": 31160,
+          "committedDispatchCandidateChecks": 28753
+        },
+        {
+          "fresh": "fresh-uniform.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "reachableStarts": 6144,
+          "certificateChecks": 294912,
+          "eligibleCertificates": 65,
+          "declinedCertificates": 294847,
+          "recipesCovered": 25,
+          "certificateExactFields": 520,
+          "dispatchAdmits": 64,
+          "dispatchDeclines": 6080,
+          "dispatchExactFields": 512,
+          "dispatchCandidateChecks": 50334,
+          "fusedCalls": 51,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            23,
+            0,
+            28
+          ],
+          "fusedPushes": 260,
+          "fusedCallsWithWordAbsentFromExposure": 51,
+          "fallbackCalls": 5884,
+          "committedBlocks": 5935,
+          "committedExactFields": 47480,
+          "committedDispatchCandidateChecks": 48726
+        },
+        {
+          "fresh": "fresh-recurring.txt",
+          "channels": 384,
+          "nativePushes": 6144,
+          "reachableStarts": 6144,
+          "certificateChecks": 294912,
+          "eligibleCertificates": 77,
+          "declinedCertificates": 294835,
+          "recipesCovered": 32,
+          "certificateExactFields": 616,
+          "dispatchAdmits": 73,
+          "dispatchDeclines": 6071,
+          "dispatchExactFields": 584,
+          "dispatchCandidateChecks": 50928,
+          "fusedCalls": 54,
+          "fusedCallsByLength": [
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            38
+          ],
+          "fusedPushes": 292,
+          "fusedCallsWithWordAbsentFromExposure": 54,
+          "fallbackCalls": 5852,
+          "committedBlocks": 5906,
+          "committedExactFields": 47248,
+          "committedDispatchCandidateChecks": 48931
+        }
+      ]
+    }
+  ]
+}
