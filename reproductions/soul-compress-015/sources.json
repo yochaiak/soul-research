@@ -1,0 +1,7 @@
+{
+  "pepper-photo": {"bytes":786490,"pnm":true,"url":"https://www.hlevkin.com/hlevkin/TestImages/pepper.ppm","provenance":"https://www.hlevkin.com/hlevkin/06testimages.htm"},
+  "reference-photo": {"bytes":101484,"pnm":true,"git_blob":"2a5d1e958b3f858963a34fc3bbd1c609f1c6d2d2","url":"https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/af9c1c268520a29adf98cad5138dafe612b3d318/testimages/testorig.ppm","provenance":"https://github.com/libjpeg-turbo/libjpeg-turbo/tree/3.1.3/testimages"},
+  "exoplanet-table": {"bytes":36263,"pnm":false,"git_blob":"337318354770d42471fd5ee21acd3deb40956f7c","url":"https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/planets.csv","provenance":"https://github.com/mwaskom/seaborn-data"},
+  "jq-manual-source": {"bytes":147278,"pnm":false,"git_blob":"698c7a77e861429ab757df1530f25ea9b7991bb0","url":"https://raw.githubusercontent.com/jqlang/jq/4467af7068b1bcd7f882defff6e7ea674c5357f4/docs/content/manual/v1.8/manual.yml","provenance":"https://github.com/jqlang/jq/tree/jq-1.8.1"},
+  "lua-release-gzip": {"bytes":374332,"pnm":false,"url":"https://www.lua.org/ftp/lua-5.4.8.tar.gz","provenance":"https://www.lua.org/ftp/"}
+}
