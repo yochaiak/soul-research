@@ -1,0 +1,398 @@
+{
+  "protocol_sha256": "8ee03642620eb26c1ec925a3147b062eed50d934cee38f6916f6e968329dfc49",
+  "engine_rev": "6f0b14dcd1c9d95f8560e614985d11563474fa37",
+  "research_source_fixture": "53743fb5a7dbac90f4e60d02dffc9252006cdcae:tools/replay_wasm.mjs",
+  "census": {
+    "by_depth": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536
+    ],
+    "across_depths": 131070
+  },
+  "environment": {
+    "platform": "Darwin",
+    "release": "25.2.0",
+    "machine": "arm64",
+    "cpu": "Apple M4 Pro"
+  },
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "baseline_versions": {
+    "gzip": "Apple gzip 475",
+    "xz": "xz (XZ Utils) 5.8.4",
+    "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+    "brotli": "brotli 1.1.0",
+    "lz4": "*** lz4 v1.10.0 64-bit multithread, by Yann Collet ***"
+  },
+  "unavailable_baselines": [],
+  "timing_scope": "Single warmed subprocess measurement. Includes pipe I/O and startup.",
+  "results": {
+    "ordered": {
+      "original_bytes": 16777216,
+      "original_sha256": "a48d3bfd61e7abc92b583bd73096fa72312f8e9e955bc8d4fe4c4dac749c63c7",
+      "engine_mode": 16,
+      "engine_savings": 0.992186964,
+      "best_measured_comparator": "implicit_enumeration",
+      "engine_advantage": -14563.555555556,
+      "methods": {
+        "raw": {
+          "archive_bytes": 16777216,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 131081,
+          "archive_sha256": "b26e1708b3eebd2a9939f59f9637abd4b4eeb62d11b2e0ae5e3a3fad0ef7c74d",
+          "encode_seconds": 0.108784,
+          "decode_seconds": 0.043959,
+          "encode_MB_s": 154.225,
+          "decode_MB_s": 381.654,
+          "byte_exact": true
+        },
+        "explicit_commands_conventional_reader": {
+          "archive_bytes": 131081,
+          "byte_exact": true
+        },
+        "gzip": {
+          "archive_bytes": 1306004,
+          "archive_sha256": "780b493ed24a95cb271abd2257c4dd816254d9d6a5a0e01ed3e28ba42de57059",
+          "encode_seconds": 0.131397,
+          "decode_seconds": 0.016417,
+          "encode_MB_s": 127.684,
+          "decode_MB_s": 1021.934,
+          "byte_exact": true
+        },
+        "xz": {
+          "archive_bytes": 617264,
+          "archive_sha256": "339921e3ddb0ce3f6d5c1be56c93753f60ee07c53cc7602e6b3d1470d80b4684",
+          "encode_seconds": 1.436472,
+          "decode_seconds": 0.048689,
+          "encode_MB_s": 11.679,
+          "decode_MB_s": 344.577,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 1112021,
+          "archive_sha256": "044196b63c26a014da204649051fb66202115a892a953757367cf21617fe0896",
+          "encode_seconds": 0.088694,
+          "decode_seconds": 0.017199,
+          "encode_MB_s": 189.159,
+          "decode_MB_s": 975.493,
+          "byte_exact": true
+        },
+        "brotli": {
+          "archive_bytes": 868617,
+          "archive_sha256": "9553242c995920132b719fa3e1bed2e1fd1e652edeebe753510fd8a0c938f398",
+          "encode_seconds": 0.169228,
+          "decode_seconds": 0.025196,
+          "encode_MB_s": 99.14,
+          "decode_MB_s": 665.866,
+          "byte_exact": true
+        },
+        "lz4": {
+          "archive_bytes": 1504622,
+          "archive_sha256": "0e44c73a3155d7a081e83f5d84d7e44b9d3c3031d73fe70b67622b4fd939343b",
+          "encode_seconds": 0.099065,
+          "decode_seconds": 0.020668,
+          "encode_MB_s": 169.356,
+          "decode_MB_s": 811.734,
+          "byte_exact": true
+        },
+        "implicit_enumeration": {
+          "archive_bytes": 9,
+          "byte_exact": true,
+          "decode_seconds": 0.027166,
+          "decode_MB_s": 617.587
+        }
+      }
+    },
+    "sampled": {
+      "original_bytes": 1048576,
+      "original_sha256": "5744a92e3408676f60005cd6f872ee3f1f1b09ed37ab362368e4073f8df9dda9",
+      "engine_mode": 16,
+      "engine_savings": 0.992178917,
+      "best_measured_comparator": "explicit_commands_conventional_reader",
+      "engine_advantage": 0.0,
+      "methods": {
+        "raw": {
+          "archive_bytes": 1048576,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 8201,
+          "archive_sha256": "aefd4b1cd72538d13c0d5303a8ce193f024692353e5aed5e9a70bc984a6b882c",
+          "encode_seconds": 0.010977,
+          "decode_seconds": 0.005788,
+          "encode_MB_s": 95.524,
+          "decode_MB_s": 181.152,
+          "byte_exact": true
+        },
+        "explicit_commands_conventional_reader": {
+          "archive_bytes": 8201,
+          "byte_exact": true
+        },
+        "gzip": {
+          "archive_bytes": 273545,
+          "archive_sha256": "5907cf63cb466264dd7668cded84297c2efe425881b549156d836bbd73bea2b0",
+          "encode_seconds": 0.030078,
+          "decode_seconds": 0.012042,
+          "encode_MB_s": 34.862,
+          "decode_MB_s": 87.075,
+          "byte_exact": true
+        },
+        "xz": {
+          "archive_bytes": 126172,
+          "archive_sha256": "3560ed7e55a81579d907f600efa93f767bc2cc41587ca2ad3974545c45a9d4a0",
+          "encode_seconds": 0.166453,
+          "decode_seconds": 0.011715,
+          "encode_MB_s": 6.3,
+          "decode_MB_s": 89.509,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 222670,
+          "archive_sha256": "4655b1ba7d0bac9c0721b0650407f8bfce14997e6d7a03083bfd7ca7d0ee49eb",
+          "encode_seconds": 0.012099,
+          "decode_seconds": 0.006565,
+          "encode_MB_s": 86.663,
+          "decode_MB_s": 159.727,
+          "byte_exact": true
+        },
+        "brotli": {
+          "archive_bytes": 175964,
+          "archive_sha256": "a6186e1ead7762706cf48c1f8fb87511e9373b70c7334b31891fa762cb88d7ad",
+          "encode_seconds": 0.020338,
+          "decode_seconds": 0.009052,
+          "encode_MB_s": 51.557,
+          "decode_MB_s": 115.843,
+          "byte_exact": true
+        },
+        "lz4": {
+          "archive_bytes": 295335,
+          "archive_sha256": "677c776f4c9d03e4174c54626d2e1886b158bc6eee86f9eac87ca37c2149cf09",
+          "encode_seconds": 0.014619,
+          "decode_seconds": 0.006309,
+          "encode_MB_s": 71.726,
+          "decode_MB_s": 166.213,
+          "byte_exact": true
+        }
+      }
+    },
+    "out-of-law": {
+      "original_bytes": 1048576,
+      "original_sha256": "01947447f24d459aaf6b12326a71d67e27a36c6cfa2456fe561494bcad7e5697",
+      "engine_mode": 0,
+      "engine_savings": -8.583e-06,
+      "best_measured_comparator": "xz",
+      "engine_advantage": -7.311285311,
+      "methods": {
+        "raw": {
+          "archive_bytes": 1048576,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 1048585,
+          "archive_sha256": "f72b412e33ecb1881580fb6990c71154b583dac81e9072fb6ce241896e7ee595",
+          "encode_seconds": 0.009759,
+          "decode_seconds": 0.008635,
+          "encode_MB_s": 107.444,
+          "decode_MB_s": 121.427,
+          "byte_exact": true
+        },
+        "gzip": {
+          "archive_bytes": 273545,
+          "archive_sha256": "6523e104cdb53aeeca5b4c8e1edb29bede7389fdfd8eda67e1d251055bb751f8",
+          "encode_seconds": 0.029996,
+          "decode_seconds": 0.004833,
+          "encode_MB_s": 34.958,
+          "decode_MB_s": 216.956,
+          "byte_exact": true
+        },
+        "xz": {
+          "archive_bytes": 126164,
+          "archive_sha256": "1c8e7f26c94bf9d425bb00b562f765ca2640069e537cc881339180f5ae68bd96",
+          "encode_seconds": 0.188307,
+          "decode_seconds": 0.012859,
+          "encode_MB_s": 5.568,
+          "decode_MB_s": 81.543,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 222670,
+          "archive_sha256": "8c6215a755521fe373f0246e36b6dd2c2a0d212d6e9247c44789b32c870010b1",
+          "encode_seconds": 0.019945,
+          "decode_seconds": 0.009784,
+          "encode_MB_s": 52.572,
+          "decode_MB_s": 107.17,
+          "byte_exact": true
+        },
+        "brotli": {
+          "archive_bytes": 175965,
+          "archive_sha256": "e6b0fe443bea0fbe4074248f48555cfd4d7b4c44be20e57d6b6ef7b71d47bc2a",
+          "encode_seconds": 0.019296,
+          "decode_seconds": 0.007182,
+          "encode_MB_s": 54.343,
+          "decode_MB_s": 146.01,
+          "byte_exact": true
+        },
+        "lz4": {
+          "archive_bytes": 295336,
+          "archive_sha256": "a92b4ec26bdcf4b4afad7990b849f3c5f388d4ff0b9cc5913b131dc407f1ec19",
+          "encode_seconds": 0.01501,
+          "decode_seconds": 0.006427,
+          "encode_MB_s": 69.858,
+          "decode_MB_s": 163.144,
+          "byte_exact": true
+        }
+      }
+    },
+    "pseudorandom": {
+      "original_bytes": 1048576,
+      "original_sha256": "4d229eb9291b275b3d8f0af3516032a9398c4980b15d6f60b98639b9f8cae0bc",
+      "engine_mode": 0,
+      "engine_savings": -8.583e-06,
+      "best_measured_comparator": "raw",
+      "engine_advantage": -8.583e-06,
+      "methods": {
+        "raw": {
+          "archive_bytes": 1048576,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 1048585,
+          "archive_sha256": "ffd47c71f653ec50d0a3e909aef70e284a70e0043ffbf79c07c714042633744d",
+          "encode_seconds": 0.00929,
+          "decode_seconds": 0.00921,
+          "encode_MB_s": 112.869,
+          "decode_MB_s": 113.85,
+          "byte_exact": true
+        },
+        "gzip": {
+          "archive_bytes": 1048914,
+          "archive_sha256": "e78f2211ca99329a6bcc4de8839e0d923cd254097b2598a03b8466f1accce8b2",
+          "encode_seconds": 0.018799,
+          "decode_seconds": 0.009622,
+          "encode_MB_s": 55.778,
+          "decode_MB_s": 108.98,
+          "byte_exact": true
+        },
+        "xz": {
+          "archive_bytes": 1048688,
+          "archive_sha256": "d8d252a0e93c84a8c265eaeb2418d3b14ee17051717d71dfe39f1951f6094e3e",
+          "encode_seconds": 0.111091,
+          "decode_seconds": 0.00938,
+          "encode_MB_s": 9.439,
+          "decode_MB_s": 111.794,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 1048610,
+          "archive_sha256": "746ec8fd415fb39e77bd393aa82f487e7fa6857403e6ea00d5249d4878deb6c8",
+          "encode_seconds": 0.009818,
+          "decode_seconds": 0.011685,
+          "encode_MB_s": 106.806,
+          "decode_MB_s": 89.738,
+          "byte_exact": true
+        },
+        "brotli": {
+          "archive_bytes": 1048581,
+          "archive_sha256": "23b23f067e9ae6528121d7277145010f0361d37b3be6ac27bf83d8e497770907",
+          "encode_seconds": 0.011404,
+          "decode_seconds": 0.010398,
+          "encode_MB_s": 91.946,
+          "decode_MB_s": 100.845,
+          "byte_exact": true
+        },
+        "lz4": {
+          "archive_bytes": 1048595,
+          "archive_sha256": "ae81728325ab1765f02de98f72dd49c01c92adaf85046caf5458a2c21609a458",
+          "encode_seconds": 0.024979,
+          "decode_seconds": 0.010539,
+          "encode_MB_s": 41.978,
+          "decode_MB_s": 99.491,
+          "byte_exact": true
+        }
+      }
+    },
+    "public-source": {
+      "original_bytes": 1705,
+      "original_sha256": "0383af48c3fd1922dbe235f68973165e93cd8e953ee8a0251eb1292bc4a45735",
+      "engine_mode": 0,
+      "engine_savings": -0.005278592,
+      "best_measured_comparator": "brotli",
+      "engine_advantage": -1.42776204,
+      "methods": {
+        "raw": {
+          "archive_bytes": 1705,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 1714,
+          "archive_sha256": "97da8f747527853ac3e6de5b8eedf99a48a3d1612aef9afe90f5ad4e575d230b",
+          "encode_seconds": 0.004207,
+          "decode_seconds": 0.003944,
+          "encode_MB_s": 0.405,
+          "decode_MB_s": 0.432,
+          "byte_exact": true
+        },
+        "gzip": {
+          "archive_bytes": 765,
+          "archive_sha256": "39d5a19c095f1bfe235ec2634489c4d35a78983c68b70259a1fa3fb2ab776b8f",
+          "encode_seconds": 0.004151,
+          "decode_seconds": 0.003953,
+          "encode_MB_s": 0.411,
+          "decode_MB_s": 0.431,
+          "byte_exact": true
+        },
+        "xz": {
+          "archive_bytes": 844,
+          "archive_sha256": "83343fa3bdb063a3e8e5320d993fa4f31205c8b609a7e9b6b2001744dc73798a",
+          "encode_seconds": 0.005814,
+          "decode_seconds": 0.003934,
+          "encode_MB_s": 0.293,
+          "decode_MB_s": 0.433,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 794,
+          "archive_sha256": "d63ba5f79ca26e63c077820ee7f172c6161cda4865b460db06490e0034b45760",
+          "encode_seconds": 0.004761,
+          "decode_seconds": 0.004031,
+          "encode_MB_s": 0.358,
+          "decode_MB_s": 0.423,
+          "byte_exact": true
+        },
+        "brotli": {
+          "archive_bytes": 706,
+          "archive_sha256": "0303fcd61ec8927a56c93aa1017cecb0580abe1bd9d15f0b0c9b26737195ab02",
+          "encode_seconds": 0.003576,
+          "decode_seconds": 0.003608,
+          "encode_MB_s": 0.477,
+          "decode_MB_s": 0.473,
+          "byte_exact": true
+        },
+        "lz4": {
+          "archive_bytes": 1043,
+          "archive_sha256": "9881dea310ecbabbad0283981bc2e6ee974553ed414a5d924cdfabc511acef69",
+          "encode_seconds": 0.004609,
+          "decode_seconds": 0.003257,
+          "encode_MB_s": 0.37,
+          "decode_MB_s": 0.523,
+          "byte_exact": true
+        }
+      }
+    }
+  }
+}
