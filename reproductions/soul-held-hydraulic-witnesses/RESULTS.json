@@ -1,0 +1,137 @@
+{
+  "additional_calibration_comparisons_for_ranking": 528,
+  "admitted_calibration": 44,
+  "admitted_held": 166,
+  "calibration_block_summaries_for_threshold": 528,
+  "calibration_members": 256,
+  "controls": {
+    "guarded_refusals": 664,
+    "noisy_refusals": 332,
+    "unguarded_false_positives": 6,
+    "unguarded_positives": 121,
+    "valve_refusals": 166
+  },
+  "held_cohorts": [
+    {
+      "admitted": 62,
+      "blocks": {
+        "chronological_stop": 558,
+        "fixed_full": 744,
+        "no_acquisition": 0,
+        "ranked_stop": 558
+      },
+      "digital_positives": 17,
+      "range": [
+        641,
+        704
+      ]
+    },
+    {
+      "admitted": 52,
+      "blocks": {
+        "chronological_stop": 52,
+        "fixed_full": 624,
+        "no_acquisition": 0,
+        "ranked_stop": 52
+      },
+      "digital_positives": 52,
+      "range": [
+        1281,
+        1344
+      ]
+    },
+    {
+      "admitted": 52,
+      "blocks": {
+        "chronological_stop": 52,
+        "fixed_full": 624,
+        "no_acquisition": 0,
+        "ranked_stop": 52
+      },
+      "digital_positives": 52,
+      "range": [
+        1921,
+        1984
+      ]
+    }
+  ],
+  "held_members": 192,
+  "outcomes": {
+    "chronological_stop": {
+      "blocks": 662,
+      "incorrect": 0,
+      "negative": 45,
+      "positive": 121,
+      "refused": 26
+    },
+    "fixed_full": {
+      "blocks": 1992,
+      "incorrect": 0,
+      "negative": 45,
+      "positive": 121,
+      "refused": 26
+    },
+    "no_acquisition": {
+      "blocks": 0,
+      "incorrect": 0,
+      "negative": 0,
+      "positive": 0,
+      "refused": 192
+    },
+    "ranked_stop": {
+      "blocks": 662,
+      "incorrect": 0,
+      "negative": 45,
+      "positive": 121,
+      "refused": 26
+    }
+  },
+  "rank": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "rank_support": [
+    26,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "retained_model_json_value_bytes": {
+    "rank": 27,
+    "threshold": 8
+  },
+  "source_authorizations": "digitized PS1 target only under verified operational epoch",
+  "source_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "source_token_equivalents_if_summaries_uncached": {
+    "chronological_stop": 331000,
+    "fixed_full": 996000,
+    "no_acquisition": 0,
+    "ranked_stop": 331000
+  },
+  "threshold_exact_fraction": "9499/50",
+  "transcript_sha256": "a5ff9a76b8964f7a9bdfb54d2dbb0c75a03eee65815e769109ec96d217b56c33",
+  "valve_label_counts_admitted": {
+    "73": 44,
+    "80": 32,
+    "90": 30,
+    "100": 60
+  }
+}
