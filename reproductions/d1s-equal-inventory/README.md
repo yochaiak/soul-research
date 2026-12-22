@@ -1,0 +1,19 @@
+# Equal pigment inventory and pre-guard transfer
+
+In a follow-up on the same exposed D1S-derived source preparations, two histories produced different transferable arrangements of the same old-color inventory. The arrangements left different payload fields in all 34 matched recipient comparisons. First-port arrival time, site and emitted packet agreed in every comparison. Their sterile successors matched exactly, and every intact and merge-damaged arm completed. The distinction survived transfer into the recipient without changing the measured function.
+
+## Selection and denominator
+
+The earlier pre-guard experiment found two same-time, same-place donor packets in each exposed source block, then used the earliest eligible pair. Those selected pairs differed in color inventory. The follow-up fixed eligibility before running its recipients. It used every earlier counted sighting with the same eight-cell control word, the same old-pigment slots, identical other slots, different old-pigment equality patterns and equal counts of the two old colors up to a global renaming. None was an earlier tested pair. Each pair required the same global swap of the names in one donor to align the counts literally. The receiving world had neither old pigment outside the transplanted packet. Rerunning with the original labels preserved the covariant outcomes in all 34 recipient pairs.
+
+The source census covered 16 exposed blocks. Thirteen supplied the 17 qualifying sightings. Nine blocks supplied one sighting each and four supplied two each. They occurred at ten absolute ticks and three positions. The aligned data contain only two ordered payload-pair types, repeated seven and ten times. Both types differ in eight payload slots after alignment. The 17 sightings and 34 receiver comparisons therefore describe structured repetitions within the original source blocks.
+
+## Matched controls
+
+For each sighting, both donors had the same seed placement, receiving field, starting tick and stopping budgets within each of the two recipient conditions. The intact arm used the selected packet. Damage merged both old colors into one fresh color. The sham changed the same slots using a bijective renaming. Restoration reinstated the original payload bytes and started a fresh run. There were 136 paired comparisons across the four arms, or 272 individual scheduled donor-arm runs. The restored endpoints matched in all 68 donor checks, and all 68 sham checks matched after undoing the rename. The independent historical kernel replayed both intact donors in each of the 34 matched comparisons.
+
+The 68 intact and 68 merge-damaged donor arms all completed crossing and the virgin sterile restart. All 34 intact pairs matched in first arrival, site and emitted packet. At that port, the control lane also matched in each pair, while the complete recipient states differed in the two payload lanes. The complete sterile states matched in every pair. The endpoint has a ceiling in these recipients. The exact null covers the measured crossing and restart. An ordinary simulator with the same physical state and rule gives the same prediction, since equal emitted packets determine an identical sterile restart.
+
+Across 46,662 paired source ticks, covering 93,324 source-world ticks, there were zero observed occasions with two disjoint matching founder words in one source world within this fixed spatial and temporal window. That count gives the instrument's observed scope. Candidate shapes, times, sites and time-separated reproductive events outside the test remain open. The protected receiver tests stayed closed. The protocol kept the historical physical law fixed and made all damage, reads, transfer and restoration diagnostic interventions.
+
+The fixed selection and complete physical replays are retained privately. The [aggregate receipt](receipt.json) and `verify.py` reproduce the public denominator checks with the Python standard library.
