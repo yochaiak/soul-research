@@ -1,0 +1,79 @@
+{
+  "worker": {
+    "launch": "isolated worker QA using pinned production deny-by-default profile",
+    "nativeGateExercised": false,
+    "canariesDenied": [
+      "sibling read",
+      "loopback bind",
+      "loopback outbound"
+    ],
+    "fixtureDocuments": 9,
+    "searchableDocuments": 6,
+    "partialPdfDocuments": 3,
+    "successfulOcrDocuments": 4,
+    "allUnreadableScopeRefused": true,
+    "coldGroupRefused": true,
+    "independentPlanChecks": 8,
+    "groupedReceiptComparisons": 16,
+    "quoteReplays": 6,
+    "wrongPhysicalPageRefused": true,
+    "cases": [
+      "typed",
+      "full-scan",
+      "nonselectable",
+      "mixed-full",
+      "mixed-start",
+      "mixed-middle",
+      "mixed-end",
+      "whole-scan-unreadable",
+      "vector-blank"
+    ],
+    "modelSha256": "11f9e43ab227f786352a50f75c94c2e9906f1baba86d93276da19da7ce0904db"
+  },
+  "edges": {
+    "diskGateExercised": false,
+    "productionWorkerProfile": true,
+    "fixtureVectorObjects": 8193,
+    "retainedBeforeAndAfterDetectorLimit": true,
+    "receiptExactCounts": [
+      1,
+      1
+    ],
+    "physicalQuoteOffset": 4090,
+    "physicalQuoteEnd": 4130,
+    "crossedIndexBoundary": 4096,
+    "shiftedOffsetRefused": true
+  },
+  "journal": {
+    "protectedWorkerReceipts": true,
+    "rendererOnly": true,
+    "locales": {
+      "en": {
+        "compactRoundtrip": true,
+        "scopeDisclosed": true,
+        "storedAnswerRecomputed": true,
+        "invalidCompletenessRejected": true,
+        "invalidAnchorRejected": true,
+        "changedManifestRejected": true
+      },
+      "he": {
+        "compactRoundtrip": true,
+        "scopeDisclosed": true,
+        "storedAnswerRecomputed": true,
+        "invalidCompletenessRejected": true,
+        "invalidAnchorRejected": true,
+        "changedManifestRejected": true
+      }
+    },
+    "savedNativeReceipts": {
+      "legacy": {
+        "archiveReopened": true,
+        "anchor": false
+      },
+      "current": {
+        "archiveReopened": true,
+        "anchor": true
+      }
+    }
+  }
+}
