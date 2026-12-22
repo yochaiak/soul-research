@@ -9,7 +9,7 @@ the source pin. The data were collected on July 2, 2025. The observer is the
 uncorrected logged gantry position expressed in the author's published
 OptiTrack coordinate frame (`*_ground_truth_optitrack.csv`, position in mm).
 The separate physical reference is the native optical X position of rigid
-body Grua, converted from meters to mm. Use the source's uncorrected frame
+body Grua in mm as identified by the selected files' export headers. Use the source's uncorrected frame
 transform as already applied in the observer export. The relative frame and
 time alignment are estimated, so errors in the coordinate frame can be shared.
 The observer is a logged gantry indication, and the grading reference is an
@@ -78,3 +78,13 @@ measurements. Samples within one trajectory are correlated. The protocol
 qualifies a same-epoch independent reference under the stated synchronization
 model and gating, with separate evidence required for a hard bound, a live
 epoch protocol or a reusable Engine capability.
+
+
+## Unit clarification before numeric observation access
+
+The two selected CSV headers report `Length Units,Millimeters` and
+`Coordinate Space,Global`. Their instance-specific units take precedence over
+the generic repository description. The initial parser stopped at this mismatch
+before reading optical numeric rows. The custodian preserves the native
+millimeter values. The threshold, coordinate frame, requested epochs,
+alignment gates and comparative policy remain as frozen at 42e6525.
