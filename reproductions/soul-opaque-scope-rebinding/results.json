@@ -1,0 +1,631 @@
+{
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "source": {
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2
+  },
+  "target": {
+    "adapterFixtureSeed": 95011232,
+    "advertisedOpaqueLabels": [
+      -91868184,
+      86975779
+    ],
+    "sensorOffsetsFromIdle": [
+      -12662,
+      21399
+    ],
+    "receiverAxes": [
+      1,
+      0
+    ],
+    "receiverLags": [
+      2,
+      1
+    ],
+    "firstAdvertisedLabelIsPositive": true,
+    "bindingSign": -1,
+    "driveMagnitude": 68719476736,
+    "scaleRatio": "3/8",
+    "compiledAxes": [
+      [
+        -68719476736,
+        -1,
+        0,
+        0
+      ],
+      [
+        -68719476736,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    ],
+    "acquisitionPushes": 6,
+    "preCalibrationPrefixesWithheld": 5,
+    "sourceEvidenceAnchorsTransported": 286,
+    "probePlanningLocalNs": 75787458,
+    "nativeReceiptLocalNs": 214584,
+    "episode": [
+      {
+        "issuedOpaqueLabel": -91868184,
+        "plannedWord": [
+          -91868184
+        ],
+        "publicSensors": [
+          -12662,
+          21399
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          16,
+          16,
+          16
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              1,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              1,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              2,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              1,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              1,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              1,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              1,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              0,
+              1
+            ],
+            "lags": [
+              2,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              1,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              1,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          },
+          {
+            "commandSign": 1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              2
+            ],
+            "scaleSpans": [
+              [
+                "1/4",
+                null
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 0,
+        "bootstrap": "first advertised opaque label"
+      },
+      {
+        "issuedOpaqueLabel": 86975779,
+        "plannedWord": [
+          86975779
+        ],
+        "publicSensors": [
+          -12662,
+          51539628951
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          1,
+          1,
+          1
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "3/8",
+                null
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 2,
+        "signatureWitnesses": 109,
+        "leastWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "largestWitnessSupport": [
+          4,
+          4,
+          4
+        ],
+        "completeSignatureSet": false
+      },
+      {
+        "issuedOpaqueLabel": -91868184,
+        "plannedWord": [
+          -91868184
+        ],
+        "publicSensors": [
+          12884889226,
+          21399
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          1,
+          0,
+          3
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "3/8",
+                "3/8"
+              ],
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "33/64",
+                "33/64"
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 2,
+        "signatureWitnesses": 7,
+        "leastWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "largestWitnessSupport": [
+          1,
+          1,
+          1
+        ],
+        "completeSignatureSet": false
+      },
+      {
+        "issuedOpaqueLabel": -91868184,
+        "plannedWord": [
+          -91868184,
+          86975779,
+          -91868184
+        ],
+        "publicSensors": [
+          -9663689078,
+          51539628951
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          1,
+          0,
+          3
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "3/8",
+                "3/8"
+              ],
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "33/64",
+                "33/64"
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 14,
+        "signatureWitnesses": 3,
+        "leastWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "largestWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "completeSignatureSet": true
+      },
+      {
+        "issuedOpaqueLabel": 86975779,
+        "plannedWord": [
+          86975779,
+          -91868184
+        ],
+        "publicSensors": [
+          10468970122,
+          64424530839
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          1,
+          0,
+          3
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "3/8",
+                "3/8"
+              ],
+              [
+                "1/2",
+                "1/2"
+              ],
+              [
+                "33/64",
+                "33/64"
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 6,
+        "signatureWitnesses": 3,
+        "leastWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "largestWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "completeSignatureSet": true
+      },
+      {
+        "issuedOpaqueLabel": -91868184,
+        "plannedWord": [
+          -91868184
+        ],
+        "publicSensors": [
+          44493164170,
+          12884923287
+        ],
+        "publicSupply": 4722366482869645213696,
+        "remainingSupport": [
+          1,
+          0,
+          1
+        ],
+        "scaleAndRoleSupport": [
+          {
+            "commandSign": -1,
+            "axes": [
+              1,
+              0
+            ],
+            "lags": [
+              2,
+              1
+            ],
+            "scaleSpans": [
+              [
+                "3/8",
+                "3/8"
+              ]
+            ]
+          }
+        ],
+        "wordsInspected": 2,
+        "signatureWitnesses": 3,
+        "leastWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "largestWitnessSupport": [
+          1,
+          0,
+          1
+        ],
+        "completeSignatureSet": true
+      }
+    ]
+  },
+  "refused": {
+    "oddLearnedSourceCells": 7,
+    "unboundSensorSignsRefused": true,
+    "equalEnergyUnderSimultaneousSignInversion": true
+  },
+  "verified": {
+    "heldPrefixes": 131064,
+    "heldTrueStates": 131064,
+    "heldObservableFrames": 131064,
+    "heldTrueContactOutputs": 262128,
+    "heldObservableValues": 262128,
+    "terminalHistories": 65536,
+    "gaugeWitnessPrefixes": 131070,
+    "invalidCommandRefused": true,
+    "fullHorizonRefused": true
+  }
+}
