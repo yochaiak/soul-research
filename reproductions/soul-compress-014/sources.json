@@ -1,0 +1,15 @@
+{
+  "development": {
+    "raster": {"id": "hopper-ppm", "bytes": 49205, "git_blob": "346e423920684a82fda2d8b2f1b215a1bc33e3a2", "url": "https://raw.githubusercontent.com/python-pillow/Pillow/693df7b42c666f88c719f9973be0ad71607328e0/Tests/images/hopper.ppm", "provenance": "https://github.com/python-pillow/Pillow/tree/12.0.0/Tests/images"},
+    "table": {"id": "palmer-penguins", "bytes": 15241, "git_blob": "25b46d384bf81f8399188500ea54917bb49d8890", "url": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/8957207b78d6ccd1b4654a9dd9c9041b657478ab/inst/extdata/penguins.csv", "provenance": "https://allisonhorst.github.io/palmerpenguins/"},
+    "code": {"id": "cpython-argparse", "bytes": 102236, "git_blob": "b0f96565eba59461118ce61d9a06e52b7ee3dcc7", "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Lib/argparse.py", "provenance": "https://github.com/python/cpython/tree/v3.13.0"}
+  },
+  "evaluation": {
+    "sailboat-ppm": {"profile": "raster", "pnm": true, "bytes": 786447, "url": "https://www.hlevkin.com/hlevkin/TestImages/sailboat.ppm", "provenance": "https://www.hlevkin.com/hlevkin/06testimages.htm"},
+    "boats-pgm": {"profile": "raster", "pnm": true, "bytes": 414758, "url": "https://www.hlevkin.com/hlevkin/TestImages/boats.pgm", "provenance": "https://www.hlevkin.com/hlevkin/06testimages.htm"},
+    "seattle-weather": {"profile": "table", "pnm": false, "bytes": 48219, "git_blob": "0f38b53bdc1c42c5e5d484f33b9d4d7b229e0e59", "url": "https://raw.githubusercontent.com/vega/vega-datasets/26a83be04c055de257b9807d189a8ee409a14935/data/seattle-weather.csv", "provenance": "https://github.com/vega/vega-datasets/tree/26a83be04c055de257b9807d189a8ee409a14935/data"},
+    "annual-precipitation": {"profile": "table", "pnm": false, "bytes": 266265, "git_blob": "719e73406cfc08f16dda651513ae1113edd75845", "url": "https://raw.githubusercontent.com/vega/vega-datasets/26a83be04c055de257b9807d189a8ee409a14935/data/annual-precip.json", "provenance": "https://github.com/vega/vega-datasets/tree/26a83be04c055de257b9807d189a8ee409a14935/data"},
+    "jq-execute": {"profile": "code", "pnm": false, "bytes": 36727, "git_blob": "356e6dfd02f02f467256dae87b1613de919bfd58", "url": "https://raw.githubusercontent.com/jqlang/jq/4467af7068b1bcd7f882defff6e7ea674c5357f4/src/execute.c", "provenance": "https://github.com/jqlang/jq/tree/jq-1.8.1"},
+    "gzip-release-xz": {"profile": "code", "pnm": false, "bytes": 885748, "url": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz", "provenance": "https://ftp.gnu.org/gnu/gzip/"}
+  }
+}
