@@ -1,0 +1,3815 @@
+{
+  "scope_identity_or_epoch_provided": false,
+  "authority_contract": "one pinned SQLite read-only transaction and exact current series",
+  "sqlite": "3.53.2",
+  "curvature_query_plan": [
+    [
+      6,
+      0,
+      156,
+      "SEARCH a USING INTEGER PRIMARY KEY (rowid>? AND rowid<?)"
+    ],
+    [
+      11,
+      0,
+      45,
+      "SEARCH b USING INTEGER PRIMARY KEY (rowid=?)"
+    ],
+    [
+      15,
+      0,
+      45,
+      "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+    ]
+  ],
+  "sequences": [
+    {
+      "seed": 28714531,
+      "totals": {
+        "ordinary-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 370,
+          "curvature_centers_inspected": 21700,
+          "point_calls": 474,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1076,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 76,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4240,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 4,
+          "newly_located_breakpoints": 44,
+          "certified": 16
+        },
+        "shifted-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 392,
+          "curvature_centers_inspected": 22209,
+          "point_calls": 492,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1075,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 77,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4329,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 1,
+          "newly_located_breakpoints": 47,
+          "certified": 16
+        },
+        "hidden-extra-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 237,
+          "curvature_centers_inspected": 16518,
+          "point_calls": 488,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1082,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 86,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 3391,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1168,
+          "retained_current_breakpoints": 50,
+          "newly_located_breakpoints": 46,
+          "certified": 16
+        },
+        "returned-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 464,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1092,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 60,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2014,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 48,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        },
+        "missing-sample": {
+          "density_queries": 16,
+          "density_rows_represented": 8192,
+          "count_calls": 0,
+          "curvature_centers_inspected": 0,
+          "point_calls": 0,
+          "authority_output_calls": 1168,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1147,
+          "cached_scope_outputs": 0,
+          "refusals": 21,
+          "sqlite_vm_hundreds": 760,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1147,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "incomplete-domain": 16
+        },
+        "above-resource-budget": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 0,
+          "authority_output_calls": 1152,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1152,
+          "cached_scope_outputs": 0,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2155,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "resource-limit": 16
+        },
+        "mid-read-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 400,
+          "curvature_centers_inspected": 22464,
+          "point_calls": 512,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1084,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 68,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4375,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 48,
+          "certified": 16
+        },
+        "next-read-after-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 371,
+          "curvature_centers_inspected": 21828,
+          "point_calls": 641,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1062,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 90,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4280,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 4,
+          "newly_located_breakpoints": 44,
+          "certified": 16
+        },
+        "no-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 32,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1149,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 3,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 1973,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        }
+      },
+      "per_request": {
+        "ordinary-structure": [
+          [
+            25,
+            1404,
+            5,
+            3,
+            313375
+          ],
+          [
+            17,
+            1149,
+            30,
+            2,
+            187084
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            227833
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            220500
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            221667
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            212792
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            227833
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            217167
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            214416
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            217584
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            216459
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            214250
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            191333
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            219458
+          ],
+          [
+            18,
+            1277,
+            31,
+            2,
+            204667
+          ],
+          [
+            18,
+            1277,
+            31,
+            2,
+            197333
+          ]
+        ],
+        "shifted-breakpoints": [
+          [
+            25,
+            1404,
+            14,
+            3,
+            215042
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            182250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            216083
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            213209
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            215000
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            219083
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            223125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            214916
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            214708
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            210125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            224041
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            213792
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            209500
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            216417
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            215167
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            212167
+          ]
+        ],
+        "hidden-extra-breakpoints": [
+          [
+            15,
+            1032,
+            23,
+            3,
+            174209
+          ],
+          [
+            15,
+            1032,
+            28,
+            3,
+            229042
+          ],
+          [
+            13,
+            1029,
+            31,
+            2,
+            176667
+          ],
+          [
+            16,
+            1040,
+            31,
+            3,
+            175334
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            172125
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            169834
+          ],
+          [
+            12,
+            1025,
+            31,
+            2,
+            170917
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            177958
+          ],
+          [
+            15,
+            1032,
+            29,
+            3,
+            174000
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            169625
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            174208
+          ],
+          [
+            16,
+            1040,
+            32,
+            3,
+            174000
+          ],
+          [
+            15,
+            1032,
+            30,
+            3,
+            170625
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            177166
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            175958
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            187959
+          ]
+        ],
+        "returned-structure": [
+          [
+            1,
+            511,
+            29,
+            0,
+            114542
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            114209
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            112500
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            105417
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110458
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            123917
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            108084
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            109208
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            112666
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            106541
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            106542
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            108833
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            109292
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            107792
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            107709
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110542
+          ]
+        ],
+        "missing-sample": [
+          [
+            0,
+            0,
+            0,
+            0,
+            75458
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69792
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            67833
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70833
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68833
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69417
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69542
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69250
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68625
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70208
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69750
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69959
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            71292
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            66583
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            67834
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68416
+          ]
+        ],
+        "above-resource-budget": [
+          [
+            1,
+            511,
+            0,
+            0,
+            117708
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            114375
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116541
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115167
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115208
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            119500
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115833
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            123250
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117375
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            160208
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115166
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            120583
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116208
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            118958
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            112917
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            112792
+          ]
+        ],
+        "mid-read-commit": [
+          [
+            25,
+            1404,
+            32,
+            3,
+            423250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            441000
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            517375
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            483917
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            428500
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            471000
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            524041
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            457417
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            447292
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            507084
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            430084
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            446750
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            456416
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            464625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            451334
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            474292
+          ]
+        ],
+        "next-read-after-commit": [
+          [
+            18,
+            1277,
+            39,
+            2,
+            212459
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            222083
+          ],
+          [
+            25,
+            1404,
+            39,
+            3,
+            224958
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            223042
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            224042
+          ],
+          [
+            25,
+            1404,
+            39,
+            3,
+            224958
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            227917
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            223417
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            216917
+          ],
+          [
+            10,
+            1022,
+            39,
+            1,
+            171250
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            214833
+          ],
+          [
+            25,
+            1404,
+            39,
+            3,
+            219333
+          ],
+          [
+            18,
+            1277,
+            40,
+            2,
+            200667
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            219917
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            226500
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            215459
+          ]
+        ],
+        "no-breakpoints": [
+          [
+            1,
+            511,
+            2,
+            0,
+            87834
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            86542
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88333
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            92375
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            90833
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88167
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88125
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88125
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            90458
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88291
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            85917
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            93375
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            89417
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            87542
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            87625
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            86709
+          ]
+        ]
+      },
+      "sequence_ns": 26873466
+    },
+    {
+      "seed": 96780176519,
+      "totals": {
+        "ordinary-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 347,
+          "curvature_centers_inspected": 21063,
+          "point_calls": 469,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1101,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 51,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4136,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 7,
+          "newly_located_breakpoints": 41,
+          "certified": 16
+        },
+        "shifted-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 400,
+          "curvature_centers_inspected": 22464,
+          "point_calls": 494,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1073,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 79,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4367,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 48,
+          "certified": 16
+        },
+        "hidden-extra-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 241,
+          "curvature_centers_inspected": 16520,
+          "point_calls": 491,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1081,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 87,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 3394,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1168,
+          "retained_current_breakpoints": 48,
+          "newly_located_breakpoints": 48,
+          "certified": 16
+        },
+        "returned-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 464,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1088,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 64,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2015,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 48,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        },
+        "missing-sample": {
+          "density_queries": 16,
+          "density_rows_represented": 8192,
+          "count_calls": 0,
+          "curvature_centers_inspected": 0,
+          "point_calls": 0,
+          "authority_output_calls": 1168,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1147,
+          "cached_scope_outputs": 0,
+          "refusals": 21,
+          "sqlite_vm_hundreds": 759,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1147,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "incomplete-domain": 16
+        },
+        "above-resource-budget": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 0,
+          "authority_output_calls": 1152,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1152,
+          "cached_scope_outputs": 0,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2157,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "resource-limit": 16
+        },
+        "mid-read-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 400,
+          "curvature_centers_inspected": 22464,
+          "point_calls": 512,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1080,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 72,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4376,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 48,
+          "certified": 16
+        },
+        "next-read-after-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 386,
+          "curvature_centers_inspected": 22210,
+          "point_calls": 648,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1051,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 101,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4342,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 2,
+          "newly_located_breakpoints": 46,
+          "certified": 16
+        },
+        "no-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 32,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1150,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 2,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 1973,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        }
+      },
+      "per_request": {
+        "ordinary-structure": [
+          [
+            25,
+            1404,
+            5,
+            3,
+            265791
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            220708
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            236916
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            187459
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            221458
+          ],
+          [
+            10,
+            1022,
+            30,
+            1,
+            177792
+          ],
+          [
+            10,
+            1022,
+            30,
+            1,
+            169750
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            233333
+          ],
+          [
+            18,
+            1277,
+            30,
+            2,
+            290583
+          ],
+          [
+            25,
+            1404,
+            30,
+            3,
+            236250
+          ],
+          [
+            25,
+            1404,
+            30,
+            3,
+            222875
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            236250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            247875
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            189084
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            225833
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            218375
+          ]
+        ],
+        "shifted-breakpoints": [
+          [
+            25,
+            1404,
+            14,
+            3,
+            200791
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            220125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            217209
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            210083
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            218584
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            410625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            213209
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            246708
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            291833
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            221750
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            219250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            218375
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            225000
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            219625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            221625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            220334
+          ]
+        ],
+        "hidden-extra-breakpoints": [
+          [
+            15,
+            1032,
+            23,
+            3,
+            170334
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            173125
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            169541
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            168208
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            180875
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            183667
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            173041
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            299334
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            223000
+          ],
+          [
+            16,
+            1040,
+            31,
+            3,
+            180917
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            178208
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            174417
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            178250
+          ],
+          [
+            15,
+            1032,
+            30,
+            3,
+            188458
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            184416
+          ],
+          [
+            15,
+            1032,
+            30,
+            3,
+            180041
+          ]
+        ],
+        "returned-structure": [
+          [
+            1,
+            511,
+            29,
+            0,
+            108458
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            113625
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            105875
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            122917
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            107750
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            109458
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            108917
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            141542
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            157750
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            111958
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110583
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            107958
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            114500
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            114333
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110667
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110416
+          ]
+        ],
+        "missing-sample": [
+          [
+            0,
+            0,
+            0,
+            0,
+            68917
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            67084
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            65541
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            73333
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            71333
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70125
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68750
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            120458
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            74375
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            72042
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69208
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70292
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70916
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68167
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            72459
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            71583
+          ]
+        ],
+        "above-resource-budget": [
+          [
+            1,
+            511,
+            0,
+            0,
+            113334
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            119584
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            113875
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115791
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116125
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            115417
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117333
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            124000
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            153250
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            114750
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116375
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            112750
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            120000
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117792
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            130166
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116750
+          ]
+        ],
+        "mid-read-commit": [
+          [
+            25,
+            1404,
+            32,
+            3,
+            423583
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            454500
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            436041
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            447334
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            446042
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            440792
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            429458
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            502917
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            450542
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            428125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            452084
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            421125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            435500
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            430042
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            437792
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            445750
+          ]
+        ],
+        "next-read-after-commit": [
+          [
+            25,
+            1404,
+            41,
+            3,
+            216584
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            225875
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            219167
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            223042
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            222416
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            216750
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            220083
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            275209
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            232667
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            221541
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            221875
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            237042
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            229000
+          ],
+          [
+            18,
+            1277,
+            40,
+            2,
+            204375
+          ],
+          [
+            18,
+            1277,
+            39,
+            2,
+            220834
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            224791
+          ]
+        ],
+        "no-breakpoints": [
+          [
+            1,
+            511,
+            2,
+            0,
+            87083
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            86708
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            86125
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            95041
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            85250
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            87208
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            152125
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            102625
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            99292
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            89834
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            90875
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            128250
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88875
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            86416
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            89667
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            92792
+          ]
+        ]
+      },
+      "sequence_ns": 27550916
+    },
+    {
+      "seed": 83184621,
+      "totals": {
+        "ordinary-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 386,
+          "curvature_centers_inspected": 22210,
+          "point_calls": 481,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1080,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 72,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4325,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 2,
+          "newly_located_breakpoints": 46,
+          "certified": 16
+        },
+        "shifted-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 384,
+          "curvature_centers_inspected": 21954,
+          "point_calls": 491,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1070,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 82,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4286,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 2,
+          "newly_located_breakpoints": 46,
+          "certified": 16
+        },
+        "hidden-extra-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 241,
+          "curvature_centers_inspected": 16578,
+          "point_calls": 486,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1081,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 87,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 3402,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1168,
+          "retained_current_breakpoints": 50,
+          "newly_located_breakpoints": 46,
+          "certified": 16
+        },
+        "returned-structure": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 464,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1082,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 70,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2016,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 48,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        },
+        "missing-sample": {
+          "density_queries": 16,
+          "density_rows_represented": 8192,
+          "count_calls": 0,
+          "curvature_centers_inspected": 0,
+          "point_calls": 0,
+          "authority_output_calls": 1168,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1148,
+          "cached_scope_outputs": 0,
+          "refusals": 20,
+          "sqlite_vm_hundreds": 759,
+          "requests": 16,
+          "requested_values": 1168,
+          "verified_exact_values": 1148,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "incomplete-domain": 16
+        },
+        "above-resource-budget": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 0,
+          "authority_output_calls": 1152,
+          "exact_inferred_outputs": 0,
+          "exact_authority_outputs": 1152,
+          "cached_scope_outputs": 0,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 2156,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "resource-limit": 16
+        },
+        "mid-read-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 400,
+          "curvature_centers_inspected": 22464,
+          "point_calls": 512,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1077,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 75,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4375,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 48,
+          "certified": 16
+        },
+        "next-read-after-commit": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 378,
+          "curvature_centers_inspected": 21955,
+          "point_calls": 644,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1057,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 95,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 4299,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 3,
+          "newly_located_breakpoints": 45,
+          "certified": 16
+        },
+        "no-breakpoints": {
+          "density_queries": 16,
+          "density_rows_represented": 8208,
+          "count_calls": 16,
+          "curvature_centers_inspected": 8176,
+          "point_calls": 32,
+          "authority_output_calls": 0,
+          "exact_inferred_outputs": 1144,
+          "exact_authority_outputs": 0,
+          "cached_scope_outputs": 8,
+          "refusals": 0,
+          "sqlite_vm_hundreds": 1975,
+          "requests": 16,
+          "requested_values": 1152,
+          "verified_exact_values": 1152,
+          "retained_current_breakpoints": 0,
+          "newly_located_breakpoints": 0,
+          "certified": 16
+        }
+      },
+      "per_request": {
+        "ordinary-structure": [
+          [
+            25,
+            1404,
+            5,
+            3,
+            290250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            247833
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            225750
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            237250
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            222917
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            224625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            220083
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            217667
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            233458
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            223291
+          ],
+          [
+            18,
+            1277,
+            31,
+            2,
+            215000
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            241375
+          ],
+          [
+            18,
+            1277,
+            31,
+            2,
+            221542
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            263209
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            258208
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            224417
+          ]
+        ],
+        "shifted-breakpoints": [
+          [
+            25,
+            1404,
+            14,
+            3,
+            203333
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            217084
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            213709
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            224125
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            183917
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            223208
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            216709
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            213125
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            225208
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            235375
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            215583
+          ],
+          [
+            25,
+            1404,
+            31,
+            3,
+            223792
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            283541
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            232583
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            244792
+          ],
+          [
+            17,
+            1149,
+            31,
+            2,
+            201333
+          ]
+        ],
+        "hidden-extra-breakpoints": [
+          [
+            15,
+            1032,
+            23,
+            3,
+            168042
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            176833
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            188250
+          ],
+          [
+            18,
+            1088,
+            31,
+            3,
+            196167
+          ],
+          [
+            15,
+            1032,
+            29,
+            3,
+            175083
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            178334
+          ],
+          [
+            14,
+            1037,
+            31,
+            2,
+            169417
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            174292
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            182750
+          ],
+          [
+            16,
+            1040,
+            32,
+            3,
+            182833
+          ],
+          [
+            13,
+            1029,
+            31,
+            2,
+            183250
+          ],
+          [
+            15,
+            1032,
+            30,
+            3,
+            256875
+          ],
+          [
+            15,
+            1032,
+            32,
+            3,
+            2771083
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            186417
+          ],
+          [
+            15,
+            1032,
+            31,
+            3,
+            186666
+          ],
+          [
+            15,
+            1032,
+            28,
+            3,
+            192458
+          ]
+        ],
+        "returned-structure": [
+          [
+            1,
+            511,
+            29,
+            0,
+            125625
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            129958
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            116250
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            114791
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            112750
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            116000
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            108666
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            114958
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            110958
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            117500
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            113208
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            118542
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            334000
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            125625
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            158792
+          ],
+          [
+            1,
+            511,
+            29,
+            0,
+            113833
+          ]
+        ],
+        "missing-sample": [
+          [
+            0,
+            0,
+            0,
+            0,
+            79791
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68958
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70542
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            70750
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68625
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            73417
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68125
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            67209
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            71375
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            68542
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69209
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            74667
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            78250
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            73417
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            286459
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            69375
+          ]
+        ],
+        "above-resource-budget": [
+          [
+            1,
+            511,
+            0,
+            0,
+            119625
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117291
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            120875
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117625
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116458
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            118375
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            114542
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116084
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            118708
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            117375
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            120125
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            138958
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            122042
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            119917
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            124500
+          ],
+          [
+            1,
+            511,
+            0,
+            0,
+            116208
+          ]
+        ],
+        "mid-read-commit": [
+          [
+            25,
+            1404,
+            32,
+            3,
+            456542
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            439334
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            441167
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            475458
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            418958
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            441166
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            478625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            409417
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            513667
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            446500
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            505667
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            482625
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            604917
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            527959
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            486375
+          ],
+          [
+            25,
+            1404,
+            32,
+            3,
+            542209
+          ]
+        ],
+        "next-read-after-commit": [
+          [
+            18,
+            1277,
+            40,
+            2,
+            212542
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            218959
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            225667
+          ],
+          [
+            10,
+            1022,
+            39,
+            1,
+            191416
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            220750
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            231833
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            253666
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            220500
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            229709
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            267250
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            222250
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            227625
+          ],
+          [
+            25,
+            1404,
+            41,
+            3,
+            259334
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            278208
+          ],
+          [
+            25,
+            1404,
+            40,
+            3,
+            232000
+          ],
+          [
+            25,
+            1404,
+            39,
+            3,
+            224459
+          ]
+        ],
+        "no-breakpoints": [
+          [
+            1,
+            511,
+            2,
+            0,
+            90667
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            89459
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            90250
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            95250
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            96792
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            88458
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            91667
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            96459
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            87417
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            102167
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            90667
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            98833
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            96917
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            213250
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            99959
+          ],
+          [
+            1,
+            511,
+            2,
+            0,
+            89042
+          ]
+        ]
+      },
+      "sequence_ns": 31305925
+    }
+  ],
+  "aggregate": {
+    "ordinary-structure": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 1103,
+      "curvature_centers_inspected": 64973,
+      "point_calls": 1424,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3257,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 199,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 12701,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 13,
+      "newly_located_breakpoints": 131,
+      "certified": 48
+    },
+    "shifted-breakpoints": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 1176,
+      "curvature_centers_inspected": 66627,
+      "point_calls": 1477,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3218,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 238,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 12982,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 3,
+      "newly_located_breakpoints": 141,
+      "certified": 48
+    },
+    "hidden-extra-breakpoints": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 719,
+      "curvature_centers_inspected": 49616,
+      "point_calls": 1465,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3244,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 260,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 10187,
+      "requests": 48,
+      "requested_values": 3504,
+      "verified_exact_values": 3504,
+      "retained_current_breakpoints": 148,
+      "newly_located_breakpoints": 140,
+      "certified": 48
+    },
+    "returned-structure": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 48,
+      "curvature_centers_inspected": 24528,
+      "point_calls": 1392,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3262,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 194,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 6045,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 144,
+      "newly_located_breakpoints": 0,
+      "certified": 48
+    },
+    "missing-sample": {
+      "density_queries": 48,
+      "density_rows_represented": 24576,
+      "count_calls": 0,
+      "curvature_centers_inspected": 0,
+      "point_calls": 0,
+      "authority_output_calls": 3504,
+      "exact_inferred_outputs": 0,
+      "exact_authority_outputs": 3442,
+      "cached_scope_outputs": 0,
+      "refusals": 62,
+      "sqlite_vm_hundreds": 2278,
+      "requests": 48,
+      "requested_values": 3504,
+      "verified_exact_values": 3442,
+      "retained_current_breakpoints": 0,
+      "newly_located_breakpoints": 0,
+      "incomplete-domain": 48
+    },
+    "above-resource-budget": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 48,
+      "curvature_centers_inspected": 24528,
+      "point_calls": 0,
+      "authority_output_calls": 3456,
+      "exact_inferred_outputs": 0,
+      "exact_authority_outputs": 3456,
+      "cached_scope_outputs": 0,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 6468,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 0,
+      "newly_located_breakpoints": 0,
+      "resource-limit": 48
+    },
+    "mid-read-commit": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 1200,
+      "curvature_centers_inspected": 67392,
+      "point_calls": 1536,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3241,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 215,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 13126,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 0,
+      "newly_located_breakpoints": 144,
+      "certified": 48
+    },
+    "next-read-after-commit": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 1135,
+      "curvature_centers_inspected": 65993,
+      "point_calls": 1933,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3170,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 286,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 12921,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 9,
+      "newly_located_breakpoints": 135,
+      "certified": 48
+    },
+    "no-breakpoints": {
+      "density_queries": 48,
+      "density_rows_represented": 24624,
+      "count_calls": 48,
+      "curvature_centers_inspected": 24528,
+      "point_calls": 96,
+      "authority_output_calls": 0,
+      "exact_inferred_outputs": 3443,
+      "exact_authority_outputs": 0,
+      "cached_scope_outputs": 13,
+      "refusals": 0,
+      "sqlite_vm_hundreds": 5921,
+      "requests": 48,
+      "requested_values": 3456,
+      "verified_exact_values": 3456,
+      "retained_current_breakpoints": 0,
+      "newly_located_breakpoints": 0,
+      "certified": 48
+    }
+  }
+}
