@@ -1,0 +1,983 @@
+{
+  "protocolSha256": "496b8b86a42a502ec7452503c93ee6b4bfe069a45b1efc92803fdc0d8586432b",
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "researchSourceSha256": "ce2d8ef46915848257d9af5200529144a73d1719a7245c603ff23f5cd7946dea",
+  "distinctPriorWords": 3968,
+  "heldPanels": {
+    "held-recurring55.txt": "bf47c8eb0f32d06de19701fbc2bdd0ee082f644ecf80a7dc939756e0f478b255",
+    "held-changing55.txt": "9d78cb285556b4e74342abf4659b3ae3fdf6faf34fc5ce466e5c6e066ceba021"
+  },
+  "certificateWork": [
+    "candidateCertificateCalls",
+    "affineIntervalPredicates",
+    "dyadicIntegralityPredicates",
+    "affineIntervalSourceMultiplications",
+    "affineIntervalSourceAdditions",
+    "regionSearchComparisons"
+  ],
+  "extraExactClassSourceOperations": {
+    "multiplications": 9,
+    "additions": 9,
+    "subtractions": 1,
+    "shifts": 3,
+    "bitAnds": 4,
+    "exactnessComparisons": 4
+  },
+  "retainedStaticIndex": {
+    "compileTimeRecipesRead": 48,
+    "secondClassMaskBitsSet": 48,
+    "maskWords": 50,
+    "extraNativeTrainingPushes": 0,
+    "perChannelUpdates": 0
+  },
+  "acquisitions": [
+    {
+      "recipeDigest": "0a73f715b3e9345a3ae42a11a685c562d04421b50ca698554ab6e96cbb75be2b",
+      "results": [
+        {
+          "stage": "train",
+          "channels": 768,
+          "nativeAuthorityPushes": 12288,
+          "committedStarts": 11752,
+          "trainingPairs": 6145,
+          "bucketUpdates": 6145,
+          "bucketSumAdditions": 18435,
+          "bucketDeltaSubtractions": 12290,
+          "policyEntries": 49,
+          "temporaryBucketBytes": 1176,
+          "activePolicyBytes": 49,
+          "buckets": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1241,
+              5229,
+              4247
+            ],
+            [
+              658,
+              6264,
+              5293
+            ],
+            [
+              73,
+              853,
+              641
+            ],
+            [
+              29,
+              510,
+              425
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              313,
+              9130,
+              7304
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              624,
+              520
+            ],
+            [
+              109,
+              4656,
+              3819
+            ],
+            [
+              94,
+              4518,
+              3765
+            ],
+            [
+              142,
+              8141,
+              6766
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2958,
+              22566,
+              18819
+            ],
+            [
+              185,
+              4188,
+              3490
+            ],
+            [
+              169,
+              4848,
+              4041
+            ],
+            [
+              145,
+              12558,
+              10443
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "policy": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "indexedObservationWork": {
+            "certificateWork": [
+              51419,
+              294665,
+              297,
+              837086,
+              714369,
+              121112
+            ],
+            "classifications": 6145,
+            "lookaheadRegionTests": 49160,
+            "entryChecks": 8994,
+            "gateReads": 0,
+            "suffixMaskRemovals": 13274,
+            "uncertified": 0
+          },
+          "extraCounterfactualWork": {
+            "certificateWork": [
+              63457,
+              329393,
+              271,
+              904604,
+              769997,
+              49160
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 6145,
+            "gateReads": 6145,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          }
+        },
+        {
+          "stage": "held",
+          "panel": "held-recurring55.txt",
+          "channels": 384,
+          "nativeAuthorityPushes": 6144,
+          "reachableStarts": 6144,
+          "authorizedStarts": 94,
+          "selectedOutputFields": 752,
+          "committedStarts": 5865,
+          "committedOutputFields": 46920,
+          "fallbackPushes": 5802,
+          "fusedBlocks": 63,
+          "fusedPushes": 342,
+          "refusalsPerPath": 10,
+          "original": {
+            "certificateWork": [
+              38918,
+              150355,
+              152,
+              404270,
+              342829,
+              43728
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 0,
+            "gateReads": 0,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          },
+          "frozenIndex": {
+            "certificateWork": [
+              22657,
+              127963,
+              152,
+              358035,
+              304652,
+              60384
+            ],
+            "classifications": 2942,
+            "lookaheadRegionTests": 23536,
+            "entryChecks": 4606,
+            "gateReads": 0,
+            "suffixMaskRemovals": 7118,
+            "uncertified": 0
+          },
+          "learnedGate": {
+            "certificateWork": [
+              25374,
+              136331,
+              152,
+              374442,
+              318298,
+              41936
+            ],
+            "classifications": 636,
+            "lookaheadRegionTests": 5088,
+            "entryChecks": 4606,
+            "gateReads": 2942,
+            "suffixMaskRemovals": 4398,
+            "uncertified": 0
+          }
+        },
+        {
+          "stage": "held",
+          "panel": "held-changing55.txt",
+          "channels": 384,
+          "nativeAuthorityPushes": 6144,
+          "reachableStarts": 6144,
+          "authorizedStarts": 95,
+          "selectedOutputFields": 760,
+          "committedStarts": 5845,
+          "committedOutputFields": 46760,
+          "fallbackPushes": 5782,
+          "fusedBlocks": 63,
+          "fusedPushes": 362,
+          "refusalsPerPath": 10,
+          "original": {
+            "certificateWork": [
+              40100,
+              150404,
+              165,
+              407336,
+              346001,
+              43240
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 0,
+            "gateReads": 0,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          },
+          "frozenIndex": {
+            "certificateWork": [
+              22728,
+              128936,
+              165,
+              363353,
+              309599,
+              58960
+            ],
+            "classifications": 2869,
+            "lookaheadRegionTests": 22952,
+            "entryChecks": 4501,
+            "gateReads": 0,
+            "suffixMaskRemovals": 6914,
+            "uncertified": 0
+          },
+          "learnedGate": {
+            "certificateWork": [
+              25745,
+              138237,
+              165,
+              381786,
+              324922,
+              40720
+            ],
+            "classifications": 589,
+            "lookaheadRegionTests": 4712,
+            "entryChecks": 4501,
+            "gateReads": 2869,
+            "suffixMaskRemovals": 3896,
+            "uncertified": 0
+          }
+        }
+      ]
+    },
+    {
+      "recipeDigest": "4d422406b71c3c7667629c0a94f05e4aa25eb3254fb69b33c488c39a86955c22",
+      "results": [
+        {
+          "stage": "train",
+          "channels": 768,
+          "nativeAuthorityPushes": 12288,
+          "committedStarts": 11810,
+          "trainingPairs": 6435,
+          "bucketUpdates": 6435,
+          "bucketSumAdditions": 19305,
+          "bucketDeltaSubtractions": 12870,
+          "policyEntries": 49,
+          "temporaryBucketBytes": 1176,
+          "activePolicyBytes": 49,
+          "buckets": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1806,
+              5478,
+              4542
+            ],
+            [
+              338,
+              2835,
+              2417
+            ],
+            [
+              2,
+              36,
+              30
+            ],
+            [
+              2,
+              40,
+              32
+            ],
+            [
+              74,
+              2842,
+              2286
+            ],
+            [
+              53,
+              2004,
+              1641
+            ],
+            [
+              325,
+              13388,
+              10730
+            ],
+            [
+              182,
+              8374,
+              6892
+            ],
+            [
+              52,
+              2748,
+              2283
+            ],
+            [
+              111,
+              6720,
+              5559
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2682,
+              6675,
+              5567
+            ],
+            [
+              663,
+              30561,
+              25473
+            ],
+            [
+              145,
+              13371,
+              11131
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "policy": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "indexedObservationWork": {
+            "certificateWork": [
+              57979,
+              348502,
+              311,
+              1023734,
+              880111,
+              127896
+            ],
+            "classifications": 6435,
+            "lookaheadRegionTests": 51480,
+            "entryChecks": 9552,
+            "gateReads": 0,
+            "suffixMaskRemovals": 14860,
+            "uncertified": 0
+          },
+          "extraCounterfactualWork": {
+            "certificateWork": [
+              71302,
+              386615,
+              257,
+              1095472,
+              939355,
+              51480
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 6435,
+            "gateReads": 6435,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          }
+        },
+        {
+          "stage": "held",
+          "panel": "held-recurring55.txt",
+          "channels": 384,
+          "nativeAuthorityPushes": 6144,
+          "reachableStarts": 6144,
+          "authorizedStarts": 99,
+          "selectedOutputFields": 792,
+          "committedStarts": 5807,
+          "committedOutputFields": 46456,
+          "fallbackPushes": 5730,
+          "fusedBlocks": 77,
+          "fusedPushes": 414,
+          "refusalsPerPath": 10,
+          "original": {
+            "certificateWork": [
+              41455,
+              170005,
+              206,
+              469092,
+              399975,
+              43400
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 0,
+            "gateReads": 0,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          },
+          "frozenIndex": {
+            "certificateWork": [
+              24621,
+              144719,
+              206,
+              417063,
+              357024,
+              62216
+            ],
+            "classifications": 3100,
+            "lookaheadRegionTests": 24800,
+            "entryChecks": 4677,
+            "gateReads": 0,
+            "suffixMaskRemovals": 8180,
+            "uncertified": 0
+          },
+          "learnedGate": {
+            "certificateWork": [
+              26213,
+              149544,
+              206,
+              425775,
+              364305,
+              44208
+            ],
+            "classifications": 849,
+            "lookaheadRegionTests": 6792,
+            "entryChecks": 4677,
+            "gateReads": 3100,
+            "suffixMaskRemovals": 6503,
+            "uncertified": 0
+          }
+        },
+        {
+          "stage": "held",
+          "panel": "held-changing55.txt",
+          "channels": 384,
+          "nativeAuthorityPushes": 6144,
+          "reachableStarts": 6144,
+          "authorizedStarts": 47,
+          "selectedOutputFields": 376,
+          "committedStarts": 5973,
+          "committedOutputFields": 47784,
+          "fallbackPushes": 5934,
+          "fusedBlocks": 39,
+          "fusedPushes": 210,
+          "refusalsPerPath": 10,
+          "original": {
+            "certificateWork": [
+              44757,
+              180766,
+              106,
+              503845,
+              430516,
+              44728
+            ],
+            "classifications": 0,
+            "lookaheadRegionTests": 0,
+            "entryChecks": 0,
+            "gateReads": 0,
+            "suffixMaskRemovals": 0,
+            "uncertified": 0
+          },
+          "frozenIndex": {
+            "certificateWork": [
+              26369,
+              155888,
+              106,
+              452761,
+              388281,
+              63336
+            ],
+            "classifications": 3077,
+            "lookaheadRegionTests": 24616,
+            "entryChecks": 4840,
+            "gateReads": 0,
+            "suffixMaskRemovals": 7978,
+            "uncertified": 0
+          },
+          "learnedGate": {
+            "certificateWork": [
+              28018,
+              160876,
+              106,
+              462001,
+              395999,
+              45176
+            ],
+            "classifications": 807,
+            "lookaheadRegionTests": 6456,
+            "entryChecks": 4840,
+            "gateReads": 3077,
+            "suffixMaskRemovals": 6317,
+            "uncertified": 0
+          }
+        }
+      ]
+    }
+  ]
+}
