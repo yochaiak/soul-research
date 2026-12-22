@@ -1,0 +1,24 @@
+{
+  "sourceObservations": 1536,
+  "sourceDistinctPairs": 1345,
+  "coordinate": [
+    1,
+    -1
+  ],
+  "panels": {
+    "narrow": {
+      "observations": 1536,
+      "sourceUnseen": 1290,
+      "wrongFrozen": 0,
+      "refitAbstains": false,
+      "candidateLatentCoordinates": 1
+    },
+    "wide": {
+      "observations": 1536,
+      "sourceUnseen": 1486,
+      "wrongFrozen": 616,
+      "refitAbstains": true,
+      "candidateLatentCoordinates": 0
+    }
+  }
+}
