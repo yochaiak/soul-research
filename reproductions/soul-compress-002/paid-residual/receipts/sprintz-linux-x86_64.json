@@ -1,0 +1,2563 @@
+{
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "qualified_native_receiver": true,
+  "build": {
+    "source": "https://github.com/dblalock/sprintz.git",
+    "commit": "a056cdb67d049669875ab5487359aca99ae873ea",
+    "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+    "flags": [
+      "-O3",
+      "-std=c++14",
+      "-march=haswell",
+      "-fno-strict-aliasing"
+    ],
+    "binary_sha256": "050c6243fa0438a23662a3b4e84392a46f0ff10f27b043d58b985eb73e9919a4"
+  },
+  "limits": {
+    "timeout_seconds": 30,
+    "linux_codec_address_space_bytes": 67108864,
+    "threads": 1,
+    "max_source_bytes": 16384
+  },
+  "timing_scope": "archive wrapper, lane staging, native codec, pipe transport and verification",
+  "controls": {
+    "bit_boundaries": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+        "archive_sha256": "6293461f1cf8c488af12a65baeb7a071305167b0b48dd1a3b2cd58679af0a0a0",
+        "native_bytes": 16890,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16882,
+        "wire_bytes": 16894,
+        "normalized_bytes": 16898,
+        "native_word_count": 8445,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3906362,
+            "decode_and_exactness_ns": 3743407,
+            "total_ns": 7649769
+          },
+          {
+            "encode_ns": 3993766,
+            "decode_and_exactness_ns": 3945416,
+            "total_ns": 7939182
+          },
+          {
+            "encode_ns": 3983186,
+            "decode_and_exactness_ns": 3967444,
+            "total_ns": 7950630
+          },
+          {
+            "encode_ns": 3981893,
+            "decode_and_exactness_ns": 3861523,
+            "total_ns": 7843416
+          },
+          {
+            "encode_ns": 4179689,
+            "decode_and_exactness_ns": 3879368,
+            "total_ns": 8059057
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3906362,
+            "median_ns": 3983186,
+            "max_ns": 4179689
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3743407,
+            "median_ns": 3879368,
+            "max_ns": 3967444
+          },
+          "total_ns": {
+            "min_ns": 7649769,
+            "median_ns": 7939182,
+            "max_ns": 8059057
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "18bc89738ff792d92e3308d10da16cd34e92e39a70559b34041d1c4c8b795a6d",
+        "archive_sha256": "4415c95e69a29ab8eb9a2424ce37aa1551ddc75a635147945e5da332ae40579d",
+        "native_bytes": 16890,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16882,
+        "wire_bytes": 16894,
+        "normalized_bytes": 16898,
+        "native_word_count": 8445,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3939927,
+            "decode_and_exactness_ns": 3894965,
+            "total_ns": 7834892
+          },
+          {
+            "encode_ns": 3975158,
+            "decode_and_exactness_ns": 3781564,
+            "total_ns": 7756722
+          },
+          {
+            "encode_ns": 3882359,
+            "decode_and_exactness_ns": 3815122,
+            "total_ns": 7697481
+          },
+          {
+            "encode_ns": 4082249,
+            "decode_and_exactness_ns": 3919514,
+            "total_ns": 8001763
+          },
+          {
+            "encode_ns": 4055690,
+            "decode_and_exactness_ns": 3840791,
+            "total_ns": 7896481
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3882359,
+            "median_ns": 3975158,
+            "max_ns": 4082249
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3781564,
+            "median_ns": 3840791,
+            "max_ns": 3919514
+          },
+          "total_ns": {
+            "min_ns": 7697481,
+            "median_ns": 7834892,
+            "max_ns": 8001763
+          }
+        }
+      }
+    },
+    "partial_tail": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 548,
+        "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+        "archive_sha256": "94302bd5e4ddde24f0de9ca617038145b259fb7ef8f49f5131b8008b8a38720d",
+        "native_bytes": 558,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 550,
+        "wire_bytes": 562,
+        "normalized_bytes": 566,
+        "native_word_count": 279,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3710254,
+            "decode_and_exactness_ns": 3504316,
+            "total_ns": 7214570
+          },
+          {
+            "encode_ns": 3459264,
+            "decode_and_exactness_ns": 3692058,
+            "total_ns": 7151322
+          },
+          {
+            "encode_ns": 3811527,
+            "decode_and_exactness_ns": 3645581,
+            "total_ns": 7457108
+          },
+          {
+            "encode_ns": 3508530,
+            "decode_and_exactness_ns": 3369783,
+            "total_ns": 6878313
+          },
+          {
+            "encode_ns": 3494507,
+            "decode_and_exactness_ns": 3420713,
+            "total_ns": 6915220
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3459264,
+            "median_ns": 3508530,
+            "max_ns": 3811527
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3369783,
+            "median_ns": 3504316,
+            "max_ns": 3692058
+          },
+          "total_ns": {
+            "min_ns": 6878313,
+            "median_ns": 7151322,
+            "max_ns": 7457108
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 548,
+        "input_sha256": "0d2a801725188f1264dc708f13ec4d4d39614da913a2d88695040a4552f22cc2",
+        "archive_sha256": "af5e82c812c4ec370b8e918faa1c48bbc8b625bfb1fc08aeeb546fbc69067104",
+        "native_bytes": 558,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 550,
+        "wire_bytes": 562,
+        "normalized_bytes": 566,
+        "native_word_count": 279,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3389569,
+            "decode_and_exactness_ns": 3374546,
+            "total_ns": 6764115
+          },
+          {
+            "encode_ns": 3655925,
+            "decode_and_exactness_ns": 3432316,
+            "total_ns": 7088241
+          },
+          {
+            "encode_ns": 3387563,
+            "decode_and_exactness_ns": 3424659,
+            "total_ns": 6812222
+          },
+          {
+            "encode_ns": 3688987,
+            "decode_and_exactness_ns": 3561711,
+            "total_ns": 7250698
+          },
+          {
+            "encode_ns": 3627275,
+            "decode_and_exactness_ns": 3487833,
+            "total_ns": 7115108
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3387563,
+            "median_ns": 3627275,
+            "max_ns": 3688987
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3374546,
+            "median_ns": 3432316,
+            "max_ns": 3561711
+          },
+          "total_ns": {
+            "min_ns": 6764115,
+            "median_ns": 7088241,
+            "max_ns": 7250698
+          }
+        }
+      }
+    },
+    "missing_sentinel": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+        "archive_sha256": "8897c50d6f3100f5ee3a8a93b849ad32fe427160d63efb6fa3783f0d528f4f9e",
+        "native_bytes": 63,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 55,
+        "wire_bytes": 67,
+        "normalized_bytes": 71,
+        "native_word_count": 31,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3490817,
+            "decode_and_exactness_ns": 3488982,
+            "total_ns": 6979799
+          },
+          {
+            "encode_ns": 3559284,
+            "decode_and_exactness_ns": 3484577,
+            "total_ns": 7043861
+          },
+          {
+            "encode_ns": 3590336,
+            "decode_and_exactness_ns": 3520155,
+            "total_ns": 7110491
+          },
+          {
+            "encode_ns": 3532371,
+            "decode_and_exactness_ns": 3520922,
+            "total_ns": 7053293
+          },
+          {
+            "encode_ns": 3493929,
+            "decode_and_exactness_ns": 3529545,
+            "total_ns": 7023474
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3490817,
+            "median_ns": 3532371,
+            "max_ns": 3590336
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3484577,
+            "median_ns": 3520155,
+            "max_ns": 3529545
+          },
+          "total_ns": {
+            "min_ns": 6979799,
+            "median_ns": 7043861,
+            "max_ns": 7110491
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "419159f36f105a3f863c9089113d6fe7a5272f72f7a1fbf92e6b6872dafccbf3",
+        "archive_sha256": "ce06fb3a9d64439082ebc49446f21ad6594225fa9a47040b68d3f815cbba4495",
+        "native_bytes": 63,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 55,
+        "wire_bytes": 67,
+        "normalized_bytes": 71,
+        "native_word_count": 31,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3632242,
+            "decode_and_exactness_ns": 3652431,
+            "total_ns": 7284673
+          },
+          {
+            "encode_ns": 3546709,
+            "decode_and_exactness_ns": 3628144,
+            "total_ns": 7174853
+          },
+          {
+            "encode_ns": 3639825,
+            "decode_and_exactness_ns": 3506048,
+            "total_ns": 7145873
+          },
+          {
+            "encode_ns": 3602628,
+            "decode_and_exactness_ns": 3582017,
+            "total_ns": 7184645
+          },
+          {
+            "encode_ns": 3595051,
+            "decode_and_exactness_ns": 3578053,
+            "total_ns": 7173104
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3546709,
+            "median_ns": 3602628,
+            "max_ns": 3639825
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3506048,
+            "median_ns": 3582017,
+            "max_ns": 3652431
+          },
+          "total_ns": {
+            "min_ns": 7145873,
+            "median_ns": 7174853,
+            "max_ns": 7284673
+          }
+        }
+      }
+    },
+    "negative_ramp": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 388,
+        "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+        "archive_sha256": "08692da1ac1ea98f3c7648b9cbc91cbcf2eff348d02788465c54445abbce3ff3",
+        "native_bytes": 56,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 48,
+        "wire_bytes": 60,
+        "normalized_bytes": 64,
+        "native_word_count": 28,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3662841,
+            "decode_and_exactness_ns": 3689288,
+            "total_ns": 7352129
+          },
+          {
+            "encode_ns": 3601296,
+            "decode_and_exactness_ns": 3411104,
+            "total_ns": 7012400
+          },
+          {
+            "encode_ns": 3459557,
+            "decode_and_exactness_ns": 3371128,
+            "total_ns": 6830685
+          },
+          {
+            "encode_ns": 3447677,
+            "decode_and_exactness_ns": 3547518,
+            "total_ns": 6995195
+          },
+          {
+            "encode_ns": 3530329,
+            "decode_and_exactness_ns": 3389314,
+            "total_ns": 6919643
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3447677,
+            "median_ns": 3530329,
+            "max_ns": 3662841
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3371128,
+            "median_ns": 3411104,
+            "max_ns": 3689288
+          },
+          "total_ns": {
+            "min_ns": 6830685,
+            "median_ns": 6995195,
+            "max_ns": 7352129
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 388,
+        "input_sha256": "ab5becdf7a7bbc7aa19bdddf2d9e2c4c70a5cbe9248307e41de99633d897eff9",
+        "archive_sha256": "bb3bd3e7079f866eda11fcd9810432b5f79fb6b491a510e1b232923cde25917c",
+        "native_bytes": 67,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 59,
+        "wire_bytes": 71,
+        "normalized_bytes": 75,
+        "native_word_count": 33,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3686466,
+            "decode_and_exactness_ns": 3461926,
+            "total_ns": 7148392
+          },
+          {
+            "encode_ns": 3642850,
+            "decode_and_exactness_ns": 3687169,
+            "total_ns": 7330019
+          },
+          {
+            "encode_ns": 3844078,
+            "decode_and_exactness_ns": 3657048,
+            "total_ns": 7501126
+          },
+          {
+            "encode_ns": 3723140,
+            "decode_and_exactness_ns": 3524963,
+            "total_ns": 7248103
+          },
+          {
+            "encode_ns": 3630924,
+            "decode_and_exactness_ns": 3586878,
+            "total_ns": 7217802
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3630924,
+            "median_ns": 3686466,
+            "max_ns": 3844078
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3461926,
+            "median_ns": 3586878,
+            "max_ns": 3687169
+          },
+          "total_ns": {
+            "min_ns": 7148392,
+            "median_ns": 7248103,
+            "max_ns": 7501126
+          }
+        }
+      }
+    },
+    "zero_0": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 0,
+        "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "archive_sha256": "4ba57aee2c08e8131016d46861308ed0b2da7692d85ccb1206147a3bfa114ea3",
+        "native_bytes": 8,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 0,
+        "wire_bytes": 12,
+        "normalized_bytes": 16,
+        "native_word_count": 4,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3641354,
+            "decode_and_exactness_ns": 3535720,
+            "total_ns": 7177074
+          },
+          {
+            "encode_ns": 3600196,
+            "decode_and_exactness_ns": 3444757,
+            "total_ns": 7044953
+          },
+          {
+            "encode_ns": 3432904,
+            "decode_and_exactness_ns": 3483099,
+            "total_ns": 6916003
+          },
+          {
+            "encode_ns": 3539067,
+            "decode_and_exactness_ns": 3530543,
+            "total_ns": 7069610
+          },
+          {
+            "encode_ns": 3552643,
+            "decode_and_exactness_ns": 3554530,
+            "total_ns": 7107173
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3432904,
+            "median_ns": 3552643,
+            "max_ns": 3641354
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3444757,
+            "median_ns": 3530543,
+            "max_ns": 3554530
+          },
+          "total_ns": {
+            "min_ns": 6916003,
+            "median_ns": 7069610,
+            "max_ns": 7177074
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 0,
+        "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "archive_sha256": "af0836f356bed87e91b521590bfbef3226914e74ddbd4371ceb5663bc573735f",
+        "native_bytes": 8,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 0,
+        "wire_bytes": 12,
+        "normalized_bytes": 16,
+        "native_word_count": 4,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3537576,
+            "decode_and_exactness_ns": 3557315,
+            "total_ns": 7094891
+          },
+          {
+            "encode_ns": 3465359,
+            "decode_and_exactness_ns": 3479784,
+            "total_ns": 6945143
+          },
+          {
+            "encode_ns": 3508936,
+            "decode_and_exactness_ns": 3469439,
+            "total_ns": 6978375
+          },
+          {
+            "encode_ns": 3658622,
+            "decode_and_exactness_ns": 3602918,
+            "total_ns": 7261540
+          },
+          {
+            "encode_ns": 3590662,
+            "decode_and_exactness_ns": 3655115,
+            "total_ns": 7245777
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3465359,
+            "median_ns": 3537576,
+            "max_ns": 3658622
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3469439,
+            "median_ns": 3557315,
+            "max_ns": 3655115
+          },
+          "total_ns": {
+            "min_ns": 6945143,
+            "median_ns": 7094891,
+            "max_ns": 7261540
+          }
+        }
+      }
+    },
+    "zero_1": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 4,
+        "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "archive_sha256": "0b9e28593691bf9ad1ff3decefd68ad25656eb127a8e05fc62d1a6c1be334125",
+        "native_bytes": 12,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 4,
+        "wire_bytes": 16,
+        "normalized_bytes": 20,
+        "native_word_count": 6,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3605784,
+            "decode_and_exactness_ns": 3473582,
+            "total_ns": 7079366
+          },
+          {
+            "encode_ns": 3539356,
+            "decode_and_exactness_ns": 3487023,
+            "total_ns": 7026379
+          },
+          {
+            "encode_ns": 3628251,
+            "decode_and_exactness_ns": 3426139,
+            "total_ns": 7054390
+          },
+          {
+            "encode_ns": 3493290,
+            "decode_and_exactness_ns": 3367086,
+            "total_ns": 6860376
+          },
+          {
+            "encode_ns": 3468981,
+            "decode_and_exactness_ns": 3575874,
+            "total_ns": 7044855
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3468981,
+            "median_ns": 3539356,
+            "max_ns": 3628251
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3367086,
+            "median_ns": 3473582,
+            "max_ns": 3575874
+          },
+          "total_ns": {
+            "min_ns": 6860376,
+            "median_ns": 7044855,
+            "max_ns": 7079366
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 4,
+        "input_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "archive_sha256": "ebe40841174ed2ffc6dae8b327b94a139d33a0cce3cd3138858f11dc89f55ab4",
+        "native_bytes": 12,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 4,
+        "wire_bytes": 16,
+        "normalized_bytes": 20,
+        "native_word_count": 6,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3554442,
+            "decode_and_exactness_ns": 3763687,
+            "total_ns": 7318129
+          },
+          {
+            "encode_ns": 3567950,
+            "decode_and_exactness_ns": 3438362,
+            "total_ns": 7006312
+          },
+          {
+            "encode_ns": 3528452,
+            "decode_and_exactness_ns": 3552933,
+            "total_ns": 7081385
+          },
+          {
+            "encode_ns": 3477979,
+            "decode_and_exactness_ns": 2594407,
+            "total_ns": 6072386
+          },
+          {
+            "encode_ns": 3524008,
+            "decode_and_exactness_ns": 3440751,
+            "total_ns": 6964759
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3477979,
+            "median_ns": 3528452,
+            "max_ns": 3567950
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 2594407,
+            "median_ns": 3440751,
+            "max_ns": 3763687
+          },
+          "total_ns": {
+            "min_ns": 6072386,
+            "median_ns": 7006312,
+            "max_ns": 7318129
+          }
+        }
+      }
+    },
+    "zero_15": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 60,
+        "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "archive_sha256": "3f6e518266a40e0c24954649c773377656182f61a034a43c015b66fbd0928817",
+        "native_bytes": 68,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 60,
+        "wire_bytes": 72,
+        "normalized_bytes": 76,
+        "native_word_count": 34,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3327833,
+            "decode_and_exactness_ns": 3546815,
+            "total_ns": 6874648
+          },
+          {
+            "encode_ns": 3477729,
+            "decode_and_exactness_ns": 3359384,
+            "total_ns": 6837113
+          },
+          {
+            "encode_ns": 3424450,
+            "decode_and_exactness_ns": 3458355,
+            "total_ns": 6882805
+          },
+          {
+            "encode_ns": 3447731,
+            "decode_and_exactness_ns": 3501457,
+            "total_ns": 6949188
+          },
+          {
+            "encode_ns": 3429120,
+            "decode_and_exactness_ns": 3384127,
+            "total_ns": 6813247
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3327833,
+            "median_ns": 3429120,
+            "max_ns": 3477729
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3359384,
+            "median_ns": 3458355,
+            "max_ns": 3546815
+          },
+          "total_ns": {
+            "min_ns": 6813247,
+            "median_ns": 6874648,
+            "max_ns": 6949188
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 60,
+        "input_sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "archive_sha256": "74fe09d53abf7d464679fe7389acff994548cbbba47fb928e97d13595bd4e703",
+        "native_bytes": 68,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 60,
+        "wire_bytes": 72,
+        "normalized_bytes": 76,
+        "native_word_count": 34,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3488731,
+            "decode_and_exactness_ns": 3444683,
+            "total_ns": 6933414
+          },
+          {
+            "encode_ns": 3410051,
+            "decode_and_exactness_ns": 3400750,
+            "total_ns": 6810801
+          },
+          {
+            "encode_ns": 3449147,
+            "decode_and_exactness_ns": 3381315,
+            "total_ns": 6830462
+          },
+          {
+            "encode_ns": 3366926,
+            "decode_and_exactness_ns": 3367488,
+            "total_ns": 6734414
+          },
+          {
+            "encode_ns": 3353885,
+            "decode_and_exactness_ns": 3333789,
+            "total_ns": 6687674
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3353885,
+            "median_ns": 3410051,
+            "max_ns": 3488731
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3333789,
+            "median_ns": 3381315,
+            "max_ns": 3444683
+          },
+          "total_ns": {
+            "min_ns": 6687674,
+            "median_ns": 6810801,
+            "max_ns": 6933414
+          }
+        }
+      }
+    },
+    "zero_16": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 64,
+        "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+        "archive_sha256": "eb11c294032dda11b0b945e66ac8ddccc4f10f688948db749fc538428d336c11",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3376843,
+            "decode_and_exactness_ns": 3390554,
+            "total_ns": 6767397
+          },
+          {
+            "encode_ns": 3384878,
+            "decode_and_exactness_ns": 3359281,
+            "total_ns": 6744159
+          },
+          {
+            "encode_ns": 3381016,
+            "decode_and_exactness_ns": 3358136,
+            "total_ns": 6739152
+          },
+          {
+            "encode_ns": 3376297,
+            "decode_and_exactness_ns": 3339342,
+            "total_ns": 6715639
+          },
+          {
+            "encode_ns": 3431593,
+            "decode_and_exactness_ns": 3350058,
+            "total_ns": 6781651
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3376297,
+            "median_ns": 3381016,
+            "max_ns": 3431593
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3339342,
+            "median_ns": 3358136,
+            "max_ns": 3390554
+          },
+          "total_ns": {
+            "min_ns": 6715639,
+            "median_ns": 6744159,
+            "max_ns": 6781651
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 64,
+        "input_sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+        "archive_sha256": "1c3a3ea985d7ebfe25b4260b88d0a9323da8a6cc25831b61b098c221a991ed1f",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3318263,
+            "decode_and_exactness_ns": 3307154,
+            "total_ns": 6625417
+          },
+          {
+            "encode_ns": 3383181,
+            "decode_and_exactness_ns": 3346178,
+            "total_ns": 6729359
+          },
+          {
+            "encode_ns": 3332301,
+            "decode_and_exactness_ns": 3297875,
+            "total_ns": 6630176
+          },
+          {
+            "encode_ns": 3406757,
+            "decode_and_exactness_ns": 3353353,
+            "total_ns": 6760110
+          },
+          {
+            "encode_ns": 3477636,
+            "decode_and_exactness_ns": 3350985,
+            "total_ns": 6828621
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3318263,
+            "median_ns": 3383181,
+            "max_ns": 3477636
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3297875,
+            "median_ns": 3346178,
+            "max_ns": 3353353
+          },
+          "total_ns": {
+            "min_ns": 6625417,
+            "median_ns": 6729359,
+            "max_ns": 6828621
+          }
+        }
+      }
+    },
+    "zero_17": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 68,
+        "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+        "archive_sha256": "0a4dbedf0e2e42822318a03e3d03fd7bf4373901272b70852021dd0798186d96",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3348113,
+            "decode_and_exactness_ns": 3350397,
+            "total_ns": 6698510
+          },
+          {
+            "encode_ns": 3344364,
+            "decode_and_exactness_ns": 3276981,
+            "total_ns": 6621345
+          },
+          {
+            "encode_ns": 3393150,
+            "decode_and_exactness_ns": 3349997,
+            "total_ns": 6743147
+          },
+          {
+            "encode_ns": 3375769,
+            "decode_and_exactness_ns": 3381636,
+            "total_ns": 6757405
+          },
+          {
+            "encode_ns": 3383897,
+            "decode_and_exactness_ns": 3371679,
+            "total_ns": 6755576
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3344364,
+            "median_ns": 3375769,
+            "max_ns": 3393150
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3276981,
+            "median_ns": 3350397,
+            "max_ns": 3381636
+          },
+          "total_ns": {
+            "min_ns": 6621345,
+            "median_ns": 6743147,
+            "max_ns": 6757405
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 68,
+        "input_sha256": "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+        "archive_sha256": "b5df96f9b087648a66a8dfe794067cc5c21d96a71aaa0228121fcf3950613c45",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3358948,
+            "decode_and_exactness_ns": 3866161,
+            "total_ns": 7225109
+          },
+          {
+            "encode_ns": 3382228,
+            "decode_and_exactness_ns": 3365739,
+            "total_ns": 6747967
+          },
+          {
+            "encode_ns": 3387974,
+            "decode_and_exactness_ns": 3355529,
+            "total_ns": 6743503
+          },
+          {
+            "encode_ns": 3380388,
+            "decode_and_exactness_ns": 3379708,
+            "total_ns": 6760096
+          },
+          {
+            "encode_ns": 3405390,
+            "decode_and_exactness_ns": 3354141,
+            "total_ns": 6759531
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3358948,
+            "median_ns": 3382228,
+            "max_ns": 3405390
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3354141,
+            "median_ns": 3365739,
+            "max_ns": 3866161
+          },
+          "total_ns": {
+            "min_ns": 6743503,
+            "median_ns": 6759531,
+            "max_ns": 7225109
+          }
+        }
+      }
+    },
+    "zero_63": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 252,
+        "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+        "archive_sha256": "8f83e9bcaea51bef7426a2f36f3388f0eaa75342513374101b4508cdc039ff68",
+        "native_bytes": 260,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 252,
+        "wire_bytes": 264,
+        "normalized_bytes": 268,
+        "native_word_count": 130,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3423875,
+            "decode_and_exactness_ns": 3353586,
+            "total_ns": 6777461
+          },
+          {
+            "encode_ns": 3412852,
+            "decode_and_exactness_ns": 3310557,
+            "total_ns": 6723409
+          },
+          {
+            "encode_ns": 3423332,
+            "decode_and_exactness_ns": 3422929,
+            "total_ns": 6846261
+          },
+          {
+            "encode_ns": 3371717,
+            "decode_and_exactness_ns": 3297072,
+            "total_ns": 6668789
+          },
+          {
+            "encode_ns": 3342200,
+            "decode_and_exactness_ns": 3306690,
+            "total_ns": 6648890
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3342200,
+            "median_ns": 3412852,
+            "max_ns": 3423875
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3297072,
+            "median_ns": 3310557,
+            "max_ns": 3422929
+          },
+          "total_ns": {
+            "min_ns": 6648890,
+            "median_ns": 6723409,
+            "max_ns": 6846261
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 252,
+        "input_sha256": "913c6e2c32d99e4baff62cf421a494730cb043924f2c6bf46406573b59c641bd",
+        "archive_sha256": "dc0a0d540c44aa213a264acfb565e9398c3c5a948aa781fa74e3ae2f1c46b966",
+        "native_bytes": 260,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 252,
+        "wire_bytes": 264,
+        "normalized_bytes": 268,
+        "native_word_count": 130,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3305683,
+            "decode_and_exactness_ns": 3294010,
+            "total_ns": 6599693
+          },
+          {
+            "encode_ns": 3479306,
+            "decode_and_exactness_ns": 3352322,
+            "total_ns": 6831628
+          },
+          {
+            "encode_ns": 3412152,
+            "decode_and_exactness_ns": 3374821,
+            "total_ns": 6786973
+          },
+          {
+            "encode_ns": 3338702,
+            "decode_and_exactness_ns": 3387070,
+            "total_ns": 6725772
+          },
+          {
+            "encode_ns": 3336525,
+            "decode_and_exactness_ns": 3338151,
+            "total_ns": 6674676
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3305683,
+            "median_ns": 3338702,
+            "max_ns": 3479306
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3294010,
+            "median_ns": 3352322,
+            "max_ns": 3387070
+          },
+          "total_ns": {
+            "min_ns": 6599693,
+            "median_ns": 6725772,
+            "max_ns": 6831628
+          }
+        }
+      }
+    },
+    "zero_64": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 256,
+        "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "archive_sha256": "ab6882c4cefef41c464ac98b12273e9f0b13724558aad01e496ca69b2eb51c4d",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3382917,
+            "decode_and_exactness_ns": 3358835,
+            "total_ns": 6741752
+          },
+          {
+            "encode_ns": 3342030,
+            "decode_and_exactness_ns": 3346466,
+            "total_ns": 6688496
+          },
+          {
+            "encode_ns": 3437759,
+            "decode_and_exactness_ns": 3391316,
+            "total_ns": 6829075
+          },
+          {
+            "encode_ns": 3378551,
+            "decode_and_exactness_ns": 3343402,
+            "total_ns": 6721953
+          },
+          {
+            "encode_ns": 3463834,
+            "decode_and_exactness_ns": 3376026,
+            "total_ns": 6839860
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3342030,
+            "median_ns": 3382917,
+            "max_ns": 3463834
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3343402,
+            "median_ns": 3358835,
+            "max_ns": 3391316
+          },
+          "total_ns": {
+            "min_ns": 6688496,
+            "median_ns": 6741752,
+            "max_ns": 6839860
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 256,
+        "input_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "archive_sha256": "0ece79bc5893b0852e5d0326bcef6bf8af90a1e15fad6ae9240225a9e6e0e5bc",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3383121,
+            "decode_and_exactness_ns": 3364120,
+            "total_ns": 6747241
+          },
+          {
+            "encode_ns": 3439411,
+            "decode_and_exactness_ns": 3329395,
+            "total_ns": 6768806
+          },
+          {
+            "encode_ns": 3361457,
+            "decode_and_exactness_ns": 3289986,
+            "total_ns": 6651443
+          },
+          {
+            "encode_ns": 3399528,
+            "decode_and_exactness_ns": 3422814,
+            "total_ns": 6822342
+          },
+          {
+            "encode_ns": 3405644,
+            "decode_and_exactness_ns": 3326831,
+            "total_ns": 6732475
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3361457,
+            "median_ns": 3399528,
+            "max_ns": 3439411
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3289986,
+            "median_ns": 3329395,
+            "max_ns": 3422814
+          },
+          "total_ns": {
+            "min_ns": 6651443,
+            "median_ns": 6747241,
+            "max_ns": 6822342
+          }
+        }
+      }
+    },
+    "zero_65": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 260,
+        "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+        "archive_sha256": "5d3b1388a518942a7e7420467367b2be518aa409c983404f921a07fdb0f2c001",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 5995250,
+            "decode_and_exactness_ns": 3569496,
+            "total_ns": 9564746
+          },
+          {
+            "encode_ns": 3523276,
+            "decode_and_exactness_ns": 3391242,
+            "total_ns": 6914518
+          },
+          {
+            "encode_ns": 3372195,
+            "decode_and_exactness_ns": 3345704,
+            "total_ns": 6717899
+          },
+          {
+            "encode_ns": 3361653,
+            "decode_and_exactness_ns": 3361314,
+            "total_ns": 6722967
+          },
+          {
+            "encode_ns": 3433089,
+            "decode_and_exactness_ns": 3353263,
+            "total_ns": 6786352
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3361653,
+            "median_ns": 3433089,
+            "max_ns": 5995250
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3345704,
+            "median_ns": 3361314,
+            "max_ns": 3569496
+          },
+          "total_ns": {
+            "min_ns": 6717899,
+            "median_ns": 6786352,
+            "max_ns": 9564746
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 260,
+        "input_sha256": "9c0095c04ef53d9df41602f3783c90ef3c3e27cc9d0b38262d23930db6313f5a",
+        "archive_sha256": "acf5d28e4a07a0d24d8337d7c9054318b2b19b4760fb2f801103dc23c5227222",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3402254,
+            "decode_and_exactness_ns": 3359070,
+            "total_ns": 6761324
+          },
+          {
+            "encode_ns": 3408081,
+            "decode_and_exactness_ns": 3292170,
+            "total_ns": 6700251
+          },
+          {
+            "encode_ns": 3420797,
+            "decode_and_exactness_ns": 3340970,
+            "total_ns": 6761767
+          },
+          {
+            "encode_ns": 3411491,
+            "decode_and_exactness_ns": 3316306,
+            "total_ns": 6727797
+          },
+          {
+            "encode_ns": 3340274,
+            "decode_and_exactness_ns": 3334017,
+            "total_ns": 6674291
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3340274,
+            "median_ns": 3408081,
+            "max_ns": 3420797
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3292170,
+            "median_ns": 3334017,
+            "max_ns": 3359070
+          },
+          "total_ns": {
+            "min_ns": 6674291,
+            "median_ns": 6727797,
+            "max_ns": 6761767
+          }
+        }
+      }
+    },
+    "zero_127": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 508,
+        "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+        "archive_sha256": "581e25aa9ca50df69c19245621e466d0c94ceb1005ffa0ea43a2baff0aa469f1",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3431176,
+            "decode_and_exactness_ns": 3366021,
+            "total_ns": 6797197
+          },
+          {
+            "encode_ns": 3370386,
+            "decode_and_exactness_ns": 3370506,
+            "total_ns": 6740892
+          },
+          {
+            "encode_ns": 3394496,
+            "decode_and_exactness_ns": 3394454,
+            "total_ns": 6788950
+          },
+          {
+            "encode_ns": 3424925,
+            "decode_and_exactness_ns": 3450289,
+            "total_ns": 6875214
+          },
+          {
+            "encode_ns": 3629801,
+            "decode_and_exactness_ns": 3528600,
+            "total_ns": 7158401
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3370386,
+            "median_ns": 3424925,
+            "max_ns": 3629801
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3366021,
+            "median_ns": 3394454,
+            "max_ns": 3528600
+          },
+          "total_ns": {
+            "min_ns": 6740892,
+            "median_ns": 6797197,
+            "max_ns": 7158401
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 508,
+        "input_sha256": "64d6c19683061d281bcee4c3cb3fa451f3724613dcc114467cebfd53ee182e31",
+        "archive_sha256": "2c252b8f8497d5646d77764c254ca4639ae35fb46d58f883df4d852c9b62affa",
+        "native_bytes": 72,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 64,
+        "wire_bytes": 76,
+        "normalized_bytes": 80,
+        "native_word_count": 36,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3424609,
+            "decode_and_exactness_ns": 3385269,
+            "total_ns": 6809878
+          },
+          {
+            "encode_ns": 3421921,
+            "decode_and_exactness_ns": 3381957,
+            "total_ns": 6803878
+          },
+          {
+            "encode_ns": 3375816,
+            "decode_and_exactness_ns": 3464343,
+            "total_ns": 6840159
+          },
+          {
+            "encode_ns": 3353613,
+            "decode_and_exactness_ns": 3405752,
+            "total_ns": 6759365
+          },
+          {
+            "encode_ns": 3397602,
+            "decode_and_exactness_ns": 3296430,
+            "total_ns": 6694032
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3353613,
+            "median_ns": 3397602,
+            "max_ns": 3424609
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3296430,
+            "median_ns": 3385269,
+            "max_ns": 3464343
+          },
+          "total_ns": {
+            "min_ns": 6694032,
+            "median_ns": 6803878,
+            "max_ns": 6840159
+          }
+        }
+      }
+    },
+    "zero_128": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 512,
+        "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "archive_sha256": "56d1ba9ca91ee45526eac97cdaf15153026e8ea80896ae6be81091232facb45d",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3432868,
+            "decode_and_exactness_ns": 3372873,
+            "total_ns": 6805741
+          },
+          {
+            "encode_ns": 3408568,
+            "decode_and_exactness_ns": 3322132,
+            "total_ns": 6730700
+          },
+          {
+            "encode_ns": 3404039,
+            "decode_and_exactness_ns": 3396253,
+            "total_ns": 6800292
+          },
+          {
+            "encode_ns": 3422347,
+            "decode_and_exactness_ns": 3390950,
+            "total_ns": 6813297
+          },
+          {
+            "encode_ns": 3380975,
+            "decode_and_exactness_ns": 3352586,
+            "total_ns": 6733561
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3380975,
+            "median_ns": 3408568,
+            "max_ns": 3432868
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3322132,
+            "median_ns": 3372873,
+            "max_ns": 3396253
+          },
+          "total_ns": {
+            "min_ns": 6730700,
+            "median_ns": 6800292,
+            "max_ns": 6813297
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 512,
+        "input_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "archive_sha256": "e9e2e224d840b233182d644f04c846a231af75c5d7a536ba3165614fc60df797",
+        "native_bytes": 76,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 68,
+        "wire_bytes": 80,
+        "normalized_bytes": 84,
+        "native_word_count": 38,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3453543,
+            "decode_and_exactness_ns": 3384642,
+            "total_ns": 6838185
+          },
+          {
+            "encode_ns": 3402250,
+            "decode_and_exactness_ns": 3381229,
+            "total_ns": 6783479
+          },
+          {
+            "encode_ns": 3369439,
+            "decode_and_exactness_ns": 3313607,
+            "total_ns": 6683046
+          },
+          {
+            "encode_ns": 3394849,
+            "decode_and_exactness_ns": 3353976,
+            "total_ns": 6748825
+          },
+          {
+            "encode_ns": 3444962,
+            "decode_and_exactness_ns": 3374412,
+            "total_ns": 6819374
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3369439,
+            "median_ns": 3402250,
+            "max_ns": 3453543
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3313607,
+            "median_ns": 3374412,
+            "max_ns": 3384642
+          },
+          "total_ns": {
+            "min_ns": 6683046,
+            "median_ns": 6783479,
+            "max_ns": 6838185
+          }
+        }
+      }
+    },
+    "zero_129": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+        "archive_sha256": "b8a3edd9f488bcf38fa596d82b9e62f7c67fc0d914d2b0b2d1c74646452e5382",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3407371,
+            "decode_and_exactness_ns": 3372256,
+            "total_ns": 6779627
+          },
+          {
+            "encode_ns": 3423803,
+            "decode_and_exactness_ns": 3387665,
+            "total_ns": 6811468
+          },
+          {
+            "encode_ns": 3382089,
+            "decode_and_exactness_ns": 3349035,
+            "total_ns": 6731124
+          },
+          {
+            "encode_ns": 3406014,
+            "decode_and_exactness_ns": 3361809,
+            "total_ns": 6767823
+          },
+          {
+            "encode_ns": 3401264,
+            "decode_and_exactness_ns": 3419274,
+            "total_ns": 6820538
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3382089,
+            "median_ns": 3406014,
+            "max_ns": 3423803
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3349035,
+            "median_ns": 3372256,
+            "max_ns": 3419274
+          },
+          "total_ns": {
+            "min_ns": 6731124,
+            "median_ns": 6779627,
+            "max_ns": 6820538
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 516,
+        "input_sha256": "6fccf64883a8a1239c04e92532142750460e412d3e8d93bbe5f2d83b82f5e145",
+        "archive_sha256": "28a9e427ce88d55bdc7575968017508d851d74925ed9ca58916305e857c92a33",
+        "native_bytes": 48,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 40,
+        "wire_bytes": 52,
+        "normalized_bytes": 56,
+        "native_word_count": 24,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3355427,
+            "decode_and_exactness_ns": 3653190,
+            "total_ns": 7008617
+          },
+          {
+            "encode_ns": 3518686,
+            "decode_and_exactness_ns": 3320858,
+            "total_ns": 6839544
+          },
+          {
+            "encode_ns": 3380309,
+            "decode_and_exactness_ns": 3407755,
+            "total_ns": 6788064
+          },
+          {
+            "encode_ns": 3465635,
+            "decode_and_exactness_ns": 3347458,
+            "total_ns": 6813093
+          },
+          {
+            "encode_ns": 3444609,
+            "decode_and_exactness_ns": 3374955,
+            "total_ns": 6819564
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3355427,
+            "median_ns": 3444609,
+            "max_ns": 3518686
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3320858,
+            "median_ns": 3374955,
+            "max_ns": 3653190
+          },
+          "total_ns": {
+            "min_ns": 6788064,
+            "median_ns": 6819564,
+            "max_ns": 7008617
+          }
+        }
+      }
+    }
+  },
+  "panels": {
+    "voltage": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+        "archive_sha256": "603dbf65a34df4b6790ee3bd92ec177393a11bfa63055701d1e3c61928cc8ce7",
+        "native_bytes": 6616,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 6608,
+        "wire_bytes": 6620,
+        "normalized_bytes": 6624,
+        "native_word_count": 3308,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3742254,
+            "decode_and_exactness_ns": 3846733,
+            "total_ns": 7588987
+          },
+          {
+            "encode_ns": 3700972,
+            "decode_and_exactness_ns": 3577330,
+            "total_ns": 7278302
+          },
+          {
+            "encode_ns": 3656130,
+            "decode_and_exactness_ns": 3575223,
+            "total_ns": 7231353
+          },
+          {
+            "encode_ns": 3676086,
+            "decode_and_exactness_ns": 3555388,
+            "total_ns": 7231474
+          },
+          {
+            "encode_ns": 3609663,
+            "decode_and_exactness_ns": 3673597,
+            "total_ns": 7283260
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3609663,
+            "median_ns": 3676086,
+            "max_ns": 3742254
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3555388,
+            "median_ns": 3577330,
+            "max_ns": 3846733
+          },
+          "total_ns": {
+            "min_ns": 7231353,
+            "median_ns": 7278302,
+            "max_ns": 7588987
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+        "archive_sha256": "2718135098efb2d4fd1bb3664c7d87ba08086729ce2099df3521bd04859e34fd",
+        "native_bytes": 6619,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 6611,
+        "wire_bytes": 6623,
+        "normalized_bytes": 6627,
+        "native_word_count": 3309,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3719059,
+            "decode_and_exactness_ns": 3522669,
+            "total_ns": 7241728
+          },
+          {
+            "encode_ns": 3559627,
+            "decode_and_exactness_ns": 3530915,
+            "total_ns": 7090542
+          },
+          {
+            "encode_ns": 3642166,
+            "decode_and_exactness_ns": 3767954,
+            "total_ns": 7410120
+          },
+          {
+            "encode_ns": 3664752,
+            "decode_and_exactness_ns": 3577106,
+            "total_ns": 7241858
+          },
+          {
+            "encode_ns": 3746954,
+            "decode_and_exactness_ns": 3697368,
+            "total_ns": 7444322
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3559627,
+            "median_ns": 3664752,
+            "max_ns": 3746954
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3522669,
+            "median_ns": 3577106,
+            "max_ns": 3767954
+          },
+          "total_ns": {
+            "min_ns": 7090542,
+            "median_ns": 7241858,
+            "max_ns": 7444322
+          }
+        }
+      }
+    },
+    "clock": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "8c855f3b0d09012c31bc9c763c399a83b71fb6582983c2bef1c246a828526f69",
+        "archive_sha256": "6688bcbef470214ddb1bc3d5123fb632439c968fa434202e338398b1a5822f2b",
+        "native_bytes": 1568,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 1560,
+        "wire_bytes": 1572,
+        "normalized_bytes": 1576,
+        "native_word_count": 784,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3706535,
+            "decode_and_exactness_ns": 3588064,
+            "total_ns": 7294599
+          },
+          {
+            "encode_ns": 3624947,
+            "decode_and_exactness_ns": 3620590,
+            "total_ns": 7245537
+          },
+          {
+            "encode_ns": 3662122,
+            "decode_and_exactness_ns": 3581939,
+            "total_ns": 7244061
+          },
+          {
+            "encode_ns": 3578809,
+            "decode_and_exactness_ns": 3569819,
+            "total_ns": 7148628
+          },
+          {
+            "encode_ns": 3633320,
+            "decode_and_exactness_ns": 3513707,
+            "total_ns": 7147027
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3578809,
+            "median_ns": 3633320,
+            "max_ns": 3706535
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3513707,
+            "median_ns": 3581939,
+            "max_ns": 3620590
+          },
+          "total_ns": {
+            "min_ns": 7147027,
+            "median_ns": 7244061,
+            "max_ns": 7294599
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "8c855f3b0d09012c31bc9c763c399a83b71fb6582983c2bef1c246a828526f69",
+        "archive_sha256": "93754e7f1acfafe57c185fa6490b39d967388cdbd13c325f816b1f5cc26717fe",
+        "native_bytes": 2079,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 2071,
+        "wire_bytes": 2083,
+        "normalized_bytes": 2087,
+        "native_word_count": 1039,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3602753,
+            "decode_and_exactness_ns": 3647246,
+            "total_ns": 7249999
+          },
+          {
+            "encode_ns": 3630761,
+            "decode_and_exactness_ns": 3567890,
+            "total_ns": 7198651
+          },
+          {
+            "encode_ns": 3605436,
+            "decode_and_exactness_ns": 3588851,
+            "total_ns": 7194287
+          },
+          {
+            "encode_ns": 3570999,
+            "decode_and_exactness_ns": 3574718,
+            "total_ns": 7145717
+          },
+          {
+            "encode_ns": 3584247,
+            "decode_and_exactness_ns": 3617149,
+            "total_ns": 7201396
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3570999,
+            "median_ns": 3602753,
+            "max_ns": 3630761
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3567890,
+            "median_ns": 3588851,
+            "max_ns": 3647246
+          },
+          "total_ns": {
+            "min_ns": 7145717,
+            "median_ns": 7198651,
+            "max_ns": 7249999
+          }
+        }
+      }
+    },
+    "altered_voltage": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "242c460d003e3e3bdb503fe73e311dbe055f222ff331b06f4665e61c68eb95d0",
+        "archive_sha256": "e9849d319d42beb96a8300396722fdd119990723c3759b2b5501f1be80e8d309",
+        "native_bytes": 6616,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 6608,
+        "wire_bytes": 6620,
+        "normalized_bytes": 6624,
+        "native_word_count": 3308,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3617556,
+            "decode_and_exactness_ns": 3546941,
+            "total_ns": 7164497
+          },
+          {
+            "encode_ns": 3641100,
+            "decode_and_exactness_ns": 3621391,
+            "total_ns": 7262491
+          },
+          {
+            "encode_ns": 3655481,
+            "decode_and_exactness_ns": 3630603,
+            "total_ns": 7286084
+          },
+          {
+            "encode_ns": 3632359,
+            "decode_and_exactness_ns": 3545834,
+            "total_ns": 7178193
+          },
+          {
+            "encode_ns": 3663034,
+            "decode_and_exactness_ns": 3591354,
+            "total_ns": 7254388
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3617556,
+            "median_ns": 3641100,
+            "max_ns": 3663034
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3545834,
+            "median_ns": 3591354,
+            "max_ns": 3630603
+          },
+          "total_ns": {
+            "min_ns": 7164497,
+            "median_ns": 7254388,
+            "max_ns": 7286084
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "242c460d003e3e3bdb503fe73e311dbe055f222ff331b06f4665e61c68eb95d0",
+        "archive_sha256": "1b2cbf29982ac1c777b83668f0ba50debf20b27c84a3a59e0d72b39990f62d9f",
+        "native_bytes": 6619,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 6611,
+        "wire_bytes": 6623,
+        "normalized_bytes": 6627,
+        "native_word_count": 3309,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3608886,
+            "decode_and_exactness_ns": 3607692,
+            "total_ns": 7216578
+          },
+          {
+            "encode_ns": 3776920,
+            "decode_and_exactness_ns": 4099333,
+            "total_ns": 7876253
+          },
+          {
+            "encode_ns": 3666094,
+            "decode_and_exactness_ns": 3579967,
+            "total_ns": 7246061
+          },
+          {
+            "encode_ns": 3644565,
+            "decode_and_exactness_ns": 3522303,
+            "total_ns": 7166868
+          },
+          {
+            "encode_ns": 3677286,
+            "decode_and_exactness_ns": 3587093,
+            "total_ns": 7264379
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3608886,
+            "median_ns": 3666094,
+            "max_ns": 3776920
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3522303,
+            "median_ns": 3587093,
+            "max_ns": 4099333
+          },
+          "total_ns": {
+            "min_ns": 7166868,
+            "median_ns": 7246061,
+            "max_ns": 7876253
+          }
+        }
+      }
+    },
+    "pseudorandom": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "a7217f2964f303a72e6ecf7dbbcb4fce612dc6203f60fe55ed05cf65f8ccd57c",
+        "archive_sha256": "8d5ba23f797575efcc02fe73b020b976126298883dab5bfb7aa14b80923fc4c8",
+        "native_bytes": 16904,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16896,
+        "wire_bytes": 16908,
+        "normalized_bytes": 16912,
+        "native_word_count": 8452,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3633685,
+            "decode_and_exactness_ns": 3709789,
+            "total_ns": 7343474
+          },
+          {
+            "encode_ns": 3598941,
+            "decode_and_exactness_ns": 3608911,
+            "total_ns": 7207852
+          },
+          {
+            "encode_ns": 3596217,
+            "decode_and_exactness_ns": 3587123,
+            "total_ns": 7183340
+          },
+          {
+            "encode_ns": 3704273,
+            "decode_and_exactness_ns": 3778538,
+            "total_ns": 7482811
+          },
+          {
+            "encode_ns": 3636026,
+            "decode_and_exactness_ns": 3551719,
+            "total_ns": 7187745
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3596217,
+            "median_ns": 3633685,
+            "max_ns": 3704273
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3551719,
+            "median_ns": 3608911,
+            "max_ns": 3778538
+          },
+          "total_ns": {
+            "min_ns": 7183340,
+            "median_ns": 7207852,
+            "max_ns": 7482811
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "a7217f2964f303a72e6ecf7dbbcb4fce612dc6203f60fe55ed05cf65f8ccd57c",
+        "archive_sha256": "450fb2cd3beb744ae41ef2174ab0725b2f82ee3d6f3e2b42fbc583647bfaf1d4",
+        "native_bytes": 16904,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 16896,
+        "wire_bytes": 16908,
+        "normalized_bytes": 16912,
+        "native_word_count": 8452,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3687978,
+            "decode_and_exactness_ns": 3553954,
+            "total_ns": 7241932
+          },
+          {
+            "encode_ns": 3720134,
+            "decode_and_exactness_ns": 3596062,
+            "total_ns": 7316196
+          },
+          {
+            "encode_ns": 3614230,
+            "decode_and_exactness_ns": 3598499,
+            "total_ns": 7212729
+          },
+          {
+            "encode_ns": 3693539,
+            "decode_and_exactness_ns": 3594708,
+            "total_ns": 7288247
+          },
+          {
+            "encode_ns": 3615449,
+            "decode_and_exactness_ns": 3646975,
+            "total_ns": 7262424
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3614230,
+            "median_ns": 3687978,
+            "max_ns": 3720134
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3553954,
+            "median_ns": 3596062,
+            "max_ns": 3646975
+          },
+          "total_ns": {
+            "min_ns": 7212729,
+            "median_ns": 7262424,
+            "max_ns": 7316196
+          }
+        }
+      }
+    },
+    "quadratic_control": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "df2113e86785df35454a7a6fadae0918c228e14476ac8ea73433a5f3363f13af",
+        "archive_sha256": "0276d29aadc7d4ab6b668b0f77ec81c209a6bd3fcbb79e0d45c34a33b8d794a0",
+        "native_bytes": 5132,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 5124,
+        "wire_bytes": 5136,
+        "normalized_bytes": 5140,
+        "native_word_count": 2566,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3636083,
+            "decode_and_exactness_ns": 3523431,
+            "total_ns": 7159514
+          },
+          {
+            "encode_ns": 3652178,
+            "decode_and_exactness_ns": 3577058,
+            "total_ns": 7229236
+          },
+          {
+            "encode_ns": 3643081,
+            "decode_and_exactness_ns": 3537403,
+            "total_ns": 7180484
+          },
+          {
+            "encode_ns": 3606741,
+            "decode_and_exactness_ns": 3595086,
+            "total_ns": 7201827
+          },
+          {
+            "encode_ns": 3622363,
+            "decode_and_exactness_ns": 3586685,
+            "total_ns": 7209048
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3606741,
+            "median_ns": 3636083,
+            "max_ns": 3652178
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3523431,
+            "median_ns": 3577058,
+            "max_ns": 3595086
+          },
+          "total_ns": {
+            "min_ns": 7159514,
+            "median_ns": 7201827,
+            "max_ns": 7229236
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "df2113e86785df35454a7a6fadae0918c228e14476ac8ea73433a5f3363f13af",
+        "archive_sha256": "015710f15d3701a506b48b69a973387173ffcb79f2f9f847a4a3802b200ddef5",
+        "native_bytes": 5133,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 5125,
+        "wire_bytes": 5137,
+        "normalized_bytes": 5141,
+        "native_word_count": 2566,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3778470,
+            "decode_and_exactness_ns": 3850501,
+            "total_ns": 7628971
+          },
+          {
+            "encode_ns": 4015783,
+            "decode_and_exactness_ns": 4691590,
+            "total_ns": 8707373
+          },
+          {
+            "encode_ns": 3635545,
+            "decode_and_exactness_ns": 3603239,
+            "total_ns": 7238784
+          },
+          {
+            "encode_ns": 3682733,
+            "decode_and_exactness_ns": 3568343,
+            "total_ns": 7251076
+          },
+          {
+            "encode_ns": 3656503,
+            "decode_and_exactness_ns": 3604025,
+            "total_ns": 7260528
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3635545,
+            "median_ns": 3682733,
+            "max_ns": 4015783
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3568343,
+            "median_ns": 3604025,
+            "max_ns": 4691590
+          },
+          "total_ns": {
+            "min_ns": 7238784,
+            "median_ns": 7260528,
+            "max_ns": 8707373
+          }
+        }
+      }
+    },
+    "jittered_clock": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "ff4a3de5b61ce58cb3c39dad566e0dd80e02a9988dcca0d5efe918ea7716f6d7",
+        "archive_sha256": "4b039d719180ad0159b70307d8a2b5d89e2d87b81b99042ba55b1f0a22aa4691",
+        "native_bytes": 1572,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 1564,
+        "wire_bytes": 1576,
+        "normalized_bytes": 1580,
+        "native_word_count": 786,
+        "extra_native_byte": false,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3648640,
+            "decode_and_exactness_ns": 3556687,
+            "total_ns": 7205327
+          },
+          {
+            "encode_ns": 3643195,
+            "decode_and_exactness_ns": 3554946,
+            "total_ns": 7198141
+          },
+          {
+            "encode_ns": 3666360,
+            "decode_and_exactness_ns": 3534801,
+            "total_ns": 7201161
+          },
+          {
+            "encode_ns": 3601793,
+            "decode_and_exactness_ns": 3577029,
+            "total_ns": 7178822
+          },
+          {
+            "encode_ns": 3606885,
+            "decode_and_exactness_ns": 4013627,
+            "total_ns": 7620512
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3601793,
+            "median_ns": 3643195,
+            "max_ns": 3666360
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3534801,
+            "median_ns": 3556687,
+            "max_ns": 4013627
+          },
+          "total_ns": {
+            "min_ns": 7178822,
+            "median_ns": 7201161,
+            "max_ns": 7620512
+          }
+        }
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 16384,
+        "input_sha256": "ff4a3de5b61ce58cb3c39dad566e0dd80e02a9988dcca0d5efe918ea7716f6d7",
+        "archive_sha256": "2661fb2d9c3cdfc54b7df9e085cbd28c4bb7e82fee42fa38354afbc6d8fe6398",
+        "native_bytes": 2079,
+        "native_metadata_bytes": 8,
+        "native_payload_bytes": 2071,
+        "wire_bytes": 2083,
+        "normalized_bytes": 2087,
+        "native_word_count": 1039,
+        "extra_native_byte": true,
+        "repetitions": 5,
+        "timings": [
+          {
+            "encode_ns": 3621982,
+            "decode_and_exactness_ns": 3604385,
+            "total_ns": 7226367
+          },
+          {
+            "encode_ns": 3661066,
+            "decode_and_exactness_ns": 3565355,
+            "total_ns": 7226421
+          },
+          {
+            "encode_ns": 3675988,
+            "decode_and_exactness_ns": 3564347,
+            "total_ns": 7240335
+          },
+          {
+            "encode_ns": 3610054,
+            "decode_and_exactness_ns": 3588019,
+            "total_ns": 7198073
+          },
+          {
+            "encode_ns": 3590965,
+            "decode_and_exactness_ns": 3666270,
+            "total_ns": 7257235
+          }
+        ],
+        "timing_summary": {
+          "encode_ns": {
+            "min_ns": 3590965,
+            "median_ns": 3621982,
+            "max_ns": 3675988
+          },
+          "decode_and_exactness_ns": {
+            "min_ns": 3564347,
+            "median_ns": 3588019,
+            "max_ns": 3666270
+          },
+          "total_ns": {
+            "min_ns": 7198073,
+            "median_ns": 7226421,
+            "max_ns": 7257235
+          }
+        }
+      }
+    }
+  },
+  "archive_tags": {
+    "delta": "SD16",
+    "xff": "SX16"
+  },
+  "paired": {
+    "clock": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 32768,
+        "input_sha256": "d347966d2cb3cbd4606fb4c4ed089d046a7819f104ae242d71060f8fbb66a1dd",
+        "archive_bytes": 6654,
+        "archive_sha256": "df4152b2bfd0adda4a8d8c1537696221f21f8faa954e50a945609befe45ec717",
+        "value_bytes": 6624,
+        "clock_bytes": 20,
+        "framing_bytes": 10,
+        "clock_id": 7
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 32768,
+        "input_sha256": "d347966d2cb3cbd4606fb4c4ed089d046a7819f104ae242d71060f8fbb66a1dd",
+        "archive_bytes": 6657,
+        "archive_sha256": "b2a3627a9112bd7a2ee738ab832cc71ecad5b4689eaf312057eabc21e86c9b6b",
+        "value_bytes": 6627,
+        "clock_bytes": 20,
+        "framing_bytes": 10,
+        "clock_id": 7
+      }
+    },
+    "jittered_clock": {
+      "delta": {
+        "exact": true,
+        "input_bytes": 32768,
+        "input_sha256": "11ef1bccd024f0291cb1314da4a81af5b5331042cb923c2ef66dbf36e1f54558",
+        "archive_bytes": 6699,
+        "archive_sha256": "3584de9b1dec7ac519811bb8b413dc97d712269028d36f2c8140973a109cf7aa",
+        "value_bytes": 6624,
+        "clock_bytes": 65,
+        "framing_bytes": 10,
+        "clock_id": 2
+      },
+      "xff": {
+        "exact": true,
+        "input_bytes": 32768,
+        "input_sha256": "11ef1bccd024f0291cb1314da4a81af5b5331042cb923c2ef66dbf36e1f54558",
+        "archive_bytes": 6702,
+        "archive_sha256": "8d07872cde2b3b3feac10ccba45db13d5a7b28cab9e9d30230f4042e97fdf8f1",
+        "value_bytes": 6627,
+        "clock_bytes": 65,
+        "framing_bytes": 10,
+        "clock_id": 2
+      }
+    }
+  },
+  "controls_passed": true,
+  "panels_passed": true
+}
