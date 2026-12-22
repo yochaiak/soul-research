@@ -32,7 +32,8 @@ estimates and the participant's reported expanded interval supply neither a
 deterministic error bound nor an independent measurement at the participant's
 physical time. Reported coverage does not bound the actual mass of an
 individual artifact with certainty between the laboratory measurements.
-[Expanded uncertainty definition](https://jcgm.bipm.org/vim/en/2.36.html)
+[Expanded uncertainty definition](https://jcgm.bipm.org/vim/en/2.35.html) ·
+[Coverage interval definition](https://jcgm.bipm.org/vim/en/2.36.html)
 
 The independently prepared observation envelope was 1,089 bytes. The exact
 reader produced a 1,654-byte transcript with 19,808,256 bytes peak process RSS.
