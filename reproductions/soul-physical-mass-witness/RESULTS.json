@@ -1,0 +1,51 @@
+{
+  "arms": {
+    "calibrated": {
+      "abstained": 1,
+      "abstentions_with_gradeable_reference": 1,
+      "agreements": 4,
+      "at_or_above": 0,
+      "below": 4,
+      "decisions": 4,
+      "decisions_without_gradeable_reference": 0,
+      "disagreements": 0,
+      "jointly_gradeable": 4
+    },
+    "hard_bound": {
+      "abstained": 5,
+      "decisions": 0
+    },
+    "no_read": {
+      "abstained": 5,
+      "decisions": 0
+    },
+    "point_sign": {
+      "abstained": 0,
+      "abstentions_with_gradeable_reference": 0,
+      "agreements": 5,
+      "at_or_above": 1,
+      "below": 4,
+      "decisions": 5,
+      "decisions_without_gradeable_reference": 0,
+      "disagreements": 0,
+      "jointly_gradeable": 5
+    }
+  },
+  "artifact_count": 5,
+  "comparison": "GULFMET.M.M-S2",
+  "reference": {
+    "endpoint_sign_disagreements": 0,
+    "endpoint_sign_inconsistent_with_reference_interval": 0,
+    "gradeable": 5,
+    "interval_ambiguous": 0,
+    "unavailable": 0
+  },
+  "refusal_controls": {
+    "missing": 5,
+    "stale_epoch": 5,
+    "wrong_k": 5,
+    "wrong_nominal": 5
+  },
+  "source_sha256": "bf03ffc7cd97ad848f3175aaa3e839e48dd0018ed6e4f6797f75282f6f929482",
+  "transcript_sha256": "44b4570be8cff2db9c7d71c7d9bdc94fb89fe7411b423ef3ced565516467a844"
+}
