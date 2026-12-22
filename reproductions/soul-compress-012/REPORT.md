@@ -1,6 +1,6 @@
 # COMPRESS-012 receipt-only acquisition diagnosis
 
-This is the first evidence for [Research #78](https://github.com/yochaiak/soul-research/issues/78). An exact replay of the two published COMPRESS-002 evaluation receipts agreed on every outcome below. It opened no held-out source data. The fresh state-partition hypothesis remains [proposed and unscored](STATE-HYPOTHESIS.md).
+This is the first evidence for [Research #78](https://github.com/yochaiak/soul-research/issues/78). An exact replay of the two published COMPRESS-002 evaluation receipts agreed on every outcome below. It opened no held-out source data. The two state approaches remain proposed and unscored. [Threshold partition](STATE-HYPOTHESIS.md) · [Finite predictive-state quotient](STATE-ALTERNATIVE.md)
 
 | Published window | Attempts per arm | Inconsistent anchors | Complete-byte eligible | Acquired blocks selected |
 | --- | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ This is the first evidence for [Research #78](https://github.com/yochaiak/soul-r
 | October 2009 | 512 | 512 | 0 | 0 |
 | Total per arm | 2,048 | 2,047 | 1 | 0 |
 
-The Engine and direct convention produced equal proposal digests and equal selected wire digests within each window. Both used 48,153 complete bytes, the same as fixed first/second differences. Whole-stream delta plus Zstandard used 28,285 bytes and Sprintz Delta used 25,266. The new audit changes no earlier verdict. [Original held-out result](../soul-compress-002/held-out/REPORT.md) · [Reconciled receipt](receipts/historical-refusals.json)
+The Engine and direct convention produced equal proposal digests and equal selected wire digests within each window. Both used 48,153 complete bytes, the same as fixed first/second differences. Whole-stream delta plus Zstandard used 28,285 bytes and Sprintz Delta used 25,266. This replay preserves the earlier verdicts. [Original held-out result](../soul-compress-002/held-out/REPORT.md) · [Reconciled receipt](receipts/historical-refusals.json) · [Independent review](https://github.com/yochaiak/soul-research/issues/78)
 
 ## Mechanism and limitation
 
@@ -24,7 +24,7 @@ For a causal proposed state model, share a finite model and initial state. For e
 
 | Required question | Historical result |
 | --- | --- |
-| What did SOUL discover? | No acquired representation was selected. The one eligible model lost its complete cost comparison. |
+| What did SOUL discover? | No acquired representation was selected. The complete-byte selector chose a fixed mode for the one eligible model. The published trace leaves its strict cost margin unspecified. |
 | What did humans supply? | Four anchor locations, fixed-size blocks, affine/quadratic families, exact admission, model/residual wire, controls and budget. |
 | Net bytes attributable to SOUL | **0 B** against the matched conventional learner and **0 B** against the acquisition-off fixed ablation. |
 | Result with SOUL removed | The complete archive total stayed at 48,153 B. |
