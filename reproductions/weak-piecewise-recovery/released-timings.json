@@ -1,0 +1,116 @@
+{
+  "certifiedModels": {
+    "11593173718274443731": {
+      "distinctMagnitudeObservations": 11,
+      "sameFamilyRevisionsCertified": 5,
+      "sameFamilyRevisionsRequiringRefit": 59,
+      "extraKinkAliasDetectedByWitnesses": false,
+      "aliasDifferenceAtUnseenQuarterGridPoint": 17716740096,
+      "passivePushes": 32,
+      "sourceDistinctMagnitudes": 28,
+      "fullSignedQuarterGrid": 274877906945,
+      "sampleIntervalSpan": 182869557253,
+      "acquisitionNs": 13625,
+      "verificationNs": 958,
+      "compilerNs": 42
+    },
+    "2868462619338449017": {
+      "distinctMagnitudeObservations": 11,
+      "sameFamilyRevisionsCertified": 2,
+      "sameFamilyRevisionsRequiringRefit": 62,
+      "extraKinkAliasDetectedByWitnesses": false,
+      "aliasDifferenceAtUnseenQuarterGridPoint": 21805094912,
+      "passivePushes": 128,
+      "sourceDistinctMagnitudes": 114,
+      "fullSignedQuarterGrid": 274877906945,
+      "sampleIntervalSpan": 222365220870,
+      "acquisitionNs": 16709,
+      "verificationNs": 625,
+      "compilerNs": 41
+    },
+    "7059560648236247471": {
+      "distinctMagnitudeObservations": 11,
+      "sameFamilyRevisionsCertified": 6,
+      "sameFamilyRevisionsRequiringRefit": 58,
+      "extraKinkAliasDetectedByWitnesses": false,
+      "aliasDifferenceAtUnseenQuarterGridPoint": 18760204288,
+      "passivePushes": 64,
+      "sourceDistinctMagnitudes": 58,
+      "fullSignedQuarterGrid": 274877906945,
+      "sampleIntervalSpan": 179241484294,
+      "acquisitionNs": 6250,
+      "verificationNs": 417,
+      "compilerNs": 0
+    }
+  },
+  "held": {
+    "9322120928243255323": [
+      8192,
+      139264,
+      131072,
+      9602,
+      89926
+    ],
+    "10480703288752108337": [
+      8192,
+      139264,
+      131072,
+      9348,
+      90099
+    ]
+  },
+  "panels": {
+    "9322120928243255323": {
+      "panel": [
+        8192,
+        131072,
+        1
+      ],
+      "pairs": 20,
+      "medianNs": [
+        541271.0,
+        635916.5,
+        571521.0,
+        519208.5
+      ],
+      "acquiredHingeColdSavings": -0.0897850886884094,
+      "acquiredHingeWarmSavings": -0.06357737671634969,
+      "conventionalHingeSavings": 0.034900916194415293
+    },
+    "10480703288752108337": {
+      "panel": [
+        8192,
+        131072,
+        1
+      ],
+      "pairs": 20,
+      "medianNs": [
+        545958.5,
+        644708.5,
+        576895.5,
+        535750.5
+      ],
+      "acquiredHingeColdSavings": -0.09390547492563119,
+      "acquiredHingeWarmSavings": -0.06644907692800778,
+      "conventionalHingeSavings": 0.019748797141136136
+    },
+    "narrow-policy-shapes": {
+      "panel": [
+        8192,
+        39936,
+        2
+      ],
+      "pairs": 20,
+      "medianNs": [
+        332729.0,
+        345667.0,
+        343208.5,
+        320708.5
+      ],
+      "acquiredHingeColdSavings": -0.07795281563281915,
+      "acquiredHingeWarmSavings": -0.03341937183342519,
+      "conventionalHingeSavings": 0.04356309370855705
+    }
+  },
+  "releasedReplayCompared": false
+}
