@@ -62,9 +62,9 @@ fixed mix of cohorts in one rig.
 
 ## Custody and replay
 
-The [protocol](PROTOCOL.md) was signed before acquisition. The
-[opaque source receipt](SOURCE.json) was signed before any archive members were
-opened. A separate custodian derived and retained the complete-row grade.
+The [protocol](PROTOCOL.md) was committed with a DCO sign-off before
+acquisition. The [opaque source receipt](SOURCE.json) was committed with a
+DCO sign-off before any archive members were opened. A separate custodian derived and retained the complete-row grade.
 No reference was passed to the reader. Two independent preparations of the
 pinned source matched reference bytes and deterministic observation rows after
 excluding process timings. Two network-denied executions of the frozen
