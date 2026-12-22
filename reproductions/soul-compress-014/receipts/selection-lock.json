@@ -1,0 +1,99 @@
+{
+  "development_receipt_sha256": "9901d7274a48506b5774cb15d34d915d06d931eca27d7bd7414744a24d6f67f0",
+  "frozen_commit": "33b87d281b4df202976bb66155a99c2f7d006b03",
+  "locked_unix_ns": 1797948237997824000,
+  "profiles": {
+    "code": {
+      "input_sha256": "67267741eccb30cfa2a03e76b0c2e3f70641c944b0240ee600cca22cd6ef0a34",
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exhaustive": [
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "raster": {
+      "input_sha256": "4c5f7cecc9d468eb37c886840d8f7e7824267e7e315d08751318efddb09a5efb",
+      "layouts": {
+        "direct": [
+          3,
+          0,
+          1
+        ],
+        "engine": [
+          3,
+          0,
+          1
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exhaustive": [
+          3,
+          0,
+          1
+        ],
+        "order0": [
+          3,
+          0,
+          1
+        ]
+      }
+    },
+    "table": {
+      "input_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exhaustive": [
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "protocol_sha256": "12c552258822cf90118aef82f7c0d72813f3a1236f021937961820b278d2c0a5",
+  "registry_sha256": "cf85af29031b38791c9eb460b4532d977343e067eac407ab1e39e690d2e7481b"
+}
