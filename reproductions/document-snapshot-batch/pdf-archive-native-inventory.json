@@ -1,0 +1,30 @@
+{
+  "files": 17948,
+  "bytes": 53687732490,
+  "manifestOnly": true,
+  "nativeInventoryExact": true,
+  "indexAllocations": 0,
+  "largeWorkspace": true,
+  "durableGrantReattach": true,
+  "publicManifestMatches": true,
+  "sourceMetadataStable": true,
+  "licenses": {
+    "CC0": 644,
+    "CC BY": 17304
+  },
+  "timings": {
+    "firstMode": "attach",
+    "first": {
+      "startToReadyMs": 397.483,
+      "listMs": 245,
+      "inventoryMs": 485
+    },
+    "repeatAttach": {
+      "startToReadyMs": 257.688,
+      "listMs": 281,
+      "inventoryMs": 468
+    }
+  },
+  "coldGroupedQueryRun": false,
+  "warmIndexBuilt": false
+}
