@@ -1,0 +1,76 @@
+{
+  "confirmation": {
+    "launch": "isolated worker QA using pinned production deny-by-default profile",
+    "nativeGateExercised": false,
+    "compiledAcquisitions": 2,
+    "noAcquisitionOnAllCachedGroup": true,
+    "canariesDenied": [
+      "sibling read",
+      "loopback bind",
+      "loopback outbound"
+    ],
+    "fixtureDocuments": 9,
+    "searchableDocuments": 6,
+    "partialPdfDocuments": 3,
+    "successfulOcrDocuments": 4,
+    "allUnreadableScopeRefused": true,
+    "coldGroupRefused": true,
+    "independentPlanChecks": 8,
+    "groupedReceiptComparisons": 16,
+    "quoteReplays": 6,
+    "wrongPhysicalPageRefused": true,
+    "cases": [
+      "typed",
+      "full-scan",
+      "nonselectable",
+      "mixed-full",
+      "mixed-start",
+      "mixed-middle",
+      "mixed-end",
+      "whole-scan-unreadable",
+      "vector-blank"
+    ],
+    "modelSha256": "11f9e43ab227f786352a50f75c94c2e9906f1baba86d93276da19da7ce0904db"
+  },
+  "fallback": {
+    "launch": "isolated worker QA using pinned production deny-by-default profile",
+    "nativeGateExercised": false,
+    "compiledAcquisitions": 0,
+    "noAcquisitionOnAllCachedGroup": true,
+    "canariesDenied": [
+      "sibling read",
+      "loopback bind",
+      "loopback outbound"
+    ],
+    "fixtureDocuments": 9,
+    "searchableDocuments": 6,
+    "partialPdfDocuments": 3,
+    "successfulOcrDocuments": 4,
+    "allUnreadableScopeRefused": true,
+    "coldGroupRefused": true,
+    "independentPlanChecks": 8,
+    "groupedReceiptComparisons": 16,
+    "quoteReplays": 6,
+    "wrongPhysicalPageRefused": true,
+    "cases": [
+      "typed",
+      "full-scan",
+      "nonselectable",
+      "mixed-full",
+      "mixed-start",
+      "mixed-middle",
+      "mixed-end",
+      "whole-scan-unreadable",
+      "vector-blank"
+    ],
+    "modelSha256": "11f9e43ab227f786352a50f75c94c2e9906f1baba86d93276da19da7ce0904db"
+  },
+  "drift": {
+    "sameStamp": true,
+    "committedChange": true,
+    "groupedResultWithheld": true,
+    "savedAnswerFiles": 0,
+    "productionWorkerProfile": true,
+    "nativeBroker": false
+  }
+}

@@ -25,6 +25,12 @@ Across 21 fresh Python processes with SQLite already imported, importing `ctypes
 
 The prototype is an engineering improvement in posting acquisition. The next application gate is qualifying the helper under the normal signed Desktop runtime, its resource budgets and the native grant lifecycle. [All paired timings](paired.json)
 
+## Protected Desktop worker bridge
+
+A follow-up exercised the optional provider inside the Desktop Python worker using the candidate's existing deny-by-default sandbox profile and nine generated PDFs. The first uncached member opens the provider only after warm-index admission. The provider compares the exact SQLite source identifier and the worker checks the index generation and an independent SQLite reader's `data_version`. The existing worker builds and validates each receipt, including partly indexed OCR coverage and citation order.
+
+Eight independent phrase plans matched ordinary execution in 16 grouped comparisons. The compiled provider ran once per uncached group. A group with all answers cached skipped it. Removing the provider returned the same 16 receipts through the ordinary path. A separate scope control committed a change to the generated index during acquisition while keeping the same manifest stamp. The worker withheld the entire group and saved zero answer files. The isolated profile also refused a generated sibling-file read and loopback socket operations. Signing and the relocated native application replay are the remaining integration gates. [Protected worker bridge controls](protected-worker-bridge.json)
+
 ## Offline independent checks
 
 Use the same SQLite library as Python's `sqlite3` module. On the measured macOS configuration, the following commands compile the small local library and run the independent synthetic oracle.
