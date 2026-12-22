@@ -1,0 +1,197 @@
+{
+  "protocol_sha256": "cad2caf3bd88a8f3e7eb8f5619b2a6744b6614e0ecb9edd4f003d0893cec3810",
+  "source_zip_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "voltage_missing": 0,
+  "system": "Darwin",
+  "machine": "arm64",
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+  "timing_scope": "Single subprocess, including startup and pipe I/O. Excludes Python delta transform and input construction.",
+  "held_data_scored": false,
+  "results": {
+    "voltage": {
+      "input_bytes": 16384,
+      "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+      "mode_counts": {
+        "literal": 64,
+        "affine": 0,
+        "quadratic": 0
+      },
+      "best_comparator": "delta_zstd",
+      "engine_savings": -0.004394531,
+      "engine_advantage": -1.191503529,
+      "methods": {
+        "raw": {
+          "archive_bytes": 16384,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 16456,
+          "archive_sha256": "4bfc7b4842546adb93d61b5126c560552394e47a4d1e4474c97ac4a0d3a02e14",
+          "codec_process_seconds": 0.292576,
+          "decode_process_seconds": 0.0027,
+          "byte_exact": true
+        },
+        "conventional": {
+          "archive_bytes": 16456,
+          "archive_sha256": "4bfc7b4842546adb93d61b5126c560552394e47a4d1e4474c97ac4a0d3a02e14",
+          "codec_process_seconds": 0.002513,
+          "decode_process_seconds": 0.002298,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 8627,
+          "archive_sha256": "9c6e5892c4996aa4b22cc940b1b23ef763bcd76864aa14c0d4d7935afca2e8a4",
+          "codec_process_seconds": 0.005235,
+          "decode_process_seconds": 0.005055,
+          "byte_exact": true
+        },
+        "delta_zstd": {
+          "archive_bytes": 7509,
+          "archive_sha256": "f674187c18eabc28aed126e5fab30d9c6fb2f3f13743c245d713e8d0c6547106",
+          "codec_process_seconds": 0.004879,
+          "decode_process_seconds": 0.00495,
+          "byte_exact": true
+        }
+      }
+    },
+    "clock": {
+      "input_bytes": 16384,
+      "input_sha256": "8c855f3b0d09012c31bc9c763c399a83b71fb6582983c2bef1c246a828526f69",
+      "mode_counts": {
+        "literal": 0,
+        "affine": 64,
+        "quadratic": 0
+      },
+      "best_comparator": "delta_zstd",
+      "engine_savings": 0.933105469,
+      "engine_advantage": -32.212121212,
+      "methods": {
+        "raw": {
+          "archive_bytes": 16384,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 1096,
+          "archive_sha256": "2bcbe65912b9d0b027c3ad4681147eafd62cb25c446eac63eb17ad2fd8156e07",
+          "codec_process_seconds": 0.002682,
+          "decode_process_seconds": 0.002314,
+          "byte_exact": true
+        },
+        "conventional": {
+          "archive_bytes": 1096,
+          "archive_sha256": "2bcbe65912b9d0b027c3ad4681147eafd62cb25c446eac63eb17ad2fd8156e07",
+          "codec_process_seconds": 0.002296,
+          "decode_process_seconds": 0.002115,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 10122,
+          "archive_sha256": "988b14a02d2e91b704366531f12f3fa98c68a4680de5e6de812fd7931533e93c",
+          "codec_process_seconds": 0.004717,
+          "decode_process_seconds": 0.00515,
+          "byte_exact": true
+        },
+        "delta_zstd": {
+          "archive_bytes": 33,
+          "archive_sha256": "3708712df2633dc3fb71efa4df01161505519f14e57427633ea7eae84bc40cf3",
+          "codec_process_seconds": 0.004591,
+          "decode_process_seconds": 0.004407,
+          "byte_exact": true
+        }
+      }
+    },
+    "altered_voltage": {
+      "input_bytes": 16384,
+      "input_sha256": "242c460d003e3e3bdb503fe73e311dbe055f222ff331b06f4665e61c68eb95d0",
+      "mode_counts": {
+        "literal": 64,
+        "affine": 0,
+        "quadratic": 0
+      },
+      "best_comparator": "delta_zstd",
+      "engine_savings": -0.004394531,
+      "engine_advantage": -1.188880021,
+      "methods": {
+        "raw": {
+          "archive_bytes": 16384,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 16456,
+          "archive_sha256": "6f8f335a8874de22a524512f39a109720ce71282336ae0303e8837a9d95f537f",
+          "codec_process_seconds": 0.002708,
+          "decode_process_seconds": 0.002382,
+          "byte_exact": true
+        },
+        "conventional": {
+          "archive_bytes": 16456,
+          "archive_sha256": "6f8f335a8874de22a524512f39a109720ce71282336ae0303e8837a9d95f537f",
+          "codec_process_seconds": 0.001948,
+          "decode_process_seconds": 0.002109,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 8629,
+          "archive_sha256": "e78cd5e1c08641bf5aa0bf239a8fedeaeb56211a7ce562de37c3b69af16ffcc8",
+          "codec_process_seconds": 0.004555,
+          "decode_process_seconds": 0.004468,
+          "byte_exact": true
+        },
+        "delta_zstd": {
+          "archive_bytes": 7518,
+          "archive_sha256": "35cc9778910b28c2ae42a3dab441d1887b65cbc0684eab3417c451437efa057a",
+          "codec_process_seconds": 0.004681,
+          "decode_process_seconds": 0.004309,
+          "byte_exact": true
+        }
+      }
+    },
+    "pseudorandom": {
+      "input_bytes": 16384,
+      "input_sha256": "a7217f2964f303a72e6ecf7dbbcb4fce612dc6203f60fe55ed05cf65f8ccd57c",
+      "mode_counts": {
+        "literal": 64,
+        "affine": 0,
+        "quadratic": 0
+      },
+      "best_comparator": "raw",
+      "engine_savings": -0.004394531,
+      "engine_advantage": -0.004394531,
+      "methods": {
+        "raw": {
+          "archive_bytes": 16384,
+          "byte_exact": true
+        },
+        "engine": {
+          "archive_bytes": 16456,
+          "archive_sha256": "338a5aa3af826f56e7b84332265a1c0bef260f81abc83e75dc571e759e7874fc",
+          "codec_process_seconds": 0.002052,
+          "decode_process_seconds": 0.002254,
+          "byte_exact": true
+        },
+        "conventional": {
+          "archive_bytes": 16456,
+          "archive_sha256": "338a5aa3af826f56e7b84332265a1c0bef260f81abc83e75dc571e759e7874fc",
+          "codec_process_seconds": 0.002729,
+          "decode_process_seconds": 0.00262,
+          "byte_exact": true
+        },
+        "zstd": {
+          "archive_bytes": 16397,
+          "archive_sha256": "b842b02e13dbdbed247e4b6c26849a80549c6be143515225620cd4ddf8169315",
+          "codec_process_seconds": 0.005006,
+          "decode_process_seconds": 0.004652,
+          "byte_exact": true
+        },
+        "delta_zstd": {
+          "archive_bytes": 16401,
+          "archive_sha256": "d90dd0ce3a25a2a0f223add536168d8cbf3be935312db7ade096a0e02a0e9dc7",
+          "codec_process_seconds": 0.004789,
+          "decode_process_seconds": 0.004903,
+          "byte_exact": true
+        }
+      }
+    }
+  }
+}
