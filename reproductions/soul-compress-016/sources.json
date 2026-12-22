@@ -1,0 +1,14 @@
+{
+  "donors": {
+    "airplane-ppm": {"bytes":786490,"type":"pnm","url":"https://www.hlevkin.com/hlevkin/TestImages/airplane.ppm","provenance":"https://www.hlevkin.com/hlevkin/TestImages/classic.htm"},
+    "nyc-taxis-csv": {"bytes":869349,"type":"opaque","git_blob":"ded045b462d361b8a0e5ddcdd6c3361cce4ddab4","url":"https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/taxis.csv","provenance":"https://github.com/mwaskom/seaborn-data"},
+    "gnu-which-gzip": {"bytes":201930,"type":"opaque","url":"https://ftp.gnu.org/gnu/which/which-2.23.tar.gz","provenance":"https://ftp.gnu.org/gnu/which/"}
+  },
+  "evaluation": {
+    "baboon-ppm": {"donor":"airplane-ppm","bytes":720057,"type":"pnm","url":"https://www.hlevkin.com/hlevkin/TestImages/baboon.ppm","provenance":"https://www.hlevkin.com/hlevkin/TestImages/classic.htm"},
+    "crowd-pgm": {"donor":"airplane-ppm","bytes":262182,"type":"pnm","url":"https://www.hlevkin.com/hlevkin/TestImages/crowd.pgm","provenance":"https://www.hlevkin.com/hlevkin/TestImages/oldclassic.htm"},
+    "shira-bird-bmp": {"donor":"airplane-ppm","bytes":82998,"type":"bmp","git_blob":"81f4e2d15a098824f29d415fc30a21ea289b5b36","url":"https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/af9c1c268520a29adf98cad5138dafe612b3d318/testimages/shira_bird8.bmp","provenance":"https://github.com/libjpeg-turbo/libjpeg-turbo/tree/3.1.3/testimages"},
+    "fuel-economy-json": {"donor":"nyc-taxis-csv","bytes":100492,"type":"opaque","git_blob":"1d56d3fa6da01af9ece2d6397892fe5bb6f47c3d","url":"https://raw.githubusercontent.com/vega/vega-datasets/26a83be04c055de257b9807d189a8ee409a14935/data/cars.json","provenance":"https://vega.github.io/vega-datasets/"},
+    "gnu-bc-gzip": {"donor":"gnu-which-gzip","bytes":419850,"type":"opaque","url":"https://ftp.gnu.org/gnu/bc/bc-1.07.1.tar.gz","provenance":"https://ftp.gnu.org/gnu/bc/"}
+  }
+}
