@@ -1,0 +1,1178 @@
+{
+  "documents": 17948,
+  "panels": {
+    "overlap_narrow": {
+      "requests": 8,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 198114750
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 23190958,
+            "rustKernelNs": 699709,
+            "rustBoundaryNs": 14258250,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 55965917,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20051709,
+            "wallNs": 119584291,
+            "witnessHits": 10
+          },
+          "scheduled": {
+            "acquisitionNs": 106876333,
+            "projectionAndSqlNs": 528960,
+            "receiptNs": 19363832,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 127965875,
+            "route": "passage"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 193704959
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 22196209,
+            "rustKernelNs": 743083,
+            "rustBoundaryNs": 7017208,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 56585000,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20359791,
+            "wallNs": 111742875,
+            "witnessHits": 10
+          },
+          "scheduled": {
+            "acquisitionNs": 108882042,
+            "projectionAndSqlNs": 488082,
+            "receiptNs": 19580792,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 130254875,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 106926666,
+            "projectionAndSqlNs": 501085,
+            "receiptNs": 19244165,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 127870417,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 22638250,
+            "rustKernelNs": 717292,
+            "rustBoundaryNs": 6628916,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 56132083,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19450625,
+            "wallNs": 110782291,
+            "witnessHits": 10
+          },
+          "ordinary": {
+            "wallNs": 198644750
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 105754542,
+            "projectionAndSqlNs": 542751,
+            "receiptNs": 21510250,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 129211500,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 202133417
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 21936167,
+            "rustKernelNs": 680083,
+            "rustBoundaryNs": 6691250,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 55090958,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18784209,
+            "wallNs": 108308791,
+            "witnessHits": 10
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 104373875,
+            "projectionAndSqlNs": 495167,
+            "receiptNs": 19269000,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 125391250,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 199995709
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 23102500,
+            "rustKernelNs": 745416,
+            "rustBoundaryNs": 6720250,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 56266250,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19670500,
+            "wallNs": 111572833,
+            "witnessHits": 10
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 199577875
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 23048334,
+            "rustKernelNs": 781625,
+            "rustBoundaryNs": 6557958,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 55118750,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19753917,
+            "wallNs": 110282166,
+            "witnessHits": 10
+          },
+          "scheduled": {
+            "acquisitionNs": 104398042,
+            "projectionAndSqlNs": 484792,
+            "receiptNs": 19575167,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 125705791,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 105467417,
+            "projectionAndSqlNs": 628707,
+            "receiptNs": 22773084,
+            "distinctPostings": 9,
+            "canonicalRequests": 8,
+            "witnessHits": 10,
+            "wallNs": 130073375,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 23699292,
+            "rustKernelNs": 534542,
+            "rustBoundaryNs": 6461833,
+            "rustInputBytes": 284632,
+            "liveUnionNs": 55656458,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19331250,
+            "wallNs": 111025792,
+            "witnessHits": 10
+          },
+          "ordinary": {
+            "wallNs": 197166041
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 198.64475,
+        "rust_document_transform_memo": 111.025792,
+        "scheduled": 127.965875
+      }
+    },
+    "overlap_broad": {
+      "requests": 8,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 301059291
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 25040083,
+            "rustKernelNs": 681583,
+            "rustBoundaryNs": 6836291,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 89421125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 16612916,
+            "wallNs": 143695416,
+            "witnessHits": 31
+          },
+          "scheduled": {
+            "acquisitionNs": 118510208,
+            "projectionAndSqlNs": 828667,
+            "receiptNs": 23274875,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 144137875,
+            "route": "passage"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 305837917
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26598167,
+            "rustKernelNs": 764208,
+            "rustBoundaryNs": 7370625,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 90882333,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 18127459,
+            "wallNs": 148929708,
+            "witnessHits": 31
+          },
+          "scheduled": {
+            "acquisitionNs": 121180542,
+            "projectionAndSqlNs": 730290,
+            "receiptNs": 16997293,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 140369792,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 117910166,
+            "projectionAndSqlNs": 702416,
+            "receiptNs": 16837251,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 136896792,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26768792,
+            "rustKernelNs": 658250,
+            "rustBoundaryNs": 6649584,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 92448541,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17044334,
+            "wallNs": 148569584,
+            "witnessHits": 31
+          },
+          "ordinary": {
+            "wallNs": 305341291
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 120064458,
+            "projectionAndSqlNs": 765166,
+            "receiptNs": 17591584,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 139943209,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 302267167
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26823750,
+            "rustKernelNs": 693708,
+            "rustBoundaryNs": 7256250,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 88307042,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17291209,
+            "wallNs": 147343083,
+            "witnessHits": 31
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 117747166,
+            "projectionAndSqlNs": 720000,
+            "receiptNs": 16878334,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 136864792,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 306024959
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 27087000,
+            "rustKernelNs": 655458,
+            "rustBoundaryNs": 6948000,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 90915791,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17983834,
+            "wallNs": 148620375,
+            "witnessHits": 31
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 300598500
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 27156417,
+            "rustKernelNs": 880958,
+            "rustBoundaryNs": 7628791,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 92294791,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 17211416,
+            "wallNs": 150245625,
+            "witnessHits": 31
+          },
+          "scheduled": {
+            "acquisitionNs": 118742417,
+            "projectionAndSqlNs": 723499,
+            "receiptNs": 17189543,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 138177167,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 118264041,
+            "projectionAndSqlNs": 686126,
+            "receiptNs": 17360959,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 31,
+            "wallNs": 137785917,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 27168792,
+            "rustKernelNs": 802000,
+            "rustBoundaryNs": 7020125,
+            "rustInputBytes": 338104,
+            "liveUnionNs": 91331917,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 16488791,
+            "wallNs": 147639583,
+            "witnessHits": 31
+          },
+          "ordinary": {
+            "wallNs": 303125666
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 303.125666,
+        "rust_document_transform_memo": 148.569584,
+        "scheduled": 138.177167
+      }
+    },
+    "lower_recurrence": {
+      "requests": 8,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 139939666
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 22448875,
+            "rustKernelNs": 747708,
+            "rustBoundaryNs": 6447542,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 26392875,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17287625,
+            "wallNs": 78195709,
+            "witnessHits": 6
+          },
+          "scheduled": {
+            "completeAcquisitionNs": 22537042,
+            "rustKernelNs": 777458,
+            "rustBoundaryNs": 6662875,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 28502458,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 19637875,
+            "wallNs": 83590791,
+            "witnessHits": 6,
+            "route": "prior"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 144725084
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 24275375,
+            "rustKernelNs": 772458,
+            "rustBoundaryNs": 6483334,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 28123750,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 18878833,
+            "wallNs": 83795708,
+            "witnessHits": 6
+          },
+          "scheduled": {
+            "completeAcquisitionNs": 72459250,
+            "rustKernelNs": 733000,
+            "rustBoundaryNs": 7776916,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 28026625,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 94665958,
+            "wallNs": 209741000,
+            "witnessHits": 6,
+            "route": "prior"
+          }
+        },
+        {
+          "scheduled": {
+            "completeAcquisitionNs": 25169584,
+            "rustKernelNs": 782708,
+            "rustBoundaryNs": 7056833,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27862791,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 20003750,
+            "wallNs": 88916000,
+            "witnessHits": 6,
+            "route": "prior"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 24603084,
+            "rustKernelNs": 662583,
+            "rustBoundaryNs": 6809417,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27810916,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17611583,
+            "wallNs": 82893000,
+            "witnessHits": 6
+          },
+          "ordinary": {
+            "wallNs": 142929667
+          }
+        },
+        {
+          "scheduled": {
+            "completeAcquisitionNs": 23697625,
+            "rustKernelNs": 761125,
+            "rustBoundaryNs": 6552250,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 26997750,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17434542,
+            "wallNs": 80762375,
+            "witnessHits": 6,
+            "route": "prior"
+          },
+          "ordinary": {
+            "wallNs": 139236041
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 22189083,
+            "rustKernelNs": 755625,
+            "rustBoundaryNs": 6289334,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 26346666,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17199792,
+            "wallNs": 77691250,
+            "witnessHits": 6
+          }
+        },
+        {
+          "scheduled": {
+            "completeAcquisitionNs": 24760542,
+            "rustKernelNs": 785958,
+            "rustBoundaryNs": 6801916,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27868250,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 18260333,
+            "wallNs": 84196500,
+            "witnessHits": 6,
+            "route": "prior"
+          },
+          "ordinary": {
+            "wallNs": 146996500
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 24794042,
+            "rustKernelNs": 751750,
+            "rustBoundaryNs": 7607666,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27650709,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17575708,
+            "wallNs": 83490250,
+            "witnessHits": 6
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 139421042
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 23890000,
+            "rustKernelNs": 791042,
+            "rustBoundaryNs": 6463708,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 28596750,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17744375,
+            "wallNs": 82553375,
+            "witnessHits": 6
+          },
+          "scheduled": {
+            "completeAcquisitionNs": 23702917,
+            "rustKernelNs": 765833,
+            "rustBoundaryNs": 6474583,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 28209709,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17788542,
+            "wallNs": 82407125,
+            "witnessHits": 6,
+            "route": "prior"
+          }
+        },
+        {
+          "scheduled": {
+            "completeAcquisitionNs": 23466708,
+            "rustKernelNs": 772250,
+            "rustBoundaryNs": 6647417,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27446584,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 17087125,
+            "wallNs": 80957542,
+            "witnessHits": 6,
+            "route": "prior"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 22697583,
+            "rustKernelNs": 833208,
+            "rustBoundaryNs": 7017916,
+            "rustInputBytes": 293972,
+            "liveUnionNs": 27502916,
+            "unionReads": 7,
+            "unionCacheHits": 1,
+            "citationAndReceiptNs": 16981583,
+            "wallNs": 79960459,
+            "witnessHits": 6
+          },
+          "ordinary": {
+            "wallNs": 140466750
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 140.46675,
+        "rust_document_transform_memo": 82.553375,
+        "scheduled": 83.590791
+      }
+    },
+    "overlap_broad2": {
+      "requests": 8,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 355641667
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26339458,
+            "rustKernelNs": 571792,
+            "rustBoundaryNs": 6637833,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 110690750,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20114417,
+            "wallNs": 169722083,
+            "witnessHits": 34
+          },
+          "scheduled": {
+            "acquisitionNs": 121273791,
+            "projectionAndSqlNs": 926125,
+            "receiptNs": 22477625,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 146043750,
+            "route": "passage"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 359750834
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26771000,
+            "rustKernelNs": 803250,
+            "rustBoundaryNs": 6969167,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 111428125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19310541,
+            "wallNs": 170230167,
+            "witnessHits": 34
+          },
+          "scheduled": {
+            "acquisitionNs": 117320334,
+            "projectionAndSqlNs": 821084,
+            "receiptNs": 18918751,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 138293917,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 123185708,
+            "projectionAndSqlNs": 925168,
+            "receiptNs": 23076583,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 148511750,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 30024250,
+            "rustKernelNs": 690250,
+            "rustBoundaryNs": 8128875,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 121797125,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21001458,
+            "wallNs": 187781667,
+            "witnessHits": 34
+          },
+          "ordinary": {
+            "wallNs": 367397083
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 122858375,
+            "projectionAndSqlNs": 910498,
+            "receiptNs": 21549792,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 146576875,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 346707583
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26067208,
+            "rustKernelNs": 686375,
+            "rustBoundaryNs": 6746666,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 109699625,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19357833,
+            "wallNs": 167641167,
+            "witnessHits": 34
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 123530791,
+            "projectionAndSqlNs": 937625,
+            "receiptNs": 20741750,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 146446458,
+            "route": "passage"
+          },
+          "ordinary": {
+            "wallNs": 358806542
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 27163083,
+            "rustKernelNs": 658292,
+            "rustBoundaryNs": 6748083,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 111977250,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 20122125,
+            "wallNs": 172088084,
+            "witnessHits": 34
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 357664500
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26074125,
+            "rustKernelNs": 690125,
+            "rustBoundaryNs": 7112708,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 109300792,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 19750167,
+            "wallNs": 168294208,
+            "witnessHits": 34
+          },
+          "scheduled": {
+            "acquisitionNs": 122133250,
+            "projectionAndSqlNs": 855501,
+            "receiptNs": 19471999,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 143690792,
+            "route": "passage"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 121318708,
+            "projectionAndSqlNs": 807208,
+            "receiptNs": 19628000,
+            "distinctPostings": 12,
+            "canonicalRequests": 8,
+            "witnessHits": 34,
+            "wallNs": 143004166,
+            "route": "passage"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26449625,
+            "rustKernelNs": 678625,
+            "rustBoundaryNs": 6826791,
+            "rustInputBytes": 338136,
+            "liveUnionNs": 111402250,
+            "unionReads": 8,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 21659833,
+            "wallNs": 172011625,
+            "witnessHits": 34
+          },
+          "ordinary": {
+            "wallNs": 354495542
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 357.6645,
+        "rust_document_transform_memo": 170.230167,
+        "scheduled": 146.04375
+      }
+    },
+    "one_set": {
+      "requests": 8,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 401737875
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 19940250,
+            "rustKernelNs": 742875,
+            "rustBoundaryNs": 6557333,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16155417,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11070167,
+            "wallNs": 59537250,
+            "witnessHits": 42
+          },
+          "scheduled": {
+            "acquisitionNs": 29822000,
+            "projectionAndSqlNs": 16078166,
+            "receiptNs": 11074832,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 58103417,
+            "route": "document"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 414851375
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 20776667,
+            "rustKernelNs": 726791,
+            "rustBoundaryNs": 6084584,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16384000,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11129375,
+            "wallNs": 60597667,
+            "witnessHits": 42
+          },
+          "scheduled": {
+            "acquisitionNs": 28951708,
+            "projectionAndSqlNs": 16364916,
+            "receiptNs": 10978666,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57442250,
+            "route": "document"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 29255042,
+            "projectionAndSqlNs": 15861750,
+            "receiptNs": 10922334,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57153458,
+            "route": "document"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 21050083,
+            "rustKernelNs": 752875,
+            "rustBoundaryNs": 6637250,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16721250,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 12465625,
+            "wallNs": 62692791,
+            "witnessHits": 42
+          },
+          "ordinary": {
+            "wallNs": 492867458
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 29460125,
+            "projectionAndSqlNs": 15548834,
+            "receiptNs": 11038876,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57175083,
+            "route": "document"
+          },
+          "ordinary": {
+            "wallNs": 411029250
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 20400375,
+            "rustKernelNs": 728250,
+            "rustBoundaryNs": 7380667,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16092041,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11398250,
+            "wallNs": 61182709,
+            "witnessHits": 42
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 29146209,
+            "projectionAndSqlNs": 15752835,
+            "receiptNs": 11084582,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57171542,
+            "route": "document"
+          },
+          "ordinary": {
+            "wallNs": 409828084
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 20305375,
+            "rustKernelNs": 720541,
+            "rustBoundaryNs": 6199792,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16417292,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 12210292,
+            "wallNs": 60984125,
+            "witnessHits": 42
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 412922000
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 20199125,
+            "rustKernelNs": 713417,
+            "rustBoundaryNs": 5911500,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 16295375,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 10979042,
+            "wallNs": 59254916,
+            "witnessHits": 42
+          },
+          "scheduled": {
+            "acquisitionNs": 29310375,
+            "projectionAndSqlNs": 16241917,
+            "receiptNs": 11567832,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 58253958,
+            "route": "document"
+          }
+        },
+        {
+          "scheduled": {
+            "acquisitionNs": 29652167,
+            "projectionAndSqlNs": 15825039,
+            "receiptNs": 11097625,
+            "distinctPostings": 6,
+            "canonicalRequests": 1,
+            "witnessHits": 42,
+            "wallNs": 57668875,
+            "route": "document"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 19976833,
+            "rustKernelNs": 775209,
+            "rustBoundaryNs": 6354166,
+            "rustInputBytes": 239160,
+            "liveUnionNs": 15857833,
+            "unionReads": 1,
+            "unionCacheHits": 7,
+            "citationAndReceiptNs": 11477333,
+            "wallNs": 59587292,
+            "witnessHits": 42
+          },
+          "ordinary": {
+            "wallNs": 406715416
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 411.02925,
+        "rust_document_transform_memo": 60.597667,
+        "scheduled": 57.44225
+      }
+    },
+    "disjoint": {
+      "requests": 4,
+      "pairs": [
+        {
+          "ordinary": {
+            "wallNs": 79589167
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26409083,
+            "rustKernelNs": 658500,
+            "rustBoundaryNs": 6793000,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 20999625,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11139416,
+            "wallNs": 71299333,
+            "witnessHits": 0
+          },
+          "scheduled": {
+            "wallNs": 78606792,
+            "route": "ordinary"
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 78915583
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 28184417,
+            "rustKernelNs": 668541,
+            "rustBoundaryNs": 6521542,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21403542,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11489500,
+            "wallNs": 73410625,
+            "witnessHits": 0
+          },
+          "scheduled": {
+            "wallNs": 78220792,
+            "route": "ordinary"
+          }
+        },
+        {
+          "scheduled": {
+            "wallNs": 79149916,
+            "route": "ordinary"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26755459,
+            "rustKernelNs": 668667,
+            "rustBoundaryNs": 6653791,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 20784833,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11683875,
+            "wallNs": 71584083,
+            "witnessHits": 0
+          },
+          "ordinary": {
+            "wallNs": 77391291
+          }
+        },
+        {
+          "scheduled": {
+            "wallNs": 79116958,
+            "route": "ordinary"
+          },
+          "ordinary": {
+            "wallNs": 77518417
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26621958,
+            "rustKernelNs": 835583,
+            "rustBoundaryNs": 7124000,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 20576667,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11284042,
+            "wallNs": 71779750,
+            "witnessHits": 0
+          }
+        },
+        {
+          "scheduled": {
+            "wallNs": 76770542,
+            "route": "ordinary"
+          },
+          "ordinary": {
+            "wallNs": 77677000
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 28466541,
+            "rustKernelNs": 808000,
+            "rustBoundaryNs": 7390000,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21392708,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11374166,
+            "wallNs": 74470708,
+            "witnessHits": 0
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 77176125
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 26523583,
+            "rustKernelNs": 694500,
+            "rustBoundaryNs": 6613291,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21074250,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11555209,
+            "wallNs": 71580958,
+            "witnessHits": 0
+          },
+          "scheduled": {
+            "wallNs": 77991333,
+            "route": "ordinary"
+          }
+        },
+        {
+          "scheduled": {
+            "wallNs": 77059500,
+            "route": "ordinary"
+          },
+          "rust_document_transform_memo": {
+            "completeAcquisitionNs": 25620375,
+            "rustKernelNs": 659292,
+            "rustBoundaryNs": 6525416,
+            "rustInputBytes": 337944,
+            "liveUnionNs": 21270875,
+            "unionReads": 4,
+            "unionCacheHits": 0,
+            "citationAndReceiptNs": 11173250,
+            "wallNs": 72284584,
+            "witnessHits": 0
+          },
+          "ordinary": {
+            "wallNs": 75576750
+          }
+        }
+      ],
+      "medianMs": {
+        "ordinary": 77.518417,
+        "rust_document_transform_memo": 71.77975,
+        "scheduled": 78.220792
+      }
+    }
+  }
+}

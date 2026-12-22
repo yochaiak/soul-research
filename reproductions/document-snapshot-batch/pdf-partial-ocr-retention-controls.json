@@ -1,0 +1,64 @@
+{
+  "workerFinalSource": {
+    "realMixedCounts": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "partial": 1,
+    "mixedCites": [
+      [
+        "page 1",
+        false
+      ],
+      [
+        "page 2",
+        true
+      ],
+      [
+        "page 4",
+        false
+      ]
+    ],
+    "withOcrUnavailable": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "fullyScannedPages": 26,
+    "actualOcr": true,
+    "anchoredTypedAndScannedReopened": true,
+    "forgeryRejected": true,
+    "oldPage26Reopened": true,
+    "oldPage1ReopenedWithoutTextLookahead": true,
+    "detectorCapRetainsTypedPages": true,
+    "anchoredWindowCrossesIndexChunk": true,
+    "warmOrderedParity": true,
+    "inventoryPartial": true,
+    "rasterBeforeTyped": true
+  },
+  "nativeEarlierCandidate": {
+    "exactOrdinaryGrouped": {
+      "allFilesNativeScope": true,
+      "blankPageRejectsWholeDocument": true,
+      "cachedProofRecheckedOnRecognitionEpochChange": true,
+      "coldRefused": true,
+      "completeMembers": 4,
+      "failedMixedPageRetainsTypedText": true,
+      "longLegacyScanRetained": true,
+      "revokeCancelsAtomicQuery": true
+    },
+    "nativeRegressionTestsPassed": 5,
+    "pairedReceiptCountPerArm": 96,
+    "fixturesDocuments": [
+      64,
+      384
+    ],
+    "journalTestsPassed": 2,
+    "journalTestsPassedAfterLegacyReplayFix": 2,
+    "hebrewNativeSandbox": true
+  },
+  "finalCombinedNativeReplay": "pending normal disk reserve"
+}
