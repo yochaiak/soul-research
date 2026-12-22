@@ -1,0 +1,4123 @@
+{
+  "snapshotDocuments": 17948,
+  "panels": {
+    "reordered_set_4": {
+      "requests": 4,
+      "oracle": {
+        "wallNs": 262883167,
+        "dimensionQueries": 4,
+        "citationPostingQueries": 24
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 227916458,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "reuse_memo": {
+            "wallNs": 34925042,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 208176625,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 201944209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 42655334,
+            "dimensionQueries": 4
+          },
+          "dimensions": {
+            "wallNs": 40838042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 39114500,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 44292375,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 204668667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 38749875,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 205637542,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 42588458,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 31321542,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 41642792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 36108334,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "previous": {
+            "wallNs": 46318250,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 204719875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 41039459,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 208884041,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 45890500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 42434541,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 30557750,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 37718167,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 34561958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 42144958,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 37830583,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 34228250,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "stock_reuse": {
+            "wallNs": 200435834,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 59031000,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 222163167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 43764750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 31205750,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 40172792,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 49598458,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 204707709,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 34442416,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "dimensions": {
+            "wallNs": 41066000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 31265084,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 42355417,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 226381333,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 60710667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 42756917,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 205433917,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 35010458,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "reuse": {
+            "wallNs": 37755000,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 41035625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 30768167,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 206658750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 42134959,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 202849500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 211847042,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 43936833,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 41606542,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 33052042,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 38589250,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 34181958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 42752500,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 206052125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 40488250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 43445209,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 33286250,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "reuse": {
+            "wallNs": 37458709,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 30360916,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 290895500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 31414375,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 41603375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 41393333,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 200947291,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 205584125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 45982917,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 38571209,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 34232417,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 42339333,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 200512833,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 44466709,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 34237209,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "reuse": {
+            "wallNs": 37860458,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 205397292,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 31238917,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 40946083,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 40400167,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 34565167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 6,
+            "memoHits": 18
+          },
+          "previous": {
+            "wallNs": 43439750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 204913458,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 220669917,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 44433833,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 43314625,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 40482000,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 208.177,
+        "stock_reuse": 204.708,
+        "previous": 45.891,
+        "previous_memo": 34.442,
+        "dimensions": 41.039,
+        "witness": 42.435,
+        "reuse": 38.571,
+        "reuse_memo": 31.265
+      }
+    },
+    "overlap_4": {
+      "requests": 4,
+      "oracle": {
+        "wallNs": 199906000,
+        "dimensionQueries": 4,
+        "citationPostingQueries": 20
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 46753291,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "reuse_memo": {
+            "wallNs": 39737792,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 172691458,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "stock_reuse": {
+            "wallNs": 166597125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "witness": {
+            "wallNs": 43466000,
+            "dimensionQueries": 4
+          },
+          "dimensions": {
+            "wallNs": 41582417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "reuse": {
+            "wallNs": 40183916,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 46015584,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 168246541,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "reuse": {
+            "wallNs": 40415209,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 165112625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "witness": {
+            "wallNs": 44417750,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 40095792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 44112333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 44358875,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "previous": {
+            "wallNs": 46900875,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 163144875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "dimensions": {
+            "wallNs": 43128458,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "ordinary": {
+            "wallNs": 170192750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 45938208,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "witness": {
+            "wallNs": 42381708,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 40875333,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 41787125,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 45460916,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 44293458,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 42524417,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 45280208,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "stock_reuse": {
+            "wallNs": 168852666,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 46416459,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "ordinary": {
+            "wallNs": 169494125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "dimensions": {
+            "wallNs": 42544417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 39450875,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 40034917,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 44422875,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "stock_reuse": {
+            "wallNs": 164926417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 44428833,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "dimensions": {
+            "wallNs": 44065125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 40005625,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 46823875,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 172957750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 65073834,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "witness": {
+            "wallNs": 44307584,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 209785458,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 44741500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "reuse": {
+            "wallNs": 41073792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 42751208,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 40071666,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 169996459,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 47072250,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 162759084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "ordinary": {
+            "wallNs": 169767000,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 45045083,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "dimensions": {
+            "wallNs": 41000875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 38664125,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 41406791,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 45216667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 43809750,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 166925000,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "dimensions": {
+            "wallNs": 41647125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 44653417,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 45106958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "reuse": {
+            "wallNs": 40339166,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 38296500,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 170487667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 38745667,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 43394875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "witness": {
+            "wallNs": 43470167,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 165286500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "ordinary": {
+            "wallNs": 165972667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 45341958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "reuse": {
+            "wallNs": 40663458,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 43828791,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 43932334,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 164268209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous": {
+            "wallNs": 48708708,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 44399833,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "reuse": {
+            "wallNs": 40527083,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 171774208,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 40291792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 46137542,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 43477792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "previous_memo": {
+            "wallNs": 44828791,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 17,
+            "memoHits": 3
+          },
+          "previous": {
+            "wallNs": 45805959,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "stock_reuse": {
+            "wallNs": 164714916,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 20
+          },
+          "ordinary": {
+            "wallNs": 164975542,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 20
+          },
+          "reuse_memo": {
+            "wallNs": 39983459,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 45140375,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 40436917,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 169.767,
+        "stock_reuse": 165.113,
+        "previous": 45.938,
+        "previous_memo": 44.829,
+        "dimensions": 43.128,
+        "witness": 44.293,
+        "reuse": 40.527,
+        "reuse_memo": 39.983
+      }
+    },
+    "low_reuse_4": {
+      "requests": 4,
+      "oracle": {
+        "wallNs": 80990875,
+        "dimensionQueries": 4,
+        "citationPostingQueries": 12
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 43902000,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 40285959,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 78384500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "stock_reuse": {
+            "wallNs": 75838375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "witness": {
+            "wallNs": 42201208,
+            "dimensionQueries": 4
+          },
+          "dimensions": {
+            "wallNs": 40615917,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 37611375,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 43465584,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 77941083,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 38854209,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 75692500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "witness": {
+            "wallNs": 41271750,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 38862792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 40594125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 44942834,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 42590292,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 71998042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "dimensions": {
+            "wallNs": 40103042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "ordinary": {
+            "wallNs": 76392667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 43141333,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "witness": {
+            "wallNs": 42577833,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 39789958,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 39001625,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 43751208,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 41204208,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 39488833,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 43845834,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "stock_reuse": {
+            "wallNs": 71682708,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 43936500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "ordinary": {
+            "wallNs": 77270042,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "dimensions": {
+            "wallNs": 42773125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 38491000,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 39556292,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 43719042,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "stock_reuse": {
+            "wallNs": 71855375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 42132292,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "dimensions": {
+            "wallNs": 40333083,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 37983125,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 40872709,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 75198125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 43794167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "witness": {
+            "wallNs": 40444625,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 74491417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 44219875,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 39020250,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 41131958,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 37954042,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 78063875,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 41012958,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 73534625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "ordinary": {
+            "wallNs": 78616834,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 43318541,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "dimensions": {
+            "wallNs": 40364084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 39229125,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 39331500,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 44008166,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 41275958,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 76799500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "dimensions": {
+            "wallNs": 40258667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 42373125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 42336375,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 37488417,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 38568458,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 71491209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 37854958,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 41058666,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "witness": {
+            "wallNs": 42524167,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 72817208,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "ordinary": {
+            "wallNs": 79243625,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 43097917,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 42159875,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 44648750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 45646792,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 74226167,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 41867792,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 42703208,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse": {
+            "wallNs": 38309625,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 77192916,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 38092917,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 39376666,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 40337875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "previous_memo": {
+            "wallNs": 43424750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "previous": {
+            "wallNs": 43016292,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "stock_reuse": {
+            "wallNs": 72714084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 12
+          },
+          "ordinary": {
+            "wallNs": 77607958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 12
+          },
+          "reuse_memo": {
+            "wallNs": 38690666,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 41945083,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 39095542,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 77.608,
+        "stock_reuse": 72.817,
+        "previous": 43.141,
+        "previous_memo": 43.846,
+        "dimensions": 40.364,
+        "witness": 41.276,
+        "reuse": 39.02,
+        "reuse_memo": 38.568
+      }
+    },
+    "reordered_set_8": {
+      "requests": 8,
+      "oracle": {
+        "wallNs": 413968792,
+        "dimensionQueries": 8,
+        "citationPostingQueries": 48
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 43944291,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "reuse_memo": {
+            "wallNs": 33748833,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 415947917,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "stock_reuse": {
+            "wallNs": 398999500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "witness": {
+            "wallNs": 60325167,
+            "dimensionQueries": 8
+          },
+          "dimensions": {
+            "wallNs": 55514959,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "reuse": {
+            "wallNs": 52697125,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 62772083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 402575584,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "reuse": {
+            "wallNs": 50890000,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 396774916,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "witness": {
+            "wallNs": 60642459,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 35049166,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 56594709,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 40960583,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "previous": {
+            "wallNs": 62730958,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 397265000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "dimensions": {
+            "wallNs": 58126917,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "ordinary": {
+            "wallNs": 402961584,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 61221625,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "witness": {
+            "wallNs": 58199375,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 33154458,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 50495083,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 39808375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 60557958,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 55219542,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 42312875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "stock_reuse": {
+            "wallNs": 405381917,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 64399500,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "ordinary": {
+            "wallNs": 412539833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "dimensions": {
+            "wallNs": 58306292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 35538167,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 50971500,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 61286375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "stock_reuse": {
+            "wallNs": 445897708,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 41698834,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "dimensions": {
+            "wallNs": 56214667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 35136083,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 59540208,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 416053292,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 64907542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "witness": {
+            "wallNs": 59530583,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 398979750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 41898500,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "reuse": {
+            "wallNs": 52151541,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 56666916,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 37017125,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 418360417,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 61090958,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 400566333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "ordinary": {
+            "wallNs": 479612209,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 69851708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "dimensions": {
+            "wallNs": 61185959,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 34222208,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 52183833,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 42430917,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 63047458,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 413065334,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "dimensions": {
+            "wallNs": 61795250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 63808333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 42364875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "reuse": {
+            "wallNs": 52825292,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 34142834,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 406227209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 34523583,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 59202959,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "witness": {
+            "wallNs": 59287542,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 433327708,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "ordinary": {
+            "wallNs": 421465959,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 67230084,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "reuse": {
+            "wallNs": 56260417,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 44888500,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 63180875,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 413134333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous": {
+            "wallNs": 62408375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 42452083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "reuse": {
+            "wallNs": 52077375,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 452342792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 105646875,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 147688417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 59826625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "previous_memo": {
+            "wallNs": 42881083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 6,
+            "memoHits": 42
+          },
+          "previous": {
+            "wallNs": 70127333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "stock_reuse": {
+            "wallNs": 415645000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 48
+          },
+          "ordinary": {
+            "wallNs": 731371834,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 48
+          },
+          "reuse_memo": {
+            "wallNs": 34925792,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 59927958,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 53688167,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 416.053,
+        "stock_reuse": 405.382,
+        "previous": 63.808,
+        "previous_memo": 42.365,
+        "dimensions": 58.306,
+        "witness": 60.325,
+        "reuse": 52.184,
+        "reuse_memo": 34.926
+      }
+    },
+    "overlap_8": {
+      "requests": 8,
+      "oracle": {
+        "wallNs": 364975917,
+        "dimensionQueries": 8,
+        "citationPostingQueries": 40
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 69252792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "reuse_memo": {
+            "wallNs": 48451166,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 342978750,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "stock_reuse": {
+            "wallNs": 337404125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "witness": {
+            "wallNs": 62118708,
+            "dimensionQueries": 8
+          },
+          "dimensions": {
+            "wallNs": 64116000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "reuse": {
+            "wallNs": 56192875,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 70089709,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 347580750,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "reuse": {
+            "wallNs": 54507250,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 351698792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "witness": {
+            "wallNs": 64025916,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 53853375,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 59470625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 59321333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "previous": {
+            "wallNs": 72915459,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 336501416,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "dimensions": {
+            "wallNs": 58055000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "ordinary": {
+            "wallNs": 379927083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 73547750,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "witness": {
+            "wallNs": 62664958,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 51509041,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 54582542,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 57706167,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 60007667,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 54886042,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 59389166,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "stock_reuse": {
+            "wallNs": 334921334,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 68105208,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "ordinary": {
+            "wallNs": 343058375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "dimensions": {
+            "wallNs": 60430875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 48643959,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 53462917,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 65406542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "stock_reuse": {
+            "wallNs": 328914916,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 57347333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "dimensions": {
+            "wallNs": 59361458,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 48021209,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 60599958,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 347361875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 66755916,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "witness": {
+            "wallNs": 61314583,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 328806666,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 56979334,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "reuse": {
+            "wallNs": 54582875,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 56866958,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 47426583,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 336061958,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 59205167,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 336082167,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "ordinary": {
+            "wallNs": 345504625,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 65675708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "dimensions": {
+            "wallNs": 62112583,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 49137584,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 53688167,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 59827000,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 60510334,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 338556125,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "dimensions": {
+            "wallNs": 60140833,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 64219334,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 56076125,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "reuse": {
+            "wallNs": 52131417,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 47172167,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 335144834,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 48654042,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 58053209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "witness": {
+            "wallNs": 62967917,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 331313417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "ordinary": {
+            "wallNs": 446401708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 71797000,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "reuse": {
+            "wallNs": 55139417,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 58443375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 59789292,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 334935292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous": {
+            "wallNs": 63749125,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 58698375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "reuse": {
+            "wallNs": 53409750,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 337664584,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 50730959,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 58375083,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 59603667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "previous_memo": {
+            "wallNs": 57552333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27,
+            "memoHits": 13
+          },
+          "previous": {
+            "wallNs": 64472625,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "stock_reuse": {
+            "wallNs": 331405750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 40
+          },
+          "ordinary": {
+            "wallNs": 343116375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 40
+          },
+          "reuse_memo": {
+            "wallNs": 47671958,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 60554333,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 52825167,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 343.116,
+        "stock_reuse": 334.935,
+        "previous": 66.756,
+        "previous_memo": 58.443,
+        "dimensions": 59.471,
+        "witness": 60.6,
+        "reuse": 54.507,
+        "reuse_memo": 48.644
+      }
+    },
+    "low_reuse_8": {
+      "requests": 8,
+      "oracle": {
+        "wallNs": 155097959,
+        "dimensionQueries": 8,
+        "citationPostingQueries": 24
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 54859167,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "reuse_memo": {
+            "wallNs": 45457167,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 156709250,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 146218792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 53169750,
+            "dimensionQueries": 8
+          },
+          "dimensions": {
+            "wallNs": 49280084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 47489875,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 60861833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 154872583,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 45822792,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 144220208,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 52400500,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 45873333,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 49307208,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 54488000,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "previous": {
+            "wallNs": 59107250,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 143882375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 50970250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 156026708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 55323875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 53983542,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 48637375,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 47571792,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 54976417,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 54594750,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 48148583,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 54432084,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "stock_reuse": {
+            "wallNs": 145376667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 56761125,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 149334625,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 49788875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 44067375,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 44810542,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 54487625,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 152311625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 54558917,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "dimensions": {
+            "wallNs": 50914583,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 45188000,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 56935542,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 172782708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 126731542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 59549709,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 146866834,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 53856875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "reuse": {
+            "wallNs": 46518083,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 50337375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 44444791,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 155161250,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 53162250,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 146385792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 154296542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 57407750,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 54262791,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 45720042,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 47206375,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 56108042,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 54524500,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 154572708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "dimensions": {
+            "wallNs": 50233042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 57572834,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 55853167,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "reuse": {
+            "wallNs": 47389750,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 49190625,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 153322625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 45847292,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 50677333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "witness": {
+            "wallNs": 53041042,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 148657916,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 155834125,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 60362375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "reuse": {
+            "wallNs": 47071166,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 60526833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 55704500,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 145156083,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous": {
+            "wallNs": 57339708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 55338792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "reuse": {
+            "wallNs": 50163375,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 161597750,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 44934208,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 58947375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 48932792,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "previous_memo": {
+            "wallNs": 55353542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 20,
+            "memoHits": 4
+          },
+          "previous": {
+            "wallNs": 56593584,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "stock_reuse": {
+            "wallNs": 143412209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 24
+          },
+          "ordinary": {
+            "wallNs": 158730209,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 24
+          },
+          "reuse_memo": {
+            "wallNs": 44480584,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 56572292,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 46470292,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 155.834,
+        "stock_reuse": 146.219,
+        "previous": 57.408,
+        "previous_memo": 54.976,
+        "dimensions": 50.337,
+        "witness": 54.525,
+        "reuse": 47.206,
+        "reuse_memo": 45.457
+      }
+    },
+    "fixed_snapshot_32": {
+      "requests": 32,
+      "oracle": {
+        "wallNs": 1148891209,
+        "dimensionQueries": 32,
+        "citationPostingQueries": 190
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 101074375,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "reuse_memo": {
+            "wallNs": 66342000,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 1143116250,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "stock_reuse": {
+            "wallNs": 1108529292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "witness": {
+            "wallNs": 166134333,
+            "dimensionQueries": 32
+          },
+          "dimensions": {
+            "wallNs": 158820083,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "reuse": {
+            "wallNs": 137742542,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 190428916,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 1159343709,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "reuse": {
+            "wallNs": 137904416,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 1210282750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "witness": {
+            "wallNs": 172407583,
+            "dimensionQueries": 32
+          },
+          "reuse_memo": {
+            "wallNs": 67844083,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 154732084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 101844125,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "previous": {
+            "wallNs": 187457209,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 1146447625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "dimensions": {
+            "wallNs": 158229625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "ordinary": {
+            "wallNs": 1157931000,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 219680833,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "witness": {
+            "wallNs": 178696041,
+            "dimensionQueries": 32
+          },
+          "reuse_memo": {
+            "wallNs": 68187000,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 149163125,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 112250542,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 186715167,
+            "dimensionQueries": 32
+          },
+          "reuse": {
+            "wallNs": 144966958,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 194738625,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "stock_reuse": {
+            "wallNs": 1109822542,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 190232792,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "ordinary": {
+            "wallNs": 1157247042,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "dimensions": {
+            "wallNs": 152522750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 68728333,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 141525333,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 187901583,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "stock_reuse": {
+            "wallNs": 1114887458,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 101246792,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "dimensions": {
+            "wallNs": 160586167,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 66318000,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 165776000,
+            "dimensionQueries": 32
+          },
+          "ordinary": {
+            "wallNs": 1160283709,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 191536459,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "witness": {
+            "wallNs": 167943250,
+            "dimensionQueries": 32
+          },
+          "stock_reuse": {
+            "wallNs": 1114913417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 109341209,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "reuse": {
+            "wallNs": 145353000,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 154017375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 68077292,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 1165479042,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 170367875,
+            "dimensionQueries": 32
+          },
+          "stock_reuse": {
+            "wallNs": 1100916667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "ordinary": {
+            "wallNs": 1169978250,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 204403916,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "dimensions": {
+            "wallNs": 163122583,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 76036625,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 141291000,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 101758917,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 176525875,
+            "dimensionQueries": 32
+          },
+          "ordinary": {
+            "wallNs": 1253419667,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "dimensions": {
+            "wallNs": 155652917,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 195990417,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 100601458,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "reuse": {
+            "wallNs": 139956833,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 66191583,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 1098240459,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 66623125,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 149909750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "witness": {
+            "wallNs": 171189542,
+            "dimensionQueries": 32
+          },
+          "stock_reuse": {
+            "wallNs": 1113635333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "ordinary": {
+            "wallNs": 1152771541,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 191356000,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "reuse": {
+            "wallNs": 135196250,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 99063792,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 167796375,
+            "dimensionQueries": 32
+          },
+          "stock_reuse": {
+            "wallNs": 1214946250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous": {
+            "wallNs": 189239458,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 98093750,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "reuse": {
+            "wallNs": 137820416,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 1146468292,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 68536916,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 159703708,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 160254125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "previous_memo": {
+            "wallNs": 101055709,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 29,
+            "memoHits": 161
+          },
+          "previous": {
+            "wallNs": 184965750,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "stock_reuse": {
+            "wallNs": 1129281459,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 190
+          },
+          "ordinary": {
+            "wallNs": 1153984708,
+            "dimensionQueries": 32,
+            "citationPostingQueries": 190
+          },
+          "reuse_memo": {
+            "wallNs": 68995625,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 166572584,
+            "dimensionQueries": 32
+          },
+          "reuse": {
+            "wallNs": 137961875,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 1157.931,
+        "stock_reuse": 1114.887,
+        "previous": 190.429,
+        "previous_memo": 101.247,
+        "dimensions": 158.23,
+        "witness": 170.368,
+        "reuse": 139.957,
+        "reuse_memo": 68.077
+      }
+    },
+    "independent_mixed_8": {
+      "requests": 8,
+      "oracle": {
+        "wallNs": 125332708,
+        "dimensionQueries": 8,
+        "citationPostingQueries": 27
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 39188833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "reuse_memo": {
+            "wallNs": 28907917,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 75924708,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "stock_reuse": {
+            "wallNs": 65546500,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "witness": {
+            "wallNs": 38803958,
+            "dimensionQueries": 8
+          },
+          "dimensions": {
+            "wallNs": 35089958,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "reuse": {
+            "wallNs": 34305583,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 42696042,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 77902375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "reuse": {
+            "wallNs": 31733833,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 67105625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "witness": {
+            "wallNs": 38063042,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 28418792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 34102542,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 40536792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "previous": {
+            "wallNs": 42615833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 70084167,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "dimensions": {
+            "wallNs": 34923000,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "ordinary": {
+            "wallNs": 78489083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 41763792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "witness": {
+            "wallNs": 39303708,
+            "dimensionQueries": 8
+          },
+          "reuse_memo": {
+            "wallNs": 29673833,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 32675000,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 60326375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 39415250,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 31865834,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 40525500,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "stock_reuse": {
+            "wallNs": 67638375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 43276042,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "ordinary": {
+            "wallNs": 77714792,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "dimensions": {
+            "wallNs": 35520250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 28938625,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 31832083,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 42617583,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "stock_reuse": {
+            "wallNs": 69274666,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 39465167,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "dimensions": {
+            "wallNs": 37246833,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 29462333,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 43018375,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 174555375,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 66988791,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "witness": {
+            "wallNs": 39523958,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 83661417,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 47807208,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "reuse": {
+            "wallNs": 33651792,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 36057667,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 29731667,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 134861833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 48765709,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 78302875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "ordinary": {
+            "wallNs": 92567458,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 43500500,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "dimensions": {
+            "wallNs": 36297833,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 29265625,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 32360541,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 44825833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 38595250,
+            "dimensionQueries": 8
+          },
+          "ordinary": {
+            "wallNs": 78410916,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "dimensions": {
+            "wallNs": 34965042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 41485833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 38593083,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "reuse": {
+            "wallNs": 31292458,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 38254542,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 71230875,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 30923584,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 36535958,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "witness": {
+            "wallNs": 39447500,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 69566833,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "ordinary": {
+            "wallNs": 76600042,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 42009833,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "reuse": {
+            "wallNs": 32524250,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 40464542,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 38729167,
+            "dimensionQueries": 8
+          },
+          "stock_reuse": {
+            "wallNs": 71065709,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous": {
+            "wallNs": 45641583,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 40608084,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "reuse": {
+            "wallNs": 31755167,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 77973875,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 31270500,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 35418084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 35041209,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "previous_memo": {
+            "wallNs": 39775333,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 22,
+            "memoHits": 5
+          },
+          "previous": {
+            "wallNs": 43006166,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "stock_reuse": {
+            "wallNs": 68223750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 27
+          },
+          "ordinary": {
+            "wallNs": 79766000,
+            "dimensionQueries": 8,
+            "citationPostingQueries": 27
+          },
+          "reuse_memo": {
+            "wallNs": 31744458,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 39054292,
+            "dimensionQueries": 8
+          },
+          "reuse": {
+            "wallNs": 34991500,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 78.411,
+        "stock_reuse": 69.567,
+        "previous": 42.696,
+        "previous_memo": 40.526,
+        "dimensions": 35.418,
+        "witness": 39.304,
+        "reuse": 32.361,
+        "reuse_memo": 29.674
+      }
+    },
+    "independent_disjoint_4": {
+      "requests": 4,
+      "oracle": {
+        "wallNs": 31191500,
+        "dimensionQueries": 4,
+        "citationPostingQueries": 10
+      },
+      "rows": [
+        {
+          "previous_memo": {
+            "wallNs": 25872458,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 20784625,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 25749167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "stock_reuse": {
+            "wallNs": 22490709,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "witness": {
+            "wallNs": 23687375,
+            "dimensionQueries": 4
+          },
+          "dimensions": {
+            "wallNs": 22625084,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20875750,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 26796291,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "ordinary": {
+            "wallNs": 25758917,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20934125,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 22885750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "witness": {
+            "wallNs": 23777583,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 20712583,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 22116333,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 25621667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 25310500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "stock_reuse": {
+            "wallNs": 22553750,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "dimensions": {
+            "wallNs": 22705625,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "ordinary": {
+            "wallNs": 27019209,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 25450750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "witness": {
+            "wallNs": 23834750,
+            "dimensionQueries": 4
+          },
+          "reuse_memo": {
+            "wallNs": 22623417,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 21735125,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 26445667,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 27400791,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 21214959,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 26089708,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "stock_reuse": {
+            "wallNs": 22815125,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 26395958,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "ordinary": {
+            "wallNs": 26153500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "dimensions": {
+            "wallNs": 22533583,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 20789750,
+            "dimensionQueries": 1
+          }
+        },
+        {
+          "reuse": {
+            "wallNs": 20940375,
+            "dimensionQueries": 1
+          },
+          "previous": {
+            "wallNs": 27509083,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "stock_reuse": {
+            "wallNs": 25948042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 51979042,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "dimensions": {
+            "wallNs": 23716250,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 21583125,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 24148833,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 26726791,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "previous": {
+            "wallNs": 25569167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "witness": {
+            "wallNs": 23865750,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 22785041,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 25443750,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20684458,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 23006375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 20888791,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 27824125,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 24109083,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 23486541,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "ordinary": {
+            "wallNs": 26975541,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 25475042,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "dimensions": {
+            "wallNs": 22525292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 21198583,
+            "dimensionQueries": 1
+          },
+          "reuse": {
+            "wallNs": 20549584,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 25289833,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 23308791,
+            "dimensionQueries": 4
+          },
+          "ordinary": {
+            "wallNs": 29025167,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "dimensions": {
+            "wallNs": 21970375,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 25121541,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 24970250,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20974791,
+            "dimensionQueries": 1
+          },
+          "reuse_memo": {
+            "wallNs": 22569625,
+            "dimensionQueries": 1
+          },
+          "stock_reuse": {
+            "wallNs": 23102459,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "reuse_memo": {
+            "wallNs": 20868125,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 22690709,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "witness": {
+            "wallNs": 23440958,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 22342292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "ordinary": {
+            "wallNs": 25692625,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 25137209,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20907875,
+            "dimensionQueries": 1
+          },
+          "previous_memo": {
+            "wallNs": 26224375,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "witness": {
+            "wallNs": 23751917,
+            "dimensionQueries": 4
+          },
+          "stock_reuse": {
+            "wallNs": 23231166,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 27008708,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 26708083,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse": {
+            "wallNs": 20683833,
+            "dimensionQueries": 1
+          },
+          "ordinary": {
+            "wallNs": 25407541,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 21586666,
+            "dimensionQueries": 1
+          },
+          "dimensions": {
+            "wallNs": 22540708,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          }
+        },
+        {
+          "dimensions": {
+            "wallNs": 22353042,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "previous_memo": {
+            "wallNs": 25599500,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "previous": {
+            "wallNs": 24846000,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "stock_reuse": {
+            "wallNs": 22585292,
+            "dimensionQueries": 1,
+            "citationPostingQueries": 10
+          },
+          "ordinary": {
+            "wallNs": 25418917,
+            "dimensionQueries": 4,
+            "citationPostingQueries": 10
+          },
+          "reuse_memo": {
+            "wallNs": 20193084,
+            "dimensionQueries": 1
+          },
+          "witness": {
+            "wallNs": 23161334,
+            "dimensionQueries": 4
+          },
+          "reuse": {
+            "wallNs": 23979208,
+            "dimensionQueries": 1
+          }
+        }
+      ],
+      "medians": {
+        "ordinary": 26.154,
+        "stock_reuse": 22.815,
+        "previous": 25.475,
+        "previous_memo": 25.872,
+        "dimensions": 22.541,
+        "witness": 23.778,
+        "reuse": 20.934,
+        "reuse_memo": 20.889
+      }
+    }
+  }
+}

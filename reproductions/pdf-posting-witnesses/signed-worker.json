@@ -1,0 +1,18 @@
+{
+  "signedRelocatedFixture": true,
+  "strictVerification": true,
+  "librarySha256": "9e5fdeade759023d0f1303334ee2683ad89a77f20d6489915fa931a20fe6eca0",
+  "compiledResolver": true,
+  "productionLaunch": true,
+  "productionBootstrapVariants": 2,
+  "instrumentedVariants": 3,
+  "successfulNativeAcquisitionsObserved": 1,
+  "coldIndexRefusals": 1,
+  "groupedReceiptComparisons": 10,
+  "searchableDocuments": 2,
+  "fixtureDocuments": 2,
+  "partialPdfDocuments": 1,
+  "actualBrokerReceiptGate": true,
+  "fullNativeRunMode": false,
+  "installed": false
+}

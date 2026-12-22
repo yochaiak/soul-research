@@ -1,0 +1,43 @@
+{
+  "eligible_placements_over_recipient_pairs": 2186,
+  "evolved_cells_per_tick": 1154,
+  "exposed_recipient_pairs": 34,
+  "exposed_source_blocks_with_eligible_sightings": 13,
+  "exposed_source_sightings": 17,
+  "fully_materialized_covariance_check_pairs": 102,
+  "historical_kernel_independent_dense": true,
+  "independent_additional_dense_cell_rule_evaluations": 242173824,
+  "initial_merged_equal_recipient_pairs": 34,
+  "matched_label_results": {
+    "fresh": {
+      "control_difference": 0,
+      "distinct_clause_offers": 0,
+      "first_tick_work_difference": 0,
+      "later_tick_work_difference": 0,
+      "predicate_difference_offers": 0,
+      "projected_difference_offers": 0
+    },
+    "old_one": {
+      "control_difference": 0,
+      "distinct_clause_offers": 0,
+      "first_tick_work_difference": 1784,
+      "later_tick_work_difference": 0,
+      "predicate_difference_offers": 34920,
+      "projected_difference_offers": 0
+    },
+    "old_two": {
+      "control_difference": 0,
+      "distinct_clause_offers": 0,
+      "first_tick_work_difference": 1784,
+      "later_tick_work_difference": 0,
+      "predicate_difference_offers": 34920,
+      "projected_difference_offers": 0
+    }
+  },
+  "ordinary_additional_cone_cell_rule_evaluations": 4931616,
+  "ordinary_additional_frontier_cell_rule_evaluations": 589620,
+  "ordinary_base_cell_rule_evaluations": 1255552,
+  "primary_positive_recipient_pairs": 0,
+  "ticks_per_trial": 16,
+  "unperturbed_control_different_recipient_pairs": 0
+}

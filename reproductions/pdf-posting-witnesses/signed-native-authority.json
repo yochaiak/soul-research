@@ -1,0 +1,15 @@
+{
+  "relocatedSignedFixture": true,
+  "fullNativeRunMode": true,
+  "compiledProviderPin": "9e5fdeade759023d0f1303334ee2683ad89a77f20d6489915fa931a20fe6eca0",
+  "providerCallsInstrumented": false,
+  "coldFallback": true,
+  "editDuringWorker": true,
+  "exactOrderAndCounts": true,
+  "framedDocuments": 260,
+  "inlineDocuments": 20,
+  "ocrEpochBeforeCache": true,
+  "pagesPerDocument": 3,
+  "revokeDuringWorker": true,
+  "stopDuringWorker": true
+}
