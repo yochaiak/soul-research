@@ -213,6 +213,10 @@ def score(args):
     approval = verify_review(os.environ.get("REVIEWED_COMMIT", ""))
     custody = json.loads(args.custody.read_text())
     qualification = json.loads(args.qualification.read_text())
+    role = os.environ.get("HELD_RECEIVER_ROLE")
+    require(role in {"primary", "replay"} and custody["receiver"]["role"] == role,
+            "evaluation and custody receiver roles disagree")
+    receiver["role"] = role
     require(all(custody.get(key) == value for key, value in approval.items()),
             "score and custody approval identities disagree")
     require(custody["pinned_source_zip_sha256"] == SOURCE_SHA256, "custody source pin differs")

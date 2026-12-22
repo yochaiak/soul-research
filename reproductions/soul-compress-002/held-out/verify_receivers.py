@@ -2,6 +2,7 @@
 """Compare two independent held-out receiver receipts without reading fixtures."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -24,11 +25,19 @@ def adjudicate(primary_dir, replay_dir):
         if not condition:
             issues.append(reason)
 
-    for label, score, custody in (("primary", left, left_custody), ("replay", right, right_custody)):
+    for label, score, custody, directory in (
+        ("primary", left, left_custody, primary_dir), ("replay", right, right_custody, replay_dir),
+    ):
+        verify(score.get("receiver", {}).get("role") == custody.get("receiver", {}).get("role") == label,
+               f"{label}: distinct receiver role missing")
+        receipt_path = directory / "custody.json"
+        verify(receipt_path.exists() and score.get("custody_receipt_sha256")
+               == hashlib.sha256(receipt_path.read_bytes()).hexdigest(),
+               f"{label}: evaluation does not bind its custody receipt")
         verify(score.get("cohort", {}).get("complete_evaluation"), f"{label}: incomplete scoring")
         verify(not score.get("failures"), f"{label}: recorded scoring or custody failures")
         verify(set(custody.get("panels", {})) == set(PANELS), f"{label}: custody receipt does not cover four windows")
-    for key in ("protocol_sha256", "reviewed_commit", "review_sha256"):
+    for key in ("protocol_sha256", "reviewed_commit", "evaluator_commit", "review_sha256"):
         verify(left.get(key) is not None and left.get(key) == right.get(key), f"evaluation {key} differs or is missing")
         verify(left_custody.get(key) is not None and left_custody.get(key) == right_custody.get(key),
                f"custody {key} differs or is missing")
@@ -49,6 +58,8 @@ def adjudicate(primary_dir, replay_dir):
         eligible += int(same_admission)
         pa = left.get("panels", {}).get(panel, {})
         pb = right.get("panels", {}).get(panel, {})
+        verify(pa.get("source_sha256") == a.get("input_sha256") and pb.get("source_sha256") == b.get("input_sha256"),
+               f"{panel}: evaluated source does not match custody")
         verify(pa.get("attribution_parity") and pb.get("attribution_parity"),
                f"{panel}: Engine/conventional attribution mismatch")
         for arm in SHARED + BASELINES:

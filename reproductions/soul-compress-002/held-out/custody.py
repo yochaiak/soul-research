@@ -111,11 +111,13 @@ def verify_receiver():
         raise CustodyError("native_linux_x86_64_required")
     run_id = os.environ.get("GITHUB_RUN_ID", "")
     attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "")
-    if not run_id.isdecimal() or not attempt.isdecimal() or "RUNNER_TEMP" not in os.environ:
+    role = os.environ.get("HELD_RECEIVER_ROLE", "")
+    if (role not in {"primary", "replay"} or not run_id.isdecimal()
+            or not attempt.isdecimal() or "RUNNER_TEMP" not in os.environ):
         raise CustodyError("receiver_metadata_incomplete")
     return (
         Path(os.environ["RUNNER_TEMP"]).resolve(strict=True),
-        {"platform": platform.platform(), "run_id": run_id, "run_attempt": attempt},
+        {"platform": platform.platform(), "run_id": run_id, "run_attempt": attempt, "role": role},
     )
 
 
