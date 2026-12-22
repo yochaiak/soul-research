@@ -1,0 +1,192 @@
+{
+  "donor_audit_sha256": "989c84d74725b65c52297d8acfccf751cc2aaf707ac0f148afb3e8957315b702",
+  "donor_lock_sha256": "448a2fe74e692d6e7fcfa29ff896e3bacfbd512c28840fdff96fad04ea73c353",
+  "frozen_commit": "bd5f8e07582e56bcc7faf466dc4e2ff3066f84b1",
+  "locked_unix_ns": 1797949874329983000,
+  "members": {
+    "baboon-ppm": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "3a7646d85856ff46251c3fca02cfb5824f1427093dc4be715720cffdf11de3cd",
+      "source_sha256": "5b1accfc9416c40364a12a2d69abf57e593ce338daf1ad6e24a04b56a81d0266"
+    },
+    "crowd-pgm": {
+      "layouts": {
+        "direct": [
+          3,
+          38,
+          1,
+          512
+        ],
+        "engine": [
+          3,
+          38,
+          1,
+          512
+        ],
+        "exact": [
+          3,
+          38,
+          1,
+          512
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          3,
+          38,
+          1,
+          512
+        ]
+      },
+      "prefix_sha256": "76bc0fbd6e041a4c1741f6d4fb9885463ae177e195b101d1846c07638f9e55b9",
+      "source_sha256": "8f42f5fc4256fdce1dda64d1d326b1dcfc37581178db803c10865e559dafe16d"
+    },
+    "fuel-economy-json": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "1554922ebc8fd1b61ad50c218c760e2ac791b92cdbe7a2ee0dbd163d29734399",
+      "source_sha256": "f686a53678b21f4231e2f6a5ba7ce5761d9d39204fccdea1caa29fb8c460e319"
+    },
+    "gnu-bc-gzip": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "94abb6e793023f13fcbe6b11edbd20c19d42b64df6033d11e12485d9eb1bfcce",
+      "source_sha256": "62adfca89b0a1c0164c2cdca59ca210c1d44c3ffc46daf9931cf4942664cb02a"
+    },
+    "shira-bird-bmp": {
+      "layouts": {
+        "direct": [
+          3,
+          54,
+          3,
+          576
+        ],
+        "engine": [
+          3,
+          54,
+          3,
+          576
+        ],
+        "exact": [
+          3,
+          51,
+          1,
+          576
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          3,
+          51,
+          1,
+          576
+        ]
+      },
+      "prefix_sha256": "866c30f64681821e263ca04c3b72ea8fdf95d5be5e50f3a7df56f1cea82828c3",
+      "source_sha256": "cd4c0f6835f8737be8f9b980ed6e748778b12f7cad09fa5c86317305c8de654c"
+    }
+  },
+  "phase": "adapt",
+  "primary_receipt_sha256": "ff5808ca068427e80867d0bcafeab247a1ebb1cabc8ccd50fdac9332bc70f786",
+  "protocol_sha256": "8bf0f164fdd06cc547f7cc39dc632fb70bb61e6ed5c2297135f8e34db981c584",
+  "registry_sha256": "5a7579c1f6645b3e1d8c8d575a5f2814e5a1d07a2ff35487522ac357196cf76e"
+}
