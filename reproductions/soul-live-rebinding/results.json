@@ -1,0 +1,607 @@
+{
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "acquiredContext": {
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2
+  },
+  "previousQualifiedBinding": {
+    "axes": [
+      1,
+      0
+    ],
+    "delays": [
+      2,
+      1
+    ],
+    "offset": [
+      -12662,
+      21399
+    ]
+  },
+  "previousAcquisitionPushes": 6,
+  "observedLiveFrames": 15,
+  "ordinaryCommands": 15,
+  "plannedInquiries": 4,
+  "probePlanningLocalNs": 71390500,
+  "restorations": [
+    {
+      "depth": 8,
+      "binding": {
+        "axes": [
+          0,
+          1
+        ],
+        "delays": [
+          1,
+          0
+        ],
+        "offset": [
+          53111,
+          -88005
+        ]
+      },
+      "leaseEnd": 9,
+      "cacheReused": false
+    },
+    {
+      "depth": 12,
+      "binding": {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          2,
+          1
+        ],
+        "offset": [
+          -12662,
+          21399
+        ]
+      },
+      "leaseEnd": 15,
+      "cacheReused": true
+    }
+  ],
+  "initialAmbiguity": {
+    "observed": [
+      null,
+      -15451903941
+    ],
+    "witnesses": [
+      {
+        "binding": {
+          "axes": [
+            0,
+            1
+          ],
+          "delays": [
+            0,
+            0
+          ],
+          "offset": [
+            null,
+            -25769891781
+          ]
+        },
+        "latentHistory": [
+          [
+            51539607552,
+            10468982784
+          ],
+          [
+            0,
+            -10267656192
+          ],
+          [
+            51539607552,
+            10317987840
+          ]
+        ],
+        "forecastFrame": [
+          null,
+          -15451903941
+        ]
+      },
+      {
+        "binding": {
+          "axes": [
+            0,
+            1
+          ],
+          "delays": [
+            0,
+            0
+          ],
+          "offset": [
+            null,
+            -13690296261
+          ]
+        },
+        "latentHistory": [
+          [
+            51539607552,
+            10468982784
+          ],
+          [
+            64424509440,
+            44493176832
+          ],
+          [
+            12884901888,
+            -1761607680
+          ]
+        ],
+        "forecastFrame": [
+          null,
+          -15451903941
+        ]
+      }
+    ],
+    "distinctCurrentMotions": true
+  },
+  "silentMatchAmbiguity": {
+    "depth": 10,
+    "oldLeaseExpiredAt": 9,
+    "visible": [
+      -12884848777,
+      -19694852037
+    ],
+    "twoBindings": [
+      {
+        "axes": [
+          0,
+          1
+        ],
+        "delays": [
+          1,
+          0
+        ],
+        "offset": [
+          53111,
+          -88005
+        ]
+      },
+      {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          1,
+          0
+        ],
+        "offset": [
+          -14636429449,
+          35065980987
+        ]
+      }
+    ],
+    "qualificationWithheld": true
+  },
+  "probe": [
+    {
+      "afterDepth": 5,
+      "plan": [
+        -91868184,
+        -91868184,
+        -91868184
+      ],
+      "wordsInspected": 14,
+      "observableClasses": 54,
+      "maxWitnessGroup": 1,
+      "condition": "future probe frames include both sensor slots"
+    },
+    {
+      "afterDepth": 6,
+      "plan": [
+        86975779,
+        86975779
+      ],
+      "wordsInspected": 6,
+      "observableClasses": 3,
+      "maxWitnessGroup": 1,
+      "condition": "future probe frames include both sensor slots"
+    },
+    {
+      "afterDepth": 7,
+      "plan": [
+        86975779
+      ],
+      "wordsInspected": 2,
+      "observableClasses": 3,
+      "maxWitnessGroup": 1,
+      "condition": "future probe frames include both sensor slots"
+    },
+    {
+      "afterDepth": 11,
+      "plan": [
+        -91868184
+      ],
+      "wordsInspected": 2,
+      "observableClasses": 18,
+      "maxWitnessGroup": 1,
+      "condition": "future probe frames include both sensor slots"
+    }
+  ],
+  "events": [
+    {
+      "depth": 1,
+      "command": -91868184,
+      "visible": [
+        -12662,
+        21399
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleConsistent": true
+    },
+    {
+      "depth": 2,
+      "command": 86975779,
+      "visible": [
+        -12662,
+        51539628951
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleConsistent": true
+    },
+    {
+      "depth": 3,
+      "command": -91868184,
+      "visible": [
+        12884889226,
+        21399
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleConsistent": true
+    },
+    {
+      "depth": 5,
+      "command": 86975779,
+      "visible": [
+        null,
+        -15451903941
+      ],
+      "unobservedActuations": 1,
+      "qualified": false,
+      "oldRoleInconsistent": true,
+      "detectionGap": true,
+      "inconsistencyCandidates": 3,
+      "inconsistencyMotion": [
+        [
+          51539607552,
+          10317987840
+        ],
+        [
+          12884901888,
+          -1761607680
+        ],
+        [
+          -51539607552,
+          -15451815936
+        ]
+      ],
+      "suppliedLeaseThrough": 9,
+      "candidateCount": 54,
+      "motionCandidates": 3
+    },
+    {
+      "depth": 6,
+      "command": -91868184,
+      "visible": [
+        null,
+        9021859899
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "candidateCount": 3,
+      "motionCandidates": 1
+    },
+    {
+      "depth": 7,
+      "command": 86975779,
+      "visible": [
+        53111,
+        -10629502917
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "candidateCount": 3,
+      "motionCandidates": 1
+    },
+    {
+      "depth": 8,
+      "command": 86975779,
+      "visible": [
+        -51539554441,
+        -44533372869
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "candidateCount": 1,
+      "motionCandidates": 1,
+      "binding": {
+        "axes": [
+          0,
+          1
+        ],
+        "delays": [
+          1,
+          0
+        ],
+        "offset": [
+          53111,
+          -88005
+        ]
+      },
+      "predictedPhysical": [
+        -64424509440,
+        -44533284864
+      ],
+      "predictedSensors": [
+        -51539554441,
+        -44533372869
+      ],
+      "reuseWithNewEvidence": false,
+      "leaseThrough": 9,
+      "purpose": "new role certificate"
+    },
+    {
+      "depth": 9,
+      "command": -91868184,
+      "visible": [
+        -64424456329,
+        1751492667
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "oldRoleConsistent": true,
+      "binding": {
+        "axes": [
+          0,
+          1
+        ],
+        "delays": [
+          1,
+          0
+        ],
+        "offset": [
+          53111,
+          -88005
+        ]
+      },
+      "predictedPhysical": [
+        -12884901888,
+        1751580672
+      ],
+      "predictedSensors": [
+        -64424456329,
+        1751492667
+      ],
+      "purpose": "post-qualification held frame"
+    },
+    {
+      "depth": 10,
+      "command": 86975779,
+      "visible": [
+        -12884848777,
+        -19694852037
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleConsistent": true
+    },
+    {
+      "depth": 11,
+      "command": -91868184,
+      "visible": [
+        1751568010,
+        -54760811625
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleInconsistent": true,
+      "detectionGap": false,
+      "inconsistencyCandidates": 1,
+      "inconsistencyMotion": [
+        [
+          -3221225472,
+          7961210880
+        ]
+      ],
+      "suppliedLeaseThrough": 15,
+      "candidateCount": 18,
+      "motionCandidates": 1
+    },
+    {
+      "depth": 12,
+      "command": -91868184,
+      "visible": [
+        -19694776694,
+        -3221204073
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "candidateCount": 1,
+      "motionCandidates": 1,
+      "binding": {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          2,
+          1
+        ],
+        "offset": [
+          -12662,
+          21399
+        ]
+      },
+      "predictedPhysical": [
+        45902462976,
+        16687143936
+      ],
+      "predictedSensors": [
+        -19694776694,
+        -3221204073
+      ],
+      "reuseWithNewEvidence": true,
+      "leaseThrough": 15,
+      "purpose": "new role certificate"
+    },
+    {
+      "depth": 13,
+      "command": -91868184,
+      "visible": [
+        7961198218,
+        45902484375
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "oldRoleConsistent": true,
+      "binding": {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          2,
+          1
+        ],
+        "offset": [
+          -12662,
+          21399
+        ]
+      },
+      "predictedPhysical": [
+        63015223296,
+        42876823296
+      ],
+      "predictedSensors": [
+        7961198218,
+        45902484375
+      ],
+      "purpose": "post-qualification held frame"
+    },
+    {
+      "depth": 14,
+      "command": 86975779,
+      "visible": [
+        16687131274,
+        63015244695
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "oldRoleConsistent": true,
+      "binding": {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          2,
+          1
+        ],
+        "offset": [
+          -12662,
+          21399
+        ]
+      },
+      "predictedPhysical": [
+        11475615744,
+        -2165696064
+      ],
+      "predictedSensors": [
+        16687131274,
+        63015244695
+      ],
+      "purpose": "post-qualification held frame"
+    },
+    {
+      "depth": 15,
+      "command": -91868184,
+      "visible": [
+        42876810634,
+        11475637143
+      ],
+      "unobservedActuations": 0,
+      "qualified": true,
+      "oldRoleConsistent": true,
+      "binding": {
+        "axes": [
+          1,
+          0
+        ],
+        "delays": [
+          2,
+          1
+        ],
+        "offset": [
+          -12662,
+          21399
+        ]
+      },
+      "predictedPhysical": [
+        54408511488,
+        18798511728
+      ],
+      "predictedSensors": [
+        42876810634,
+        11475637143
+      ],
+      "purpose": "post-qualification held frame"
+    },
+    {
+      "depth": 16,
+      "command": 86975779,
+      "visible": [
+        -2165708726,
+        54408532887
+      ],
+      "unobservedActuations": 0,
+      "qualified": false,
+      "oldRoleConsistent": true
+    }
+  ],
+  "verification": {
+    "qualifiedFrames": 6,
+    "heldFrames": 4,
+    "actualReuses": 1,
+    "allQualifiedBindingsAndHiddenMotionsExact": true,
+    "nativeUnseenCommands": [
+      {
+        "depth": 4,
+        "opaqueLabel": 86975779,
+        "state": [
+          0,
+          -10267656192
+        ]
+      }
+    ],
+    "nativePhaseAtEveryReceipt": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0
+    }
+  }
+}

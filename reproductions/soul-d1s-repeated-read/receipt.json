@@ -1,0 +1,76 @@
+{
+  "established_pairs": {
+    "after_first_opposite_outcomes": 0,
+    "after_first_sensitive_reads": 2,
+    "at_first_opposite_outcomes": 19,
+    "at_first_sensitive_reads": 19,
+    "before_first_opposite_outcomes": 0,
+    "before_first_sensitive_reads": 2,
+    "both_lineages_survive_to_horizon": 19,
+    "both_physical_read_slots_retain_after_first": 19,
+    "current_complete_control_rejoins": 0,
+    "entire_lineage_survives_after_first": 19,
+    "original_pairs": 1,
+    "proposed_pairs": 18,
+    "repeated_read_pairs": 2,
+    "repeated_read_sequence": [
+      {
+        "left_hops": 0,
+        "opposed_output": false,
+        "prior_complete_control_equal": true,
+        "right_hops": 0,
+        "update": 35
+      },
+      {
+        "left_hops": 0,
+        "opposed_output": true,
+        "prior_complete_control_equal": true,
+        "right_hops": 9,
+        "update": 36
+      },
+      {
+        "left_hops": 8,
+        "opposed_output": false,
+        "prior_complete_control_equal": false,
+        "right_hops": 0,
+        "update": 46
+      }
+    ]
+  },
+  "horizon_updates": 64,
+  "proposed_full_founder_timing_panel": {
+    "first_read_updates": {
+      "17": 288,
+      "36": 142,
+      "53": 52,
+      "54": 14,
+      "61": 40,
+      "62": 28
+    },
+    "fixed_origin_value_groups": 86,
+    "independent_example": {
+      "common_arrival_update": 26,
+      "common_native_rightward_hops": 9,
+      "continuous_final_slot_wait": [
+        26,
+        27
+      ],
+      "first_read_updates": [
+        53,
+        54
+      ],
+      "prior_control_matched_inside_each_pair": true
+    },
+    "literal_transit_and_gate_groups": 208,
+    "multi_time_literal_transit_and_gate_groups": 4,
+    "multi_time_origin_value_groups": 46,
+    "multi_time_transit_target_groups": 4,
+    "multiple_qualifying_gates_at_first_split": 0,
+    "pairs_with_first_control_split": 5828,
+    "pinned_exposed_media": 16,
+    "qualifying_pairs": 564,
+    "standard_seed_preparations": 512,
+    "transit_target_groups": 158,
+    "unordered_pairs": 7936
+  }
+}

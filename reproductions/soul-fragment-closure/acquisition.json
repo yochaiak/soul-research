@@ -1,0 +1,29 @@
+{
+  "learnedAtoms": 17,
+  "certifiedPairFragments": 134,
+  "observedLongSignaturesExcluded": 2361,
+  "nativeReadoutsInCompositionPilot": 0,
+  "emittedUnobservedSignatures": 48,
+  "emittedLengths": {
+    "4": 9,
+    "6": 39
+  },
+  "discovery": {
+    "unlabeledPilotPushes": 6144,
+    "candidateSignatures": 3089,
+    "recurringUnobservedSignatures": 455,
+    "rejectedBounds": 0,
+    "emitted": 48
+  },
+  "fragmentExposureLocalNs": 225663458,
+  "dispatch": {
+    "firstCommandPairs": 1024,
+    "populatedCommandPairs": 1018,
+    "projectedInequalities": 662,
+    "eligiblePairAndProgramSlots": 16510,
+    "prefixMaskBytes": 8584
+  },
+  "algebraicDiscoveryLocalNs": 298122458,
+  "rustSerializationLocalNs": 5742917,
+  "dispatchConstructionLocalNs": 56600666
+}
