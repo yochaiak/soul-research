@@ -1,0 +1,49 @@
+{
+  "sourceAcquisition": {
+    "ledgerObservedPushes": 128,
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2,
+    "monomialRanks": [
+      1,
+      6,
+      21
+    ],
+    "eventDesignRank": 7
+  },
+  "targetRatio": "3/8",
+  "targetMotionCalibrationPushes": 5,
+  "targetEnergyLawCoefficientsFitted": 0,
+  "eventBoundaryInquiries": [
+    {
+      "coordinate": -68719476736,
+      "selectedPrefix": "-",
+      "readoutPushes": 1,
+      "rawLedgerEventIncrement": 0,
+      "boundaryFlag": 0
+    },
+    {
+      "coordinate": 68719476736,
+      "selectedPrefix": "+",
+      "readoutPushes": 1,
+      "rawLedgerEventIncrement": 0,
+      "boundaryFlag": 0
+    }
+  ],
+  "modelPushesToFindInquiries": 2,
+  "scopeArithmetic": {
+    "eventSwitches": 2,
+    "onePushLedgerIntermediateBound": 249399979876553137848320,
+    "sixteenPushLedgerIntermediateBound": 3990399678024850205573120,
+    "energyInvariantIntermediateBound": 15961598712099400822292480
+  },
+  "verified": {
+    "heldScopePrefixes": 131064,
+    "usedAcquisitionPrefixes": 6,
+    "terminalHistories": 65536,
+    "exactHeldReadoutValues": 1048512
+  }
+}
