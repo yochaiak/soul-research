@@ -73,10 +73,10 @@ def read_beijing(path):
                         parsed.append(PSD.I32_MIN)
                     else:
                         require(re.fullmatch(r"[+-]?\d+(?:\.\d+)?", field) is not None, "invalid observed field")
-                        tenths = Fraction(field) * 10
-                        require(tenths.denominator == 1 and PSD.I32_MIN < tenths.numerator <= PSD.I32_MAX,
-                                "nonexact Beijing integer tenths")
-                        parsed.append(tenths.numerator)
+                        value = Fraction(field) * 10_000
+                        require(value.denominator == 1 and PSD.I32_MIN < value.numerator <= PSD.I32_MAX,
+                                "nonexact Beijing integer ten-thousandths")
+                        parsed.append(value.numerator)
                 rows.append(parsed)
     return pir.encode_rows(rows)
 
@@ -99,6 +99,7 @@ def transport_identity(path, git_blob):
 def source_bytes(path, spec):
     extent, transport_sha = transport_identity(path, spec.get("git_blob"))
     require(extent == spec.get("transport_bytes", extent), "transport extent differs from the frozen registry")
+    require(transport_sha == spec.get("transport_sha256", transport_sha), "transport hash differs from the frozen registry")
     if spec.get("local"):
         build = subprocess.check_output(("sw_vers", "-buildVersion"), text=True).strip()
         require(build == spec["build"] and (extent, transport_sha) == transport_identity(Path(spec["local"]), None),
@@ -660,10 +661,11 @@ def main():
     parser.add_argument("--scratch", type=Path, required=True)
     parser.add_argument("--primary", type=Path, required=True)
     parser.add_argument("--receipt", type=Path, required=True)
+    parser.add_argument("--member", choices=("beijing-air",), help="verify only the amended Beijing acquisition")
     parser.add_argument("--engine-bin", type=Path, default=HERE / "external-engine/target/release/compress013-engine")
     args = parser.parse_args()
     started = perf_counter_ns()
-    result = {"frozen_commit": args.frozen_commit, "members": {}, "failures": []}
+    result = {"frozen_commit": args.frozen_commit, "member_scope": args.member, "members": {}, "failures": []}
     failures = (OSError, KeyError, TypeError, ValueError, ArithmeticError, RuntimeError, struct.error,
                 subprocess.SubprocessError)
     try:
@@ -675,6 +677,7 @@ def main():
         measured = json.loads(raw_primary)
         require(measured["frozen_commit"] == args.frozen_commit and measured["protocol_sha256"] == protocol_sha,
                 "primary run is outside the exact independent freeze")
+        require(measured.get("member_scope") == args.member, "primary and independent member scope differ")
         result["protocol_sha256"] = protocol_sha
         result["primary_receipt_sha256"] = digest(raw_primary)
         result["primary_failures"] = measured["failures"]
@@ -688,6 +691,8 @@ def main():
                 0 < measured["peak_rss_bytes"] <= 128 * 1024**2, "receiver or evaluation scope differs")
         result["engine_binary_sha256"] = binary_sha
         plan = json.loads((HERE / "external-sources.json").read_bytes())
+        if args.member:
+            plan = {args.member: plan[args.member]}
         require(set(measured["members"]) <= set(plan), "primary recorded unregistered external sources")
         for name, selected in plan.items():
             try:

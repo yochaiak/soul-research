@@ -2,7 +2,6 @@
 
 import csv
 from datetime import datetime, timedelta
-from decimal import Decimal
 from hashlib import sha1, sha256
 from io import TextIOWrapper
 import json
@@ -52,23 +51,30 @@ def _transport(spec, path):
             require(extent <= SOURCE_CAP, "registered source transport exceeds 64 MiB")
             hasher.update(chunk)
             output.write(chunk)
+    digest = hasher.hexdigest()
     require(extent > 0 and extent == spec.get("transport_bytes", extent), "upstream source length differs")
+    require(digest == spec.get("transport_sha256", digest), "upstream source digest differs")
     if "git_blob" in spec:
         oid = sha1(f"blob {extent}\0".encode("ascii"), usedforsecurity=False)
         with path.open("rb") as file:
             while chunk := file.read(1024**2):
                 oid.update(chunk)
         require(oid.hexdigest() == spec["git_blob"], "upstream Git blob identity differs")
-    return extent, hasher.hexdigest()
+    return extent, digest
 
 
 def _integer(value):
     if value == "NA":
         return I32_MIN
-    require(re.fullmatch(r"-?[0-9]+(?:\.[0-9])?", value) is not None, "unexpected measurement token")
-    integer = int(Decimal(value) * 10)
-    require(I32_MIN < integer < 1 << 31, "measurement leaves signed tenths range")
-    return integer
+    require(re.fullmatch(r"[+-]?[0-9]+(?:\.[0-9]+)?", value) is not None, "unexpected measurement token")
+    whole, _, fraction = value.lstrip("+-").partition(".")
+    digits = fraction.rstrip("0")
+    require(len(digits) <= 4, "measurement is finer than one ten-thousandth")
+    exact = int(whole) * 10_000 + int(digits.ljust(4, "0"))
+    if value.startswith("-"):
+        exact = -exact
+    require(I32_MIN < exact < 1 << 31, "measurement leaves signed exact ten-thousandths range")
+    return exact
 
 
 def beijing_rows(path):

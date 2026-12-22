@@ -152,9 +152,11 @@ def main():
     parser.add_argument("--scratch", type=Path, required=True)
     parser.add_argument("--receipt", type=Path, required=True)
     parser.add_argument("--engine-bin", type=Path, default=engine.ENGINE_BINARY)
+    parser.add_argument("--member", choices=("beijing-air",), help="repeat only the amended physical projection")
     args = parser.parse_args()
     result = {"frozen_commit": args.frozen_commit, "synthetic_only": False, "engine_execution": True,
-              "receiver": platform.platform(), "python": platform.python_version(), "members": {}, "failures": []}
+              "receiver": platform.platform(), "python": platform.python_version(), "member_scope": args.member,
+              "members": {}, "failures": []}
     try:
         result["protocol_sha256"] = assert_frozen(args.frozen_commit)
         result["codecs"], result["engine"] = require_receiver(args.engine_bin)
@@ -164,6 +166,8 @@ def main():
             (args.scratch / folder).mkdir(mode=0o700)
         signal.signal(signal.SIGALRM, time_limit)
         for name, spec in sources.source_plan().items():
+            if args.member is not None and name != args.member:
+                continue
             try:
                 data, input_record = sources.acquire(spec, args.scratch / "sources" / f"{name}.source")
                 folder = args.scratch / "archives" / name
