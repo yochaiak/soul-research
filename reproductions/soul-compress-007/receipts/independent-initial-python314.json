@@ -1,0 +1,37 @@
+{
+  "frozen_commit": "f73c98e8451bd6c745aabff4f36b2e71284b79d6",
+  "protocol_sha256": "94440689468d87a3a7b73165d561e8c292af073acdd792c7bf6e27659f0b9a0f",
+  "held_out_scored": false,
+  "source_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+  "scored_voltage_rows": 4096,
+  "independent_peak_rss_bytes": 34504704,
+  "primary_receipt_sha256": "c0aad8c7c9fa2e734023387bbae8957260752d05fc7993b6abea35785b801989",
+  "comp005_independent_receipt_sha256": "72ae3d65018bb314fc03a76aec3d2667fe326e80c65ca09c642eb7862d140496",
+  "synthetic_corruptions": {
+    "bad_magic": "rejected during setup",
+    "unknown_index_mode": "rejected during setup",
+    "zero_index_minimum": "rejected during setup",
+    "width_out_of_range": "rejected during setup",
+    "truncated_index": "rejected during setup",
+    "missing_all_payload": "rejected during setup",
+    "invalid_request_ranges": "rejected before payload reads",
+    "second_frame_restart": "first frame exact, corruption rejected when second frame touched",
+    "second_frame_checksum": "first frame exact, corruption rejected when second frame touched",
+    "second_frame_payload": "first frame exact, corruption rejected when second frame touched",
+    "whole_archive_checksum": "first frame exact, full restore rejected",
+    "nonzero_packing_pad": "rejected during setup"
+  },
+  "sizes": {},
+  "primary_failures": [],
+  "failures": [
+    {
+      "frame_size": 64,
+      "reason": "packed_reuse attributed Python layout differs"
+    },
+    {
+      "frame_size": 256,
+      "reason": "packed_reuse attributed Python layout differs"
+    }
+  ]
+}
