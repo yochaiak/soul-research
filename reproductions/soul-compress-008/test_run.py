@@ -84,6 +84,10 @@ class RestartArchiveTests(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp:
                 result = run.benchmark(size, raw, Path(tmp), {"archive_sha256": run.sha(original)})
             self.assertEqual(len(result["archives"]), 4)
+            self.assertGreaterEqual(result["control_dfa4_encode_ns"], 0)
+            self.assertGreaterEqual(result["control_repack_ns"], 0)
+            self.assertEqual(result["control_dfa4_encode_ns"] + result["control_repack_ns"],
+                             result["archives"][run.CONTROL]["encode_ns"])
             self.assertEqual(len(result["arms"]), 8)
             for name, arm in result["arms"].items():
                 self.assertEqual(len(arm["requests"]), 65)

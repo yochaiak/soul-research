@@ -205,12 +205,12 @@ def write_archive(root, name, suffix, contents):
 
 def benchmark(frame_size, raw, root, published, engine_probe=None):
     initial = perf_counter_ns()
-    encoded_at = perf_counter_ns()
+    control_encoded_at = perf_counter_ns()
     original = codec.encode(raw, frame_size)
     repack_at = perf_counter_ns()
     control = base.repack(original)
     completed_at = perf_counter_ns()
-    control_encode_ns = completed_at - encoded_at
+    control_encode_ns = completed_at - control_encoded_at
     require(sha(control) == published["archive_sha256"], "DFP7 hash differs from registered COMPRESS-007 archive")
     prefix, tail, words = prepare_archive(control)
     measured_probe = None
@@ -265,7 +265,7 @@ def benchmark(frame_size, raw, root, published, engine_probe=None):
             "engine_wire_matches_direct_law": ("engine" in archives and
                                                 archives["engine"]["archive_sha256"] == archives["law"]["archive_sha256"]),
             "logical_crossovers": logical, "timing_crossovers": timing,
-            "control_dfa4_encode_ns": repack_at - encoded_at, "control_repack_ns": completed_at - repack_at,
+            "control_dfa4_encode_ns": repack_at - control_encoded_at, "control_repack_ns": completed_at - repack_at,
             "harness_ns": perf_counter_ns() - initial}
 
 
