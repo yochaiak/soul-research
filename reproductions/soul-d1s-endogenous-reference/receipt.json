@@ -1,0 +1,40 @@
+{
+  "host_geometries": {
+    "A": {
+      "host_records": 18,
+      "matched_first_copies": 66844,
+      "qualified_splits": 16768
+    },
+    "B": {
+      "host_records": 16,
+      "matched_first_copies": 55468,
+      "qualified_splits": 14132
+    }
+  },
+  "independently_replayed_first_witnesses": 68,
+  "packet_types_reverse_gate_predicate_order": true,
+  "scope": {
+    "distinct_exposed_packet_types": 2,
+    "exposed_sightings": 17,
+    "future_updates": 16,
+    "host_frames": 126127,
+    "host_records": 34,
+    "source_blocks": 13
+  },
+  "search": {
+    "control_splits": 30900,
+    "host_site_frame_native_copy_offers": 11242,
+    "matched_first_copies": 122312,
+    "proposed_route_alignment_types": 179872,
+    "qualified_splits": 30900,
+    "unpinned_placements": 126256
+  },
+  "selected_common_host_guard": 68,
+  "selected_first_difference_by_tick": {
+    "6": 68
+  },
+  "selected_merge_sham_restoration_checks": 68,
+  "selected_shared_reference_flows_through_first_native_copy": 68,
+  "selected_through_final_tick": 68,
+  "shared_witness_hosts": 34
+}

@@ -1,0 +1,45 @@
+{
+  "firstCoordinate": [
+    17179869184,
+    -1,
+    0,
+    0
+  ],
+  "secondCoordinate": [
+    17179869184,
+    0,
+    -1,
+    0,
+    -1
+  ],
+  "oneAcquiredProcedureReused": true,
+  "regions": 7,
+  "acquiredKnots": [
+    "-274877906944",
+    "-1649267441664/7",
+    "-549755813888/3",
+    "549755813888/3",
+    "1649267441664/7",
+    "274877906944"
+  ],
+  "acquisition": {
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2
+  },
+  "domain": {
+    "integerEndpoints": 26,
+    "signedQuarterGridPoints": 274877906945
+  },
+  "verified": {
+    "replayedWholeChannels": 512,
+    "verifiedPushes": 8192,
+    "heldDistinctPairsAbsentFromBothAcquisitionProjections": 4900,
+    "legalForkedPushes": 24576,
+    "verifiedContactOutputs": 65536,
+    "outsideScopeRefusals": 5
+  }
+}
