@@ -13,8 +13,9 @@ entire visible window. [D1S receipt](https://github.com/yochaiak/soul-research/i
 ## Model and proof
 
 The finite state space is \(X\) with identity evolution within the agreed
-epoch. Readouts \(q_i:X\to O_i\) are deterministic and composable, have positive
-costs \(c_i\), and leave the state unchanged. A transcript induces the set
+epoch. A finite catalog of readouts \(q_i:X\to O_i\) is jointly available.
+Each readout is deterministic, has a fixed positive cost \(c_i\), and leaves
+the state unchanged. A transcript induces the set
 \(S\subseteq X\) of consistent states. The target is a declared function
 \(f:X\to Y\), evaluated at the end of that epoch. The state family, readouts,
 target, transition and costs are supplied. The only unknown is the current
