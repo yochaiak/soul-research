@@ -1,0 +1,1 @@
+{"compiledPrograms":72,"recipeAndScopeBytes":22896,"cutSizeBytes":24,"auditOriginsBytes":35456,"held":{"macroCalls":1010,"newStarts":1009,"macroPushes":3427,"verifiedReadoutValues":46200},"novel":{"macroCalls":73,"newStarts":72,"macroPushes":149,"verifiedReadoutValues":32160},"guardsExercised":4,"timedChannelsPerSample":24576,"warmNanosecondsPerCompleteChannel":656.53}

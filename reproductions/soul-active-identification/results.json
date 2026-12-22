@@ -1,0 +1,255 @@
+{
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "source": {
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2
+  },
+  "target": {
+    "commands": 5,
+    "contactObservations": 10,
+    "scopeScaleRatio": "3/8",
+    "drive": 68719476736,
+    "orientation": 1,
+    "issued": [
+      -1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "decisions": [
+      {
+        "scaleBefore": [
+          [
+            "0",
+            null
+          ]
+        ],
+        "plannedRoute": [
+          -1
+        ],
+        "issued": -1,
+        "scaleAfter": [
+          [
+            "3/8",
+            null
+          ]
+        ],
+        "certificate": {
+          "kind": "first measured input unit"
+        },
+        "bootstrap": "read gain and polarity from one ordinary command",
+        "wordsInspected": 0,
+        "safeWords": 0
+      },
+      {
+        "scaleBefore": [
+          [
+            "3/8",
+            null
+          ]
+        ],
+        "plannedRoute": [
+          1
+        ],
+        "issued": 1,
+        "scaleAfter": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "certificate": {
+          "kind": "continuum separation witness",
+          "witnessScales": [
+            "9/16",
+            "5/8"
+          ]
+        },
+        "predictedPieces": 4,
+        "worstRemaining": null,
+        "distinctSignatures": null,
+        "wordsInspected": 2,
+        "safeWords": 2
+      },
+      {
+        "scaleBefore": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "plannedRoute": [
+          -1,
+          -1,
+          1
+        ],
+        "issued": -1,
+        "scaleAfter": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "certificate": {
+          "kind": "finite exact partition",
+          "shorterWordsChecked": 6
+        },
+        "predictedPieces": 4,
+        "worstRemaining": 1,
+        "distinctSignatures": 3,
+        "wordsInspected": 8,
+        "safeWords": 8
+      },
+      {
+        "scaleBefore": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "plannedRoute": [
+          -1,
+          1
+        ],
+        "issued": -1,
+        "scaleAfter": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "certificate": {
+          "kind": "finite exact partition",
+          "shorterWordsChecked": 2
+        },
+        "predictedPieces": 3,
+        "worstRemaining": 1,
+        "distinctSignatures": 3,
+        "wordsInspected": 4,
+        "safeWords": 4
+      },
+      {
+        "scaleBefore": [
+          [
+            "3/8",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "33/64",
+            "33/64"
+          ]
+        ],
+        "plannedRoute": [
+          1
+        ],
+        "issued": 1,
+        "scaleAfter": [
+          [
+            "3/8",
+            "3/8"
+          ]
+        ],
+        "certificate": {
+          "kind": "finite exact partition",
+          "shorterWordsChecked": 0
+        },
+        "predictedPieces": 3,
+        "worstRemaining": 1,
+        "distinctSignatures": 3,
+        "wordsInspected": 2,
+        "safeWords": 2
+      }
+    ],
+    "targetAxes": [
+      [
+        68719476736,
+        -1,
+        0,
+        0
+      ],
+      [
+        68719476736,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    ],
+    "certifiedLatticeSlipBound": 206158430208,
+    "planningLocalNs": 9200875,
+    "publisherReceiptLocalNs": 247792915
+  },
+  "impossibleIdentification": {
+    "scalePair": [
+      "7/4",
+      "11/4"
+    ],
+    "reachableSlipBound": 137438953472,
+    "centralBranchCutoff": "3/4",
+    "equivalentAtAllLegalHorizons": true,
+    "outputWithheld": true,
+    "status": "unresolved within legal search",
+    "wordsInspected": 30,
+    "safeWords": 30
+  },
+  "verified": {
+    "allVerifiedNonemptyPrefixes": 131070,
+    "heldPrefixesAfterExcludingCalibration": 131065,
+    "heldContactOutputs": 262130,
+    "terminalHistories": 65536,
+    "everySlipOnQuarterLattice": true,
+    "nonintegralSlipCount": 0,
+    "invalidInputsRefused": 5,
+    "operatorAndCoordinatesBytes": 456,
+    "cells": 7
+  }
+}
