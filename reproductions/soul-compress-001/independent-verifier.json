@@ -1,0 +1,56 @@
+{
+  "all_depth_distinct_coordinates": 131070,
+  "command_archive_bytes": 131081,
+  "command_archive_sha256": "b26e1708b3eebd2a9939f59f9637abd4b4eeb62d11b2e0ae5e3a3fad0ef7c74d",
+  "command_payload_bytes": 131072,
+  "engine_archive_exact_match": true,
+  "engine_expansion_exact_match": true,
+  "enumeration_recipe_bytes": 9,
+  "expanded_bytes": 16777216,
+  "expanded_sha256": "a48d3bfd61e7abc92b583bd73096fa72312f8e9e955bc8d4fe4c4dac749c63c7",
+  "per_depth_distinct_coordinates": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536
+  ],
+  "engine_cross_check": {
+    "ordered": {
+      "complete_archive_bytes": 131081,
+      "original_bytes": 16777216,
+      "restored_exactly_by_both_readers": true
+    },
+    "sampled": {
+      "complete_archive_bytes": 8201,
+      "original_bytes": 1048576,
+      "restored_exactly_by_both_readers": true
+    },
+    "out-of-law": {
+      "complete_archive_bytes": 1048585,
+      "original_bytes": 1048576,
+      "restored_exactly_by_both_readers": true
+    },
+    "pseudorandom": {
+      "complete_archive_bytes": 1048585,
+      "original_bytes": 1048576,
+      "restored_exactly_by_both_readers": true
+    },
+    "public-source": {
+      "complete_archive_bytes": 1714,
+      "original_bytes": 1705,
+      "restored_exactly_by_both_readers": true
+    }
+  }
+}

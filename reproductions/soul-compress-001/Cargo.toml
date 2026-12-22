@@ -1,0 +1,9 @@
+[package]
+name = "compress-001"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+
+[dependencies]
+soul-runtime = { git = "https://github.com/yochaiak/soul-engine.git", rev = "6f0b14dcd1c9d95f8560e614985d11563474fa37" }
