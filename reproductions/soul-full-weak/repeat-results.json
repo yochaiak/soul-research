@@ -1,0 +1,256 @@
+{
+  "acquisition": {
+    "ledgerObservedPushes": 64,
+    "firstObservedPushes": 256,
+    "sharedObservedPushes": 1408,
+    "firstDistinctCoordinates": 227,
+    "secondDistinctCoordinates": 1279,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2,
+    "monomialRanks": [
+      1,
+      6,
+      21
+    ],
+    "eventDesignRank": 7
+  },
+  "domain": {
+    "integerEndpoints": 26,
+    "signedQuarterGridPoints": 274877906945
+  },
+  "polynomials": {
+    "heat": [
+      [
+        [
+          1,
+          3
+        ],
+        2
+      ],
+      [
+        [
+          2,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        -2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        -2
+      ]
+    ],
+    "discarded": [
+      [
+        [
+          0,
+          0
+        ],
+        295147905179352825856
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        -34359738368
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        -34359738368
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        1
+      ],
+      [
+        [
+          3,
+          4
+        ],
+        2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        1
+      ]
+    ],
+    "supplied": [
+      [
+        [
+          0,
+          0
+        ],
+        295147905179352825856
+      ]
+    ],
+    "remaining": [
+      [
+        [
+          0,
+          0
+        ],
+        590295810358705651712
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        -34359738368
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        -34359738368
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        34359738368
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        -2
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        2
+      ],
+      [
+        [
+          2,
+          4
+        ],
+        -2
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          4
+        ],
+        -2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        1
+      ]
+    ],
+    "observations": [
+      [
+        [],
+        1
+      ]
+    ]
+  },
+  "discoveredSquareForms": {
+    "heat": null,
+    "discarded": [
+      [
+        -17179869184,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "supplied": [
+      [
+        17179869184,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "remaining": [
+      [
+        -17179869184,
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -17179869184,
+        0,
+        1,
+        1,
+        -1
+      ]
+    ],
+    "observations": null
+  },
+  "acquiredEventFlags": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "acquiredEnergyInvariant": [
+    1,
+    1,
+    -1,
+    1
+  ],
+  "verified": {
+    "exactHeldPrefixes": 8192,
+    "exactForkedPushes": 24576,
+    "exactReadoutValues": 262144
+  }
+}

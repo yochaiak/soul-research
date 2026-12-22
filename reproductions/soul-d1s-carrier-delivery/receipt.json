@@ -1,0 +1,21 @@
+{
+  "archived_donor_endpoints": 34,
+  "carrier_origin_native_control_splits": 0,
+  "donor_A_origin_downstream_A_reads": 0,
+  "donor_B_origin_downstream_A_reads": 0,
+  "downstream_founder_words": 906,
+  "exposed_carrier_sightings": 17,
+  "exposed_source_blocks": 13,
+  "matched_downstream_founder_words": 273,
+  "material_ancestry_bearing_downstream_words": 0,
+  "native_matched_neighborhood_control_differences": 203,
+  "paired_downstream_gate_site_offers": 10068492,
+  "paired_source_updates": 16998,
+  "sightings_with_downstream_words": 17,
+  "single_donor_boundary_updates": {
+    "carrier_on_left_only": 272,
+    "joint_delivery": 0,
+    "native_copy_only": 2591,
+    "neither": 31133
+  }
+}

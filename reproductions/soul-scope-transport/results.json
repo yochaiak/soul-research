@@ -1,0 +1,110 @@
+{
+  "nativeSourceSha256": "b3e38ffa4b892d51cc01b23f726da7a26e017b842c407c12816afa59fc82048f",
+  "acquiredContext": {
+    "firstObservedPushes": 320,
+    "sharedObservedPushes": 1792,
+    "firstDistinctCoordinates": 286,
+    "secondDistinctCoordinates": 1620,
+    "firstDirectionWitnessGroups": 2,
+    "secondDirectionWitnessGroups": 2
+  },
+  "acquiredTarget": {
+    "calibrationCommands": "+-++-",
+    "observations": 5,
+    "contactReceipts": 10,
+    "commandPolarity": 1,
+    "driveMagnitude": 68719476736,
+    "scaleRatiosAfterEachObservation": [
+      [
+        [
+          "3/8",
+          null
+        ]
+      ],
+      [
+        [
+          "3/8",
+          "3/8"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "33/64",
+          "33/64"
+        ]
+      ],
+      [
+        [
+          "3/8",
+          "3/8"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "33/64",
+          "33/64"
+        ]
+      ],
+      [
+        [
+          "3/8",
+          "3/8"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "33/64",
+          "33/64"
+        ]
+      ],
+      [
+        [
+          "3/8",
+          "3/8"
+        ]
+      ]
+    ],
+    "selectedScale": "3/8",
+    "targetAxis": [
+      [
+        68719476736,
+        -1,
+        0,
+        0
+      ],
+      [
+        68719476736,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    ],
+    "targetAbsoluteSlipBound": 206158430208,
+    "disambiguationLocalNs": 678000,
+    "compiledLoweringLocalNs": 6486459,
+    "negatedCommandLabelsResolved": true,
+    "incompletePrefixRefused": true,
+    "nonSquareSupplyRefused": true,
+    "inconsistentContactRefused": true,
+    "discontinuousReceiptsRefused": true
+  },
+  "verified": {
+    "allVerifiedNonemptyPrefixes": 131070,
+    "heldPrefixesAfterExcludingCalibration": 131065,
+    "heldContactOutputs": 262130,
+    "terminalHistories": 65536,
+    "everySlipOnQuarterLattice": true,
+    "nonintegralSlipCount": 0,
+    "invalidInputsRefused": 5,
+    "operatorAndCoordinatesBytes": 456,
+    "cells": 7
+  },
+  "exhaustiveVerificationProcessNs": 404195458
+}
