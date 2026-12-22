@@ -1,0 +1,18 @@
+{
+  "dataset": "roboloc-g-v3",
+  "doi": "10.5281/zenodo.24752871",
+  "license": "CC BY 4.0",
+  "custody": "Independent custodian pinned opaque archives before reading members",
+  "archives": {
+    "GROUND_TRUTH.zip": {
+      "url": "https://zenodo.org/api/records/24752871/files/GROUND_TRUTH.zip/content",
+      "size_bytes": 1178884,
+      "sha256": "28b134f3153a4c64bcda2192b7f4dd14f1d7cf2011dcaf196b6d5b06f64aeca3"
+    },
+    "OPTITRACK_MEASUREMENTS_CSV.zip": {
+      "url": "https://zenodo.org/api/records/24752871/files/OPTITRACK_MEASUREMENTS_CSV.zip/content",
+      "size_bytes": 76147858,
+      "sha256": "6689b7634e94b4cf7c35c1f997384d93139b1819cd435c58381d2cdf9114b61c"
+    }
+  }
+}
