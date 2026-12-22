@@ -1,0 +1,6 @@
+Census of 2048 cases: {'ambiguous': 290, 'tied': 1734, 'adaptive_win': 24}
+Address readouts 1: adaptive 2, fixed 3; passive and missing sensor refuse
+Address readouts 2: adaptive 3, fixed 6; passive and missing sensor refuse
+Address readouts 3: adaptive 4, fixed 11; passive and missing sensor refuse
+Parity: adaptive 5, fixed 5; malformed and inconsistent readouts refuse
+Drift control: coherent stationary transcript predicts 0; actual new target is 1
