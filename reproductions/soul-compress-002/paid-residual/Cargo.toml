@@ -1,0 +1,15 @@
+[package]
+name = "paid-residual"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+
+[dependencies]
+crc32fast = "1.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+soul-runtime = { git = "https://github.com/yochaiak/soul-engine.git", rev = "6f0b14dcd1c9d95f8560e614985d11563474fa37" }
+zstd = { version = "0.13.3", default-features = false }
+# zstd-sys 2.0.16 bundles the protocol's Zstandard 1.5.7 release.
+zstd-sys = { version = "=2.0.16", default-features = false }
