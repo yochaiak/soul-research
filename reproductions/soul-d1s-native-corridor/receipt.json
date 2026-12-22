@@ -1,0 +1,37 @@
+{
+  "active_gate_offers_leftward": 971,
+  "active_gate_offers_returned_to_origin_column": 161,
+  "active_gate_offers_rightward": 1921,
+  "active_gate_offers_with_multiple_hops": 2861,
+  "active_gate_offers_with_naturally_distinct_controls": 475,
+  "active_gate_offers_with_transported_pigment": 2861,
+  "earliest_native_corridors_independently_verified": 16,
+  "exposed_source_blocks": 16,
+  "independently_executed_single_origin_checks": 16,
+  "moved_read_positions": {
+    "left": {
+      "all": 5008,
+      "locally_sensitive": 688
+    },
+    "middle": {
+      "all": 4886,
+      "locally_sensitive": 4442
+    },
+    "right": {
+      "all": 4346,
+      "locally_sensitive": 3644
+    }
+  },
+  "native_matched_origin_reciprocal_splits": 0,
+  "natural_control_splits_with_transported_pigment": 0,
+  "nine_rightward_hops_in_earliest_native_traces": 16,
+  "nine_rightward_hops_in_origin_checks": 16,
+  "paired_site_update_offers": 53773056,
+  "paired_source_updates": 46678,
+  "same_control_neighborhood_active_gate_offers": 96995,
+  "same_native_route_one_read_changed_actual_gate_split": 16,
+  "single_origin_checks_with_all_earlier_control_fields_equal": 10,
+  "transported_gate_offers_with_locally_sensitive_moved_read": 2671,
+  "true_physical_sites": 1152,
+  "verified_native_source_endpoints": 32
+}

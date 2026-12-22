@@ -1,0 +1,15 @@
+{
+  "compiledContactCells": 7,
+  "acquired": {
+    "observedPushes": 4096,
+    "observedWordAndRegionShapes": 12449,
+    "recurringShapes": 494,
+    "representabilityRefusals": 0,
+    "retainedPrograms": 72,
+    "distinctWords": 46,
+    "maxPlanarCuts": 5,
+    "totalPlanarCuts": 282
+  },
+  "localAcquisitionNs": 403336375,
+  "localRustTableEmissionNs": 3062834
+}
