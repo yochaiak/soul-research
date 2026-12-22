@@ -1,0 +1,76 @@
+{
+  "generated": [
+    {
+      "episode": 1,
+      "generatedObservations": 20,
+      "inferredRegions": 4,
+      "recoveredKnots": [
+        19,
+        38,
+        70
+      ],
+      "exactHeldOutputs": 109,
+      "uncertifiedOutputsWithheld": 109,
+      "localDiscoveryNanoseconds": 1298125
+    },
+    {
+      "episode": 2,
+      "generatedObservations": 43,
+      "inferredRegions": 6,
+      "recoveredKnots": [
+        10,
+        32,
+        51,
+        77,
+        111
+      ],
+      "exactHeldOutputs": 86,
+      "uncertifiedOutputsWithheld": 86,
+      "localDiscoveryNanoseconds": 5521125
+    },
+    {
+      "episode": 3,
+      "generatedObservations": 65,
+      "inferredRegions": 8,
+      "recoveredKnots": [
+        8,
+        21,
+        39,
+        60,
+        83,
+        101,
+        119
+      ],
+      "exactHeldOutputs": 64,
+      "uncertifiedOutputsWithheld": 64,
+      "localDiscoveryNanoseconds": 12744125
+    }
+  ],
+  "native": {
+    "passivePushes": 103,
+    "observedCoordinates": 96,
+    "inferredRegions": 7,
+    "discoveredKnotsQuarterUnits": [
+      "-68719476736",
+      "-412316860416/7",
+      "-137438953472/3",
+      "137438953472/3",
+      "412316860416/7",
+      "68719476736"
+    ],
+    "inferredOddSymmetry": true,
+    "verifiedNativeHeldFirstContactReceipts": 8192,
+    "heldReceiptsAtUnseenCoordinates": 7469,
+    "distinctUnseenHeldCoordinates": 4773,
+    "uncertifiedExampleCoordinates": [
+      "0",
+      "1",
+      "137438953472"
+    ]
+  },
+  "unobservedKinks": {
+    "knownCoordinates": 9,
+    "unverifiedCoordinate": 20,
+    "untestedWithheld": true
+  }
+}

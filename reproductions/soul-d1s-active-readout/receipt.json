@@ -1,0 +1,79 @@
+{
+  "archived_source_block_count": 1,
+  "distinct_exposed_packet_types": 2,
+  "eligible_clean_host_count": 1,
+  "full_future_steps": 16,
+  "ineligible_initial_host_count": 1,
+  "new_pigments_in_witness": 0,
+  "paired_causal_arms_per_type": 5,
+  "whole_field_merged_payload_equality_passed": true,
+  "whole_field_restoration_passed": true,
+  "whole_field_sham_covariance_passed": true,
+  "whole_packet_reciprocal_lane_exchanges": 1,
+  "witnesses": [
+    {
+      "common_control_gate_reached_on_tick": 1,
+      "differing_control_ticks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "first_different_control_tick": 2,
+      "gate_predicate_by_donor": [
+        true,
+        false
+      ],
+      "merged_payload_control_split": false,
+      "qualified_local_witness": true,
+      "selected_outcome_by_donor": [
+        "outcome_true",
+        "outcome_false"
+      ],
+      "unchanged_payload_control_split": false
+    },
+    {
+      "common_control_gate_reached_on_tick": 1,
+      "differing_control_ticks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "first_different_control_tick": 2,
+      "gate_predicate_by_donor": [
+        false,
+        true
+      ],
+      "merged_payload_control_split": false,
+      "qualified_local_witness": true,
+      "selected_outcome_by_donor": [
+        "outcome_false",
+        "outcome_true"
+      ],
+      "unchanged_payload_control_split": false
+    }
+  ]
+}
