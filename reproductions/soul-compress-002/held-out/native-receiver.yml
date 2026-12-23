@@ -1,0 +1,106 @@
+name: Research 58 held-out receiver
+on:
+  push:
+    branches: [codex/research-58-held-receiver]
+    paths:
+      - '.github/workflows/research-58-held-receiver.yml'
+      - '.github/research-58-held-revision'
+permissions:
+  contents: read
+jobs:
+  temporal:
+    strategy:
+      fail-fast: false
+      matrix:
+        receiver: [primary, replay]
+    runs-on: ubuntu-24.04
+    env:
+      HELD_RECEIVER_ROLE: ${{ matrix.receiver }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Recover the reviewed study and pin toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(uname -m)" == x86_64 ]]
+          revision=$(cat .github/research-58-held-revision)
+          [[ "$revision" =~ ^[a-f0-9]{40}$ ]]
+          work="$RUNNER_TEMP/paid-residual-held"
+          mkdir -p "$work/receipts"
+          git init -q "$work/research"
+          git -C "$work/research" fetch --no-tags https://github.com/yochaiak/soul-research.git "$revision"
+          git -C "$work/research" checkout -q --detach FETCH_HEAD
+          test "$(git -C "$work/research" rev-parse HEAD)" = "$revision"
+          cmp .github/workflows/research-58-held-receiver.yml "$work/research/reproductions/soul-compress-002/held-out/native-receiver.yml"
+          evaluator=$(sed -n 's/^Evaluator commit: //p' "$work/research/reproductions/soul-compress-002/held-out/review.md")
+          [[ "$evaluator" =~ ^[a-f0-9]{40}$ ]]
+          git -C "$work/research" cat-file -e "$evaluator^{commit}"
+          git -C "$work/research" diff --exit-code f0f85e4f7a11f6f79caafa5c2faff6fa88b8c6ca "$revision" -- \
+            reproductions/soul-compress-002/paid-residual/Cargo.toml \
+            reproductions/soul-compress-002/paid-residual/Cargo.lock \
+            reproductions/soul-compress-002/paid-residual/src \
+            reproductions/soul-compress-002/paid-residual/experiment.py \
+            reproductions/soul-compress-002/paid-residual/independent.py \
+            reproductions/soul-compress-002/paid-residual/sprintz/run.py \
+            reproductions/soul-compress-002/paid-residual/sprintz/bridge.cpp
+          git init -q "$work/zstd"
+          git -C "$work/zstd" fetch --depth=1 https://github.com/facebook/zstd.git f8745da6ff1ad1e7bab384bd1f9d742439278e99
+          git -C "$work/zstd" checkout -q --detach FETCH_HEAD
+          cmake -S "$work/zstd/build/cmake" -B "$work/zstd-build" -DCMAKE_BUILD_TYPE=Release -DZSTD_BUILD_PROGRAMS=ON -DZSTD_BUILD_TESTS=OFF -DZSTD_BUILD_SHARED=ON -DZSTD_BUILD_STATIC=ON
+          cmake --build "$work/zstd-build" --parallel 2
+          rustup toolchain install --profile minimal 1.97.1
+          {
+            echo "RUSTUP_TOOLCHAIN=1.97.1"
+            echo "HELD_WORK=$work"
+            echo "REVIEWED_COMMIT=$revision"
+            echo "SOUL_ZSTD_LIB=$work/zstd-build/lib/libzstd.so"
+            echo "LD_LIBRARY_PATH=$work/zstd-build/lib"
+          } >> "$GITHUB_ENV"
+          echo "$work/zstd-build/programs" >> "$GITHUB_PATH"
+      - name: Test code and qualify both native Sprintz arms before exposure
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$HELD_WORK/research/reproductions/soul-compress-002"
+          (cd paid-residual && cargo fetch --locked && cargo test --locked --offline && cargo build --release --locked --offline && python3 -B test_independent.py -v)
+          python3 -B held-out/test_custody.py -v
+          python3 -B held-out/test_evaluate.py -v
+          mkdir "$HELD_WORK/specialist"
+          python3 -B held-out/evaluate.py qualify --binary "$HELD_WORK/sprintz" \
+            --upstream-scratch "$HELD_WORK/specialist" --receipt "$HELD_WORK/receipts/qualification.json"
+          python3 -B held-out/custody.py --preflight-only --source "$HELD_WORK/uci.zip" \
+            --scratch "$HELD_WORK/panels" --receipt "$HELD_WORK/receipts/custody.json" \
+            --reviewed-commit "$REVIEWED_COMMIT"
+      - name: Open the UCI archive in isolated custody after the review guard passes
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$HELD_WORK/research/reproductions/soul-compress-002"
+          curl --fail --silent --show-error --location --retry 2 'https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip' -o "$HELD_WORK/uci.zip"
+          python3 -B held-out/custody.py --source "$HELD_WORK/uci.zip" --scratch "$HELD_WORK/panels" \
+            --receipt "$HELD_WORK/receipts/custody.json" --reviewed-commit "$REVIEWED_COMMIT"
+      - name: Score fixed panels and emit receipts
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${HELD_WORK:-}" || ! -f "$HELD_WORK/receipts/custody.json" ]]; then
+            exit 0
+          fi
+          cd "$HELD_WORK/research/reproductions/soul-compress-002"
+          python3 -B held-out/evaluate.py score --scratch "$HELD_WORK/panels" \
+            --custody "$HELD_WORK/receipts/custody.json" --qualification "$HELD_WORK/receipts/qualification.json" \
+            --binary paid-residual/target/release/paid-residual --sprintz-binary "$HELD_WORK/sprintz" \
+            --receipt "$HELD_WORK/receipts/evaluation.json"
+      - name: Upload only custody, qualification and evaluation receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: held-out-${{ matrix.receiver }}-receipts
+          path: ${{ runner.temp }}/paid-residual-held/receipts/*.json
+          if-no-files-found: warn
+          retention-days: 14
