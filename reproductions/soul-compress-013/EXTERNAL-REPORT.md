@@ -57,6 +57,8 @@ The source registry supplies exact acquisition URLs, ranges, revisions and sourc
 
 Use CPython 3.11.13, the registered codec versions, and the receiver declared in the source registry. For each frozen revision, use an exact checkout and build the pinned bridge with `cargo build --locked --offline --release --manifest-path external-engine/Cargo.toml` after obtaining the locked dependency. Check `shasum -a 256 -c external-protocol.sha256`. For the original revision `a0f0ffe2be6ed5119f581604712122363be25cff`, omit the `--member beijing-air` flags in both commands. The expected full-scope exit is nonzero for the preserved Beijing admission failure. The amendment below scores just the corrected member.
 
+The evaluators accept only the original bridge build, SHA-256 `1e7946c01d9163f3133977f1d8aefcc305872ca3174af4f72d7a33096148a882`. That digest changes with the path of the Cargo home directory on the build machine, and can change with the Rust, linker and SDK versions. This study did not record them. A rebuild will normally have a different digest, and the external commands below will then stop at the bridge identity check. The synthetic phase does not use the bridge and can be rerun from this repository.
+
 ```sh
 cd reproductions/soul-compress-013
 frozen=af04c55c84b123ffb35d7b384e6d25ffed4927a5
