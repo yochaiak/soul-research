@@ -181,6 +181,8 @@ SHA-256 of the uncompressed evaluation receipts: primary `3b4cf830255cede802ff56
 
 Use CPython 3.11.13 and the exact dependencies in the [protocol](PROTOCOL.md). Approve and publish each new lock before going on. Fresh receipts contain fresh timings, so their digests will differ. [Source registry](sources.json)
 
+The donor and adaptation phases accept only the original bridge build. A rebuild will normally [have a different digest](../soul-compress-013/EXTERNAL-REPORT.md#reproduce), and these commands will then stop at the bridge check.
+
 ```sh
 cd reproductions/soul-compress-017
 frozen=0005bafcbd165a190faf67a86055bfb92297dc85
