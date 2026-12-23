@@ -1,0 +1,14 @@
+{
+  "donors": {
+    "barbara-pgm": {"bytes":262182,"url":"https://www.hlevkin.com/hlevkin/TestImages/barbara.pgm","provenance":"https://www.hlevkin.com/hlevkin/TestImages/classic.htm"},
+    "fmri-observations": {"bytes":38329,"git_blob":"5379a9f917d328baff09ff7140e396c44448eaba","url":"https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/fmri.csv","provenance":"https://github.com/mwaskom/seaborn-data/tree/71e2436a092d714350de0fc409ca8a8714e7e78f"},
+    "gnu-ed-lzip": {"bytes":69718,"url":"https://ftp.gnu.org/gnu/ed/ed-1.21.tar.lz","provenance":"https://ftp.gnu.org/gnu/ed/"}
+  },
+  "evaluation": {
+    "tank2-pgm": {"donor":"barbara-pgm","pnm":true,"bytes":262182,"url":"https://www.hlevkin.com/hlevkin/TestImages/tank2.pgm","provenance":"https://www.hlevkin.com/hlevkin/TestImages/oldclassic.htm"},
+    "libjpeg-photo-bmp": {"donor":"barbara-pgm","pnm":false,"bytes":34614,"git_blob":"d74ea64a61ebe5a71cfb9b59c0e6eee063fc91bd","url":"https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/af9c1c268520a29adf98cad5138dafe612b3d318/testimages/vgl_5674_0098.bmp","provenance":"https://github.com/libjpeg-turbo/libjpeg-turbo/tree/3.1.3/testimages"},
+    "monkey-photo-16bit": {"donor":"barbara-pgm","pnm":false,"bytes":202955,"git_blob":"cfcd1b9ab83d7d5e5cf0b87fe48aab3921940ec5","url":"https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/af9c1c268520a29adf98cad5138dafe612b3d318/testimages/monkey16.ppm","provenance":"https://github.com/libjpeg-turbo/libjpeg-turbo/tree/3.1.3/testimages"},
+    "gapminder-json": {"donor":"fmri-observations","pnm":false,"bytes":75201,"git_blob":"8cb2f0fc23ce612e5f0c7bbe3dcac57f6764b7b3","url":"https://raw.githubusercontent.com/vega/vega-datasets/26a83be04c055de257b9807d189a8ee409a14935/data/gapminder.json","provenance":"https://vega.github.io/vega-datasets/"},
+    "gnu-patch-xz": {"donor":"gnu-ed-lzip","pnm":false,"bytes":783756,"url":"https://ftp.gnu.org/gnu/patch/patch-2.7.6.tar.xz","provenance":"https://ftp.gnu.org/gnu/patch/"}
+  }
+}
