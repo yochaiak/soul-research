@@ -1,6 +1,6 @@
 # COMPRESS-012 receipt-only acquisition diagnosis
 
-This is the first evidence for [Research #78](https://github.com/yochaiak/soul-research/issues/78). An exact replay of the two published COMPRESS-002 evaluation receipts agreed on every outcome below. It opened no held-out source data. The two state approaches remain proposed and unscored. [Threshold partition](STATE-HYPOTHESIS.md) · [Finite predictive-state quotient](STATE-ALTERNATIVE.md)
+This is the first evidence for [Research #78](https://github.com/yochaiak/soul-research/issues/78). An exact replay of the two published COMPRESS-002 evaluation receipts agreed on every outcome below. It opened no held-out source data. The [finite predictive-state quotient](STATE-ALTERNATIVE.md) was later scored in the [synthetic](SYNTHETIC-REPORT.md) and [development](DEVELOPMENT-REPORT.md) phases. The [threshold partition](STATE-HYPOTHESIS.md) remains proposed and unscored.
 
 | Published window | Attempts per arm | Inconsistent anchors | Complete-byte eligible | Acquired blocks selected |
 | --- | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ The Engine and direct convention produced equal proposal digests and equal selec
 
 ## Mechanism and limitation
 
-The authored search checks the affine and quadratic families at four fixed offsets per 64-row block. Each attempt asks for an exact fit to four consecutive values. Without exceptional or missing data, the conventional affine gate requires both consecutive second differences to vanish, and the quadratic gate requires them to agree. These are exact equalities of integers. When they fail, the codec rejects the fit before testing whether an approximate predictor's exact paid residual would be economical. The historical receiver applied the same gate to both acquisition paths. [Frozen anchor and selection code](../soul-compress-002/paid-residual/src/main.rs:192) · [Matched arithmetic](../soul-compress-002/paid-residual/src/model.rs:76)
+The authored search checks the affine and quadratic families at four fixed offsets per 64-row block. Each attempt asks for an exact fit to four consecutive values. Without exceptional or missing data, the conventional affine gate requires both consecutive second differences to vanish, and the quadratic gate requires them to agree. These are exact equalities of integers. When they fail, the codec rejects the fit before testing whether an approximate predictor's exact paid residual would be economical. The historical receiver applied the same gate to both acquisition paths. [Frozen anchor and selection code](../soul-compress-002/paid-residual/src/main.rs#L192) · [Matched arithmetic](../soul-compress-002/paid-residual/src/model.rs#L76)
 
 The four windows and the known schedule imply 1,024 attempts per family in each arm. The published outcome arrays report counts by window and a proposal digest, so they do not identify which family or anchor supplied the single eligible case or the cost of counterfactual approximate fits. The result supports a limitation of exact anchor admission for this source and grammar. It leaves open whether approximate emissions, causal state partitions, interaction laws or a different proposal mechanism can pay.
 

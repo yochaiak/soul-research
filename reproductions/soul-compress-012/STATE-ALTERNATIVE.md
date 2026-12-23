@@ -1,6 +1,6 @@
 # COMPRESS-012 finite predictive-state alternative
 
-Proposed and unscored. Freeze a synthetic protocol before fitting it, then freeze a separate external development test. Held-out and different-site samples remain closed. [Research #78](https://github.com/yochaiak/soul-research/issues/78)
+Proposed here before any scoring, and later scored in the [synthetic](SYNTHETIC-REPORT.md) and [development](DEVELOPMENT-REPORT.md) phases. Freeze a synthetic protocol before fitting it, then freeze a separate external development test. Held-out and different-site samples remain closed. [Research #78](https://github.com/yochaiak/soul-research/issues/78)
 
 ## What the published refusals identify
 
