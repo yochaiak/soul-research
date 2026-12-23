@@ -1,0 +1,118 @@
+{
+  "frozen_commit": "bd5f8e07582e56bcc7faf466dc4e2ff3066f84b1",
+  "locked_unix_ns": 1797949813316683000,
+  "members": {
+    "airplane-ppm": {
+      "layouts": {
+        "direct": [
+          1,
+          59,
+          3,
+          1536
+        ],
+        "engine": [
+          1,
+          59,
+          3,
+          1536
+        ],
+        "exact": [
+          1,
+          59,
+          3,
+          1536
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          1,
+          59,
+          3,
+          1536
+        ]
+      },
+      "prefix_sha256": "91454667bd63957093cfbdd388ca42f56b20da1faface8ce34f4978f63376061",
+      "source_sha256": "7006f2c3178381be81b06c3bce54d1f04314247978406f011fce838d1522a84e"
+    },
+    "gnu-which-gzip": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "be0a832c40245c70b83c8e88e1e50c0a33e4a2cd8d42f1f01ea1ccd05ed72e88",
+      "source_sha256": "a2c558226fc4d9e4ce331bd2fd3c3f17f955115d2c00e447618a4ef9978a2a73"
+    },
+    "nyc-taxis-csv": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "identity": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "ada6c96e4873625e558641b5174845f17aab08bd282f9b954e303f3ff1e1ecdc",
+      "source_sha256": "08d6d71784dbaa2651fee37fc03389754194c05d72d2d19cbc2c799dea6ac09d"
+    }
+  },
+  "phase": "donor",
+  "primary_receipt_sha256": "eb0ae42f71c7919f902a21b4e30fa4e4687dcbe16eba004ef5a250c69d8ce38d",
+  "protocol_sha256": "8bf0f164fdd06cc547f7cc39dc632fb70bb61e6ed5c2297135f8e34db981c584",
+  "registry_sha256": "5a7579c1f6645b3e1d8c8d575a5f2814e5a1d07a2ff35487522ac357196cf76e"
+}
