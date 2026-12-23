@@ -57,6 +57,8 @@ The exact [selection lock](receipts/selection-lock.json) is SHA-256 `a7a6d03477a
 
 Use CPython 3.11.13, the pinned codec versions and the exact bridge from the [original protocol](PROTOCOL.md). The archived lock includes timing-dependent receipt hashes. For a fresh reproduction, derive and independently review the new lock before opening any evaluation files and use that lock in the evaluation command. Transport behavior may differ from the first frozen run.
 
+The development phase and its audit accept only the original bridge build. A rebuild will normally [have a different digest](../soul-compress-013/EXTERNAL-REPORT.md#reproduce) and stop at the bridge identity check. The evaluation and raster-retry commands do not use the bridge, and the raster retry starts from the archived lock.
+
 ```sh
 cd reproductions/soul-compress-014
 frozen=33b87d281b4df202976bb66155a99c2f7d006b03
