@@ -61,6 +61,8 @@ The [selection lock](receipts/selection-lock.json) is SHA-256 `7276adda75801581b
 
 Use the [frozen protocol](PROTOCOL.md), CPython 3.11.13, exact recorded codec versions and the pinned COMPRESS-013 release bridge. The bytes of all published timing-bearing receipts are retained, and new runs receive a new lock digest despite identical decisions.
 
+The discovery phase accepts only the original bridge build. A rebuild will normally [have a different digest](../soul-compress-013/EXTERNAL-REPORT.md#reproduce), and these commands will then stop at the bridge check.
+
 ```sh
 cd reproductions/soul-compress-015
 frozen=0d06f21c4640da4d6f7a40e351fc06d7bb38789d
