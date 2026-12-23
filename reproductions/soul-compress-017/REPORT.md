@@ -3,7 +3,7 @@
 **The portable rule reduced the cross-file loss but did not remove it.** A rule chosen on a donor file and applied unchanged made five unseen whole files **10,551 bytes (0.87%) smaller** than no transform. The fixed grid from the same donors made the same files 2,527 to 5,358 bytes larger.
 
 - **The saving comes from one file.** Tank2 saved 12,652 bytes, and it has the same format and dimensions as its donor. On the BMP, the same rule cost 2,101 bytes (12.3%). The other three files did not change.
-- **The gate never helped.** No donor chose it. Forced on, it cost 1,257 bytes more than the same lag without a gate.
+- **The gate never helped on any recipient.** No donor chose it. Forced on, it cost 1,257 bytes more than the same lag without a gate.
 - **The released Engine contributed 0 bytes.**
 - **An ordinary codec was smaller on every file**, by 34,745 bytes in total.
 
@@ -48,8 +48,8 @@ Every archive pays 20 outer bytes: seven for the rule and 13 for the format, cod
 | GNU ed lzip release | xz release | No transform | No transform | No transform |
 
 - **Same format as the donor:** on Tank2 the portable rule saved more than the fixed grid, and 1,283 to 3,076 bytes more than the grid adapted to Tank2's own prefix.
-- **Different format:** on the BMP every donor rule made the file larger. The portable rule lost 2,101 bytes, against 13,905 to 14,962 for the fixed grid. Adaptation chose no transform there and lost nothing.
-- **No visible effect:** Zstandard 3 stored the 16-bit PPM and the xz release uncompressed under every rule, so neither file could show a gain or a loss.
+- **Different format:** on the BMP every donor rule made the file larger. The portable rule lost 2,101 bytes, against 13,905 to 14,962 for the fixed grid. Adaptation chose no transform there and lost nothing. No plain lag from 1 to 32 makes this file smaller, so the kind of image matters too.
+- **No change:** Zstandard 3 stored the 16-bit PPM and the xz release uncompressed under every rule tested. The PPM could have shown a gain. In a check made after the study, a plain lag of 6 bytes, one pixel of that file, gave 191,836 bytes, 11,158 fewer than no transform. No plain lag from 1 to 32 made the xz release smaller.
 - **Refusal by the donor:** the CSV and lzip donors chose no transform, so the chosen rules left their recipients unchanged.
 
 Recipient adaptation finished close to the portable rule in total: 818 bytes smaller with the Engine/direct choice, 975 larger with the order-zero/exact choice.
@@ -114,6 +114,8 @@ Brotli 11 alone was 33,989 bytes smaller than the portable rule in total. Even o
 
 ## Time, memory and machine load
 
+The times and loads come from a local log that is not in this repository.
+
 | Step | Wall time | CPU time | Peak memory of the program | One-minute load, before → after |
 | --- | ---: | ---: | ---: | ---: |
 | Donor choices | 14.5 s | 9.9 s | 36.6 MiB | 20.9 → 22.1 |
@@ -153,7 +155,7 @@ No download, execution, accounting or restoration step failed. All 136 planned a
 The scientific failures are:
 
 1. The portable rule still lost bytes on a recipient in a different format.
-2. The gate never saved a byte.
+2. The gate never saved a byte on any recipient.
 3. Fixed-grid transfer lost in total again.
 4. No Engine fit was usable, and the Engine added nothing.
 5. No tested rule beat the strongest ordinary codec on any file.
@@ -162,7 +164,7 @@ The scientific failures are:
 
 - **Small sample:** one donor photo decides all three image recipients, and the chosen rules changed the size of only two files. This does not show that the rule works across formats.
 - **Similar pair:** Tank2 and Barbara come from the same website. Both are 512 × 512 8-bit PGMs with the same 38-byte header.
-- **Correction to the source description:** the frozen protocol and registry call the BMP a photograph. It is a 120 × 96 crop of dithered computer graphics. This was noticed after scoring. The frozen files are unchanged, and no byte, choice or gate depends on the label.
+- **Correction to the source description:** the frozen protocol and registry call the BMP a photograph. It is a 120 × 96 crop of dithered computer graphics. This was noticed after scoring. The frozen files are unchanged, and no byte, choice or gate depends on the label. The label is part of why the file was given to the photo donor.
 - **Source identity:** four sources were pinned by size only. The two GNU releases match the SHA-256 that Homebrew published for those versions. The two PGM files have no such check. The digests of all eight captured files are in the lock comments.
 - **Unequal families:** the exact choosers searched 17 portable candidates but 49 to 61 grid layouts.
 - **Independence:** the reviewer was a separate AI agent on the same machine. This is not an outside replication.
@@ -182,6 +184,8 @@ SHA-256 of the uncompressed evaluation receipts: primary `3b4cf830255cede802ff56
 Use CPython 3.11.13 and the exact dependencies in the [protocol](PROTOCOL.md). Approve and publish each new lock before going on. Fresh receipts contain fresh timings, so their digests will differ. [Source registry](sources.json)
 
 The donor and adaptation phases accept only the original bridge build. A rebuild will normally [have a different digest](../soul-compress-013/EXTERNAL-REPORT.md#reproduce), and these commands will then stop at the bridge check.
+
+No source file is in this repository. GNU ed and GNU patch are under the GPL, and the Gapminder file is CC BY 4.0. The Monkey image is the libjpeg-turbo maintainer's own, under that project's licenses, which make no separate statement about the BMP. No license was found for the fMRI CSV, Barbara or Tank2.
 
 ```sh
 cd reproductions/soul-compress-017
