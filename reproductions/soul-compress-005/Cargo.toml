@@ -1,0 +1,12 @@
+[package]
+name = "dfa4-directory-bench"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+
+[dependencies]
+crc32fast = "=1.5.6"
+zstd = { version = "=0.13.3", default-features = false }
+# This version bundles the frozen Zstandard 1.5.7 release.
+zstd-sys = { version = "=2.0.16", default-features = false }

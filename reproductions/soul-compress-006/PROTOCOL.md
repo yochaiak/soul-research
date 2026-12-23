@@ -1,0 +1,44 @@
+# COMPRESS-006 DFA4 metadata and law-discovery study
+
+[Research #68](https://github.com/yochaiak/soul-research/issues/68) tests Yochai Akoka's hypothesis that a compressed representation can support a further exact, economical discovery step. This first development study uses only the ordered frame-length structures in the checked [COMPRESS-004 receipt](../soul-compress-004/receipts/development-macos-arm64.json). It tests the proposed 44-, 18- and 7-byte index reductions and whether exact Engine discovery adds storage value on those structures.
+
+## Freeze and inputs
+
+Publish the protocol SHA-256 and reviewed evaluator revision before reading the receipt's ordered frame lengths or running the score. The evaluator checks the committed protocol and source before accessing those arrays. Use the frozen development input SHA-256 `5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7` and the COMPRESS-004 receipt at `d3618229cd003279143df3fef3ebacba93593249`. Require 64, 16, 4 and one frame at sizes 64, 256, 1,024 and 4,096, with strictly positive lengths summing to the recorded payload bytes. Open no Voltage rows, held-out data, raw archive, or other input for this phase. Keep source tuples out of generated receipts except counts, candidate records and digests needed for replay.
+
+DFA4's first frame offset is implied zero. Its stored offsets are the prefix sums of the first N−1 positive frame lengths. The final length is available from payload end and the last offset. The native directory has `4(N−1)` offset bytes. Test all four partitions, including the empty offset list. Also test all N frame lengths and the N−1 absolute offset values as separate input streams for law discovery. Those tests keep their own denominators.
+
+## Complete index descriptions
+
+The index trial replaces only the offset array. The parent both supplies the exact count through its fixed sample count and frame size and retains the original restart words, frame CRCs and payload. A version marker of the same four-byte width as DFA4 distinguishes the experimental parent layout. The mode tag always counts in a replacement array. The unchanged legacy u32 table is a baseline in the original wire and has no tag. A parent with one frame omits the table altogether for every method.
+
+Compare these exact table encodings under the same context and input.
+
+| Mode | Description |
+| --- | --- |
+| Legacy | Absolute u32 LE offsets in original DFA4 |
+| 0x00 | Absolute u32 LE offsets |
+| 0x01 | Positive u16 LE frame-length deltas |
+| 0x02 | Positive canonical ULEB128 frame-length deltas |
+| 0x03 | Positive u16 LE minimum, u8 width and packed unsigned deltas minus that minimum |
+| 0x04 | Mode 0x03 with absolute u32 LE checkpoints at delta counts 8, 16, … strictly below N−1, after the packed payload |
+| 0x05 | One Zstandard 1.5.7 level-3 one-shot frame over legacy u32 offsets, with same content-size/no-checksum/no-dictionary settings |
+| 0x06 | Absolute u16 LE offsets when all offsets fit |
+
+Mode 0x03 is the independent reconstruction of the preliminary hypothesis. The minimum and width follow the tag in that order. Width is exactly the bit length of the delta range. Append each field from its least significant bit, with the least significant free bit of the next output byte first; unused final high bits must be zero. Width zero has no bit payload. The wire costs one tag byte, two minimum bytes, one width byte and `ceil((N−1) × width / 8)` payload bytes. Reject noncanonical, truncated, out-of-range or leftover data. Cumulative sums reconstruct original absolute offsets exactly. Report the proposed totals as reproduced only if standalone replacement bytes equal all supplied counts. The external implementation is unavailable, so matching totals establish an equivalent description on this receipt.
+
+Read and verify every frame's start and end under legacy, minimum-packed and checkpointed schemes. The packed directory can provide absolute offsets by a bounded prefix sum without decoding any earlier frame payload. The checkpointed variant restores the same offsets from the nearest paid checkpoint; report the observed maximum decoded packed values for a frame's two endpoints. A reconstructed, validated u32 directory costs `4(N−1)` retained logical bytes and restores constant-time lookup. Distinguish those setup costs from workspace, decoder latency, and any product claim. Charge the untouched archive bytes in the complete replacement projection. That projection is byte accounting over unchanged frame digests, with no production wire replacement in this experiment.
+
+## Matched exact model probe
+
+The pinned released Rust `soul-runtime` at `6f0b14dcd1c9d95f8560e614985d11563474fa37` supplies `affine::Moments` and `polynomial::Learner`. For each of the four sizes, propose laws over all N lengths and, separately, over the N−1 absolute offsets. For each stream pass the first three points for affine and the first four for quadratic. The Engine requires the third or fourth support point respectively. The matched conventional arm determines coefficients from the first two or three points respectively and checks the same support point. Check all other observed points exactly in both arms. Also test fixed, consecutive groups of four samples with indices local to each group, and a literal tail if needed. A matched conventional probe uses the same witnesses, exact integer finite differences, same codec, same checked range and same candidate and tie rules. Maximum stream length is 64 and maximum attempts per stream and arm are 34. There is no training, held input, implicit model prior, search over alternative group boundaries or data-dependent shared state.
+
+Serialize exact model coefficients as signed i64 ZigZag canonical ULEB128. The complete description includes a one-byte type tag: `0x10` for absolute u32 literals, `0x11` for absolute u16 literals, `0x12` for absolute unsigned ULEB128 words, `0x13` for minimum-packed absolute u32 words with a four-byte minimum and one width byte, `0x14` for the same one-shot Zstandard codec, `0x20` for affine using `y0,d1`, `0x21` for quadratic using `y0,d1,d2`, and `0x22` for fixed four-sample groups. For the fixed groups each group has its own tag and chooses u32 literals, affine or quadratic; retain the literal fallback including for a short final group. A law reconstructs `y0 + i*d1 + i*(i-1)*d2/2`, with `d2=0` for affine. Unknown types, noncanonical parameters, out-of-range words and extra bytes are failures. Select by complete bytes then ascending mode/tag, and report every qualified proposal, refused attempt, tested fallback, and actual winner. Zero-item streams have no law eligible. For offsets, the strongest comparator also includes the verified smallest complete original or replacement index array from the index trial, without adding a redundant nesting tag. For lengths, compare the five absolute-word modes and the positive length delta codecs applied to the full list of N prefix sums with their exact inverse. Unlike the offset-table experiment this description pays for all N words and assumes no enclosing payload extent. Two separate positive controls each contain 16 synthetic words at indices 0 through 15, `71+13i` and `3+17i+5i(i−1)/2`. Retain both exact control proposal sets so later experiments can distinguish an actual archive law from manufactured structure.
+
+Confirm word-for-word restoration of every scored description and every winning model. Report exact Engine and matched proposal agreement, strongest conventional complete bytes, whether a law beats that comparator and whether any improvement is attributable to Engine. The engineered grouping, serializer and selector remain common to both. Timing covers native probe invocation with serialization and replay separately. Compare only verified scopes; a parity tie or lack of qualifying laws is a result.
+
+## Limits and failure policy
+
+Use only the single immutable published development receipt. Test synthetics before approval. Preserve every failed scored cell and abstain on any dependent claim. For successful modes, make one unscored warm-up, then five encode/full-offset-rebuild repetitions and record medians and ranges; timing is local to the recorded receiver. Record whole-process RSS high-water mark and its boundary. Cap the table/evaluator input at 64 words per stream, use a single worker, cap each native Engine invocation at 30 seconds and keep at most 64 MiB combined conservative harness and child RSS. A separate independently implemented oracle verifies complete byte totals and restored offsets.
+
+This is an initial metadata and exact law-discovery study. Recursive binary layering and expanded intermediates use a separately frozen next experiment. The present result qualifies no held-out improvement, produced archive version, or M1 product milestone.
