@@ -1,0 +1,554 @@
+{
+  "frozen_commit": "57843bec36cec4cab128eedbe9362539e562227e",
+  "held_out_scored": false,
+  "python": "3.11.13",
+  "sizes": {
+    "64": {
+      "archive_sha256": "456669e56f04a2ee30978dcdd23cc9ce80008dfde91df0c4b93daf59f55b1eff",
+      "archive_bytes": 12568,
+      "serialized_checkpoint_bytes": 0,
+      "packed_wire": {
+        "offset": {
+          "tag_bytes": 1,
+          "minimum_bytes": 2,
+          "width_bytes": 1,
+          "bits_per_word": 5,
+          "packed_bytes": 40,
+          "padding_bits": 5
+        },
+        "restart": {
+          "tag_bytes": 1,
+          "minimum_bytes": 4,
+          "width_bytes": 1,
+          "bits_per_word": 15,
+          "packed_bytes": 119,
+          "padding_bits": 7
+        }
+      },
+      "arms": {
+        "expanded": {
+          "retained": {
+            "semantic_bytes": 1040,
+            "attributed_python_bytes": 8444,
+            "accounting": {
+              "fixed_metadata_bytes": 16,
+              "offset_bytes": 256,
+              "length_bytes": 256,
+              "restart_bytes": 256,
+              "checksum_bytes": 256,
+              "checkpoint_bytes": 0
+            },
+            "unique_python_objects": 216
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 12956,
+          "cold_directory_bytes": 438,
+          "payload_read_bytes": 12518,
+          "decoded_rows": 4224,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 66,
+            "length_words": 66,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 66,
+            "restart_fields": 0,
+            "checksum_words": 66,
+            "payload_extent_fields": 0
+          },
+          "max_work_per_request": {
+            "offset_words": 2,
+            "length_words": 2,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 2,
+            "restart_fields": 0,
+            "checksum_words": 2,
+            "payload_extent_fields": 0
+          },
+          "max_work_per_frame": {
+            "offset_words": 1,
+            "length_words": 1,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 1,
+            "restart_fields": 0,
+            "checksum_words": 1,
+            "payload_extent_fields": 0
+          },
+          "full_lookup": {
+            "offset_words": 64,
+            "length_words": 64,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 64,
+            "restart_fields": 0,
+            "checksum_words": 64,
+            "payload_extent_fields": 0
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 14750,
+          "median_validation_ns": 55250,
+          "median_build_ns": 2708,
+          "median_setup_ns": 71666,
+          "median_workload_ns": 1010501,
+          "median_harness_ns": 1236542
+        },
+        "typed": {
+          "retained": {
+            "semantic_bytes": 780,
+            "attributed_python_bytes": 1103,
+            "accounting": {
+              "fixed_metadata_bytes": 20,
+              "offset_bytes": 252,
+              "length_bytes": 0,
+              "restart_bytes": 252,
+              "checksum_bytes": 256,
+              "checkpoint_bytes": 0
+            },
+            "unique_python_objects": 9
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 12956,
+          "cold_directory_bytes": 438,
+          "payload_read_bytes": 12518,
+          "decoded_rows": 4224,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 130,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 65,
+            "restart_fields": 0,
+            "checksum_words": 66,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_request": {
+            "offset_words": 4,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 2,
+            "restart_fields": 0,
+            "checksum_words": 2,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_frame": {
+            "offset_words": 2,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 1,
+            "restart_fields": 0,
+            "checksum_words": 1,
+            "payload_extent_fields": 1
+          },
+          "full_lookup": {
+            "offset_words": 126,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 63,
+            "restart_fields": 0,
+            "checksum_words": 64,
+            "payload_extent_fields": 1
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 15958,
+          "median_validation_ns": 55708,
+          "median_build_ns": 4709,
+          "median_setup_ns": 74625,
+          "median_workload_ns": 1041546,
+          "median_harness_ns": 1248125
+        },
+        "packed": {
+          "retained": {
+            "semantic_bytes": 473,
+            "attributed_python_bytes": 837,
+            "accounting": {
+              "fixed_metadata_bytes": 20,
+              "offset_bytes": 44,
+              "length_bytes": 0,
+              "restart_bytes": 125,
+              "checksum_bytes": 256,
+              "checkpoint_bytes": 28
+            },
+            "unique_python_objects": 10
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 12956,
+          "cold_directory_bytes": 438,
+          "payload_read_bytes": 12518,
+          "decoded_rows": 4224,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 58,
+            "prefix_gap_fields": 231,
+            "end_gap_fields": 65,
+            "restart_words": 0,
+            "restart_fields": 65,
+            "checksum_words": 66,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_request": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 2,
+            "prefix_gap_fields": 7,
+            "end_gap_fields": 2,
+            "restart_words": 0,
+            "restart_fields": 2,
+            "checksum_words": 2,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_frame": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 1,
+            "prefix_gap_fields": 7,
+            "end_gap_fields": 1,
+            "restart_words": 0,
+            "restart_fields": 1,
+            "checksum_words": 1,
+            "payload_extent_fields": 1
+          },
+          "full_lookup": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 56,
+            "prefix_gap_fields": 224,
+            "end_gap_fields": 63,
+            "restart_words": 0,
+            "restart_fields": 63,
+            "checksum_words": 64,
+            "payload_extent_fields": 1
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 15166,
+          "median_validation_ns": 55000,
+          "median_build_ns": 37375,
+          "median_setup_ns": 107833,
+          "median_workload_ns": 1158161,
+          "median_harness_ns": 1361166
+        }
+      },
+      "logical_crossovers": {
+        "packed_vs_expanded": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        },
+        "typed_vs_expanded": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        },
+        "packed_vs_typed": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        }
+      },
+      "timing_crossovers_verified": 3
+    },
+    "256": {
+      "archive_sha256": "b84dc6dffd6d5d0ff6a9edf88a10d8a509f360497a22f4005fbe1c12211a0ac0",
+      "archive_bytes": 10006,
+      "serialized_checkpoint_bytes": 0,
+      "packed_wire": {
+        "offset": {
+          "tag_bytes": 1,
+          "minimum_bytes": 2,
+          "width_bytes": 1,
+          "bits_per_word": 7,
+          "packed_bytes": 14,
+          "padding_bits": 7
+        },
+        "restart": {
+          "tag_bytes": 1,
+          "minimum_bytes": 4,
+          "width_bytes": 1,
+          "bits_per_word": 15,
+          "packed_bytes": 29,
+          "padding_bits": 7
+        }
+      },
+      "arms": {
+        "expanded": {
+          "retained": {
+            "semantic_bytes": 272,
+            "attributed_python_bytes": 2696,
+            "accounting": {
+              "fixed_metadata_bytes": 16,
+              "offset_bytes": 64,
+              "length_bytes": 64,
+              "restart_bytes": 64,
+              "checksum_bytes": 64,
+              "checkpoint_bytes": 0
+            },
+            "unique_python_objects": 72
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 40883,
+          "cold_directory_bytes": 130,
+          "payload_read_bytes": 40753,
+          "decoded_rows": 16896,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 66,
+            "length_words": 66,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 66,
+            "restart_fields": 0,
+            "checksum_words": 66,
+            "payload_extent_fields": 0
+          },
+          "max_work_per_request": {
+            "offset_words": 2,
+            "length_words": 2,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 2,
+            "restart_fields": 0,
+            "checksum_words": 2,
+            "payload_extent_fields": 0
+          },
+          "max_work_per_frame": {
+            "offset_words": 1,
+            "length_words": 1,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 1,
+            "restart_fields": 0,
+            "checksum_words": 1,
+            "payload_extent_fields": 0
+          },
+          "full_lookup": {
+            "offset_words": 16,
+            "length_words": 16,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 16,
+            "restart_fields": 0,
+            "checksum_words": 16,
+            "payload_extent_fields": 0
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 24875,
+          "median_validation_ns": 36666,
+          "median_build_ns": 2792,
+          "median_setup_ns": 67000,
+          "median_workload_ns": 2401502,
+          "median_harness_ns": 2641250
+        },
+        "typed": {
+          "retained": {
+            "semantic_bytes": 204,
+            "attributed_python_bytes": 527,
+            "accounting": {
+              "fixed_metadata_bytes": 20,
+              "offset_bytes": 60,
+              "length_bytes": 0,
+              "restart_bytes": 60,
+              "checksum_bytes": 64,
+              "checkpoint_bytes": 0
+            },
+            "unique_python_objects": 9
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 40883,
+          "cold_directory_bytes": 130,
+          "payload_read_bytes": 40753,
+          "decoded_rows": 16896,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 124,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 62,
+            "restart_fields": 0,
+            "checksum_words": 66,
+            "payload_extent_fields": 4
+          },
+          "max_work_per_request": {
+            "offset_words": 4,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 2,
+            "restart_fields": 0,
+            "checksum_words": 2,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_frame": {
+            "offset_words": 2,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 1,
+            "restart_fields": 0,
+            "checksum_words": 1,
+            "payload_extent_fields": 1
+          },
+          "full_lookup": {
+            "offset_words": 30,
+            "length_words": 0,
+            "checkpoint_words": 0,
+            "prefix_gap_fields": 0,
+            "end_gap_fields": 0,
+            "restart_words": 15,
+            "restart_fields": 0,
+            "checksum_words": 16,
+            "payload_extent_fields": 1
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 26000,
+          "median_validation_ns": 37125,
+          "median_build_ns": 5167,
+          "median_setup_ns": 68375,
+          "median_workload_ns": 2454248,
+          "median_harness_ns": 2702584
+        },
+        "packed": {
+          "retained": {
+            "semantic_bytes": 141,
+            "attributed_python_bytes": 505,
+            "accounting": {
+              "fixed_metadata_bytes": 20,
+              "offset_bytes": 18,
+              "length_bytes": 0,
+              "restart_bytes": 35,
+              "checksum_bytes": 64,
+              "checkpoint_bytes": 4
+            },
+            "unique_python_objects": 10
+          },
+          "verified_chunk_count": 65,
+          "request_output_sha256": "ec6fa5079cade5dba74b78ae06477c5364db17558c49bb01ecbffdc7f7bdc130",
+          "logical_read_bytes": 40883,
+          "cold_directory_bytes": 130,
+          "payload_read_bytes": 40753,
+          "decoded_rows": 16896,
+          "touched_frames": 66,
+          "workload_lookup": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 32,
+            "prefix_gap_fields": 231,
+            "end_gap_fields": 62,
+            "restart_words": 0,
+            "restart_fields": 62,
+            "checksum_words": 66,
+            "payload_extent_fields": 4
+          },
+          "max_work_per_request": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 1,
+            "prefix_gap_fields": 7,
+            "end_gap_fields": 2,
+            "restart_words": 0,
+            "restart_fields": 2,
+            "checksum_words": 2,
+            "payload_extent_fields": 1
+          },
+          "max_work_per_frame": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 1,
+            "prefix_gap_fields": 7,
+            "end_gap_fields": 1,
+            "restart_words": 0,
+            "restart_fields": 1,
+            "checksum_words": 1,
+            "payload_extent_fields": 1
+          },
+          "full_lookup": {
+            "offset_words": 0,
+            "length_words": 0,
+            "checkpoint_words": 8,
+            "prefix_gap_fields": 56,
+            "end_gap_fields": 15,
+            "restart_words": 0,
+            "restart_fields": 15,
+            "checksum_words": 16,
+            "payload_extent_fields": 1
+          },
+          "full_restore_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+          "median_open_ns": 25917,
+          "median_validation_ns": 37333,
+          "median_build_ns": 16125,
+          "median_setup_ns": 80584,
+          "median_workload_ns": 2557918,
+          "median_harness_ns": 2805416
+        }
+      },
+      "logical_crossovers": {
+        "packed_vs_expanded": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        },
+        "typed_vs_expanded": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        },
+        "packed_vs_typed": {
+          "first_strict": null,
+          "strict_for_suffix": null,
+          "left_minus_right": 0
+        }
+      },
+      "timing_crossovers_verified": 3
+    }
+  },
+  "failures": [],
+  "protocol_sha256": "97f80ed3759b06675cbd897e152bfb86b0ecf6312c8c25e3f1af96bde71615e1",
+  "synthetic_checks": {
+    "64": [
+      "empty, singleton and partial final exact",
+      "eight-frame checkpoint relative lookup",
+      "malformed offset and restart modes, missing payload and invalid ranges rejected",
+      "unrelated payload damage skipped, touched damage and full archive corruption rejected",
+      "zero-width logical packed fields and correct implicit minimums"
+    ],
+    "256": [
+      "empty, singleton and partial final exact",
+      "eight-frame checkpoint relative lookup",
+      "malformed offset and restart modes, missing payload and invalid ranges rejected",
+      "unrelated payload damage skipped, touched damage and full archive corruption rejected",
+      "zero-width logical packed fields and correct implicit minimums"
+    ]
+  },
+  "primary_receipt_sha256": "923ad4022b27e949bee9162fb092a1cbc275619729de69c0b7e2e59e4d23fc2c",
+  "primary_failures": [],
+  "prior_independent_receipt_sha256": "0532fb5a878f50d8a72f8bbd26e12eac3e72c084aaa434709cbc4e702b05a868",
+  "input_sha256": "5b16d8d4295426d10de2f30895b71c1b3fb236dd0767baf99bac5f7928bd76f7",
+  "peak_rss_bytes": 33243136
+}
