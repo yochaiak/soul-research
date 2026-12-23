@@ -1,0 +1,111 @@
+{
+  "archives_sha256": {
+    "GROUND_TRUTH.zip": "28b134f3153a4c64bcda2192b7f4dd14f1d7cf2011dcaf196b6d5b06f64aeca3",
+    "OPTITRACK_MEASUREMENTS_CSV.zip": "6689b7634e94b4cf7c35c1f997384d93139b1819cd435c58381d2cdf9114b61c"
+  },
+  "arms": {
+    "hard_bound": {
+      "abstain": 24,
+      "match": 0,
+      "mismatch": 0,
+      "negative": 0,
+      "positive": 0
+    },
+    "interval": {
+      "abstain": 1,
+      "match": 23,
+      "mismatch": 0,
+      "negative": 13,
+      "positive": 10
+    },
+    "no_read": {
+      "abstain": 24,
+      "match": 0,
+      "mismatch": 0,
+      "negative": 0,
+      "positive": 0
+    },
+    "point_sign": {
+      "abstain": 0,
+      "match": 24,
+      "mismatch": 0,
+      "negative": 14,
+      "positive": 10
+    }
+  },
+  "dataset": "roboloc-g-v3",
+  "development_n": 24,
+  "empirical_margin_mm": "10253546042399/1250000000000",
+  "held_disagreement_mm": {
+    "count": 24,
+    "max": "28451118405491/5000000000000",
+    "mean": "6145764773131369/3200000000000000"
+  },
+  "held_missing_observer": 0,
+  "held_missing_reference": 0,
+  "held_observer_delta_s": {
+    "count": 24,
+    "max": "12217667/250000000",
+    "mean": "40467457/1500000000"
+  },
+  "held_optical_delta_s": {
+    "count": 24,
+    "max": "21407/5000000",
+    "mean": "16837/8000000"
+  },
+  "held_valid_observer": 24,
+  "logical_held_reads": {
+    "hard_bound": 0,
+    "interval": 24,
+    "no_read": 0,
+    "point_sign": 24
+  },
+  "negative_control_refusals": {
+    "missing_reference": 24,
+    "stale_time": 24,
+    "wrong_slot": 24,
+    "wrong_take": 24
+  },
+  "optical_reference": {
+    "negative": 14,
+    "positive": 10
+  },
+  "requested_held": 24,
+  "sensitivity_12p04_mm": {
+    "arms": {
+      "hard_bound": {
+        "abstain": 23,
+        "match": 0,
+        "mismatch": 0,
+        "negative": 0,
+        "positive": 0
+      },
+      "interval": {
+        "abstain": 0,
+        "match": 23,
+        "mismatch": 0,
+        "negative": 13,
+        "positive": 10
+      },
+      "no_read": {
+        "abstain": 23,
+        "match": 0,
+        "mismatch": 0,
+        "negative": 0,
+        "positive": 0
+      },
+      "point_sign": {
+        "abstain": 0,
+        "match": 23,
+        "mismatch": 0,
+        "negative": 13,
+        "positive": 10
+      }
+    },
+    "optical_reference": {
+      "negative": 13,
+      "positive": 10
+    }
+  },
+  "transcript_sha256": "c526a2ddfaf52879205b4a6d37b13569f975741bd5808175c96dbbc7744b8a35"
+}
