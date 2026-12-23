@@ -1,0 +1,164 @@
+{
+  "discover_receipt_sha256": "87fc12d23f7a8ecaada58d16d1c063f73843430e79764102c720946d1f811ba0",
+  "frozen_commit": "0d06f21c4640da4d6f7a40e351fc06d7bb38789d",
+  "locked_unix_ns": 1797949121589492000,
+  "members": {
+    "exoplanet-table": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exact_prefix": [
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "54a195f2b3627a004aaa22db1b26a67375c1cb33effe818f9d4c0c1391e8748a",
+      "source_sha256": "a6d10044887e17396974525a366f5fa2e4b34df70f491e64eb9943de0e3d3825"
+    },
+    "jq-manual-source": {
+      "layouts": {
+        "direct": [
+          0,
+          0,
+          0
+        ],
+        "engine": [
+          0,
+          0,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exact_prefix": [
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "468df7e7a3a4e40d3d0bd324056087a91e549f10859d83cebdd14d3537039909",
+      "source_sha256": "e0eb9a084b0a8ed4f07a11dbfb0d6c31006235815481cfcd8876d48ff42b5f75"
+    },
+    "lua-release-gzip": {
+      "layouts": {
+        "direct": [
+          1,
+          314,
+          0
+        ],
+        "engine": [
+          1,
+          314,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exact_prefix": [
+          0,
+          0,
+          0
+        ],
+        "order0": [
+          0,
+          0,
+          0
+        ]
+      },
+      "prefix_sha256": "ef75d3044285ff8fdaf787d07c1b0b5f0682f9779c05d1efc91068158ca91096",
+      "source_sha256": "4f18ddae154e793e46eeab727c59ef1c0c0c2b744e7b94219710d76f530629ae"
+    },
+    "pepper-photo": {
+      "layouts": {
+        "direct": [
+          3,
+          3,
+          0
+        ],
+        "engine": [
+          3,
+          3,
+          0
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exact_prefix": [
+          3,
+          3,
+          0
+        ],
+        "order0": [
+          3,
+          3,
+          0
+        ]
+      },
+      "prefix_sha256": "cb185f571107a9977b5a0cade00c607663bda903d2ab040440a63bb0f9fdaebe",
+      "source_sha256": "103867808375889df68c56a95bc290398261dfff322ab1e590224ed2fa147134"
+    },
+    "reference-photo": {
+      "layouts": {
+        "direct": [
+          4,
+          3,
+          681
+        ],
+        "engine": [
+          4,
+          3,
+          681
+        ],
+        "engine_off": [
+          0,
+          0,
+          0
+        ],
+        "exact_prefix": [
+          4,
+          3,
+          681
+        ],
+        "order0": [
+          4,
+          3,
+          681
+        ]
+      },
+      "prefix_sha256": "54f63b764938b7eb9aee3adb16fa016325c636fc72ee24c09e42676563fd78da",
+      "source_sha256": "4afe49cb62ba87be1a958d7fd29b822a2ba1a0e966d1136f616ee5353691a002"
+    }
+  },
+  "protocol_sha256": "3b516af53000675046b45cea19f5ad2d6b54f97e4b0179f123453dc2634ad49b",
+  "registry_sha256": "9377c93cab2067c85350903f692aeb033c82562e9b263a4cfdb795858bd781f9"
+}
