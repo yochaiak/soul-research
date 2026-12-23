@@ -1,0 +1,91 @@
+{
+  "acquired_selections": 0,
+  "acquisition_outcomes_per_arm": {
+    "eligible": 1,
+    "inconsistent-anchor": 2047
+  },
+  "attempts_per_arm": 2048,
+  "engine_bytes_above_delta_zstd": 19868,
+  "engine_bytes_above_sprintz_delta": 22887,
+  "fixed_acquisition_off_minus_engine_bytes": 0,
+  "input_kind": "published evaluation receipts only",
+  "matched_conventional_minus_engine_bytes": 0,
+  "published_receipt_sha256": {
+    "primary": "7c85c80f93274d2171081b24486d826c164f1d6c378e1f0ab0b5a877c0c262ad",
+    "replay": "56285f551449c171aa8518096bd92e61f60e0c570488223245c8724d4d1c41de"
+  },
+  "windows": {
+    "2009-01-15": {
+      "acquired_selections": 0,
+      "acquisition_outcomes_per_arm": {
+        "inconsistent-anchor": 512
+      },
+      "attempts_per_arm": 512,
+      "fixed_mode_selections": {
+        "1": 62,
+        "2": 2
+      },
+      "normalized_bytes": {
+        "conventional": 12241,
+        "delta2": 12241,
+        "delta_zstd": 7298,
+        "engine": 12241,
+        "sprintz_delta": 6484
+      }
+    },
+    "2009-04-15": {
+      "acquired_selections": 0,
+      "acquisition_outcomes_per_arm": {
+        "inconsistent-anchor": 512
+      },
+      "attempts_per_arm": 512,
+      "fixed_mode_selections": {
+        "1": 58,
+        "2": 6
+      },
+      "normalized_bytes": {
+        "conventional": 11942,
+        "delta2": 11942,
+        "delta_zstd": 6906,
+        "engine": 11942,
+        "sprintz_delta": 6207
+      }
+    },
+    "2009-07-15": {
+      "acquired_selections": 0,
+      "acquisition_outcomes_per_arm": {
+        "eligible": 1,
+        "inconsistent-anchor": 511
+      },
+      "attempts_per_arm": 512,
+      "fixed_mode_selections": {
+        "1": 64
+      },
+      "normalized_bytes": {
+        "conventional": 11833,
+        "delta2": 11833,
+        "delta_zstd": 6905,
+        "engine": 11833,
+        "sprintz_delta": 6190
+      }
+    },
+    "2009-10-15": {
+      "acquired_selections": 0,
+      "acquisition_outcomes_per_arm": {
+        "inconsistent-anchor": 512
+      },
+      "attempts_per_arm": 512,
+      "fixed_mode_selections": {
+        "1": 63,
+        "2": 1
+      },
+      "normalized_bytes": {
+        "conventional": 12137,
+        "delta2": 12137,
+        "delta_zstd": 7176,
+        "engine": 12137,
+        "sprintz_delta": 6385
+      }
+    }
+  }
+}
