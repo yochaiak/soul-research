@@ -1,0 +1,10 @@
+{
+  "custody": "Independent custodian fetched the opaque archive and supplied its size and digest before opening members.",
+  "dataset": "Helwig, Pignanelli and Schütze, Condition monitoring of hydraulic systems",
+  "doi": "10.24432/C5CW21",
+  "license": "CC BY 4.0",
+  "publication": "UCI Machine Learning Repository, dataset 447",
+  "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "size_bytes": 76601704,
+  "url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip"
+}
