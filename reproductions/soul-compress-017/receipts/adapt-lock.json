@@ -1,0 +1,202 @@
+{
+  "donor_audit_sha256": "b2d3ce77c44979085302d73cd4e216f5a96af4bdd99067b6e2c575e9d6e96195",
+  "donor_lock_sha256": "4556dce47b886defe255fa28283330d0a206db21bdad2f07933591276ff75ae5",
+  "frozen_commit": "0005bafcbd165a190faf67a86055bfb92297dc85",
+  "locked_unix_ns": 1798030519535569000,
+  "members": {
+    "gapminder-json": {
+      "layouts": {
+        "grid": {
+          "direct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "engine": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "identity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "order0": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "prefix_sha256": "80278687024c9c85102fdf02aebd5883f4c880e3f307a2df80b81b85083fd842",
+      "source_sha256": "70630efd862153116c1518a098a5a3bc4ca8c9f037306f86fba282a2720909b9"
+    },
+    "gnu-patch-xz": {
+      "layouts": {
+        "grid": {
+          "direct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "engine": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "identity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "order0": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "prefix_sha256": "2a12db0af0f9a65d95841c720c748bf12268e6dbf2d9d1e1c1e497f9c567cc08",
+      "source_sha256": "ac610bda97abe0d9f6b7c963255a11dcb196c25e337c61f94e4778d632f1d8fd"
+    },
+    "libjpeg-photo-bmp": {
+      "layouts": {
+        "grid": {
+          "direct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "engine": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "identity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "order0": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "prefix_sha256": "01061ca6931fbb97302384d720171cf8e490acadf29052ae147f127f06fe09d2",
+      "source_sha256": "08fc7d970d1a2a38186cda8f42d3c18a8679f271918ef1ca0fe651f84a6ee352"
+    },
+    "monkey-photo-16bit": {
+      "layouts": {
+        "grid": {
+          "direct": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "engine": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "identity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "order0": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "prefix_sha256": "2bc4bdc1bdecefa0f2cf23c782169e59659c11766a8c6c9813ef450382e3811b",
+      "source_sha256": "030176fd82427469b57a80caf8cce9b62e4214291f44424f2022a081b5b04163"
+    },
+    "tank2-pgm": {
+      "layouts": {
+        "grid": {
+          "direct": [
+            2,
+            38,
+            1,
+            512
+          ],
+          "engine": [
+            2,
+            38,
+            1,
+            512
+          ],
+          "exact": [
+            3,
+            38,
+            1,
+            512
+          ],
+          "identity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "order0": [
+            3,
+            38,
+            1,
+            512
+          ]
+        }
+      },
+      "prefix_sha256": "b6c84492bf5cda5759509ec446461ed3cb8729e64a6ff25c5e265946d8c573ff",
+      "source_sha256": "c97377170d12b52438beb9b56beef6a92e434c03826719b8548429f3325d9c5a"
+    }
+  },
+  "phase": "adapt",
+  "primary_receipt_sha256": "e5025a1412b5e71aeaca01bc252433b5e0dd45f0ab48c59d8b17351bcf21bfc0",
+  "protocol_sha256": "9fca554e37ff545d8117158b016c0bd4b4f00ce9dc155396a57279240b25b32c",
+  "registry_sha256": "eab4cd1dfec58520e5837775815410973d53d6d30fe1df4d1007f7d3cc1fcf24"
+}
