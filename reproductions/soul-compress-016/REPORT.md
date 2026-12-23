@@ -46,7 +46,7 @@ There were 168 independently reproduced donor prefix prices and 299 adaptation p
 | --- | ---: | ---: |
 | Zero-fit Engine | 72.39 ms | 77.66 ms |
 | Adaptation Engine | 60.18 ms | 63.99 ms |
-| Adaptation direct | 59.11 ms | 62.75 ms |
+| Adaptation direct | 59.10 ms | 62.75 ms |
 | Adaptation order-zero | 58.98 ms | 63.06 ms |
 | Adaptation exact-prefix | 59.25 ms | 62.66 ms |
 | Engine-off identity | 41.19 ms | 33.83 ms |
@@ -66,6 +66,8 @@ The independent verifier checked arrival after the donor lock, distinct original
 | Whole-file evaluation | [Gzipped JSON](receipts/evaluate-primary.json.gz) | [Gzipped JSON](receipts/evaluate-independent.json.gz) | Both locks |
 
 Use CPython 3.11.13, the precise dependencies in the [protocol](PROTOCOL.md), and independently approve each new lock before proceeding. Fresh receipts contain fresh timing and custody hashes. [Source registry](sources.json)
+
+The donor phase accepts only the original bridge build. A rebuild will normally [have a different digest](../soul-compress-013/EXTERNAL-REPORT.md#reproduce), and these commands will then stop at the bridge check.
 
 ```sh
 cd reproductions/soul-compress-016
