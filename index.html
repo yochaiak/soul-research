@@ -4,13 +4,13 @@
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="home.css"><script defer src="common.js"></script><script defer src="data/trial131.js"></script><script defer src="transfer.js"></script><link rel="stylesheet" href="record.css"></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
-<main id="main" data-latest="44"><section class="wrap opening">
+<main id="main"><section class="wrap opening">
 <div class="opentext">
 <div class="kicker">Independent research &nbsp; / &nbsp; Open source</div>
 <h1>Can intelligence<span>emerge from</span><em>mathematics</em> alone?</h1>
 <p>SOUL explores how machines learn from experience. In one experiment, a four-byte lesson helped another engine predict 96 hidden lights. Change the rules and it gets 48 wrong.</p>
 <div class="actions03"><a href="#experiment" class="action">Try the experiment <b aria-hidden="true">↓</b></a><a class="plainact" href="films.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.5" stroke="currentColor"/><path d="M10 7.5 17 12l-7 4.5z" fill="currentColor"/></svg>Watch the film</a></div>
-<a class="rec-hero-link" href="updates.html#study-94">Latest study · Cycle 94 · Can totals settle an overlap? ↗</a>
+<a class="rec-hero-link" href="exact-rules.html">New in the Engine · Which row breaks the rule? ↗</a>
 </div>
 <figure class="front-art">
 <div class="etch"><img src="art/handoff.svg" width="720" height="506" alt="An engraved loop for each of the 128 switch settings. Dots mark the settings where the light was on in each engine’s eighth lesson.">
@@ -19,7 +19,7 @@
 </div>
 <figcaption><span>Fig. 01</span> Trial 131 &nbsp;·&nbsp; Four bytes between two engines <a href="#experiment" aria-label="Read the trial">↘</a></figcaption>
 </figure></section>
-<div class="wrap dispatch"><span><i></i> Stable Engine release</span><a href="build.html#stable-release">Get SOUL Engine 0.3.1 →</a></div>
+<div class="wrap dispatch"><span><i></i> Stable Engine release</span><a href="build.html#stable-release"><span data-current="engine">Get SOUL Engine 0.4.0 →</span></a></div>
 <section class="wrap chapter" id="experiment">
 <div class="chapter-in"><div><div class="kicker">01 &nbsp; / &nbsp; Recorded experiment &nbsp; · &nbsp; Trial 131</div><h2>The eighth lesson.</h2></div><p>Seven switches control a light. Sometimes a switch matters only when another is on. Can one engine teach another what to look for without sending the answers?</p></div>
 <div class="desk">
@@ -38,13 +38,13 @@
 </div>
 <div class="instrument"><div class="passage" aria-hidden="true"><b>A</b><span>01</span><span>07</span><span>09</span><span>06</span><b>B</b></div><div class="instrument-label"><span id="panelname">A · Training panel 07</span><span id="range">128 settings</span></div>
 <div id="board"></div><div id="legend"></div><div id="readout"></div></div></div>
-<noscript>In lesson eight A found pair interactions. After lesson nine it exported 01 07 09 06. B got all 96 hidden lights right. A different target yielded 48 mistakes. The own-history control got nine right, seven wrong and withheld 80 on the matched target. <a href="studies/learning/FINDINGS.md.html">Read the full record</a>.</noscript>
+<noscript>In lesson eight A found pair interactions. After lesson nine it exported 01 07 09 06. B got all 96 hidden lights right. A different target yielded 48 mistakes. The own-history control got nine right, seven wrong and withheld 80 on the matched target. <a href="studies/learning/FINDINGS.md">Read the full record</a>.</noscript>
 <div class="deskfoot"><span>Source &nbsp; / &nbsp; History 131 of 256</span><a href="data/trial131.json" download>Trial data ↓</a><a href="studies/learning/explore.html">All histories ↗</a></div></div>
 <div class="under"><details><summary>How do I read this experiment?</summary>
 <p>The diagram above draws one loop per setting. Its dots show the lit settings in each engine’s eighth panel. In the replay, every cell is a switch setting from 0 to 127. The seven binary digits represent the switches. Select a cell to inspect it.</p>
 <p>A and B are isolated copies with different histories. Both use a supplied mathematical language for combining switches. A keeps track of the group sizes it has seen. One revealing example is enough. A ninth lesson completes the standard training sequence. The donor is selected for B. The recipient fits the wiring using 32 observed lights on each new panel.</p>
 <p>Removing the import here selects the recorded control using B’s own history. A separate cold control has no prior. Neither action changes a target or its 32 clues. The new environment has its own clues. An equally informed conventional learner matches all the imported decisions with half as many source readings.</p>
-<a href="studies/learning/FINDINGS.md.html">Read the complete audit →</a></details>
+<a href="studies/learning/FINDINGS.md">Read the complete audit →</a></details>
 <div><a class="plainact" href="soul-demo.html" data-live>Generate a fresh experiment ↗</a><p class="quiet">Local WebAssembly · Separate training protocol</p></div></div>
 </section>
 <section class="next-question"><div class="wrap split03">
@@ -59,7 +59,10 @@
 <div class="chapter-in"><div><div class="kicker">03 &nbsp; / &nbsp; The ecosystem</div><h2>One question.<br>Three projects.</h2></div>
 <p>Research tests what is possible. Engine makes selected mechanisms portable. SOULDEX brings verified tools into a local AI workspace. Explore how a finding earns its way into a product.</p></div>
 <div class="arch"><div class="diagram" aria-label="Select a project"><button data-proj="0" aria-pressed="true"><span>01</span>SOUL Research</button><div class="edge"><i></i> tested ideas <i></i>→</div><button data-proj="1" aria-pressed="false"><span>02</span>SOUL Engine</button><div class="edge"><i></i> pinned core <i></i>→</div><button data-proj="2" aria-pressed="false"><span>03</span>SOULDEX</button></div>
-<div class="explain" aria-live="polite"><div><div id="projmark">Study record · Cycle 44</div><h3 id="projtitle">Test what a machine can learn.</h3></div><div><p id="projtext">Read the latest catalyst study or try the original transfer experiment. The evidence guide separates runnable work from recorded results.</p><a href="science.html" id="projlink">Explore the research →</a></div></div></div>
+<div class="explain" aria-live="polite"><div><div id="projmark">Public studies · Updated December 2026</div><h3 id="projtitle">Test what a machine can learn.</h3></div><div><p id="projtext">Read the newest studies in plain words, with their losses, or try the original transfer experiment. The evidence guide separates runnable work from recorded results.</p><a href="science.html" id="projlink">Explore the research →</a></div></div></div>
+<a class="fieldjump" href="exact-rules.html"><span><b>Inside SOUL Engine &nbsp; / &nbsp; 0.4.0</b>Which row breaks the rule?</span><span class="timegain">1 day <i>in 5,501</i></span><span class="fieldcta">See how it works ↗</span></a>
+<a class="fieldjump" href="compression.html"><span><b>Inside SOUL Research &nbsp; / &nbsp; Compression</b>Can a program find the pattern in a file?</span><span class="timegain">2 <i>of 21 files</i></span><span class="fieldcta">Read the story ↗</span></a>
+<a class="fieldjump" href="https://github.com/yochaiak/souldex-public/releases/tag/desktop-v0.74.0"><span><b><span data-current="souldex-desktop">Get SOULDEX Desktop &nbsp; / &nbsp; 0.74.0</span></b>Ask up to eight counting questions at once.</span><span class="timegain">8 <i>exact counts</i></span><span class="fieldcta">See the release ↗</span></a>
 <a class="fieldjump" href="word.html"><span><b>Inside SOULDEX &nbsp; / &nbsp; 0.73.0</b>Can I check the calculation myself?</span><span class="timegain">69 <i>Word cases</i></span><span class="fieldcta">Read the records ↗</span></a>
 <a class="fieldjump" href="retrieval.html"><span><b>Inside SOULDEX &nbsp; / &nbsp; 0.72.0</b>Four document questions. Five exact lines.</span><span class="timegain">82.877 s <i>→</i> 0.076 s</span><span class="fieldcta">Inspect the workload ↗</span></a>
 </section>
@@ -77,6 +80,6 @@
 </main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
 <div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
-<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
 <div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
-<div class="colophon"><span><a href="build.html#stable-release">Stable Engine v0.3.1</a> · <a href="build.html#release-candidate">0.2.0-rc.2 archive</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span><a href="build.html#stable-release">Current Engine release</a> · <a href="build.html#release-candidate">0.2.0-rc.2 archive</a></span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

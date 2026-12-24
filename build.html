@@ -7,17 +7,18 @@
 <main id="main"><div class="dv-root">
 <section class="wrap dv-opening" id="stable-release" aria-labelledby="dv-title">
   <div class="dv-intro">
-    <div class="kicker">Developer guide · Stable v0.3.1</div>
+    <div class="kicker"><span data-current="engine">Developer guide · Stable 0.4.0</span></div>
     <h1 id="dv-title">Build with<br><em>SOUL Engine.</em></h1>
-    <p>Install the Rust library and CLI offline. Rust clients can transfer scoped knowledge, revoke it and reject a stale generation after restart. Browser clients can use the four-byte interface or the separate scoped module.</p>
+    <p>A Rust library and a command for exact answers from known values. New: find the exact rule in a table <a href="exact-rules.html">although some rows disagree</a>. Two small modules also run in the browser.</p>
     <div class="actions03">
-      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SOUL-Engine-0.3.1-SOURCE.tar.gz">Download v0.3.1 source <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
-      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_wasm.wasm">Legacy WebAssembly <span aria-hidden="true">↗</span></a>
-      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_scoped_wasm.wasm">Scoped WebAssembly <span aria-hidden="true">↗</span></a>
+      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/SOUL-Engine-0.4.0-SOURCE.tar.gz"><span data-current="engine">Download 0.4.0 source</span> <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
+      <a class="plainact" href="#install">Install it <span aria-hidden="true">↓</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/soul_wasm.wasm">Browser module <span aria-hidden="true">↗</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/soul_scoped_wasm.wasm">Browser module for approved knowledge <span aria-hidden="true">↗</span></a>
     </div>
-    <p class="quiet">The exact source archive passed 58 workspace tests on hosted macOS ARM64, Linux x86-64, Linux ARM64 and Windows x64. The release’s legacy module reproduces the v0.1.0 Wasm asset byte for byte. <a href="https://github.com/yochaiak/soul-engine/actions/runs/50833962132">See the four native receiver checks</a>.</p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/docs/QUICKSTART.md">Offline quickstart</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.1">Release notes and source inventory</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/core/AUTHORIZED-TRANSFER.md">Scoped Rust contract</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">Previous stable release</a></p>
+    <p class="quiet">The finished download passed all 67 library tests. It was also built and tried on Linux (x86-64 and ARM64), macOS (ARM64) and Windows (x64). Both browser modules are byte for byte the same as in 0.3.2, so the browser tests were not repeated. <a href="https://github.com/yochaiak/soul-engine/actions/runs/51424653911">See the four checks</a>.</p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release notes and all files</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md">Guide to exact rules</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/core/AUTHORIZED-TRANSFER.md">Guide to approved knowledge</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.2">Previous stable release</a></p>
   </div>
   <figure class="dv-plot" aria-labelledby="dv-figure" aria-describedby="dv-explain">
     <div class="dv-plot-title"><span id="dv-figure">01 &nbsp; / &nbsp; The four-point client</span><span>y = 1 + x²/9</span></div>
@@ -47,8 +48,58 @@
     <figcaption id="dv-explain">A mathematical illustration of the Rust example. Its rule assumes a polynomial of degree at most two.</figcaption>
   </figure>
 </section>
+<section class="wrap dv-station" id="install" aria-labelledby="install-title">
+  <div class="dv-introduction">
+    <div><div class="kicker"><span data-current="engine">Install · Version 0.4.0</span></div><h2 id="install-title">Three steps, <em>offline.</em></h2></div>
+    <p>You need Rust with Cargo, and a linker such as the one in Xcode or GCC. After the download no internet connection is needed. Put all <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">six release files</a> into one empty folder and open a terminal there.</p>
+  </div>
+  <div class="dv-case">
+    <div>
+      <h3>Check and unpack</h3>
+      <p>The first command compares every file with the published list. Each line should end with OK. The list itself is not signed.</p>
+      <p>Where <code>shasum</code> is missing, use this instead: <code>sha256sum&nbsp;-c&nbsp;SHA256SUMS</code></p>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the download folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the download folder"><code class="dv-sh">shasum -a 256 -c SHA256SUMS
+tar -xzf SOUL-Engine-0.4.0-SOURCE.tar.gz
+cd soul-engine</code></pre></div>
+    </div>
+  </div>
+  <div class="dv-case">
+    <div>
+      <h3>Find the day that does not add up</h3>
+      <p>This example contains twelve days of the U.S. national debt. The Engine finds the rule and names the one day that breaks it.</p>
+      <a href="exact-rules.html">What the result means <span aria-hidden="true">→</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the soul-engine folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the soul-engine folder"><code class="dv-sh">cargo run --locked --offline -p soul-runtime \
+  --example debt_to_the_penny</code></pre></div>
+    </div>
+  </div>
+  <div class="dv-case">
+    <div>
+      <h3>Install the command</h3>
+      <p>The command reads known points and calculates new ones as exact fractions. It does not include the new search for exceptions. That is part of the Rust library.</p>
+      <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/API.md">Library and command reference <span aria-hidden="true">↗</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the soul-engine folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the soul-engine folder"><code class="dv-sh">cargo install --locked --offline --path cli --root ./target/local
+./target/local/bin/soul discover 1 -2 &lt; examples/quadratic.txt</code></pre></div>
+      <p class="dv-output-label">Expected output</p>
+      <pre class="dv-reply"><code>degree 2: y = (1*x*x + 0*x + 9)/9
+1 -&gt; 10/9
+-2 -&gt; 13/9</code></pre>
+    </div>
+  </div>
+</section>
 <section class="wrap new-record" id="release-candidate" aria-labelledby="candidate-title">
-<p class="kicker">Engine pre-release</p><h2 id="candidate-title">Run exact projective examples.</h2>
+<p class="kicker">Earlier pre-release</p><h2 id="candidate-title">Run exact projective examples.</h2>
 <p>SOUL Engine 0.2.0-rc.2 adds checked affine segments to exact projective programs. An optional WebAssembly example returns exact rational values to JavaScript using BigInt.</p>
 <div class="actions03"><a class="action" href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.2">Download and verify 0.2.0-rc.2 ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/v0.2.0-rc.2/docs/PROJECTIVE-SEGMENTS.md">Build the segment example ↗</a></div>
 <p>The published source builds offline with Rust 1.97.1 and reproduces the stable 0.1.0 WebAssembly module byte for byte. All 55 Rust workspace tests passed on macOS ARM64 and in isolated Linux environments. The Linux x86-64 run used emulation.</p><p>Two projective examples matched native and WebAssembly results across 12,900 words. The optional segment example passed in Node, Chromium and WebKit. <a href="lab/calibrated.html">Try the calibrated inquiry demonstration</a>.</p>
@@ -61,18 +112,18 @@
 <section class="wrap new-record" id="scoped-host-recovery" aria-labelledby="scoped-host-title">
 <p class="kicker">Integration example</p><h2 id="scoped-host-title">Recover a Rust host offline.</h2>
 <p>The standalone example stages a replacement, exits, and recovers in another process. It checks that a malformed stage preserves the current record, a revoked generation is refused, and all 128 fixture predictions agree after restart. The source receiver ran it with locked offline Cargo from a Git-free archive.</p>
-<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/tree/850fb417df3109cb9d6850df9d625968e41b2bec/examples/scoped-host">Run the example from the current source tree ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/actions/runs/50799196561">See the Linux source check ↗</a></div>
+<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/tree/850fb417df3109cb9d6850df9d625968e41b2bec/examples/scoped-host">Run the example ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/actions/runs/50799196561">See the Linux source check ↗</a></div>
 </section>
 <section id="wasm-js" class="wrap new-record" aria-labelledby="wasm-js-title">
   <h2 id="wasm-js-title">Use the stable Wasm in JavaScript</h2>
-  <p>Load the Engine 0.3.1 legacy module from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls.</p>
-  <p>Both release modules loaded in Node. The scoped module passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.3.1/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
+  <p>Load the first of the two browser modules from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls.</p>
+  <p>Both modules loaded in Node. The second one, for approved knowledge, passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.4.0/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
   <p><a href="lab/stable-engine/index.html">Run the stable Engine in the browser</a> · <a href="https://github.com/yochaiak/soul-engine/tree/73be3c2cdb00d8774a7f3e891fba8c343fba6df4/examples/legacy-wasm">Use the verified offline JavaScript example</a></p>
 </section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">
   <div class="dv-introduction">
     <div><div class="kicker">Original v0.1.0 bundle</div><h2 id="dv-run">Make it <em>run.</em></h2></div>
-    <p>For the archived examples below, extract the <a href="downloads/SOUL-0.1.0.zip" download>original v0.1.0 ZIP</a>. Run the commands from the folder containing both <code>soul-engine</code> and <code>soul-research</code>.<br><a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">Research release</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0">Signed Engine release</a> · <a href="downloads/SOUL-0.1.0.zip.sha256">ZIP checksum</a> · <a href="docs/site-record.md.html">Site editions</a></p>
+    <p>For the archived examples below, extract the <a href="downloads/SOUL-0.1.0.zip" download>original v0.1.0 ZIP</a>. Run the commands from the folder containing both <code>soul-engine</code> and <code>soul-research</code>.<br><a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">Research release</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0">Signed Engine release</a> · <a href="downloads/SOUL-0.1.0.zip.sha256">ZIP checksum</a> · <a href="docs/site-record.md">Site editions</a></p>
   </div>
   <div class="dv-chooser" aria-label="Examples" hidden>
     <button type="button" id="dv-t-client" aria-controls="dv-client">Rust client</button>
@@ -180,19 +231,19 @@ Observed 0 = 1. Unseen 1 withheld. Duplicate rejected.</code></pre>
   </div>
   <div class="dv-list">
     <article>
-      <h3><a href="projects/soul-research/README.md.html">SOUL Research</a><small>First release</small></h3>
+      <h3><a href="https://github.com/yochaiak/soul-research#readme">SOUL Research</a><small>Studies and data</small></h3>
       <p>Explain why the same four bytes can produce 96 correct predictions or 48 mistakes. Identify one assumption a first-time reader might miss.</p>
-      <a href="projects/soul-research/CONTRIBUTING.md.html">Help check a result <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/yochaiak/soul-research/blob/main/CONTRIBUTING.md">Help check a result <span aria-hidden="true">↗</span></a>
     </article>
     <article>
-      <h3><a href="projects/soul-engine/README.md.html">SOUL Engine</a><small>First release</small></h3>
+      <h3><a href="https://github.com/yochaiak/soul-engine#readme">SOUL Engine</a><small>Library and command</small></h3>
       <p>Try the contradictory input. Would a caller know whether to reject the observation or wait for more evidence? Propose one message with a test.</p>
-      <a href="projects/soul-engine/CONTRIBUTING.md.html">Improve the client <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/yochaiak/soul-engine/blob/main/CONTRIBUTING.md">Improve the client <span aria-hidden="true">↗</span></a>
     </article>
     <article>
-      <h3><a href="word.html">SOULDEX</a><small>Recorded study · 0.73.0</small></h3>
-      <p>Follow a quoted field back to the recorded Word document. The application and Enterprise source will follow separately.</p>
-      <a href="retrieval.html">Trace an answer <span aria-hidden="true">↗</span></a>
+      <h3><a href="https://github.com/yochaiak/souldex-public">SOULDEX</a><small>Desktop and Enterprise source</small></h3>
+      <p>Build the Desktop app from source on a Mac with an Apple chip. Then ask it about your own files and tell us where an answer lacks a source.</p>
+      <a href="https://github.com/yochaiak/souldex-public/issues">Report what you find <span aria-hidden="true">↗</span></a>
     </article>
   </div>
   <details class="dv-report">
@@ -218,6 +269,6 @@ Costs, assumptions and any checks skipped</code></pre></div>
 </main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
 <div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
-<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
 <div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
-<div class="colophon"><span><a href="#stable-release">Stable Engine v0.3.1</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
+<div class="colophon"><span><a href="#stable-release">Current Engine release</a></span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

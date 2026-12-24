@@ -1,0 +1,148 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Can a program find the pattern that makes a file smaller? · SOUL Research</title><meta name="description" content="Seventeen compression studies told as one story. Layouts found by a program helped on some photos. Ordinary compressors were smaller overall, and the SOUL Engine saved 0 bytes."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Can a program find the pattern that makes a file smaller? · SOUL Research"><meta property="og:description" content="Seventeen compression studies told as one story. Layouts found by a program helped on some photos. Ordinary compressors were smaller overall, and the SOUL Engine saved 0 bytes."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="true">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main" class="wrap record story"><article>
+<header class="rec-intro">
+  <div>
+    <div class="kicker">Compression · Studies 1 to 17</div>
+    <h1>Can a program find the pattern <em>that makes a file smaller?</em></h1>
+    <p class="rec-lead">Sometimes. In 17 small studies a program did find useful patterns by itself, mostly in photos. Ordinary compression programs were still smaller overall. Here is the whole story, with the losses.</p>
+    <div class="rec-more"><a class="action" href="#totals">See the result <b aria-hidden="true">↓</b></a><a href="library.html#compression">All 17 reports</a></div>
+  </div>
+  <figure class="st-bars">
+    <p class="st-set">Study 14 · six files</p>
+    <ul><li><span>No layout</span><i style="--w:85.2%"></i><b>85.2%</b></li><li class="st-found"><span>Found layout</span><i style="--w:77.2%"></i><b>77.2%</b></li><li class="st-usual"><span>Best ordinary</span><i style="--w:73.3%"></i><b>73.3%</b></li></ul>
+    <p class="st-set">Study 15 · five files</p>
+    <ul><li><span>No layout</span><i style="--w:86.4%"></i><b>86.4%</b></li><li class="st-found"><span>Found layout</span><i style="--w:69.7%"></i><b>69.7%</b></li><li class="st-usual"><span>Best ordinary</span><i style="--w:68.4%"></i><b>68.4%</b></li></ul>
+    <p class="st-set">Study 16 · five files</p>
+    <ul><li><span>No layout</span><i style="--w:60.5%"></i><b>60.5%</b></li><li class="st-found"><span>Found layout</span><i style="--w:55.9%"></i><b>55.9%</b></li><li class="st-usual"><span>Best ordinary</span><i style="--w:51.0%"></i><b>51.0%</b></li></ul>
+    <p class="st-set">Study 17 · five files</p>
+    <ul><li><span>No layout</span><i style="--w:89.1%"></i><b>89.1%</b></li><li class="st-found"><span>Carried rule</span><i style="--w:88.3%"></i><b>88.3%</b></li><li class="st-usual"><span>Best ordinary</span><i style="--w:85.7%"></i><b>85.7%</b></li></ul>
+    <figcaption>Size after compression, as a share of the original files. Shorter is better. A “layout” is a way to line up similar numbers in a file. “Best ordinary” takes the smallest result for each file among the ordinary methods we compared.</figcaption>
+  </figure>
+</header>
+
+<dl class="st-facts">
+  <div><dt>of 21 whole files became smaller than with every ordinary method we compared. Both are pictures.</dt><dd>2</dd></div>
+  <div><dt>saved by a rule carried unchanged to five new files. That is 0.9%, and all of it comes from one picture.</dt><dd>10,551 bytes</dd></div>
+  <div><dt>saved by the SOUL Engine compared with an ordinary method that had the same information.</dt><dd>0 bytes</dd></div>
+</dl>
+
+<section class="rec-pair" id="start">
+  <div><div class="kicker">Study 1</div><h2>First, a test <em>we could not lose.</em></h2></div>
+  <div>
+    <p>We made a file with a known rule and gave the program that rule. It turned 16,777,216 bytes into 131,081. That looks spectacular and means little. An ordinary program that also knows the rule, and the order of the entries, needs 9 bytes.</p>
+    <p>On a second file the Engine and an ordinary reader with the same rule tied at 8,201 bytes. Then we changed a single byte. The rule no longer fitted, and the file grew by 9 bytes instead of shrinking. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-001/README.md">Study 1 ↗</a></p>
+    <aside>The lesson for every later study: compare with an ordinary program that knows just as much.</aside>
+  </div>
+</section>
+
+<section class="rec-pair" id="meter">
+  <div><div class="kicker">Studies 2 and 3</div><h2>A real <em>electricity meter.</em></h2></div>
+  <div>
+    <p>Next came the voltage in one household, measured every minute. The Engine looked for exact formulas in short stretches of readings. It had to refuse 2,047 of 2,048 attempts, because real voltage does not follow a neat formula.</p>
+    <p>What helped was the simplest idea: store only the change since the last minute. That made 65,536 bytes into 48,153, or 26.5% less. Two ordinary methods needed 28,285 and 25,266 bytes. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-002/held-out/REPORT.md">Study 2 ↗</a></p>
+    <p>Study 3 found one reason. Cutting 16,384 bytes of readings into blocks of 64 cost at least 5,106 extra bytes. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-003/REPORT.md">Study 3 ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="parts">
+  <div><div class="kicker">Studies 4 to 11</div><h2>Open one page <em>without unpacking the book.</em></h2></div>
+  <div>
+    <p>Some archives must be unpacked from the start. If you cut one into parts and note where each part begins, you can open a single part. Small parts mean less unpacking per request, but a bigger archive.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Size of the archive by size of its parts">
+    <table class="st-table"><caption>The same 4,096 readings, 16,384 bytes before compression</caption>
+      <thead><tr><th scope="col">Readings in each part</th><th scope="col">Parts</th><th scope="col">Archive</th></tr></thead>
+      <tbody><tr><th scope="row">64</th><td>64</td><td>12,903 bytes</td></tr><tr><th scope="row">256</th><td>16</td><td>10,073 bytes</td></tr><tr><th scope="row">1,024</th><td>4</td><td>8,017 bytes</td></tr><tr><th scope="row">4,096</th><td>1</td><td>7,057 bytes</td></tr></tbody>
+    </table></div>
+    <p>All 260 requested pieces came back exactly. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-004/REPORT.md">Study 4 ↗</a></p>
+    <p>The next seven studies worked on the list of starting points. Reading it once instead of for every request reduced the data read from 62,763 to 13,291 bytes. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-005/REPORT.md">Study 5 ↗</a> Packing it tightly saved 208 bytes in the archive with the smallest parts, and then 127 more. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-007/REPORT.md">Study 7 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-008/REPORT.md">Study 8 ↗</a></p>
+    <p>Other ideas failed. Descriptions built in several layers never won in 22 cases. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-006/REPORT.md">Study 6 ↗</a> The smallest list in memory was not reliably faster to use. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-011/REPORT.md">Study 11 ↗</a> And in study 8 we found a mistake in our own time measurement. The report keeps both the wrong and the corrected numbers.</p>
+  </div>
+</section>
+
+<section class="rec-pair" id="hidden">
+  <div><div class="kicker">Studies 12 and 13</div><h2>Rules we had hidden, <em>and real data.</em></h2></div>
+  <div>
+    <p>We hid rules in made-up data and did not tell the program which. It found them. The files became 15.4% smaller in study 12 and 24.3% smaller in study 13 than with the best ordinary method we compared. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-012/SYNTHETIC-REPORT.md">Study 12 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-013/SYNTHETIC-REPORT.md">Study 13 ↗</a></p>
+    <p>Then came pieces of eight real files, among them a novel, a satellite picture and a program. The same method needed 72,316 bytes. Ordinary programs needed 45,476 and won on all eight.</p>
+    <p>One “law” in air measurements from Beijing turned out to be hollow. It worked only because large values were cut off and gaps were filled with a fixed number. It said nothing about the air. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-013/EXTERNAL-REPORT.md">Results on real files ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="photos">
+  <div><div class="kicker">Studies 14 and 15</div><h2>A photo, read as <em>plain numbers.</em></h2></div>
+  <div>
+    <p>A photo file is one long row of numbers. The number that most resembles this one is often not its neighbour. It belongs to the same colour in the pixel to the left, or in the pixel above. Whoever knows these distances can store small differences instead of full values.</p>
+    <figure class="st-drawing">
+      <svg viewBox="0 0 620 248" role="img" aria-labelledby="px-t px-d"><title id="px-t">Two distances inside a photo file</title><desc id="px-d">Two rows of cells labelled R, G and B stand for two rows of a photo. An arrow from one R cell points to the R cell three places to its left. A second arrow points to the R cell directly above, which is 681 numbers earlier in the file.</desc>
+        <text x="20" y="25" font-size="22">227 pixels × 3 colours = 681 numbers in each row</text>
+        <g stroke="#8aa39a" fill="#fffef8"><path d="M20 40h44v40h-44zM66 40h44v40h-44zM112 40h44v40h-44zM158 40h44v40h-44zM204 40h44v40h-44zM250 40h44v40h-44zM342 40h44v40h-44zM388 40h44v40h-44z"/><path d="M20 124h44v40h-44zM66 124h44v40h-44zM112 124h44v40h-44zM204 124h44v40h-44zM250 124h44v40h-44zM342 124h44v40h-44zM388 124h44v40h-44z"/></g>
+        <g stroke="#006859" stroke-width="3" fill="#d3e6d8"><path d="M296 40h44v40h-44z"/><path d="M158 124h44v40h-44z"/></g><path d="M296 124h44v40h-44z" fill="#102e31"/>
+        <g font-size="22" text-anchor="middle"><text x="42" y="67">R</text><text x="88" y="67">G</text><text x="134" y="67">B</text><text x="180" y="67">R</text><text x="226" y="67">G</text><text x="272" y="67">B</text><text x="318" y="67">R</text><text x="364" y="67">G</text><text x="410" y="67">B</text><text x="42" y="151">R</text><text x="88" y="151">G</text><text x="134" y="151">B</text><text x="180" y="151">R</text><text x="226" y="151">G</text><text x="272" y="151">B</text><text x="318" y="151" style="fill:#fff">R</text><text x="364" y="151">G</text><text x="410" y="151">B</text><text x="456" y="67">…</text><text x="456" y="151">…</text></g>
+        <g fill="none" stroke="#006859" stroke-width="3"><path d="M318 121V90"/><path d="M318 167C318 206 180 206 180 175"/></g><path d="M318 82l-7 12h14zM180 167l-7 12h14z" fill="#006859"/>
+        <text x="332" y="110" font-size="22">681 back: the pixel above</text>
+        <text x="249" y="236" font-size="22" text-anchor="middle">3 back: the pixel to the left</text>
+      </svg>
+      <figcaption>The reference photo in study 15. The program was told neither that this was a photo nor how wide it was.</figcaption>
+    </figure>
+    <p>In study 14 a program learned one such layout from one photo. On two new pictures it saved 21.5% and 11.7% compared with the same method without the layout. Ordinary programs were smaller on all six files. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-014/REPORT.md">Study 14 ↗</a></p>
+    <p>In study 15 it saw only the first 16 KiB of each file, without a name or type. In one photo it found the distances 3 and 681 by itself. The result was 47,496 bytes, 6.5% smaller than the best ordinary method. On a larger photo it found a useful layout but lost to an ordinary program. On a table, a manual and an archive it found nothing useful. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-015/REPORT.md">Study 15 ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="transfer">
+  <div><div class="kicker">Studies 16 and 17</div><h2>Does a pattern from one file <em>help the next?</em></h2></div>
+  <div>
+    <p>Copied without any change, it did harm. In study 16, five new files together became 165,825 bytes larger, or 17.3%. One photo alone grew by 182,626 bytes.</p>
+    <p>If the program may first look at the beginning of the new file, the same five files become 73,194 bytes smaller, or 7.6%. On one small picture of a bird it beat every ordinary method we compared, by 6,488 bytes. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a></p>
+    <p>In study 17 we carried over something simpler: “compare with the number just before”. Five new files together became 10,551 bytes smaller, or 0.9%. One picture saved 12,652 bytes. It has the same format and size as the picture the rule came from. Another picture grew by 2,101 bytes, and three files did not change. Ordinary programs were smaller on all five. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="totals">
+  <div><div class="kicker">Result</div><h2>Useful patterns, <em>and a clear loss.</em></h2></div>
+  <div>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Totals of studies 14 to 17">
+    <table class="st-table"><caption>All sizes in bytes</caption>
+      <thead><tr><th scope="col">Whole real files</th><th scope="col">Original</th><th scope="col">No layout</th><th scope="col">Found layout</th><th scope="col">Best ordinary</th><th scope="col">Layout best on</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Study 14</th><td>2,438,164</td><td>2,076,838</td><td>1,881,373</td><td class="st-win">1,786,042</td><td>0 of 6</td></tr>
+        <tr><th scope="row">Study 15</th><td>1,445,847</td><td>1,249,162</td><td>1,008,433</td><td class="st-win">989,615</td><td>1 of 5</td></tr>
+        <tr><th scope="row">Study 16, after a look at each new file</th><td>1,585,579</td><td>960,067</td><td>886,873</td><td class="st-win">808,444</td><td>1 of 5</td></tr>
+        <tr><th scope="row">Study 16, copied unchanged</th><td>1,585,579</td><td>960,067</td><td>1,125,892</td><td class="st-win">808,444</td><td>0 of 5</td></tr>
+        <tr><th scope="row">Study 17, simple rule copied unchanged</th><td>1,358,708</td><td>1,210,089</td><td>1,199,538</td><td class="st-win">1,164,793</td><td>0 of 5</td></tr>
+      </tbody>
+    </table></div>
+    <p>Every archive could be restored exactly, byte for byte. A second, separately written program checked that.</p>
+  </div>
+</section>
+
+<section class="rec-pair" id="engine">
+  <div><div class="kicker">The Engine’s share</div><h2>Zero <em>bytes.</em></h2></div>
+  <div>
+    <p>Wherever the SOUL Engine took part, we also ran an ordinary method with the same information. The files were never smaller with the Engine. Its strength is exact rules, and these files rarely contain any. In studies 16 and 17 it refused all 133 and all 171 attempts, which was correct. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+    <h3>What these studies cannot tell you</h3>
+    <ul class="st-plain">
+      <li><strong>How it works on your files</strong>The last four studies used 21 whole files. That is a small sample, chosen by us.</li>
+      <li><strong>Whether a program can invent new kinds of patterns</strong>People supplied the list of possible layouts. The program only chose among them.</li>
+      <li><strong>Which method is fastest</strong>All times come from one computer.</li>
+    </ul>
+    <p>These are research programs, not a finished tool.</p>
+  </div>
+</section>
+
+<section class="rec-tail">
+  <h2>Check the evidence</h2>
+  <p>Each report contains the exact files, versions, failures and commands to repeat the study.</p>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#compression">All 17 studies, one line each</a><a href="updates.html#compression-14-17">In the timeline</a><a href="https://doi.org/10.24432/C58K54">Household data by Hebrail and Berard, CC BY 4.0 ↗</a><a href="https://doi.org/10.24432/C5RK5G">Beijing air data by Song Chen, CC BY 4.0 ↗</a></nav>
+</section>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span><a href="build.html#stable-release">Current Engine release</a></span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
