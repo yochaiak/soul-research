@@ -32,6 +32,6 @@ Use independently authenticated copies of both release guides. Compare each veri
 
 ## Research record
 
-[Research edition · record-44.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research timeline](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 44. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. The cycle pages in this repository run through Cycle 44. The lab uses the module from Engine 0.1.0. Every later Engine release ships the same file, and the current release is [0.4.0](https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0). [Check the edition with Cycle 44](docs/site-record.md).

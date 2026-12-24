@@ -6,6 +6,6 @@
 
 **Engine** owns the mathematical code. Its release source is [included here](../artifacts/soul-engine-source.tar.gz) with the exact adapter and build instructions. The authoritative development repository is soul-engine. Make numerical changes there. Rebuild and verify an explicit new module version before replacing the pinned Research copy. No automatic update follows another repository's branch.
 
-**SOULDEX** consumes a pinned source snapshot. It owns local file permissions, evidence display, authorization and storage. It is a later, independent release. No user files, desktop adapters or accounts participate here.
+**SOULDEX** consumes a pinned source snapshot. It owns local file permissions, evidence display, authorization and storage. It is released independently, in [its own repository](https://github.com/yochaiak/souldex-public). No user files, desktop adapters or accounts participate here.
 
 To integrate a future study, give it a stable identifier, a separate directory and an independent verifier. Preserve its inputs and failed attempts. Add a record with cost and evidence limits alongside the [existing catalog](../catalog/studies.json). Keep its results separate from earlier denominators. The historical catalog digest changes only after review.
