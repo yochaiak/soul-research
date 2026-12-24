@@ -26,7 +26,7 @@ The full measured ledger covers 9,378 committed raw point mutations in 258 owned
 
 ## Reproduce
 
-Obtain the published interaction-scope implementation and use its interaction.py as the supplied authority module. The driver extends its bootstrap and authorizer inside the replay process. It creates isolated temporary WAL databases in the working directory. Python 3.11 and SQLite with STRICT table and WAL support are required. [Published interaction scope](https://github.com/yochaiak/soul-research/tree/e546b0b1ce30b4f05ba3cdb5f90e6e46f039e7a1/reproductions/soul-interaction-scope)
+Obtain the published interaction-scope implementation and use its interaction.py as the supplied authority module. The driver extends its bootstrap and authorizer inside the replay process. It creates isolated temporary WAL databases in the working directory. Python 3.11 and SQLite with STRICT table and WAL support are required. [Published interaction scope](https://github.com/yochaiak/soul-research/tree/d2cca4003585f33ccc33e8e96f6a80d62052fce9/reproductions/soul-interaction-scope)
 
 ```sh
 python3.11 -B retention.py --scope-source /path/to/interaction.py > local.json

@@ -65,7 +65,7 @@ The discovery phase accepts only the original bridge build. A rebuild will norma
 
 ```sh
 cd reproductions/soul-compress-015
-frozen=0d06f21c4640da4d6f7a40e351fc06d7bb38789d
+frozen=12df55cd8bf74e64d18f3906e3d0982e159afbc9
 scratch="$(mktemp -d)"
 python3.11 -B run.py --phase discover --frozen-commit "$frozen" --scratch "$scratch" --receipt "$scratch-discover.json"
 python3.11 -B independent.py --phase discover --frozen-commit "$frozen" --scratch "$scratch" \

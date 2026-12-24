@@ -43,7 +43,7 @@ cd reproductions/soul-compress-010
 shasum -a 256 -c protocol.sha256
 python3.11 -B -m unittest -v test_directory.py test_run.py
 python3.11 -B independent.py --self-test
-frozen=2573f2b1a50944a68a789f1b22210fb6dda2d281
+frozen=9204cdd68b51945626efc1632380b5ef7331f681
 scratch="$(mktemp -d)"
 python3.11 -B run.py /path/to/uci.zip --frozen-commit "$frozen" \
   --scratch "$scratch/archives" --receipt "$scratch/primary.json"

@@ -11,8 +11,8 @@ import sys
 from time import perf_counter
 
 HERE = Path(__file__).resolve().parent
-RESEARCH_REV = "53743fb5a7dbac90f4e60d02dffc9252006cdcae"
-ENGINE_REV = "6f0b14dcd1c9d95f8560e614985d11563474fa37"
+RESEARCH_REV = "d117236b1e98ca54cfffa0e72a6b89830a3c72ee"
+ENGINE_REV = "6dd068fbaac97f207edb0e5cf2750c8126d1aec4"
 SOURCE = "tools/replay_wasm.mjs"
 
 BASELINES = {

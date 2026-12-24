@@ -43,7 +43,7 @@ Median wall times on the local macOS ARM64 receiver, in milliseconds:
 
 These short invocations include process startup, file I/O and output checks. The primary receipt has the five measured repetitions after each warm-up, with medians and ranges. All repetitions stayed within the 30-second and 64 MiB limits. There were **zero scored failures**. The synthetic rejection tests cover invalid requests, corruption and bad metadata.
 
-The registered protocol was frozen at SHA-256 `b65447b6b38b22be61d728a93713f2888e7d662836acdf5eb49b347af42686ba` with evaluator commit `ab18415bd815dcbabb8d18321b2b9ded6f53428c`. The freeze and independent approval preceded source access. The independent replay used a separate CSV and exact-rational Voltage projection and matched all four archive digests and all 260 read traces. Held-out and different-site data stayed closed. [Freeze](https://github.com/yochaiak/soul-research/issues/65#issuecomment-7949428995) · [Pre-score review](https://github.com/yochaiak/soul-research/issues/65#issuecomment-7949437301) · [Primary receipt](receipts/development-macos-arm64.json) · [Independent receipt](receipts/independent.json)
+The registered protocol was frozen at SHA-256 `b65447b6b38b22be61d728a93713f2888e7d662836acdf5eb49b347af42686ba` with evaluator commit `09a4ee74d13eee93effb22acdb493b6a0556e682`. The freeze and independent approval preceded source access. The independent replay used a separate CSV and exact-rational Voltage projection and matched all four archive digests and all 260 read traces. Held-out and different-site data stayed closed. [Freeze](https://github.com/yochaiak/soul-research/issues/65#issuecomment-7949428995) · [Pre-score review](https://github.com/yochaiak/soul-research/issues/65#issuecomment-7949437301) · [Primary receipt](receipts/development-macos-arm64.json) · [Independent receipt](receipts/independent.json)
 
 ## Reproduce
 
@@ -56,6 +56,6 @@ cargo build --release --locked
 cargo test --offline --locked
 python3 -B test_verify.py -v
 python3 -B run.py /path/to/uci.zip \
-  --frozen-commit ab18415bd815dcbabb8d18321b2b9ded6f53428c \
+  --frozen-commit 09a4ee74d13eee93effb22acdb493b6a0556e682 \
   --receipt /tmp/compress-004-receipt.json
 ```

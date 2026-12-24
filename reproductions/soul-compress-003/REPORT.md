@@ -19,7 +19,7 @@ The COMPRESS-002 fixed first-difference RPR1 archive and DF31 mode 3 each used 1
 
 ## Verification and failures
 
-The [frozen protocol](PROTOCOL.md) was independently reviewed and recorded before scoring at evaluator commit `ea2d681d981d4491991c7075084366129be2ebc0`. Protocol SHA-256 is `6cd86c4b769417df1e7f33e58d1599e02983ac07c47818608bbe6afb2d4af44d`. The [freeze](https://github.com/yochaiak/soul-research/issues/63#issuecomment-7949166414) and [pre-score review](https://github.com/yochaiak/soul-research/issues/63#issuecomment-7949176383) are linked from #63.
+The [frozen protocol](PROTOCOL.md) was independently reviewed and recorded before scoring at evaluator commit `9a2f336e71da7beee87465b600af6e111b4ef557`. Protocol SHA-256 is `6cd86c4b769417df1e7f33e58d1599e02983ac07c47818608bbe6afb2d4af44d`. The [freeze](https://github.com/yochaiak/soul-research/issues/63#issuecomment-7949166414) and [pre-score review](https://github.com/yochaiak/soul-research/issues/63#issuecomment-7949176383) are linked from #63.
 
 A separate CSV and exact-rational projection matched the frozen voltage digest. The independent encoder reproduced each archive byte-for-byte, and both inverses restored the source. Framing left the residual streams unchanged. The reset policies differed at exactly 63 words, all at internal reset boundaries. All four cells repeated their archive bytes, passed integrity and byte-count checks, and stayed within the time and resource caps. There were no evaluation failures. Synthetic tests rejected malformed frame lengths, checksums and residual frames.
 
@@ -37,7 +37,7 @@ cargo build --release --locked
 cargo test --locked --offline
 python3 -B test_verify.py -v
 python3 -B run.py /path/to/uci.zip \
-  --frozen-commit ea2d681d981d4491991c7075084366129be2ebc0 \
+  --frozen-commit 9a2f336e71da7beee87465b600af6e111b4ef557 \
   --receipt /tmp/compress-003-receipt.json
 ```
 

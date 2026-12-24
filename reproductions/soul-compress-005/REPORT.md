@@ -20,7 +20,7 @@ The independently run process confirmed the logical counts and the native timing
 
 ## Exactness and scope
 
-The protocol and evaluator were frozen at `1adac4d6ef095fdfb73dbd905833ff5ece826c08` and protocol SHA-256 `4ab25b8f1a14c9b2837fb1173df796addf2b644d1a33c27e9ac0c19ed9f2fed7`. An independent CSV and exact-rational projection matched the original development Voltage digest and regenerated both indexed archives exactly. The independent receipt also audits all 1,560 primary arm-request rows, including warm-ups. Both arms passed every exact slice and touched CRC check. Seven Rust synthetic tests and the frozen workload passed. There were zero scored failures, and held data stayed closed. [Freeze and approval](https://github.com/yochaiak/soul-research/issues/67#issuecomment-7949796432) · [Primary receipt](receipts/development-macos-arm64.json) · [Independent receipt](receipts/independent.json)
+The protocol and evaluator were frozen at `db8546ae0596ec26e3447dbb62dcc4e315629af6` and protocol SHA-256 `4ab25b8f1a14c9b2837fb1173df796addf2b644d1a33c27e9ac0c19ed9f2fed7`. An independent CSV and exact-rational projection matched the original development Voltage digest and regenerated both indexed archives exactly. The independent receipt also audits all 1,560 primary arm-request rows, including warm-ups. Both arms passed every exact slice and touched CRC check. Seven Rust synthetic tests and the frozen workload passed. There were zero scored failures, and held data stayed closed. [Freeze and approval](https://github.com/yochaiak/soul-research/issues/67#issuecomment-7949796432) · [Primary receipt](receipts/development-macos-arm64.json) · [Independent receipt](receipts/independent.json)
 
 Build with Rust 1.97.1 and use the pinned UCI archive from the [protocol](PROTOCOL.md).
 
@@ -29,6 +29,6 @@ cd reproductions/soul-compress-005
 shasum -a 256 -c protocol.sha256
 cargo build --release --locked
 python3 -B run.py /path/to/uci.zip \
-  --frozen-commit 1adac4d6ef095fdfb73dbd905833ff5ece826c08 \
+  --frozen-commit db8546ae0596ec26e3447dbb62dcc4e315629af6 \
   --receipt /tmp/compress-005.json
 ```

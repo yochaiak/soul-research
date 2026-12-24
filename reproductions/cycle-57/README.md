@@ -25,4 +25,4 @@ For the explicit tables the verifier also explores pairs of states reached after
 
 The result concerns the declared observations after the named reset. Applying the conclusion to a different workflow requires evidence about its observable state bound, reset conditions and any side effects.
 
-The published HTML matched the source at commit `082f297a7c85487b8f709f20df37948de50a52a2` byte for byte. Its SHA-256 is `c94bdeada3dcdbc12b4b78e341ac82a7a9ad790b5dede13fdb599a3644c2b0df`. [Published exhibit](https://yochaiak.github.io/soul-research/cycle-57.html) · [Pinned HTML](https://github.com/yochaiak/soul-research/blob/082f297a7c85487b8f709f20df37948de50a52a2/cycle-57.html)
+The published HTML matched the source at commit `68f3dae48c818e277ec7945feae8d9ca4d356e53` byte for byte. Its SHA-256 is `c94bdeada3dcdbc12b4b78e341ac82a7a9ad790b5dede13fdb599a3644c2b0df`. [Published exhibit](https://yochaiak.github.io/soul-research/cycle-57.html) · [Pinned HTML](https://github.com/yochaiak/soul-research/blob/68f3dae48c818e277ec7945feae8d9ca4d356e53/cycle-57.html)

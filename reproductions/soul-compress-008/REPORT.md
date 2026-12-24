@@ -40,13 +40,19 @@ A candidate loop reused the control start variable in the first frozen run, maki
 
 Use the source pinned by the [protocol](PROTOCOL.md), Rust 1.97.1 for the Engine probe, CPython 3.11.13 in both receivers, and Zstandard 1.5.7.
 
+The frozen build files name Engine 0.3.1 by an earlier commit number. The present one is `6dd068fbaac97f207edb0e5cf2750c8126d1aec4`, tag `v0.3.1`. The commands build the probe from a copy with that number. The copy also holds the probe of COMPRESS-006, because this one includes its source.
+
 ```sh
 cd reproductions/soul-compress-008
 shasum -a 256 -c protocol.sha256
-cargo build --manifest-path engine_probe/Cargo.toml --release --locked
+copy="$(mktemp -d)"
+git -C .. archive HEAD soul-compress-006/engine_probe soul-compress-008/engine_probe | tar -xf - -C "$copy"
+earlier="$(sed -n 's/.*rev = "\([0-9a-f]*\)".*/\1/p' engine_probe/Cargo.toml)"
+sed -i.bak "s/$earlier/6dd068fbaac97f207edb0e5cf2750c8126d1aec4/g" "$copy"/soul-compress-008/engine_probe/Cargo.*
+cargo build --release --locked --manifest-path "$copy/soul-compress-008/engine_probe/Cargo.toml" --target-dir engine_probe/target
 python3.11 -B -m unittest -v test_restart.py test_run.py
 python3.11 -B independent.py --self-test
-frozen=9021feb5992cc1c5032d9bcdd21b846c93c84ac9
+frozen=79a4f4e6973d8bad786287e51c4680d2e56daae5
 probe="$PWD/engine_probe/target/release/compress008-engine-probe"
 scratch="$(mktemp -d)"
 python3.11 -B run.py /path/to/uci.zip --engine-probe "$probe" \

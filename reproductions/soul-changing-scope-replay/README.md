@@ -21,12 +21,14 @@ Run from this directory with Python 3.11 or later, Rust, curl and tar. Reuse the
 ```sh
 soul_replay_inputs="$(mktemp -d)"
 curl -fL -o "$soul_replay_inputs/research-pr46.tar.gz" \
-  https://codeload.github.com/yochaiak/soul-research/tar.gz/ae93c1a042d713ff514df977335aa118c7ed6219
+  https://codeload.github.com/yochaiak/soul-research/tar.gz/1fdae77e4bf5288c50165167cca7db335a72dc80
 curl -fL -o "$soul_replay_inputs/SOULDEX-Desktop-0.73.0-source.tar.gz" \
   https://github.com/yochaiak/souldex-public/releases/download/desktop-v0.73.0/SOULDEX-Desktop-0.73.0-source.tar.gz
 python3.11 -B study.py "$soul_replay_inputs/research-pr46.tar.gz" \
   "$soul_replay_inputs/SOULDEX-Desktop-0.73.0-source.tar.gz" > "$soul_replay_inputs/renewed-scope.json"
-cmp receipt.json "$soul_replay_inputs/renewed-scope.json"
+diff receipt.json "$soul_replay_inputs/renewed-scope.json"
 ```
 
-This falsifies continued authorization from a matching old observation. It establishes recovery within the stated fixture bounds. A wider live setting with unreported actuator history, dynamic sensor availability or independently authenticated leases remains a separate test. [Research issue #48](https://github.com/yochaiak/soul-research/issues/48) · [Published live rebinding](https://github.com/yochaiak/soul-research/tree/ae93c1a042d713ff514df977335aa118c7ed6219/reproductions/soul-live-rebinding)
+The receipt names the digest of an earlier GitHub archive of the same files, so the comparison shows one different line, `researchSourceSha256`.
+
+This falsifies continued authorization from a matching old observation. It establishes recovery within the stated fixture bounds. A wider live setting with unreported actuator history, dynamic sensor availability or independently authenticated leases remains a separate test. [Research issue #48](https://github.com/yochaiak/soul-research/issues/48) · [Published live rebinding](https://github.com/yochaiak/soul-research/tree/1fdae77e4bf5288c50165167cca7db335a72dc80/reproductions/soul-live-rebinding)
