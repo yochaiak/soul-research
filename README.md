@@ -4,15 +4,21 @@
 
 [Public roadmap](https://github.com/yochaiak/soul-research/issues/7) · [Current research timeline](https://yochaiak.github.io/soul-research/updates.html)
 
-## New in the research record · Cycle 44
+## Where to find the latest work
+
+- **Website:** the [research timeline](https://yochaiak.github.io/soul-research/updates.html) continues after Cycle 44. On 24 December 2026 it reached Cycle 94.
+- **Later studies in this repository:** protocols, code and results are under [`reproductions/`](reproductions). They include the compression studies from [COMPRESS-001](reproductions/soul-compress-001/README.md) to [COMPRESS-017](reproductions/soul-compress-017/REPORT.md) and three studies on measured physical data: a [hydraulic rig](reproductions/soul-held-hydraulic-witnesses/README.md), a [mass comparison](reproductions/soul-physical-mass-witness/README.md) and [optical motion](reproductions/soul-time-local-motion-witness/README.md).
+- **Overview:** [what the evidence supported on 22 December 2026](docs/CORE-EVIDENCE.md). That page is a dated record and is not updated.
+
+## From the research record · Cycle 44
 
 **[Can an early advantage survive the next task?](https://yochaiak.github.io/soul-research/cycle-44.html)** In all 12 comparisons in this model, the two histories finished the first task with the same intermediate. A head start still affected the total, but the entire difference came from that first stage.
 
 [Explore the results](https://yochaiak.github.io/soul-research/cycle-44.html#walkthrough) · [Selected cases](catalog/cycle44.json) · [Cycle 43 shortcuts](cycle-43.html#walkthrough) · [Cycle 42 capture](cycle-42.html#walkthrough) · [Cycle 41 energy](cycle-41.html#walkthrough) · [Cycle 40 identity](cycle-40.html#walkthrough) · [Cycle 39 sharing](cycle-39.html#walkthrough) · [Cycle 38 reuse](cycle-38.html#walkthrough) · [Cycle 37 queries](cycle-37.html#walkthrough) · [Cycle 36 groups](cycle-36.html#walkthrough) · [Cycle 35 queries](cycle-35.html#walkthrough) · [Cycle 34 plans](cycle-34.html#walkthrough) · [Cycle 33 storage](cycle-33.html#walkthrough) · [Cycle 32 execution](cycle-32.html#walkthrough) · [Cycle 31 prediction](cycle-31.html#walkthrough) · [Cycle 30 shortcuts](cycle-30.html#walkthrough) · [Cycle 29 steps](cycle-29.html#walkthrough) · [Cycle 28 signs](cycle-28.html#walkthrough) · [Cycle 27 assignment](cycle-27.html#walkthrough) · [Cycle 26 memory](cycle-26.html#walkthrough) · [Cycle 25 routes](cycle-25.html#walkthrough) · [Cycle 24 costs](cycle-24.html#cost) · [Cycle 23 costs](cycle-23.html#cost) · [Cycle 22 costs](cycle-22.html#cost) · [Cycle 21 costs](cycle-21.html#cost) · [Cycle 20 discovery](cycle-20.html#cost) · [Cycle 19 removal](cycle-19.html#walkthrough) · [Cycle 18 proof](cycle-18.html#walkthrough) · [Timeline](updates.html) · [Limits](docs/CAPABILITIES.md)
 
-[Research edition · record-44.1](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
+[Research timeline](https://yochaiak.github.io/soul-research/updates.html) · [Original software release, 20 December 2026](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0)
 
-The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. This editorial revision includes studies through Cycle 44. The Engine and its API remain at v0.1.0. [Check the current edition](docs/site-record.md).
+The signed [site archive](https://github.com/yochaiak/soul-research/releases/download/v0.1.0/SOUL-site-0.1.0.zip) preserves the 406-file edition through Cycle 14. Its signed inventory applies only to that snapshot. The cycle pages in this repository run through Cycle 44. The lab uses the module from Engine 0.1.0. Every later Engine release ships the same file, and the current release is [0.4.0](https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0). [Check the edition with Cycle 44](docs/site-record.md).
 
 [Try the experiment](https://yochaiak.github.io/soul-research/#experiment) · [Live lab](https://yochaiak.github.io/soul-research/soul-demo.html) · [SOUL Research v0.1.0](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) · [SOUL Engine](https://github.com/yochaiak/soul-engine)
 
@@ -20,7 +26,7 @@ The signed [site archive](https://github.com/yochaiak/soul-research/releases/dow
 
 [Open the local lab](soul-demo.html) · [Browse all 256 histories](studies/learning/explore.html) · [Read the audit](studies/learning/FINDINGS.md) · [Contribute a check](CONTRIBUTING.md) · [Sponsor on GitHub](https://github.com/sponsors/yochaiak)
 
-**Research and SOUL Engine are the first two releases.** Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. SOULDEX follows separately as a local application. No model weights, account or remote service are necessary for this experiment.
+**Research and SOUL Engine were the first two releases.** Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. [SOULDEX](https://github.com/yochaiak/souldex-public) is a local application with its own releases. No model weights, account or remote service are necessary for this experiment.
 
 [Open the interactive story](index.html#experiment) · [The cost of learning](payback.html) · [Four document requests](retrieval.html)
 
