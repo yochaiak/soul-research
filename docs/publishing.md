@@ -18,6 +18,12 @@ The pages in [`tools/site-files.txt`](../tools/site-files.txt) are edited on `ma
 - [ ] `index.html` and `projects.html`: every label marked `data-current="souldex-desktop"`, and the links next to them.
 - [ ] `updates.html`: a new entry with a link to the public release.
 
+**A SOUL Compress release**
+
+- [ ] `index.html`, `projects.html` and `compression.html`: every label marked `data-current="soul-compress"`, and the links next to them.
+- [ ] If the measurements changed: the table in `compression.html#program`, and the short figures on `index.html`, `projects.html` and in `transfer.js`.
+- [ ] `updates.html`: a new entry with a link to the release.
+
 **A merged study**
 
 - [ ] Commit the study first. Then add it to its group in `catalog/reproductions.json`, with one or two plain sentences. Name losses as clearly as gains.

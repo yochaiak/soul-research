@@ -29,9 +29,10 @@ SITE = "https://yochaiak.github.io/soul-research/"
 OWN = ("https://github.com/yochaiak/", "https://yochaiak.github.io/")
 # name on the page: (what people call it, repository, start of the tag)
 RELEASES = {"engine": ("SOUL Engine", "yochaiak/soul-engine", "v"),
-            "souldex-desktop": ("SOULDEX Desktop", "yochaiak/souldex-public", "desktop-v")}
-LABELS = {"index.html": ("engine", "souldex-desktop"), "projects.html": ("engine", "souldex-desktop"), "build.html": ("engine",)}
-ENTRIES = {"updates.html": ("engine", "souldex-desktop"), "roadmap.html": ("engine",)}
+            "souldex-desktop": ("SOULDEX Desktop", "yochaiak/souldex-public", "desktop-v"),
+            "soul-compress": ("SOUL Compress", "yochaiak/soul-compress", "v")}
+LABELS = {"index.html": tuple(RELEASES), "projects.html": tuple(RELEASES), "build.html": ("engine",), "compression.html": ("soul-compress",)}
+ENTRIES = {"updates.html": tuple(RELEASES), "roadmap.html": ("engine",)}
 VERSION = re.compile(r"\d+\.\d+\.\d+")
 # A file of this repository, in a fixed commit or on main. This checkout is main, or main with a pull request.
 OURS = re.compile(r"https://github\.com/yochaiak/soul-research/(?:blob|tree)/([0-9a-f]{40}|main)/([^?#]+)")
