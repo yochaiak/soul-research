@@ -31,6 +31,8 @@ A column that follows from others, such as `Total = A + B`, is left empty. The f
 
 **The simplest form** keeps the original order and tries each file with and without rules. It gave 4,908,415 bytes with SOUL Compress, 2.0% below the ordinary archives.
 
+**Keeping the smaller archive matters.** Rules were chosen in 41 tables. Always using them would have made three of these larger, one survey by 5.7%.
+
 ## Who finds the rules
 
 SOUL Compress archives, in bytes:
@@ -66,7 +68,7 @@ The number of rows is for the rule shown. The change is for the whole table.
 
 ## Why the development tables looked better
 
-On the 74 development tables of up to 3 MB the final program saved 18.2%. Many of those tables were chosen because their descriptions state a sum or a difference. The new tables were drawn by a hash, so they show better what to expect from public tables in general.
+On the 74 development tables of up to 3 MB the final program saved 18.2%, and 16.6% with xz. Larger tables gain less: with xz, all 144 development tables together came to 4.2%. SOUL Compress was too slow to archive the largest ones. Many of the development tables were chosen because their descriptions state a sum or a difference. The new tables were drawn by a hash, so they show better what to expect from public tables in general.
 
 Four large tables hold 44% of the ordinary archive bytes, and three of them have no rule. The average table became 3.7% smaller. That average was not part of the protocol and does not change the verdict.
 
