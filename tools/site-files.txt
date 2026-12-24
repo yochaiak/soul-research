@@ -1,0 +1,24 @@
+# These files are edited on main and published on gh-pages. tools/prepare_site.py copies them,
+# and tools/check_site.py compares them with the live website.
+# Everything else on gh-pages is the archive: finished cycle pages, demos, downloads and rendered guides.
+build.css
+build.html
+build.js
+catalog/reproductions.json
+common.js
+compression.html
+data/public-roadmap.json
+exact-rules.html
+index.html
+library.html
+measurements.html
+projects.html
+record-latest.css
+roadmap.html
+science.html
+story.css
+tools/public-roadmap/build.py
+tools/public-roadmap/roadmap.template.html
+transfer.js
+updates.html
+weak.html

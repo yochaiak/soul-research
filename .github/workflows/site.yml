@@ -1,0 +1,46 @@
+name: Website is current
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '*.css'
+      - '*.html'
+      - '*.js'
+      - .github/workflows/site.yml
+      - catalog/reproductions.json
+      - data/public-roadmap.json
+      - reproductions/**
+      - research/**
+      - studies/**
+      - tools/**
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check the live website
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B tools/check_site.py
+      - name: Check the website this pull request would publish
+        if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git worktree add --detach ../soul-pages origin/gh-pages
+          python3 -B tools/prepare_site.py ../soul-pages
+          python3 -B tools/check_site.py --tree ../soul-pages

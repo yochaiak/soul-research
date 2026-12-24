@@ -2,6 +2,8 @@
 
 # SOUL Research
 
+[![Website is current](https://github.com/yochaiak/soul-research/actions/workflows/site.yml/badge.svg)](https://github.com/yochaiak/soul-research/actions/workflows/site.yml)
+
 [Public roadmap](https://github.com/yochaiak/soul-research/issues/7) · [Current research timeline](https://yochaiak.github.io/soul-research/updates.html)
 
 ## New in the research record · Cycle 44
