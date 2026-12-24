@@ -96,32 +96,48 @@ One survey with 222 columns took 19 minutes for all nine combinations. Its answe
 ## Limits
 
 - **No independent review.** The same AI agent wrote the program, drew the tables and scored them. Nobody else has checked the study.
-- **SOUL Compress is not public,** so others can repeat only the xz and Zstandard sizes.
+- **SOUL Compress was not public when this study was scored.** It became public later the same day, see the [note](#note-of-24-december-2026).
 - **Tables change.** Of four tables downloaded again on the same day, one had already changed. The scored version is identified only by its digest.
 - **Not everything was fixed in advance.** `tables.py`, the average per table and the rules shown above were added after scoring. `draw.py` ran under another name, and its lists of excluded tables are not public.
 - **One kind of source.** All tables are CSV exports from Socrata portals, 20 KB to 4 MB.
 - **The Engine had a limit of its own.** It and RANSAC accepted up to one exception in eight rows. On the development tables a higher limit doubled the Engine's time and, by estimate, saved 16 bytes that the other searches missed.
 - **An earlier version of the simple search was corrected before scoring.** It had missed one constant ratio, which made the Engine look 107 bytes better on the development tables.
 
+## Note of 24 December 2026
+
+**SOUL Compress is now public, so its sizes can be repeated too.** [Version 0.3.1](https://github.com/yochaiak/soul-compress/releases/tag/v0.3.1) was released in the evening, after the scoring. With `--method cm` it writes the same archives as version 0.2.0, which was used here.
+
+This was checked on the same day with the tables as scored:
+
+- Both versions packed everything that this study archived with SOUL Compress: the 80 tables as published and 265 containers, which hold the same tables rearranged, with or without rules. In all 345 cases the two archives were identical, byte for byte, and had the recorded size. [Sizes and digests](receipts/soul-compress-0.3.1.jsonl.gz)
+- The containers were made again with the study program, built with the steps below. Their digests were the recorded ones.
+- Version 0.2.0 was built again from its [public source](https://github.com/yochaiak/soul-compress/tree/c793a25f65504a73732097d1f30dc9c7d3078923). Its `Cargo.toml` and `Cargo.lock` name SOUL Engine 0.3.1 by an earlier commit number. For the build it was replaced by the present one, `6dd068fbaac97f207edb0e5cf2750c8126d1aec4`.
+
+That evening, 75 of the 80 tables could still be downloaded unchanged. Five had changed at their source, so their sizes will differ. The results above are unchanged.
+
 ## Repeat it
 
-These steps need Python 3.11 or newer, Rust, xz and Zstandard. They repeat everything except the SOUL Compress sizes. `run.py score` was the original single command and also needs SOUL Compress 0.2.0.
+These steps need Python 3.11 or newer, Rust 1.93 or newer, xz and Zstandard. They repeat the whole study. The original run took 36 minutes with two processes. `run.py score` was the original single command. It stops if a table has changed.
 
-The frozen lock file names Engine 0.4.0 by an earlier commit number. In a copy, `cargo update` takes the present one from the tag: `25af4ba8cb16fe8763fb94ad4fd4ebf06ae186fb`.
+The frozen lock file names Engine 0.4.0 by an earlier commit number, so `cargo` cannot use it as it is. In a copy, `cargo update` takes the present one from the tag: `25af4ba8cb16fe8763fb94ad4fd4ebf06ae186fb`.
 
 ```sh
 cd reproductions/soul-compress-018
 build="$(mktemp -d)" && cp -R pack/. "$build"
 (cd "$build" && cargo update -p soul-runtime && cargo build --release --locked)
 mkdir -p bin runs && cp "$build/target/release/tablepack" bin/
+soul="$(mktemp -d)" && git clone --branch v0.3.1 https://github.com/yochaiak/soul-compress.git "$soul"
+cargo build --release --locked --manifest-path "$soul/Cargo.toml" --target-dir target-sc
 python3 run.py fetch sources.json data
 python3 pack_all.py sources.json data out/pay out/pay.list 3
 python3 unpack.py --check out/pay.check 3
-python3 measure.py out/pay.list out/sizes.jsonl 3 xz,zstd restore
+python3 measure.py out/pay.list out/sizes.jsonl 3 cm,xz,zstd restore
 python3 analyse.py sources.json data out/pay out/sizes.jsonl
 ```
 
-The [receipts](receipts) hold the size and digest of every archive, and every rule with its number of exceptions.
+If a download fails, run `fetch` again. It continues where it stopped.
+
+The [receipts](receipts) hold the size of every archive, the digest of its content, and every rule with its number of exceptions.
 
 ## Every table
 

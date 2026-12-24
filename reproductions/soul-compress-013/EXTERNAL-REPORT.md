@@ -55,12 +55,20 @@ The source registry supplies exact acquisition URLs, ranges, revisions and sourc
 
 ## Reproduce
 
-Use CPython 3.11.13, the registered codec versions, and the receiver declared in the source registry. For each frozen revision, use an exact checkout and build the pinned bridge with `cargo build --locked --offline --release --manifest-path external-engine/Cargo.toml` after obtaining the locked dependency. The frozen build files name that dependency, Engine 0.3.1, by an earlier commit number. The present one is `6dd068fbaac97f207edb0e5cf2750c8126d1aec4`, tag `v0.3.1`. Check `shasum -a 256 -c external-protocol.sha256`. For the original revision `1489407d51bdba79c5ff89e01b146b7392f92b31`, omit the `--member beijing-air` flags in both commands. The expected full-scope exit is nonzero for the preserved Beijing admission failure. The amendment below scores just the corrected member.
+Use CPython 3.11.13, the registered codec versions, and the receiver declared in the source registry. For each frozen revision, use an exact checkout. For the original revision `1489407d51bdba79c5ff89e01b146b7392f92b31`, omit the `--member beijing-air` flags in both commands. The expected full-scope exit is nonzero for the preserved Beijing admission failure. The amendment below scores just the corrected member.
+
+The frozen build files of the bridge name Engine 0.3.1 by an earlier commit number. The present one is `6dd068fbaac97f207edb0e5cf2750c8126d1aec4`, tag `v0.3.1`. The evaluators stop if these files change, so the commands build the bridge from a copy with that number.
 
 The evaluators accept only the original bridge build, SHA-256 `1e7946c01d9163f3133977f1d8aefcc305872ca3174af4f72d7a33096148a882`. That digest changes with the path of the Cargo home directory on the build machine, and can change with the Rust, linker and SDK versions. This study did not record them. A rebuild will normally have a different digest, and the external commands below will then stop at the bridge identity check. The synthetic phase does not use the bridge and can be rerun from this repository.
 
 ```sh
 cd reproductions/soul-compress-013
+shasum -a 256 -c external-protocol.sha256
+bridge="$(mktemp -d)"
+cp -R external-engine/. "$bridge"
+earlier="$(sed -n 's/.*rev = "\([0-9a-f]*\)".*/\1/p' external-engine/Cargo.toml)"
+sed -i.bak "s/$earlier/6dd068fbaac97f207edb0e5cf2750c8126d1aec4/g" "$bridge/Cargo.toml" "$bridge/Cargo.lock"
+cargo build --release --locked --manifest-path "$bridge/Cargo.toml" --target-dir external-engine/target
 frozen=d79c9f33e6c5b25e7b24ba03ed481a61a478a88e
 scratch="$(mktemp -d)"
 python3.11 -B external_run.py --frozen-commit "$frozen" --member beijing-air \
