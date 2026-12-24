@@ -1,0 +1,8 @@
+.new-record { margin-block: 4rem; }
+.new-record h2 { max-inline-size: 30ch; }
+.new-record > p { max-inline-size: 67ch; }
+.new-studies { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: 1rem; }
+.new-studies article, #study-51 { background: var(--paper,#faf9f3); border: 1px solid #a4b7aa; border-radius: .7rem; padding: 1.3rem; }
+.new-studies h3, #study-51 h3 { margin-block: .4rem .6rem; line-height: 1.16; }
+.new-studies p { max-inline-size: 60ch; }
+#study-51 { margin-block-start: 1rem; }

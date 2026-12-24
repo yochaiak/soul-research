@@ -130,9 +130,9 @@ stages.forEach((b,i)=>b.onclick=()=>{if(!i)lesson=7;go(i)})
 $('#restart').onclick=()=>{lesson=7;go(0)}
 draw()
 const entries=[
- ['Study record · Cycle 44','Test what a machine can learn.','Read the latest catalyst study or try the original transfer experiment. The evidence guide separates runnable work from recorded results.','science.html','Explore the research'],
- ['First release · Portable Rust','Build with the same core.','Engine exposes exact calculations and the transfer interface. The lab runs this code as WebAssembly. Certificate policies and inquiry programs remain in Research.','docs/ARCHITECTURE.md','Build your first client'],
- ['Later release · Local AI workspace','Go from a question to a source.','SOULDEX uses the pinned numerical core alongside application tools. See why a document field can go straight to its source, without a model or a learned certificate.','retrieval.html','Inspect four real requests']
+ ['Public studies · Updated December 2026','Test what a machine can learn.','Read the newest studies in plain words, with their losses, or try the original transfer experiment. The evidence guide separates runnable work from recorded results.','science.html','Explore the research'],
+ ['Stable release · Portable Rust','Build with the same core.','Engine exposes exact calculations and the transfer interface. It can also find the exact rule in a table although some rows disagree. The lab runs this code as WebAssembly. Certificate policies and inquiry programs remain in Research.','build.html','Build your first client'],
+ ['Public source · Local AI workspace','Go from a question to a source.','SOULDEX uses the pinned numerical core alongside application tools. See why a document field can go straight to its source, without a model or a learned certificate.','retrieval.html','Inspect four real requests']
 ]
 const tabs=all('[data-proj]')
 tabs.forEach((btn,i)=>btn.onclick=()=>{

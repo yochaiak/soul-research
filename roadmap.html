@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Public SOUL milestones, released versions and tracked work.">
+  <title>Public roadmap · SOUL</title>
+  <link rel="icon" href="site/mark.svg">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="record.css">
+</head>
+<body>
+  <a class="bypass" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap topline">
+      <a class="wordmark" href="index.html" aria-label="SOUL home">
+        <svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>
+        SOUL
+      </a>
+      <div class="rightnav">
+        <a class="sourcelink" href="projects.html">Source</a>
+        <a class="give" href="support.html">Sponsor</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap record" id="main">
+    <section class="rec-intro" aria-labelledby="roadmap-title">
+      <div>
+        <p class="kicker">Research and engineering</p>
+        <h1 id="roadmap-title">Public roadmap</h1>
+        <p class="rec-lead">Find available releases, planned milestones and issues you can follow or help resolve.</p>
+      </div>
+      <aside>
+        <p>GitHub Issues and Milestones track current progress. This public snapshot was generated on <time datetime="2026-12-24">2026-12-24</time>.</p>
+        <p>The compression studies are finished. Their results are in the <a href="library.html#compression">study library</a>.</p>
+        <div class="rec-more"><a href="science.html">Research guide</a><a href="updates.html">Study timeline</a></div>
+      </aside>
+    </section>
+<nav class="rec-nav" aria-label="Roadmap sections"><a href="#soul-engine">SOUL Engine</a><a href="#soul-research">SOUL Research</a></nav>
+<section class="rec-pair" aria-labelledby="soul-engine">
+  <div>
+    <h2 id="soul-engine">SOUL Engine</h2>
+    <p>1 open milestone · 1 listed open issue</p>
+    <div class="rec-links"><a href="https://github.com/yochaiak/soul-engine/milestones">GitHub milestones</a><a href="https://github.com/yochaiak/soul-engine/issues">GitHub issues</a></div>
+  </div>
+  <div>
+    <section aria-labelledby="soul-engine-releases">
+      <h3 id="soul-engine-releases">SOUL Engine releases</h3>
+      <ul>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">v0.4.0</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.2">v0.3.2</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.1">v0.3.1</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">v0.3.0</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0">v0.2.0</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.2">v0.2.0-rc.2</a> · Prerelease</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0">v0.1.0</a> · Stable</li>
+</ul>
+    </section>
+    <section aria-labelledby="soul-engine-milestone-6">
+  <h3 id="soul-engine-milestone-6"><a href="https://github.com/yochaiak/soul-engine/milestone/6">0.5.0 · Exact rules behind rounded values</a></h3>
+  <p>Open</p>
+  <p>Many tables are rounded to whole cents, so an exact rule fails on most rows. This work asks how the Engine can still find the rule, prove it and name the rows that disagree. There is no date yet.</p>
+  <details><summary>1 listed issue · 1 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/44">#44 Find exact rules behind rounded values</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-5">
+  <h3 id="soul-engine-milestone-5"><a href="https://github.com/yochaiak/soul-engine/milestone/5">Application-facing runtime and host examples</a></h3>
+  <p>Closed</p>
+  <p>Released with 0.3.1 and 0.3.2. Complete examples for Rust and JavaScript recover after a restart. They were checked on Linux, macOS and Windows. Nobody outside the project has reviewed them yet.</p>
+  <details><summary>9 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/8">#8 Reproduce a complete embedding with offline recovery</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/22">#22 Verify the published Engine 0.3.0 source on native Windows</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/24">#24 Verify the published Engine 0.3.0 source on native Linux ARM64</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/31">#31 Qualify durable scoped knowledge across Rust and JavaScript hosts</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/32">#32 Qualify one reproducible application-facing Engine embedding</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/33">#33 Qualify the next Engine candidate from the exact public archive</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/36">#36 Prepare release assets and compatibility notes for the qualified Engine candidate</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/38">#38 Decide publication of the qualified Engine 0.3.2 artifacts</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/39">#39 Align Engine default-branch installation guidance with 0.3.2</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-4">
+  <h3 id="soul-engine-milestone-4"><a href="https://github.com/yochaiak/soul-engine/milestone/4">Measured computation reuse</a></h3>
+  <p>Closed</p>
+  <p>Finished as a measurement. Checked reuse was faster than a general recalculation on simple lists. Frequent edits reversed that, and a conventional specialised method won the comparison.</p>
+  <details><summary>2 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/7">#7 Measure exact reuse against conventional computation in one real workload</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/12">#12 Measure checked projective segments on revision-prone calibration grids</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-3">
+  <h3 id="soul-engine-milestone-3"><a href="https://github.com/yochaiak/soul-engine/milestone/3">0.3.0 · Portable, revocable knowledge</a></h3>
+  <p>Closed</p>
+  <p>Released as 0.3.0. Rust programs can pass on knowledge for a stated purpose, withdraw it and recover after a restart.</p>
+  <details><summary>2 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/6">#6 Add versioned, recoverable knowledge exchange fixtures</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/11">#11 Replay portable knowledge after an interrupted host migration</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-2">
+  <h3 id="soul-engine-milestone-2"><a href="https://github.com/yochaiak/soul-engine/milestone/2">0.2.0 · Stable exact workflows</a></h3>
+  <p>Closed</p>
+  <p>Released as 0.2.0. It settled which commands, messages and browser functions later versions keep.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/5">#5 Define and enforce the 0.2 stable compatibility gate</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/9">#9 Qualify the published Engine source on native Linux</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/10">#10 Gate stable releases on legacy Wasm ABI and projective fallback replay</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-1">
+  <h3 id="soul-engine-milestone-1"><a href="https://github.com/yochaiak/soul-engine/milestone/1">0.2.0-rc.2 · Exact projective workflows</a></h3>
+  <p>Closed</p>
+  <p>Released for testing as 0.2.0-rc.2. Exact calculations through chains of fractions, as an optional example.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/2">#2 Qualify offline installation of the next Engine candidate from source</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/3">#3 Specify prefix poles and fallback for exact projective grids</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/4">#4 Add an offline JavaScript example for exact projective results</a> · Closed</li>
+</ul></details>
+</section>
+  </div>
+</section>
+<section class="rec-pair" aria-labelledby="soul-research">
+  <div>
+    <h2 id="soul-research">SOUL Research</h2>
+    <p>1 open milestone · 1 listed open issue</p>
+    <div class="rec-links"><a href="https://github.com/yochaiak/soul-research/milestones">GitHub milestones</a><a href="https://github.com/yochaiak/soul-research/issues">GitHub issues</a></div>
+  </div>
+  <div>
+    <section aria-labelledby="soul-research-releases">
+      <h3 id="soul-research-releases">SOUL Research releases</h3>
+      <ul>
+<li><a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">v0.1.0</a> · Stable</li>
+</ul>
+    </section>
+    <section aria-labelledby="soul-research-milestone-6">
+  <h3 id="soul-research-milestone-6"><a href="https://github.com/yochaiak/soul-research/milestone/6">January 2027 · Public Research evidence</a></h3>
+  <p>Open · GitHub target <time datetime="2027-01-18">2027-01-18</time></p>
+  <p>Keep the sources, results and release links on this website tied to public evidence.</p>
+  <details><summary>1 listed issue · 1 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/50">#50 Keep the Research website links tied to verified public evidence</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-9">
+  <h3 id="soul-research-milestone-9"><a href="https://github.com/yochaiak/soul-research/milestone/9">Predictive observability and persistent state</a></h3>
+  <p>Closed</p>
+  <p>A proof of when an exact answer is possible, and three studies on recorded measurements. None of them led to a new Engine feature.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/84">#84 Bound task observability from persistent state under selective readouts</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/85">#85 Test exact readout witnesses under noise and verified epochs</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/92">#92 Qualify a time-local independent physical reference</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-4">
+  <h3 id="soul-research-milestone-4"><a href="https://github.com/yochaiak/soul-research/milestone/4">Independent replication paths</a></h3>
+  <p>Closed</p>
+  <p>A template for reports by outside readers, four checks of earlier studies and one follow-up study. All of them were done inside the project. No outside person has repeated a study yet.</p>
+  <details><summary>6 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/6">#6 Provide a reproducible template for independent replication reports</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/14">#14 Independently test Cycle 87 subtotal upkeep and overlap bounds</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/47">#47 Replay the published SOUL fragment-composition study on a clean receiver</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/48">#48 Validate acquired SOUL rules across changing observation scopes</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/49">#49 Independently check D1S material retention across repeated reads</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/53">#53 Reduce the work of selecting acquired WEAK fragments</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-3">
+  <h3 id="soul-research-milestone-3"><a href="https://github.com/yochaiak/soul-research/milestone/3">Information and resource accounting</a></h3>
+  <p>Closed</p>
+  <p>What is one remembered bit worth when both sides may look at the same things? The studies count preparation and waiting as costs too.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/5">#5 Quantify the value of a local cue under matched information</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/11">#11 Record equal observation access and a matched idle ledger for local cue studies</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/13">#13 Independently reproduce the Cycle 81 deadline-audit bound</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-2">
+  <h3 id="soul-research-milestone-2"><a href="https://github.com/yochaiak/soul-research/milestone/2">Inquiry under changing workflows</a></h3>
+  <p>Closed</p>
+  <p>Does an earlier discovery help after names or steps change? The task itself got shorter. With the earlier learning included, the total was higher.</p>
+  <details><summary>2 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/4">#4 Test inquiry cost after independent renaming and behavior changes</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/10">#10 Freeze matched renamed and edited workflow pairs before scoring inquiry</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-1">
+  <h3 id="soul-research-milestone-1"><a href="https://github.com/yochaiak/soul-research/milestone/1">Reproducible bounded studies</a></h3>
+  <p>Closed</p>
+  <p>Four small studies that anyone can repeat offline from the public repository.</p>
+  <details><summary>4 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/2">#2 Package the finite workflow substitution study for offline reproduction</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/3">#3 Reproduce exact stream verification with an equally informed baseline</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/8">#8 Replay the Cycle 57 counterexample from a machine-readable transition fixture</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/9">#9 Grade a changed interior input in the Cycle 58 stream reproduction</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-5">
+  <h3 id="soul-research-milestone-5"><a href="https://github.com/yochaiak/soul-research/milestone/5">Website · GitHub roadmap synchronization</a></h3>
+  <p>Closed</p>
+  <p>This page is generated from the public GitHub milestones and issues.</p>
+  <details><summary>1 listed issue · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/12">#12 Generate the website roadmap from current public GitHub issues</a> · Closed</li>
+</ul></details>
+</section>
+  </div>
+</section>
+    <section class="rec-tail" aria-labelledby="contribute">
+      <h2 id="contribute">Contribute a check</h2>
+      <p>Choose an issue you can test or document. Keep the revision, commands and evidence together.</p>
+      <div class="rec-links">
+        <a href="https://github.com/yochaiak/soul-engine/blob/main/CONTRIBUTING.md">SOUL Engine contributions</a>
+        <a href="https://github.com/yochaiak/soul-research/blob/main/CONTRIBUTING.md">SOUL Research contributions</a>
+        <a href="support.html">Support the project</a>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap colophon">
+      <span><a href="https://github.com/yochaiak/soul-research/issues/7">Roadmap overview on GitHub</a></span>
+      <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

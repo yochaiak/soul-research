@@ -8,4 +8,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.conta
 if(typeof WebAssembly!=='object'||typeof Worker==='undefined'){
  document.querySelectorAll('[data-live]').forEach(a=>{a.href='index.html#experiment';a.innerText='Use recorded replay · live lab unavailable'})
 }
+// Wide code and tables scroll sideways. Let the keyboard reach them too.
+function reach(){document.querySelectorAll('pre,table').forEach(e=>{if(e.scrollWidth>e.clientWidth&&/auto|scroll/.test(getComputedStyle(e).overflowX)&&!e.closest('[tabindex]'))e.tabIndex=0})}
+addEventListener('load',reach);addEventListener('resize',reach)
 })();

@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Learn a rule by pushing, then notice when it changes · SOUL Research</title><meta name="description" content="WEAK is a small simulated world with one hidden rule. A program finds the rule by pushing, notices changes, works out unfamiliar sensors and reuses longer moves. With the cases where an ordinary program did as well or better."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Learn a rule by pushing, then notice when it changes · SOUL Research"><meta property="og:description" content="WEAK is a small simulated world with one hidden rule. A program finds the rule by pushing, notices changes, works out unfamiliar sensors and reuses longer moves. With the cases where an ordinary program did as well or better."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="true">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main" class="wrap record story"><article>
+<header class="rec-intro">
+  <div>
+    <div class="kicker">WEAK · 19 studies</div>
+    <h1>Learn a rule by pushing. <em>Notice when it changes.</em></h1>
+    <p class="rec-lead">WEAK is a small simulated world with one rule. The program is not told the rule. It pushes, watches what happens and works it out. Then we change the rule, the sensors or the commands.</p>
+    <div class="rec-more"><a class="action" href="#find">See how it finds the rule <b aria-hidden="true">↓</b></a><a href="#limits">Read the limits</a><a href="library.html#weak">All 19 reports</a></div>
+  </div>
+  <figure class="st-drawing">
+    <svg viewBox="0 0 580 300" role="img" aria-labelledby="wk-t wk-d"><title id="wk-t">The rule of WEAK</title><desc id="wk-d">A curve made of four straight pieces. It rises until the difference in speed is 4/3, falls until 12/7, rises again until 2 and then stays level. Eleven dots on the curve mark one possible choice of eleven pushes.</desc>
+      <path d="M60 24V230H560" fill="none" stroke="#5f766f" stroke-width="1.500"/>
+      <path d="M60 230 273.300 60 334.300 108.600 380 60H556" fill="none" stroke="#006859" stroke-width="4" stroke-linejoin="round"/>
+      <g fill="#fffef8" stroke="#102e31" stroke-width="2.500"><circle cx="124" cy="179" r="6"/><circle cx="204" cy="115.300" r="6"/><circle cx="260" cy="70.600" r="6"/><circle cx="292" cy="74.900" r="6"/><circle cx="316" cy="94" r="6"/><circle cx="328.800" cy="104.200" r="6"/><circle cx="348" cy="94" r="6"/><circle cx="364" cy="77" r="6"/><circle cx="396" cy="60" r="6"/><circle cx="428" cy="60" r="6"/><circle cx="492" cy="60" r="6"/></g>
+      <g stroke="#5f766f"><path d="M273.300 226v8M334.300 226v8M380 226v8"/></g>
+      <g font-size="22"><text x="268" y="258" text-anchor="middle">4/3</text><text x="329" y="258" text-anchor="middle">12/7</text><text x="384" y="258" text-anchor="middle">2</text><text x="72" y="36">spin passed on</text><text x="560" y="291" text-anchor="end">difference in speed</text></g>
+    </svg>
+    <figcaption>Two equal parts spin and touch. The faster one passes some of its spin to the other. This curve says how much. The program never sees it. The dots show one choice of eleven pushes that is enough to rebuild it. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/SOUL-RUNTIME.md#weak-contact-law">Exact definition ↗</a></figcaption>
+  </figure>
+</header>
+
+<section class="rec-pair" id="find">
+  <div><div class="kicker">1 · Find the rule</div><h2>Eleven good pushes <em>are enough.</em></h2></div>
+  <div>
+    <p>Suppose the program knows two things: the curve has at most four straight pieces, and it has no jumps. Then eleven well-placed pushes prove the complete curve. The result agreed with the simulation in all 278,528 steps we checked. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-piecewise-recovery/README.md">Study of the curve ↗</a></p>
+    <p>Finding the pieces without knowing their number takes more. For made-up curves with 4, 6 and 8 pieces the program used 20, 43 and 65 observations. Once it was told that there were no further pieces, it was right at all 259 places it had not seen. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-dynamic-hinges/README.md">Study of unknown pieces ↗</a></p>
+    <p>It can also choose its own next push. To find an unknown scale it needed five. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-active-identification/README.md">Study of chosen pushes ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="change">
+  <div><div class="kicker">2 · Notice a change</div><h2>Yesterday’s rule <em>can be wrong today.</em></h2></div>
+  <div>
+    <p>In one test we changed the rule while the program kept using the old one. It was wrong in 7,830 of 9,726 cases. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-contact-identification/README.md">Study of the old rule ↗</a></p>
+    <p>Later versions check again. We gave one of them 336 periods, each with a new rule. It proved the new rule in 252 of them, with 11 to 39 observations each. In the other 84 it could not prove anything and looked up every value instead. All 26,880 answers were right. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-law-revision/README.md">Study of 336 new rules ↗</a></p>
+    <p>A change can also hide. In 24 tests the sensors had been rearranged, and still the old explanation matched the complete current reading. The program withheld its answer every time. One to five further readings settled it. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-changing-scope-replay/README.md">Study of hidden changes ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="sensors">
+  <div><div class="kicker">3 · Unfamiliar sensors</div><h2>Which sensor <em>shows what?</em></h2></div>
+  <div>
+    <p>We gave the commands unknown names, swapped the two sensors, delayed them and moved their zero points. After six pushes the program had worked out one arrangement that fits, and no other. It had been told which direction counts as positive. Without that, the direction stays unknown. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-opaque-scope-rebinding/README.md">Study of scrambled sensors ↗</a></p>
+    <p>When the arrangement changed during a movement, the program stopped trusting the old one and asked for more pushes. One matching reading was not enough for it, because another arrangement could explain the same reading. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-live-rebinding/README.md">Study of a change in motion ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="reuse">
+  <div><div class="kicker">4 · Reuse longer moves</div><h2>Shortcuts that work, <em>but rarely apply.</em></h2></div>
+  <div>
+    <p>The program can combine several pushes into one calculation. It kept 48 such shortcuts and used them 1,952 times on sequences of commands it had never seen. Every checked value was right. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-parameterized-motion/README.md">Study of shortcuts ↗</a></p>
+    <p>On entirely new command sequences, though, shortcuts covered only 1,358 of 24,576 pushes, or 5.5%. The program calculated the rest one push at a time. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-fragment-closure-replay/README.md">Study of new sequences ↗</a></p>
+    <p>We then tried to look for shortcuts more cleverly. A tiny learned filter of 49 bytes avoided three quarters of one kind of check and caused 8,975 more of another. The effort of training it did not pay off in the test. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-weak-continuation-economics/README.md">Study of the filter ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="limits">
+  <div><div class="kicker">Limits</div><h2>What these studies <em>do not show.</em></h2></div>
+  <div>
+    <ul class="st-plain">
+      <li><strong>This is a simulation</strong>WEAK is a small mathematical model. No machine, material or living thing was measured.</li>
+      <li><strong>People supply part of the answer</strong>In most studies the program is told something beforehand, such as the largest number of pieces. Without that it has to withhold more answers.</li>
+      <li><strong>Ordinary programs were often as fast or faster</strong>When the rule changed between known variants, a conventional check was still the fastest method we measured. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-epoch-audit/README.md">Study of known variants ↗</a></li>
+      <li><strong>A false promise leads to a wrong answer</strong>If the program is told that nothing has changed although something has, it answers with the old rule. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-epoch-audit/README.md">Same study ↗</a></li>
+      <li><strong>No saving of time or energy is shown</strong>The studies of shortcuts count steps of calculation. They do not measure electricity.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="rec-tail">
+  <h2>Check the evidence</h2>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#weak">All 19 studies, one line each</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/SOUL-RUNTIME.md">The rule and its proofs ↗</a><a href="updates.html#weak-december">In the timeline</a></nav>
+</section>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md">Capabilities</a><a href="docs/corrections.md">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span><a href="build.html#stable-release">Current Engine release</a></span><a href="RIGHTS.md">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
