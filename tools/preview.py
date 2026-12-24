@@ -19,6 +19,7 @@ FILES=[
   "SUPPORT.md",
   "THIRD_PARTY_NOTICES.md",
   "art/handoff.svg",
+  "art/soul-compress.png",
   "art/soul-engine.png",
   "art/soul-research.png",
   "art/soul.png",

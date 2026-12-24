@@ -175,6 +175,7 @@
   .sr-list p { grid-column:1/-1 }
   .sr-targets>div { grid-template-columns:1fr }
   .sr-filters { display:grid; grid-template-columns:repeat(2,1fr); width:100% }
+  .sr-filters button:first-child { grid-column:1/-1 }
 }
 @media (forced-colors:active) {
   .sr-options input:checked+span,.sr-filters [aria-pressed="true"] { border:3px solid Highlight }

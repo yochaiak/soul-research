@@ -15,7 +15,7 @@ import check_site
 import prepare_site
 import study_library
 
-CURRENT = {'engine': '0.4.0', 'souldex-desktop': '0.74.0'}
+CURRENT = {'engine': '0.4.0', 'souldex-desktop': '0.74.0', 'soul-compress': '0.3.1'}
 COMMIT = 'a' * 40
 
 
@@ -33,15 +33,17 @@ class Site:
 def example():
     engine = '<p data-current="engine">Engine 0.4.0</p>'
     desktop = '<p data-current="souldex-desktop">Desktop 0.74.0</p>'
+    compress = '<p data-current="soul-compress">Compress 0.3.1</p>'
     tag = '<a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Engine</a>'
     app = '<a href="https://github.com/yochaiak/souldex-public/releases/tag/desktop-v0.74.0">Desktop</a>'
+    packer = '<a href="https://github.com/yochaiak/soul-compress/releases/tag/v0.3.1">Compress</a>'
     download = '<a href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/SOUL-Engine-0.4.0-SOURCE.tar.gz">Source</a>'
     study = f'<a href="https://github.com/yochaiak/soul-research/tree/{COMMIT}/reproductions/one">Study</a>'
     return {
-        'index.html': engine + desktop + '<a href="projects.html">P</a><a href="build.html#install">B</a>'
-                      '<a href="updates.html">U</a><a href="library.html">L</a><a href="roadmap.html">R</a>',
-        'projects.html': engine + desktop, 'build.html': engine + download + '<h2 id="install">Install</h2>',
-        'updates.html': tag + app, 'roadmap.html': tag, 'library.html': study,
+        'index.html': engine + desktop + compress + '<a href="projects.html">P</a><a href="build.html#install">B</a>'
+                      '<a href="updates.html">U</a><a href="library.html">L</a><a href="roadmap.html">R</a><a href="compression.html">C</a>',
+        'projects.html': engine + desktop + compress, 'compression.html': compress, 'build.html': engine + download + '<h2 id="install">Install</h2>',
+        'updates.html': tag + app + packer, 'roadmap.html': tag, 'library.html': study,
     }
 
 
@@ -73,6 +75,10 @@ class FindsProblems(unittest.TestCase):
     def test_new_desktop_release(self):
         problems = self.check(example(), current={**CURRENT, 'souldex-desktop': '0.75.0'})[0]
         self.assertEqual(len(problems), 3)
+
+    def test_new_compress_release(self):
+        problems = self.check(example(), current={**CURRENT, 'soul-compress': '0.4.0'})[0]
+        self.assertEqual(sorted(p.split()[0] for p in problems), ['compression.html', 'index.html', 'projects.html', 'updates.html'])
 
     def test_label_was_removed(self):
         self.one('does not say which SOUL Engine release', self.change('index.html', 'data-current="engine"', 'class="x"'))
