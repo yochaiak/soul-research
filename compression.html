@@ -1,16 +1,16 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>Can a program find the pattern that makes a file smaller? · SOUL Research</title><meta name="description" content="Seventeen compression studies told as one story. Layouts found by a program helped on some photos. Ordinary compressors were smaller overall, and the SOUL Engine saved 0 bytes."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Can a program find the pattern that makes a file smaller? · SOUL Research"><meta property="og:description" content="Seventeen compression studies told as one story. Layouts found by a program helped on some photos. Ordinary compressors were smaller overall, and the SOUL Engine saved 0 bytes."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>Can a program find the pattern that makes a file smaller? · SOUL Research</title><meta name="description" content="Eighteen compression studies told as one story. Patterns found by a program helped on some photos and tables. On 21 whole files ordinary compressors were smaller overall, and the SOUL Engine saved practically nothing."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Can a program find the pattern that makes a file smaller? · SOUL Research"><meta property="og:description" content="Eighteen compression studies told as one story. Patterns found by a program helped on some photos and tables. On 21 whole files ordinary compressors were smaller overall, and the SOUL Engine saved practically nothing."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="true">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main" class="wrap record story"><article>
 <header class="rec-intro">
   <div>
-    <div class="kicker">Compression · Studies 1 to 17</div>
+    <div class="kicker">Compression · Studies 1 to 18</div>
     <h1>Can a program find the pattern <em>that makes a file smaller?</em></h1>
-    <p class="rec-lead">Sometimes. In 17 small studies a program did find useful patterns by itself, mostly in photos. Ordinary compression programs were still smaller overall. Here is the whole story, with the losses.</p>
-    <div class="rec-more"><a class="action" href="#totals">See the result <b aria-hidden="true">↓</b></a><a href="library.html#compression">All 17 reports</a></div>
+    <p class="rec-lead">Sometimes. A program did find useful patterns by itself, in some photos and some tables. On 21 whole files, ordinary compression programs were still smaller overall. On 80 tables, exact rules saved 2.1%. Here are all 18 studies, with the losses.</p>
+    <div class="rec-more"><a class="action" href="#totals">See the result <b aria-hidden="true">↓</b></a><a href="library.html#compression">All 18 reports</a></div>
   </div>
   <figure class="st-bars">
     <p class="st-set">Study 14 · six files</p>
@@ -28,7 +28,7 @@
 <dl class="st-facts">
   <div><dt>of 21 whole files became smaller than with every ordinary method we compared. Both are pictures.</dt><dd>2</dd></div>
   <div><dt>saved by a rule carried unchanged to five new files. That is 0.9%, and all of it comes from one picture.</dt><dd>10,551 bytes</dd></div>
-  <div><dt>saved by the SOUL Engine compared with an ordinary method that had the same information.</dt><dd>0 bytes</dd></div>
+  <div><dt>saved by the SOUL Engine in studies 1 to 17, compared with ordinary methods. In study 18 it saved less than 0.01%.</dt><dd>0 bytes</dd></div>
 </dl>
 
 <section class="rec-pair" id="start">
@@ -104,7 +104,7 @@
 </section>
 
 <section class="rec-pair" id="totals">
-  <div><div class="kicker">Result</div><h2>Useful patterns, <em>and a clear loss.</em></h2></div>
+  <div><div class="kicker">Result of studies 14 to 17</div><h2>Useful patterns, <em>and a clear loss.</em></h2></div>
   <div>
     <div class="st-scroll" tabindex="0" role="region" aria-label="Totals of studies 14 to 17">
     <table class="st-table"><caption>All sizes in bytes</caption>
@@ -121,14 +121,30 @@
   </div>
 </section>
 
-<section class="rec-pair" id="engine">
-  <div><div class="kicker">The Engine’s share</div><h2>Zero <em>bytes.</em></h2></div>
+<section class="rec-pair" id="tables">
+  <div><div class="kicker">Study 18</div><h2>Leave out the column <em>you can calculate.</em></h2></div>
   <div>
-    <p>Wherever the SOUL Engine took part, we also ran an ordinary method with the same information. The files were never smaller with the Engine. Its strength is exact rules, and these files rarely contain any. In studies 16 and 17 it refused all 133 and all 171 attempts, which was correct. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+    <p>Many tables contain a column that follows from others, such as a total. A file can leave that column out and keep only the rule, plus the rows that break it. We tried this on 80 public tables that no earlier study here had used. The program had to find the rules by itself.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Size of 80 compressed tables without and with rules">
+    <table class="st-table st-small"><caption>Compressed size in bytes. Needed in each group: 3% smaller</caption>
+      <thead><tr><th scope="col">Tables</th><th scope="col">Without rules</th><th scope="col">With rules</th><th scope="col">Change</th></tr></thead>
+      <tbody><tr><th scope="row">40 about money</th><td>1,407,898</td><td>1,372,969</td><td>−2.5%</td></tr><tr><th scope="row">40 others</th><td>3,562,531</td><td>3,494,487</td><td>−1.9%</td></tr><tr><th scope="row">All 80</th><td>4,970,429</td><td>4,867,456</td><td>−2.1%</td></tr></tbody>
+    </table></div>
+    <p>We had set the 3% before the test, so the answer is no: rules help, but not enough. A few tables gain a lot. 27 of the 80 became at least 1% smaller, and 43 did not change at all.</p>
+    <p>The best one became 40.5% smaller. It lists legal actions about child support, with the day a case was opened, the day the action ended and the number of days between them. The first day follows from the other two in all 24,859 rows.</p>
+    <aside>These sizes come from SOUL Compress, which is not public. Others can repeat only the sizes with the ordinary programs xz and Zstandard. There the tables became 2.4% and 2.7% smaller. Nobody else has checked the study yet. <a href="https://github.com/yochaiak/soul-research/blob/4fdc556d526f3c25d4b4ee4ed74531de6ebf6409/reproductions/soul-compress-018/REPORT.md">Study 18 ↗</a></aside>
+  </div>
+</section>
+
+<section class="rec-pair" id="engine">
+  <div><div class="kicker">The Engine’s share</div><h2>Practically <em>zero.</em></h2></div>
+  <div>
+    <p>Wherever the SOUL Engine took part, we also ran ordinary methods with the same information. Its strength is exact rules, and the files in studies 1 to 17 rarely contain any. They were never smaller with the Engine. In studies 16 and 17 it refused all 133 and all 171 attempts, which was correct. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+    <p>The tables in study 18 do contain exact rules. The Engine found nearly the same ones as a standard method, RANSAC. Added to RANSAC and a simple search, it made the SOUL Compress files 12 bytes larger in total. Added to all other searches, it made them 57 bytes smaller, of 4.9 million. With xz and Zstandard it also saved less than 0.01%. The Engine can also prove that no other rule of the same kind fits as well. A compression program does not need that proof, because it checks the rule on every row anyway. <a href="https://github.com/yochaiak/soul-research/blob/4fdc556d526f3c25d4b4ee4ed74531de6ebf6409/reproductions/soul-compress-018/REPORT.md#who-finds-the-rules">Who finds the rules ↗</a></p>
     <h3>What these studies cannot tell you</h3>
     <ul class="st-plain">
-      <li><strong>How it works on your files</strong>The last four studies used 21 whole files. That is a small sample, chosen by us.</li>
-      <li><strong>Whether a program can invent new kinds of patterns</strong>People supplied the list of possible layouts. The program only chose among them.</li>
+      <li><strong>How it works on your files</strong>Studies 14 to 17 used 21 whole files, chosen by us. The 80 tables in study 18 were drawn by a fixed procedure, but they all come from one kind of public data site.</li>
+      <li><strong>Whether a program can invent new kinds of patterns</strong>The possible kinds of layouts and rules were given. The program only chose among them.</li>
       <li><strong>Which method is fastest</strong>All times come from one computer.</li>
     </ul>
     <p>These are research programs, not a finished tool.</p>
@@ -137,8 +153,8 @@
 
 <section class="rec-tail">
   <h2>Check the evidence</h2>
-  <p>Each report contains the exact files, versions, failures and commands to repeat the study.</p>
-  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#compression">All 17 studies, one line each</a><a href="updates.html#compression-14-17">In the timeline</a><a href="https://doi.org/10.24432/C58K54">Household data by Hebrail and Berard, CC BY 4.0 ↗</a><a href="https://doi.org/10.24432/C5RK5G">Beijing air data by Song Chen, CC BY 4.0 ↗</a></nav>
+  <p>Each report contains the exact files, versions, failures and commands of the study.</p>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#compression">All 18 studies, one line each</a><a href="updates.html#compression-18">In the timeline</a><a href="https://doi.org/10.24432/C58K54">Household data by Hebrail and Berard, CC BY 4.0 ↗</a><a href="https://doi.org/10.24432/C5RK5G">Beijing air data by Song Chen, CC BY 4.0 ↗</a></nav>
 </section>
 </article></main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>

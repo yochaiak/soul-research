@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "about": "Every study package on main, with a plain-language result. tools/study-library/build.py renders library.html from this file.",
-  "commit": "f144be6a2a8c24f94568fcb71520f8e16befc76d",
+  "about": "Every study package on main, with a plain-language result. tools/study_library.py renders library.html from this file.",
+  "commit": "4fdc556d526f3c25d4b4ee4ed74531de6ebf6409",
   "groups": [
     {
       "id": "compression",
       "title": "Compression",
-      "intro": "Can a program find the pattern that makes a file smaller? Seventeen studies, with their losses.",
+      "intro": "Can a program find the pattern that makes a file smaller? Eighteen studies, with their losses.",
       "story": {
         "page": "compression.html",
         "label": "Read the whole story"
@@ -147,6 +147,14 @@
           "result": "Five new files became 10,551 bytes smaller, all of it on one picture. Ordinary programs were smaller on every file. The report was corrected on 24 December.",
           "date": "2026-12-23",
           "pull": 98
+        },
+        {
+          "path": "reproductions/soul-compress-018",
+          "report": "REPORT.md",
+          "title": "Leaving out columns that can be calculated",
+          "result": "Exact rules between columns made 80 new public tables 2.1% smaller in total, less than the 3% set in advance. The best table became 40.5% smaller, and 43 did not change. The SOUL Engine added practically nothing.",
+          "date": "2026-12-24",
+          "pull": 104
         }
       ]
     },
