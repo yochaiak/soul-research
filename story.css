@@ -61,6 +61,8 @@
 .record .st-table th{font-weight:600}
 .record .st-table tbody th{font-weight:500}
 .record .st-table .st-win{background:#deebdc;font-weight:600}
+/* A small table fits on a phone without scrolling. */
+.record .st-small :is(th,td):first-child{min-width:0}
 
 /* Bars: shorter is better. The number is always printed. */
 .st-bars{margin:0}
@@ -115,6 +117,7 @@
  .st-sheet td{font-size:12.5px;letter-spacing:-.02em}
  .st-bars li{grid-template-columns:6.7em minmax(0,1fr) 3.3em;gap:8px;font-size:13.5px}
  .st-code pre{padding:16px 15px}
+ .record .st-small :is(th,td){padding-inline:6px}
 }
 @media(forced-colors:active){
  .st-bars i{forced-color-adjust:none}
