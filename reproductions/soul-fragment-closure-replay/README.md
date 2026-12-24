@@ -37,10 +37,14 @@ Run from this directory with Python 3.11 or later, Rust, curl and tar. The recei
 
 ```sh
 curl -fL -o research-pr46.tar.gz \
-  https://codeload.github.com/yochaiak/soul-research/tar.gz/ae93c1a042d713ff514df977335aa118c7ed6219
+  https://codeload.github.com/yochaiak/soul-research/tar.gz/1fdae77e4bf5288c50165167cca7db335a72dc80
 curl -fL -o SOULDEX-Desktop-0.73.0-source.tar.gz \
   https://github.com/yochaiak/souldex-public/releases/download/desktop-v0.73.0/SOULDEX-Desktop-0.73.0-source.tar.gz
-python3.11 run.py research-pr46.tar.gz SOULDEX-Desktop-0.73.0-source.tar.gz > replay.json
+python3.11 -B -c "import run; run.RESEARCH_SHA = 'c5b323c1d8a3f3bf9ea69e3b78a13ab746679b281e8eaf9e50c0279da527901d'; run.main()" \
+  research-pr46.tar.gz SOULDEX-Desktop-0.73.0-source.tar.gz > replay.json
+diff results.json replay.json
 ```
+
+`run.py` is frozen with the digest of an earlier GitHub archive of the same files. The command gives it the present digest, so the comparison shows one different line, `researchArchiveSha256`.
 
 The next condition that could change the practical result is repeated terminal work with new command words that reuse longer itineraries often enough to pay for the dispatch candidates and certificate checks. In this replay exactness held on both populations, while fragment coverage remained low and differed between the two acquisitions.

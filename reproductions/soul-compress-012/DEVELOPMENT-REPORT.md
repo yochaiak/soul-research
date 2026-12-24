@@ -44,11 +44,14 @@ A separate projection recovered original rows 1–4,096, from 2006-12-16 17:24 t
 
 Use CPython 3.11.13, libzstd and Zstandard CLI 1.5.7, the qualified translated Sprintz bridge, and the source ZIP pinned in the [development protocol](DEVELOPMENT-PROTOCOL.md). The bridge can be rebuilt with the [pinned upstream and original bridge](../soul-compress-002/paid-residual/sprintz/README.md) and the exact compiler and flags in the protocol.
 
+`development.py` and its independent check are frozen and name the synthetic stage by an earlier commit number. The present one is `5259b8635340029d1f55085e1d737c4ec4fbb482`. `git replace` links it, only in your own clone.
+
 ```sh
 cd reproductions/soul-compress-012
 shasum -a 256 -c development-protocol.sha256
 python3.11 -B -m unittest -v test_development.py test_development_baselines.py test_predictive.py test_wire.py
-frozen=271ad7b2016b9580028e080e3b93c3b8a0fca1f8
+frozen=5661e8d896a311fdac5b66ce74c2c6ffa78f5270
+git replace -f "$(sed -n 's/^SYNTHETIC_REVISION = "\(.*\)"/\1/p' development.py)" 5259b8635340029d1f55085e1d737c4ec4fbb482
 source=/path/to/uci.zip
 bridge=/path/to/qualified/sprintz-bridge
 scratch="$(mktemp -d)"

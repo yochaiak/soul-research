@@ -6,7 +6,7 @@ Run the finite model offline with Python 3.9 or later from this directory.
 python3 -IBS replay.py | diff -u expected.txt -
 ```
 
-This synthetic regrade uses Cycle 56's public eight-bit bank, one retained bit and 64-hop one-way distance. The matched replacement follows Cycle 54's distinction between unchanged marginals and changed joint predictions. The calculation concerns the fixture documented here. The source for both summaries is the public journal revision `082f297a7c85487b8f709f20df37948de50a52a2`. [Cycle 54](https://yochaiak.github.io/soul-research/updates.html#cycle-54) · [Cycle 56](https://yochaiak.github.io/soul-research/updates.html#cycle-56) · [Pinned journal](https://github.com/yochaiak/soul-research/blob/082f297a7c85487b8f709f20df37948de50a52a2/updates.html)
+This synthetic regrade uses Cycle 56's public eight-bit bank, one retained bit and 64-hop one-way distance. The matched replacement follows Cycle 54's distinction between unchanged marginals and changed joint predictions. The calculation concerns the fixture documented here. The source for both summaries is the public journal revision `68f3dae48c818e277ec7945feae8d9ca4d356e53`. [Cycle 54](https://yochaiak.github.io/soul-research/updates.html#cycle-54) · [Cycle 56](https://yochaiak.github.io/soul-research/updates.html#cycle-56) · [Pinned journal](https://github.com/yochaiak/soul-research/blob/68f3dae48c818e277ec7945feae8d9ca4d356e53/updates.html)
 
 ## Trial and permitted observations
 

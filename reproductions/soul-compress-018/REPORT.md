@@ -7,7 +7,7 @@
 - **Engine:** adding it to a simple search and RANSAC made the archives 12 bytes larger. Adding it to all other searches made them 57 bytes smaller. The bar was 0.1%, at least 1,400 bytes in either group.
 - **Exactness:** all 344 containers and all 1,035 archives restored their originals byte for byte.
 
-[Protocol](PROTOCOL.md) · [Tables and licences](sources.json) · [Frozen before scoring](https://github.com/yochaiak/soul-research/commit/be2d6283ca9b2b35038d5081b6c0a89eaba48bc3)
+[Protocol](PROTOCOL.md) · [Tables and licences](sources.json) · [Frozen before scoring](https://github.com/yochaiak/soul-research/commit/529bf17d8e6ea4636844facdbba54d230a5965d0)
 
 ## Totals
 
@@ -107,10 +107,13 @@ One survey with 222 columns took 19 minutes for all nine combinations. Its answe
 
 These steps need Python 3.11 or newer, Rust, xz and Zstandard. They repeat everything except the SOUL Compress sizes. `run.py score` was the original single command and also needs SOUL Compress 0.2.0.
 
+The frozen lock file names Engine 0.4.0 by an earlier commit number. In a copy, `cargo update` takes the present one from the tag: `25af4ba8cb16fe8763fb94ad4fd4ebf06ae186fb`.
+
 ```sh
 cd reproductions/soul-compress-018
-(cd pack && cargo build --release --locked)
-mkdir -p bin runs && cp pack/target/release/tablepack bin/
+build="$(mktemp -d)" && cp -R pack/. "$build"
+(cd "$build" && cargo update -p soul-runtime && cargo build --release --locked)
+mkdir -p bin runs && cp "$build/target/release/tablepack" bin/
 python3 run.py fetch sources.json data
 python3 pack_all.py sources.json data out/pay out/pay.list 3
 python3 unpack.py --check out/pay.check 3

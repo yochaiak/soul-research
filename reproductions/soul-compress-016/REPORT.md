@@ -71,7 +71,7 @@ The donor phase accepts only the original bridge build. A rebuild will normally 
 
 ```sh
 cd reproductions/soul-compress-016
-frozen=bd5f8e07582e56bcc7faf466dc4e2ff3066f84b1
+frozen=16f981babc536bdd40aea9837489af7d1fbf7d3f
 scratch="$(mktemp -d)"
 python3.11 -B run.py --phase donor --frozen-commit "$frozen" --scratch "$scratch" --receipt "$scratch-donor.json"
 python3.11 -B independent.py --phase donor --frozen-commit "$frozen" --scratch "$scratch" \

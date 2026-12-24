@@ -61,7 +61,7 @@ The development phase and its audit accept only the original bridge build. A reb
 
 ```sh
 cd reproductions/soul-compress-014
-frozen=33b87d281b4df202976bb66155a99c2f7d006b03
+frozen=a38858acf840fa88f92af165ef63d67859ede50a
 scratch="$(mktemp -d)"
 python3.11 -B run.py --phase development --frozen-commit "$frozen" --scratch "$scratch" --receipt "$scratch-dev.json"
 python3.11 -B independent.py --phase development --frozen-commit "$frozen" --scratch "$scratch" \
@@ -74,12 +74,18 @@ python3.11 -B independent.py --phase evaluation --frozen-commit "$frozen" --lock
   --primary "$scratch-eval.json" --receipt "$scratch-eval-independent.json"
 ```
 
-The exact retry at `b6fd6ebad583ab52331e65a37b3e3a29828734f7` binds the archived original receipts and lock, which can be unpacked with gzip for verification. [Amendment procedure](RESUME.md)
+The exact retry at `47d69ee10e40ec38365126e6476547ac94fff6bf` binds the archived original receipts and lock, which can be unpacked with gzip for verification. [Amendment procedure](RESUME.md)
+
+The two frozen retry programs name the protocol commit by an earlier number. The present one is `a38858acf840fa88f92af165ef63d67859ede50a`. The two `git replace` commands link them, only in your own clone.
 
 ```sh
 original="$(mktemp -d)"
 retry="$(mktemp -d)"
-amendment=b6fd6ebad583ab52331e65a37b3e3a29828734f7
+amendment=47d69ee10e40ec38365126e6476547ac94fff6bf
+earlier="$(sed -n 's/^BASE = "\(.*\)"/\1/p' verify_resume.py)"
+git replace -f "$earlier" a38858acf840fa88f92af165ef63d67859ede50a
+git replace -f "$amendment" "$(git cat-file commit "$amendment" |
+  sed "s/^parent .*/parent $earlier/" | git hash-object -t commit -w --stdin)"
 cp receipts/selection-lock.json "$original/selection-lock.json"
 gzip -dc receipts/evaluation-original-primary.json.gz > "$original/primary.json"
 gzip -dc receipts/evaluation-original-independent.json.gz > "$original/audit.json"

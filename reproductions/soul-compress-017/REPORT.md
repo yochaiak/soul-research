@@ -189,7 +189,7 @@ No source file is in this repository. GNU ed and GNU patch are under the GPL, an
 
 ```sh
 cd reproductions/soul-compress-017
-frozen=0005bafcbd165a190faf67a86055bfb92297dc85
+frozen=52bc02013dc5d966e78335f171ed97c15e45358c
 scratch="$(mktemp -d)"
 python3.11 -B run.py --phase donor --frozen-commit "$frozen" --scratch "$scratch" --receipt "$scratch-donor.json"
 python3.11 -B independent.py --phase donor --frozen-commit "$frozen" --scratch "$scratch" \

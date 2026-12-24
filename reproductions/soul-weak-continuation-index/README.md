@@ -29,13 +29,15 @@ All four acquisition and panel combinations reduce the counted source multiplica
 
 ## Reproduce
 
-Run on macOS arm64 or another platform with Python 3.11+, Rust and tar. The recorded run used Rust 1.97.1 and Python 3.11.13. Place this study next to the merged #47 receiver directory or pass its path with `--receiver`. The runner verifies the three receiver source hashes as well as both input archive hashes. [Pinned #47 receiver](https://github.com/yochaiak/soul-research/tree/d1c7ee816568d4b7ad4cb59b1618f9db8bbc2233/reproductions/soul-fragment-closure-replay)
+Run on macOS arm64 or another platform with Python 3.11+, Rust and tar. The recorded run used Rust 1.97.1 and Python 3.11.13. Place this study next to the merged #47 receiver directory or pass its path with `--receiver`. The runner verifies the three receiver source hashes as well as both input archive hashes. [Pinned #47 receiver](https://github.com/yochaiak/soul-research/tree/a33cb39f8fb2bb7c2cb01415d303809ea4d9c7ed/reproductions/soul-fragment-closure-replay)
 
 ```sh
 curl -fL -o research-pr46.tar.gz \
-  https://codeload.github.com/yochaiak/soul-research/tar.gz/ae93c1a042d713ff514df977335aa118c7ed6219
+  https://codeload.github.com/yochaiak/soul-research/tar.gz/1fdae77e4bf5288c50165167cca7db335a72dc80
 curl -fL -o SOULDEX-Desktop-0.73.0-source.tar.gz \
   https://github.com/yochaiak/souldex-public/releases/download/desktop-v0.73.0/SOULDEX-Desktop-0.73.0-source.tar.gz
 python3.11 -B run.py research-pr46.tar.gz SOULDEX-Desktop-0.73.0-source.tar.gz > replay.json
-cmp receipt.json replay.json
+diff receipt.json replay.json
 ```
+
+The receipt names the digest of an earlier GitHub archive of the same files, so the comparison shows one different line, `researchSourceSha256`.

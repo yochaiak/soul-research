@@ -15,6 +15,8 @@ RECEIVER_DIGESTS = {
     "freeze.py": "23b7569ef1808b2499410599524b3b9c797a471e198a63ff53086fe869b9cae9",
     "receiver.rs": "ef5a5f3946a9cd54c28c5cdb0a272acec79f9726ca299c5b12ea97e52b7b3f20",
 }
+# GitHub's present archive of the #46 files. The receiver names the digest of an earlier one.
+RESEARCH_SHA = "c5b323c1d8a3f3bf9ea69e3b78a13ab746679b281e8eaf9e50c0279da527901d"
 
 MASK = (1 << 64) - 1
 
@@ -129,6 +131,7 @@ def main():
     global base
     base = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(base)
+    base.RESEARCH_SHA = RESEARCH_SHA
     with tempfile.TemporaryDirectory(dir=HERE, prefix="pilot-") as temporary:
         root = Path(temporary)
         studies, native = base.verified_extract(root, research, native_archive)

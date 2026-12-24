@@ -124,7 +124,7 @@ def cross_check(executable, levels, expanded, ordered, implicit, census):
     )
     repository = Path(__file__).resolve().parents[2]
     public_source = run("git", "-C", str(repository), "show",
-                        "53743fb5a7dbac90f4e60d02dffc9252006cdcae:tools/replay_wasm.mjs")
+                        "d117236b1e98ca54cfffa0e72a6b89830a3c72ee:tools/replay_wasm.mjs")
     panels = {
         "ordered": (expanded, ordered),
         "sampled": (sampled, history_archive(histories)),

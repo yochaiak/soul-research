@@ -39,19 +39,26 @@ Temporary expansion helped against raw storage on some frozen paths. The 64-samp
 
 The independent auditor checked all 44 flat and selected archives, all 22 strongest flat minima and all 88 forced outcomes. Seventy-four forced outcomes were applicable and the others stopped at a declared eligibility or size condition. The auditor verified the decoded data, cumulative length accounting, archive and input digests, resource limits and recipe timing summaries. No scored or verification failures occurred. Held-out and different-site data stayed closed. [Recursive results](receipts/recursive.json) · [Independent verification](receipts/independent.json)
 
-The exact evaluator is `05f3b38728a0584e026d23718c3af50c41b53479`. Metadata and search were independently approved before scoring. These experiments report the tested search family and budgets. A new packing scheme or new data family needs its own frozen evaluation. [Freeze and approval](https://github.com/yochaiak/soul-research/issues/68#issuecomment-7949929329)
+The exact evaluator is `3025bf33070112bb1024c709f0ada641bb6ce063`. Metadata and search were independently approved before scoring. These experiments report the tested search family and budgets. A new packing scheme or new data family needs its own frozen evaluation. [Freeze and approval](https://github.com/yochaiak/soul-research/issues/68#issuecomment-7949929329)
 
 ## Reproduce
 
 Rust 1.97.1, Python 3.11 or later, and libzstd 1.5.7. Set `SOUL_ZSTD_LIB` if required. The source ZIP and exact development projection are pinned in the [search protocol](SEARCH-PROTOCOL.md).
 
+The frozen files name two commits by an earlier number. Engine 0.3.1 is `6dd068fbaac97f207edb0e5cf2750c8126d1aec4`, tag `v0.3.1`. The COMPRESS-004 receipt is in `3a3c0bbd93ed7bba00956e9a3d429ba5bc457db6`. The commands build the probe from a copy with the present number, and `git replace` links the other one. That link exists only in your own clone.
+
 ```sh
 cd reproductions/soul-compress-006
 shasum -a 256 -c protocol.sha256
 shasum -a 256 -c search-protocol.sha256
-(cd engine_probe && cargo build --release --locked)
+probe="$(mktemp -d)"
+cp -R engine_probe/. "$probe"
+earlier="$(sed -n 's/.*rev = "\([0-9a-f]*\)".*/\1/p' engine_probe/Cargo.toml)"
+sed -i.bak "s/$earlier/6dd068fbaac97f207edb0e5cf2750c8126d1aec4/g" "$probe/Cargo.toml" "$probe/Cargo.lock"
+cargo build --release --locked --manifest-path "$probe/Cargo.toml" --target-dir engine_probe/target
+git replace -f "$(sed -n 's/^BASELINE_COMMIT = "\(.*\)"/\1/p' metadata.py)" 3a3c0bbd93ed7bba00956e9a3d429ba5bc457db6
 python3 -B test_metadata.py -v
-frozen=05f3b38728a0584e026d23718c3af50c41b53479
+frozen=3025bf33070112bb1024c709f0ada641bb6ce063
 python3 -B metadata.py --frozen-commit "$frozen" --receipt /tmp/c006-metadata.json
 python3 -B search.py /path/to/uci.zip --engine-receipt /tmp/c006-metadata.json \
   --frozen-commit "$frozen" --receipt /tmp/c006-recursive.json --artifacts /tmp/c006-wire

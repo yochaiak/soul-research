@@ -168,7 +168,7 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 [[package]]
 name = "soul-runtime"
 version = "0.3.1"
-source = "git+https://github.com/yochaiak/soul-engine.git?rev=6f0b14dcd1c9d95f8560e614985d11563474fa37#6f0b14dcd1c9d95f8560e614985d11563474fa37"
+source = "git+https://github.com/yochaiak/soul-engine.git?rev=6dd068fbaac97f207edb0e5cf2750c8126d1aec4#6dd068fbaac97f207edb0e5cf2750c8126d1aec4"
 
 [[package]]
 name = "syn"

@@ -47,7 +47,7 @@ cargo test --locked
 cargo build --release --locked
 binary="$PWD/target/release/compress011-native"
 python3.11 -B independent.py --self-test --binary "$binary"
-frozen=e5ebe58f1b616b35709570d13daa94ea17b31fbe
+frozen=49ece2d9246fe69d2e9a7ad01843bb3c0eba5ff0
 scratch="$(mktemp -d)"
 python3.11 -B run.py /path/to/uci.zip --binary "$binary" --frozen-commit "$frozen" \
   --scratch "$scratch/archives" --receipt "$scratch/primary.json"
