@@ -24,7 +24,7 @@ The signed [site archive](https://github.com/yochaiak/soul-research/releases/dow
 
 [Open the local lab](soul-demo.html) · [Browse all 256 histories](studies/learning/explore.html) · [Read the audit](studies/learning/FINDINGS.md) · [Contribute a check](CONTRIBUTING.md) · [Sponsor on GitHub](https://github.com/sponsors/yochaiak)
 
-**Research and SOUL Engine were the first two releases.** Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. [SOULDEX](https://github.com/yochaiak/souldex-public) is a local application with its own releases. No model weights, account or remote service are necessary for this experiment.
+**Research and SOUL Engine were the first two releases.** Research supplies the evidence, controls and locally runnable lab. Engine supplies the portable learner. [SOULDEX](https://github.com/yochaiak/souldex-public) is a local application with its own releases. [SOUL Compress](https://github.com/yochaiak/soul-compress) is an experimental program that makes files smaller, and the Engine contributes nothing to it. No model weights, account or remote service are necessary for this experiment.
 
 [Open the interactive story](index.html#experiment) · [The cost of learning](payback.html) · [Four document requests](retrieval.html)
 

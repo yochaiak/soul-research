@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "about": "Every study package on main, with a plain-language result. tools/study_library.py renders library.html from this file.",
-  "commit": "ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f",
+  "commit": "a897416e70374df6b3598430fc5a5dbe3136b6cd",
   "groups": [
     {
       "id": "compression",

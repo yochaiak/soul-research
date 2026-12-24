@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>Can a program find the pattern that makes a file smaller? · SOUL Research</title><meta name="description" content="Eighteen compression studies told as one story. Patterns found by a program helped on some photos and tables. On 21 whole files ordinary compressors were smaller overall, and the SOUL Engine saved practically nothing."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Can a program find the pattern that makes a file smaller? · SOUL Research"><meta property="og:description" content="Eighteen compression studies told as one story. Patterns found by a program helped on some photos and tables. On 21 whole files ordinary compressors were smaller overall, and the SOUL Engine saved practically nothing."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>Can a program find the pattern that makes a file smaller? · SOUL Research</title><meta name="description" content="Eighteen compression studies told as one story, with their losses. The SOUL Engine saved practically nothing. With SOUL Compress, an experimental program that makes files smaller and that you can download."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Can a program find the pattern that makes a file smaller? · SOUL Research"><meta property="og:description" content="Eighteen compression studies told as one story, with their losses. The SOUL Engine saved practically nothing. With SOUL Compress, an experimental program that makes files smaller and that you can download."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="true">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
@@ -9,8 +9,8 @@
   <div>
     <div class="kicker">Compression · Studies 1 to 18</div>
     <h1>Can a program find the pattern <em>that makes a file smaller?</em></h1>
-    <p class="rec-lead">Sometimes. A program did find useful patterns by itself, in some photos and some tables. On 21 whole files, ordinary compression programs were still smaller overall. On 80 tables, exact rules saved 2.1%. Here are all 18 studies, with the losses.</p>
-    <div class="rec-more"><a class="action" href="#totals">See the result <b aria-hidden="true">↓</b></a><a href="library.html#compression">All 18 reports</a></div>
+    <p class="rec-lead">Sometimes. A program did find useful patterns by itself, in some photos and some tables. On 21 whole files, ordinary compression programs were still smaller overall. On 80 tables, exact rules saved 2.1%. Here are all 18 studies, with the losses, and a program you can try on your own files.</p>
+    <div class="rec-more"><a class="action" href="#totals">See the result <b aria-hidden="true">↓</b></a><a href="#program">SOUL Compress, the program</a><a href="library.html#compression">All 18 reports</a></div>
   </div>
   <figure class="st-bars">
     <p class="st-set">Study 14 · six files</p>
@@ -35,7 +35,7 @@
   <div><div class="kicker">Study 1</div><h2>First, a test <em>we could not lose.</em></h2></div>
   <div>
     <p>We made a file with a known rule and gave the program that rule. It turned 16,777,216 bytes into 131,081. That looks spectacular and means little. An ordinary program that also knows the rule, and the order of the entries, needs 9 bytes.</p>
-    <p>On a second file the Engine and an ordinary reader with the same rule tied at 8,201 bytes. Then we changed a single byte. The rule no longer fitted, and the file grew by 9 bytes instead of shrinking. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-001/README.md">Study 1 ↗</a></p>
+    <p>On a second file the Engine and an ordinary reader with the same rule tied at 8,201 bytes. Then we changed a single byte. The rule no longer fitted, and the file grew by 9 bytes instead of shrinking. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-001/README.md">Study 1 ↗</a></p>
     <aside>The lesson for every later study: compare with an ordinary program that knows just as much.</aside>
   </div>
 </section>
@@ -44,8 +44,8 @@
   <div><div class="kicker">Studies 2 and 3</div><h2>A real <em>electricity meter.</em></h2></div>
   <div>
     <p>Next came the voltage in one household, measured every minute. The Engine looked for exact formulas in short stretches of readings. It had to refuse 2,047 of 2,048 attempts, because real voltage does not follow a neat formula.</p>
-    <p>What helped was the simplest idea: store only the change since the last minute. That made 65,536 bytes into 48,153, or 26.5% less. Two ordinary methods needed 28,285 and 25,266 bytes. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-002/held-out/REPORT.md">Study 2 ↗</a></p>
-    <p>Study 3 found one reason. Cutting 16,384 bytes of readings into blocks of 64 cost at least 5,106 extra bytes. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-003/REPORT.md">Study 3 ↗</a></p>
+    <p>What helped was the simplest idea: store only the change since the last minute. That made 65,536 bytes into 48,153, or 26.5% less. Two ordinary methods needed 28,285 and 25,266 bytes. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-002/held-out/REPORT.md">Study 2 ↗</a></p>
+    <p>Study 3 found one reason. Cutting 16,384 bytes of readings into blocks of 64 cost at least 5,106 extra bytes. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-003/REPORT.md">Study 3 ↗</a></p>
   </div>
 </section>
 
@@ -58,18 +58,18 @@
       <thead><tr><th scope="col">Readings in each part</th><th scope="col">Parts</th><th scope="col">Archive</th></tr></thead>
       <tbody><tr><th scope="row">64</th><td>64</td><td>12,903 bytes</td></tr><tr><th scope="row">256</th><td>16</td><td>10,073 bytes</td></tr><tr><th scope="row">1,024</th><td>4</td><td>8,017 bytes</td></tr><tr><th scope="row">4,096</th><td>1</td><td>7,057 bytes</td></tr></tbody>
     </table></div>
-    <p>All 260 requested pieces came back exactly. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-004/REPORT.md">Study 4 ↗</a></p>
-    <p>The next seven studies worked on the list of starting points. Reading it once instead of for every request reduced the data read from 62,763 to 13,291 bytes. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-005/REPORT.md">Study 5 ↗</a> Packing it tightly saved 208 bytes in the archive with the smallest parts, and then 127 more. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-007/REPORT.md">Study 7 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-008/REPORT.md">Study 8 ↗</a></p>
-    <p>Other ideas failed. Descriptions built in several layers never won in 22 cases. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-006/REPORT.md">Study 6 ↗</a> The smallest list in memory was not reliably faster to use. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-011/REPORT.md">Study 11 ↗</a> And in study 8 we found a mistake in our own time measurement. The report keeps both the wrong and the corrected numbers.</p>
+    <p>All 260 requested pieces came back exactly. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-004/REPORT.md">Study 4 ↗</a></p>
+    <p>The next seven studies worked on the list of starting points. Reading it once instead of for every request reduced the data read from 62,763 to 13,291 bytes. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-005/REPORT.md">Study 5 ↗</a> Packing it tightly saved 208 bytes in the archive with the smallest parts, and then 127 more. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-007/REPORT.md">Study 7 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-008/REPORT.md">Study 8 ↗</a></p>
+    <p>Other ideas failed. Descriptions built in several layers never won in 22 cases. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-006/REPORT.md">Study 6 ↗</a> The smallest list in memory was not reliably faster to use. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-011/REPORT.md">Study 11 ↗</a> And in study 8 we found a mistake in our own time measurement. The report keeps both the wrong and the corrected numbers.</p>
   </div>
 </section>
 
 <section class="rec-pair" id="hidden">
   <div><div class="kicker">Studies 12 and 13</div><h2>Rules we had hidden, <em>and real data.</em></h2></div>
   <div>
-    <p>We hid rules in made-up data and did not tell the program which. It found them. The files became 15.4% smaller in study 12 and 24.3% smaller in study 13 than with the best ordinary method we compared. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-012/SYNTHETIC-REPORT.md">Study 12 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-013/SYNTHETIC-REPORT.md">Study 13 ↗</a></p>
+    <p>We hid rules in made-up data and did not tell the program which. It found them. The files became 15.4% smaller in study 12 and 24.3% smaller in study 13 than with the best ordinary method we compared. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-012/SYNTHETIC-REPORT.md">Study 12 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-013/SYNTHETIC-REPORT.md">Study 13 ↗</a></p>
     <p>Then came pieces of eight real files, among them a novel, a satellite picture and a program. The same method needed 72,316 bytes. Ordinary programs needed 45,476 and won on all eight.</p>
-    <p>One “law” in air measurements from Beijing turned out to be hollow. It worked only because large values were cut off and gaps were filled with a fixed number. It said nothing about the air. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-013/EXTERNAL-REPORT.md">Results on real files ↗</a></p>
+    <p>One “law” in air measurements from Beijing turned out to be hollow. It worked only because large values were cut off and gaps were filled with a fixed number. It said nothing about the air. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-013/EXTERNAL-REPORT.md">Results on real files ↗</a></p>
   </div>
 </section>
 
@@ -89,8 +89,8 @@
       </svg>
       <figcaption>The reference photo in study 15. The program was told neither that this was a photo nor how wide it was.</figcaption>
     </figure>
-    <p>In study 14 a program learned one such layout from one photo. On two new pictures it saved 21.5% and 11.7% compared with the same method without the layout. Ordinary programs were smaller on all six files. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-014/REPORT.md">Study 14 ↗</a></p>
-    <p>In study 15 it saw only the first 16 KiB of each file, without a name or type. In one photo it found the distances 3 and 681 by itself. The result was 47,496 bytes, 6.5% smaller than the best ordinary method. On a larger photo it found a useful layout but lost to an ordinary program. On a table, a manual and an archive it found nothing useful. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-015/REPORT.md">Study 15 ↗</a></p>
+    <p>In study 14 a program learned one such layout from one photo. On two new pictures it saved 21.5% and 11.7% compared with the same method without the layout. Ordinary programs were smaller on all six files. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-014/REPORT.md">Study 14 ↗</a></p>
+    <p>In study 15 it saw only the first 16 KiB of each file, without a name or type. In one photo it found the distances 3 and 681 by itself. The result was 47,496 bytes, 6.5% smaller than the best ordinary method. On a larger photo it found a useful layout but lost to an ordinary program. On a table, a manual and an archive it found nothing useful. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-015/REPORT.md">Study 15 ↗</a></p>
   </div>
 </section>
 
@@ -98,8 +98,8 @@
   <div><div class="kicker">Studies 16 and 17</div><h2>Does a pattern from one file <em>help the next?</em></h2></div>
   <div>
     <p>Copied without any change, it did harm. In study 16, five new files together became 165,825 bytes larger, or 17.3%. One photo alone grew by 182,626 bytes.</p>
-    <p>If the program may first look at the beginning of the new file, the same five files become 73,194 bytes smaller, or 7.6%. On one small picture of a bird it beat every ordinary method we compared, by 6,488 bytes. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a></p>
-    <p>In study 17 we carried over something simpler: “compare with the number just before”. Five new files together became 10,551 bytes smaller, or 0.9%. One picture saved 12,652 bytes. It has the same format and size as the picture the rule came from. Another picture grew by 2,101 bytes, and three files did not change. Ordinary programs were smaller on all five. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+    <p>If the program may first look at the beginning of the new file, the same five files become 73,194 bytes smaller, or 7.6%. On one small picture of a bird it beat every ordinary method we compared, by 6,488 bytes. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a></p>
+    <p>In study 17 we carried over something simpler: “compare with the number just before”. Five new files together became 10,551 bytes smaller, or 0.9%. One picture saved 12,652 bytes. It has the same format and size as the picture the rule came from. Another picture grew by 2,101 bytes, and three files did not change. Ordinary programs were smaller on all five. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
   </div>
 </section>
 
@@ -132,29 +132,44 @@
     </table></div>
     <p>We had set the 3% before the test, so the answer is no: rules help, but not enough. A few tables gain a lot. 27 of the 80 became at least 1% smaller, and 43 did not change at all.</p>
     <p>The best one became 40.5% smaller. It lists legal actions about child support, with the day a case was opened, the day the action ended and the number of days between them. The first day follows from the other two in all 24,859 rows.</p>
-    <aside>These sizes come from SOUL Compress, which is not public. Others can repeat only the sizes with the ordinary programs xz and Zstandard. There the tables became 2.4% and 2.7% smaller. Nobody else has checked the study yet. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-018/REPORT.md">Study 18 ↗</a></aside>
+    <aside>These sizes come from <a href="#program">SOUL Compress</a> 0.2.0. The program became public after the study. Version 0.3.1 with <code>--method cm</code> writes the same archives, so others can now repeat these sizes too. Five of the 80 tables have changed at their source since. With the ordinary programs xz and Zstandard the tables became 2.4% and 2.7% smaller. Nobody else has checked the study yet. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-018/REPORT.md">Study 18 ↗</a></aside>
   </div>
 </section>
 
 <section class="rec-pair" id="engine">
   <div><div class="kicker">The Engine’s share</div><h2>Practically <em>zero.</em></h2></div>
   <div>
-    <p>Wherever the SOUL Engine took part, we also ran ordinary methods with the same information. Its strength is exact rules, and the files in studies 1 to 17 rarely contain any. They were never smaller with the Engine. In studies 16 and 17 it refused all 133 and all 171 attempts, which was correct. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
-    <p>The tables in study 18 do contain exact rules. The Engine found nearly the same ones as a standard method, RANSAC. Added to RANSAC and a simple search, it made the SOUL Compress files 12 bytes larger in total. Added to all other searches, it made them 57 bytes smaller, of 4.9 million. With xz and Zstandard it also saved less than 0.01%. The Engine can also prove that no other rule of the same kind fits as well. A compression program does not need that proof, because it checks the rule on every row anyway. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-compress-018/REPORT.md#who-finds-the-rules">Who finds the rules ↗</a></p>
+    <p>Wherever the SOUL Engine took part, we also ran ordinary methods with the same information. Its strength is exact rules, and the files in studies 1 to 17 rarely contain any. They were never smaller with the Engine. In studies 16 and 17 it refused all 133 and all 171 attempts, which was correct. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-016/REPORT.md">Study 16 ↗</a> <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-017/REPORT.md">Study 17 ↗</a></p>
+    <p>The tables in study 18 do contain exact rules. The Engine found nearly the same ones as a standard method, RANSAC. Added to RANSAC and a simple search, it made the SOUL Compress files 12 bytes larger in total. Added to all other searches, it made them 57 bytes smaller, of 4.9 million. With xz and Zstandard it also saved less than 0.01%. The Engine can also prove that no other rule of the same kind fits as well. A compression program does not need that proof, because it checks the rule on every row anyway. <a href="https://github.com/yochaiak/soul-research/blob/a897416e70374df6b3598430fc5a5dbe3136b6cd/reproductions/soul-compress-018/REPORT.md#who-finds-the-rules">Who finds the rules ↗</a></p>
     <h3>What these studies cannot tell you</h3>
     <ul class="st-plain">
       <li><strong>How it works on your files</strong>Studies 14 to 17 used 21 whole files, chosen by us. The 80 tables in study 18 were drawn by a fixed procedure, but they all come from one kind of public data site.</li>
       <li><strong>Whether a program can invent new kinds of patterns</strong>The possible kinds of layouts and rules were given. The program only chose among them.</li>
       <li><strong>Which method is fastest</strong>All times come from one computer.</li>
     </ul>
-    <p>These are research programs, not a finished tool.</p>
+    <p>The programs in these studies are for research only. For your own files there is SOUL Compress, which is an experiment too.</p>
+  </div>
+</section>
+
+<section class="rec-pair" id="program">
+  <div><div class="kicker"><span data-current="soul-compress">SOUL Compress 0.3.1</span></div><h2>A program <em>for your own files.</em></h2></div>
+  <div>
+    <p>SOUL Compress packs a file into less space and restores it exactly. It learns the structure of the file while it reads it. Since 24 December 2026 it is open to everyone.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Size and speed of SOUL Compress, xz and Zstandard">
+    <table class="st-table st-small"><caption>26 real files of 26 kinds, 451 MB together, on one core of an Apple M4 Pro</caption>
+      <thead><tr><th scope="col">Program</th><th scope="col">All archives, MB</th><th scope="col">Packing, MB/s</th><th scope="col">Restoring, MB/s</th></tr></thead>
+      <tbody><tr><th scope="row">SOUL Compress, normal (fast)</th><td>124.3</td><td>11</td><td>11</td></tr><tr><th scope="row">SOUL Compress, smallest (cm)</th><td class="st-win">113.7</td><td>0.3</td><td>0.3</td></tr><tr><th scope="row">xz -9e</th><td>138.4</td><td>2.9</td><td>86</td></tr><tr><th scope="row">Zstandard -19</th><td>148.0</td><td>3.9</td><td>820</td></tr></tbody>
+    </table></div>
+    <p>With the normal method, its archives were 10.2% smaller in total than with xz. The price is time: xz restores about 8 times as fast. For 4 of the 26 files xz was also smaller. An archive of related programs became 26% larger with SOUL Compress, and a network capture 13%. We chose the files ourselves, before the method was finished. <a href="https://github.com/yochaiak/soul-compress/blob/v0.3.1/benchmarks/fast-model/README.md">Every file and every loss ↗</a></p>
+    <p>The SOUL Engine contributes nothing to these savings. They come from known methods and ordinary engineering.</p>
+    <aside>The archive format is experimental and can still change, so keep your originals. There is no ready-made program. You build it from source and need Rust. <a href="https://github.com/yochaiak/soul-compress/releases/tag/v0.3.1">Download and release notes ↗</a></aside>
   </div>
 </section>
 
 <section class="rec-tail">
   <h2>Check the evidence</h2>
   <p>Each report contains the exact files, versions, failures and commands of the study.</p>
-  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#compression">All 18 studies, one line each</a><a href="updates.html#compression-18">In the timeline</a><a href="https://doi.org/10.24432/C58K54">Household data by Hebrail and Berard, CC BY 4.0 ↗</a><a href="https://doi.org/10.24432/C5RK5G">Beijing air data by Song Chen, CC BY 4.0 ↗</a></nav>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="library.html#compression">All 18 studies, one line each</a><a href="updates.html#compression-18">In the timeline</a><a href="https://github.com/yochaiak/soul-compress">Source of SOUL Compress ↗</a><a href="https://doi.org/10.24432/C58K54">Household data by Hebrail and Berard, CC BY 4.0 ↗</a><a href="https://doi.org/10.24432/C5RK5G">Beijing air data by Song Chen, CC BY 4.0 ↗</a></nav>
 </section>
 </article></main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
