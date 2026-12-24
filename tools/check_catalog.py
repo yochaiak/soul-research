@@ -140,9 +140,11 @@ def study_record():
         for metric in v["metrics"]:
             require(metric["distinct_ids"] <= metric["positions"] and
                     metric["cpu_ms"][metric["best_conventional"]] > 0, "cost denominator")
-    for file in ("index.html","updates.html","science.html"):
-        text = (ROOT/file).read_text()
-        require(f'data-latest="{latest}"' in text and f'href="cycle-{latest}.html"' in text, file)
+    # Both study indexes must keep a link to every dated study page.
+    for file in ("updates.html","science.html"):
+        text = (ROOT/file).read_text(encoding="utf-8")
+        for r in rows:
+            require(r["cycle"] < 15 or f'href="{r["page"]}"' in text, f"{file} · cycle {r['cycle']}")
     def total(n, field):
         return sum(p[field] for p in read(f"catalog/cycle{n}.json")["metrics"])
     require([total(16,k) for k in ("positions","accepted","reuse_requests")] == [1796,265,985], "16 counts")

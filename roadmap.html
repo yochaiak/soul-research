@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Public SOUL milestones, released versions and tracked work.">
+  <title>Public roadmap · SOUL</title>
+  <link rel="icon" href="site/mark.svg">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="record.css">
+</head>
+<body>
+  <a class="bypass" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap topline">
+      <a class="wordmark" href="index.html" aria-label="SOUL home">
+        <svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>
+        SOUL
+      </a>
+      <div class="rightnav">
+        <a class="sourcelink" href="projects.html">Source</a>
+        <a class="give" href="support.html">Sponsor</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap record" id="main">
+    <section class="rec-intro" aria-labelledby="roadmap-title">
+      <div>
+        <p class="kicker">Research and engineering</p>
+        <h1 id="roadmap-title">Public roadmap</h1>
+        <p class="rec-lead">Find available releases, planned milestones and issues you can follow or help resolve.</p>
+      </div>
+      <aside>
+        <p>Public GitHub snapshot from <time datetime="2026-12-21">2026-12-21</time>. Linked milestones and issues show the current status.</p>
+        <div class="rec-more"><a href="science.html">Research guide</a><a href="updates.html">Study timeline</a></div>
+      </aside>
+    </section>
+<nav class="rec-nav" aria-label="Roadmap sections"><a href="#soul-engine">SOUL Engine</a><a href="#soul-research">SOUL Research</a></nav>
+<section class="rec-pair" aria-labelledby="soul-engine">
+  <div>
+    <h2 id="soul-engine">SOUL Engine</h2>
+    <p>1 open milestone · 0 listed open issues</p>
+    <div class="rec-links"><a href="https://github.com/yochaiak/soul-engine/milestones">GitHub milestones</a><a href="https://github.com/yochaiak/soul-engine/issues">GitHub issues</a></div>
+  </div>
+  <div>
+    <section aria-labelledby="soul-engine-releases">
+      <h3 id="soul-engine-releases">Available releases</h3>
+      <ul>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">v0.3.0</a> · Stable</li>
+<li><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.2">v0.2.0-rc.2</a> · Prerelease</li>
+</ul>
+    </section>
+    <section aria-labelledby="soul-engine-milestone-1">
+  <h3 id="soul-engine-milestone-1"><a href="https://github.com/yochaiak/soul-engine/milestone/1">0.2.0-rc.2 · Exact projective workflows</a></h3>
+  <p>Closed</p>
+  <p>Proposed candidate. Verify clean offline source installation on macOS ARM64 and Linux ARM64, record x86-64 scope separately and demonstrate exact Rust and optional WebAssembly workflows. Retain the 0.1.0 transfer ABI. Entry gate is a reproducible package and two independently inspectable checked examples. Delivery window is the next qualification round after these gates, with medium confidence for the candidate scope.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/2">#2 Qualify offline installation of the next Engine candidate from source</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/3">#3 Specify prefix poles and fallback for exact projective grids</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/4">#4 Add an offline JavaScript example for exact projective results</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-2">
+  <h3 id="soul-engine-milestone-2"><a href="https://github.com/yochaiak/soul-engine/milestone/2">0.2.0 · Stable exact workflows</a></h3>
+  <p>Closed</p>
+  <p>Released 0.2.0. The stable compatibility boundary covers the existing numeric CLI and learner line protocol, the four-byte interaction profile, and WebAssembly interface 1. The same source archive passed offline installation and exact replay on macOS ARM64 and Linux x86-64. Projective examples are opt-in.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/5">#5 Define and enforce the 0.2 stable compatibility gate</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/9">#9 Qualify the published Engine source on native Linux</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/10">#10 Gate stable releases on legacy Wasm ABI and projective fallback replay</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-3">
+  <h3 id="soul-engine-milestone-3"><a href="https://github.com/yochaiak/soul-engine/milestone/3">0.3.0 · Portable, revocable knowledge</a></h3>
+  <p>Closed</p>
+  <p>Released 0.3.0. The SULK v1 Rust wire contract, scoped refusal, revocation and restart recovery passed mixed-version replay against the published 0.2.0 source on macOS ARM64 and Linux x86-64. The separate host migration fixture passed interrupted staging and exact rollback.</p>
+  <details><summary>2 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/6">#6 Add versioned, recoverable knowledge exchange fixtures</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/11">#11 Replay portable knowledge after an interrupted host migration</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-4">
+  <h3 id="soul-engine-milestone-4"><a href="https://github.com/yochaiak/soul-engine/milestone/4">0.4.0 · Measured computation reuse</a></h3>
+  <p>Closed</p>
+  <p>Measurement gate completed. The checked segment was faster than general compiled recomputation on affine lists, with a reversal under frequent interior edits. Exact delta reuse and the equally informed caller specialization won the comparison. Results cover the synthetic calibration workload.</p>
+  <details><summary>2 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/7">#7 Measure exact reuse against conventional computation in one real workload</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/12">#12 Measure checked projective segments on revision-prone calibration grids</a> · Closed</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-engine-milestone-5">
+  <h3 id="soul-engine-milestone-5"><a href="https://github.com/yochaiak/soul-engine/milestone/5">0.5.0 · Application-facing runtime</a></h3>
+  <p>Open</p>
+  <p>Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence.</p>
+  <details><summary>3 listed issues · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/8">#8 Reproduce a complete embedding with offline recovery</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/22">#22 Verify the published Engine 0.3.0 source on native Windows</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-engine/issues/24">#24 Verify the published Engine 0.3.0 source on native Linux ARM64</a> · Closed</li>
+</ul></details>
+</section>
+  </div>
+</section>
+<section class="rec-pair" aria-labelledby="soul-research">
+  <div>
+    <h2 id="soul-research">SOUL Research</h2>
+    <p>4 open milestones · 9 listed open issues</p>
+    <div class="rec-links"><a href="https://github.com/yochaiak/soul-research/milestones">GitHub milestones</a><a href="https://github.com/yochaiak/soul-research/issues">GitHub issues</a></div>
+  </div>
+  <div>
+    <section aria-labelledby="soul-research-releases">
+      <h3 id="soul-research-releases">Available releases</h3>
+      <ul>
+<li><a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">v0.1.0</a> · Stable</li>
+</ul>
+    </section>
+    <section aria-labelledby="soul-research-milestone-1">
+  <h3 id="soul-research-milestone-1"><a href="https://github.com/yochaiak/soul-research/milestone/1">0.2.0 · Reproducible bounded studies</a></h3>
+  <p>Open</p>
+  <p>Proposed research minor. Provide offline reproducibility for finite workflow substitution and exact stream checks, with bounds, independent grader and preserved limits. Evidence gate is a separate reproduction from the released source. Expected window is the next documentation and qualification round, with medium confidence in scope.</p>
+  <details><summary>4 listed issues · 4 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/2">#2 Package the finite workflow substitution study for offline reproduction</a> · Open</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/3">#3 Reproduce exact stream verification with an equally informed baseline</a> · Open</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/8">#8 Replay the Cycle 57 counterexample from a machine-readable transition fixture</a> · Open</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/9">#9 Grade a changed interior input in the Cycle 58 stream reproduction</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-2">
+  <h3 id="soul-research-milestone-2"><a href="https://github.com/yochaiak/soul-research/milestone/2">0.3.0 · Inquiry under changing workflows</a></h3>
+  <p>Open</p>
+  <p>Proposed minor. Test transfer across unseen renamed or edited workflows and preserve the inquiry cost and counterexamples. A rigorous positive or negative result can satisfy the milestone. Window is after the study kit and held protocols are reproducible, with medium confidence in the validation approach.</p>
+  <details><summary>2 listed issues · 2 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/4">#4 Test inquiry cost after independent renaming and behavior changes</a> · Open</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/10">#10 Freeze matched renamed and edited workflow pairs before scoring inquiry</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-3">
+  <h3 id="soul-research-milestone-3"><a href="https://github.com/yochaiak/soul-research/milestone/3">0.4.0 · Information and resource accounting</a></h3>
+  <p>Open</p>
+  <p>Proposed minor. Compare a bounded physical or computational model against equal information controls with declared observation and maintenance work. Publish reproducible model evidence and limits after independent checks. The scientific outcome and delivery timing remain low confidence.</p>
+  <details><summary>3 listed issues · 2 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/5">#5 Quantify the value of a local cue under matched information</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/11">#11 Record equal observation access and a matched idle ledger for local cue studies</a> · Open</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/13">#13 Independently reproduce the Cycle 81 deadline-audit bound</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-4">
+  <h3 id="soul-research-milestone-4"><a href="https://github.com/yochaiak/soul-research/milestone/4">0.5.0 · Independent replication paths</a></h3>
+  <p>Open</p>
+  <p>Proposed minor. Package multiple narrowly scoped results for external review and ingest exact or divergent reports without losing context. Ship an independently exercised intake process and one documented end-to-end reproduction. Follows earlier reproducibility rounds, with low timing confidence.</p>
+  <details><summary>2 listed issues · 1 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/6">#6 Provide a reproducible template for independent replication reports</a> · Closed</li>
+<li><a href="https://github.com/yochaiak/soul-research/issues/14">#14 Independently test Cycle 87 subtotal upkeep and overlap bounds</a> · Open</li>
+</ul></details>
+</section>
+<section aria-labelledby="soul-research-milestone-5">
+  <h3 id="soul-research-milestone-5"><a href="https://github.com/yochaiak/soul-research/milestone/5">Website · GitHub roadmap synchronization</a></h3>
+  <p>Closed</p>
+  <p>Keep the website and pinned roadmap synchronized with public GitHub milestones, published releases and the status of milestone-assigned issues.</p>
+  <details><summary>1 listed issue · 0 open</summary>
+<ul>
+<li><a href="https://github.com/yochaiak/soul-research/issues/12">#12 Generate the website roadmap from current public GitHub issues</a> · Closed</li>
+</ul></details>
+</section>
+  </div>
+</section>
+    <section class="rec-tail" aria-labelledby="contribute">
+      <h2 id="contribute">Contribute a check</h2>
+      <p>Choose an issue you can test or document. Keep the revision, commands and evidence together.</p>
+      <div class="rec-links">
+        <a href="https://github.com/yochaiak/soul-engine/blob/main/CONTRIBUTING.md">SOUL Engine contributions</a>
+        <a href="https://github.com/yochaiak/soul-research/blob/main/CONTRIBUTING.md">SOUL Research contributions</a>
+        <a href="support.html">Support the project</a>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap colophon">
+      <span><a href="https://github.com/yochaiak/soul-research/issues/7">Roadmap overview on GitHub</a></span>
+      <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Develop with SOUL · SOUL</title><meta name="description" content="Run a local Rust client, inspect its predictions and make your first contribution to SOUL."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Develop with SOUL · SOUL"><meta property="og:description" content="Run a local Rust client, inspect its predictions and make your first contribution to SOUL."><meta property="og:image" content="art/soul-engine.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="build.css"><script defer src="common.js"></script><script defer src="build.js"></script><link rel="stylesheet" href="record-latest.css"></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html" aria-current="page">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main"><div class="dv-root">
+<section class="wrap dv-opening" id="stable-release" aria-labelledby="dv-title">
+  <div class="dv-intro">
+    <div class="kicker">Developer guide · Stable v0.3.1</div>
+    <h1 id="dv-title">Build with<br><em>SOUL Engine.</em></h1>
+    <p>Install the Rust library and CLI offline. Rust clients can transfer scoped knowledge, revoke it and reject a stale generation after restart. Browser clients can use the four-byte interface or the separate scoped module.</p>
+    <div class="actions03">
+      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SOUL-Engine-0.3.1-SOURCE.tar.gz">Download v0.3.1 source <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_wasm.wasm">Legacy WebAssembly <span aria-hidden="true">↗</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/soul_scoped_wasm.wasm">Scoped WebAssembly <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="quiet">The exact source archive passed 58 workspace tests on hosted macOS ARM64, Linux x86-64, Linux ARM64 and Windows x64. The release’s legacy module reproduces the v0.1.0 Wasm asset byte for byte. <a href="https://github.com/yochaiak/soul-engine/actions/runs/50833962132">See the four native receiver checks</a>.</p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/docs/QUICKSTART.md">Offline quickstart</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.1">Release notes and source inventory</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.3.1/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.3.1/core/AUTHORIZED-TRANSFER.md">Scoped Rust contract</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.0">Previous stable release</a></p>
+  </div>
+  <figure class="dv-plot" aria-labelledby="dv-figure" aria-describedby="dv-explain">
+    <div class="dv-plot-title"><span id="dv-figure">01 &nbsp; / &nbsp; The four-point client</span><span>y = 1 + x²/9</span></div>
+    <svg viewBox="0 -32 648 410" role="img" aria-labelledby="dv-plot-heading dv-plot-desc">
+      <title id="dv-plot-heading">A quadratic through four supplied observations</title>
+      <desc id="dv-plot-desc">The observed pairs are minus three and two, zero and one, three and two, six and five. The outlined point is the value selected below.</desc>
+      <g stroke="#c4d2c7" stroke-width="1.2" opacity=".86"><path d="M73 40V322"/><path d="M116 40V322"/><path d="M159 40V322"/><path d="M202 40V322"/><path d="M245 40V322"/><path d="M288 40V322"/><path d="M331 40V322"/><path d="M374 40V322"/><path d="M417 40V322"/><path d="M460 40V322"/><path d="M503 40V322"/><path d="M546 40V322"/><path d="M589 40V322"/><path d="M65 295H600"/><path d="M65 241H600"/><path d="M65 187H600"/><path d="M65 133H600"/><path d="M65 79H600"/></g>
+      <path d="M65 43V322H600" stroke="#5a766d" stroke-width="1.5" fill="none"/>
+      <g class="dv-ticks"><text x="73" y="352" text-anchor="middle">−6</text><text x="202" y="352" text-anchor="middle">−3</text><text x="331" y="352" text-anchor="middle">0</text><text x="460" y="352" text-anchor="middle">3</text><text x="589" y="352" text-anchor="middle">6</text><text x="39" y="302" text-anchor="end">1</text><text x="39" y="248" text-anchor="end">2</text><text x="39" y="194" text-anchor="end">3</text><text x="39" y="140" text-anchor="end">4</text><text x="39" y="86" text-anchor="end">5</text><text x="628" y="329">x</text><text x="29" y="37">y</text></g>
+      <path d="M73 79Q331 511 589 79" stroke="var(--teal)" fill="none" stroke-width="4.4" stroke-linecap="round"/>
+      <g fill="var(--teal)" stroke="var(--paper)" stroke-width="3"><circle cx="202" cy="241" r="9"/><circle cx="331" cy="295" r="9"/><circle cx="460" cy="241" r="9"/><circle cx="589" cy="79" r="9"/></g>
+      <g id="dv-trace" transform="translate(245 271)">
+        <line x1="0" x2="0" y1="15" y2="51" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 6"/>
+        <circle r="13" fill="none" stroke="var(--red)" stroke-width="3"/>
+        <circle class="dv-target" r="6" fill="var(--red)"/>
+        <path d="M0 -17V-51" stroke="var(--red)" stroke-width="1.6"/>
+        <rect x="-53" y="-96" width="106" height="46" rx="23" fill="var(--red)"/>
+        <text x="0" y="-65" text-anchor="middle" id="dv-fraction">13/9</text>
+      </g>
+    </svg>
+    <div class="dv-legend"><span>Observed</span><span>Selected point</span></div>
+    <div class="dv-slide" hidden>
+      <label for="dv-x">Choose <i>x</i></label>
+      <input id="dv-x" type="range" min="-6" max="6" value="-2" step="1" aria-describedby="dv-explain">
+      <output for="dv-x" id="dv-output">−2 → 13/9</output>
+    </div>
+    <figcaption id="dv-explain">A mathematical illustration of the Rust example. Its rule assumes a polynomial of degree at most two.</figcaption>
+  </figure>
+</section>
+<section class="wrap new-record" id="release-candidate" aria-labelledby="candidate-title">
+<p class="kicker">Engine pre-release</p><h2 id="candidate-title">Run exact projective examples.</h2>
+<p>SOUL Engine 0.2.0-rc.2 adds checked affine segments to exact projective programs. An optional WebAssembly example returns exact rational values to JavaScript using BigInt.</p>
+<div class="actions03"><a class="action" href="https://github.com/yochaiak/soul-engine/releases/tag/v0.2.0-rc.2">Download and verify 0.2.0-rc.2 ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/v0.2.0-rc.2/docs/PROJECTIVE-SEGMENTS.md">Build the segment example ↗</a></div>
+<p>The published source builds offline with Rust 1.97.1 and reproduces the stable 0.1.0 WebAssembly module byte for byte. All 55 Rust workspace tests passed on macOS ARM64 and in isolated Linux environments. The Linux x86-64 run used emulation.</p><p>Two projective examples matched native and WebAssembly results across 12,900 words. The optional segment example passed in Node, Chromium and WebKit. <a href="lab/calibrated.html">Try the calibrated inquiry demonstration</a>.</p>
+</section>
+<section class="wrap new-record" id="calibration-measurement" aria-labelledby="calibration-title">
+<p class="kicker">Engine measurement</p><h2 id="calibration-title">Measure a revised grid.</h2>
+<p>Six exact evaluators agreed on every row in a synthetic calibration workload, including retained poles and overflow. Checked segments ran faster than general compiled recomputation on affine lists. Frequent corrections reversed the advantage, and a conventional specialization with exact reuse was fastest in all measured cases.</p>
+<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/blob/ab65686430783c81f95de6e4b21f42aec6f3bcd5/docs/PROJECTIVE-CALIBRATION.md">Read the results and reproduce the measurements ↗</a><a class="plainact" href="data/projective-calibration-results.json.gz" download>Download raw timings</a></div>
+</section>
+<section class="wrap new-record" id="scoped-host-recovery" aria-labelledby="scoped-host-title">
+<p class="kicker">Integration example</p><h2 id="scoped-host-title">Recover a Rust host offline.</h2>
+<p>The standalone example stages a replacement, exits, and recovers in another process. It checks that a malformed stage preserves the current record, a revoked generation is refused, and all 128 fixture predictions agree after restart. The source receiver ran it with locked offline Cargo from a Git-free archive.</p>
+<div class="actions03"><a class="plainact" href="https://github.com/yochaiak/soul-engine/tree/850fb417df3109cb9d6850df9d625968e41b2bec/examples/scoped-host">Run the example from the current source tree ↗</a><a class="plainact" href="https://github.com/yochaiak/soul-engine/actions/runs/50799196561">See the Linux source check ↗</a></div>
+</section>
+<section id="wasm-js" class="wrap new-record" aria-labelledby="wasm-js-title">
+  <h2 id="wasm-js-title">Use the stable Wasm in JavaScript</h2>
+  <p>Load the Engine 0.3.1 legacy module from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls.</p>
+  <p>Both release modules loaded in Node. The scoped module passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.3.1/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
+  <p><a href="lab/stable-engine/index.html">Run the stable Engine in the browser</a> · <a href="https://github.com/yochaiak/soul-engine/tree/73be3c2cdb00d8774a7f3e891fba8c343fba6df4/examples/legacy-wasm">Use the verified offline JavaScript example</a></p>
+</section>
+<section id="run" class="wrap dv-station" aria-labelledby="dv-run">
+  <div class="dv-introduction">
+    <div><div class="kicker">Original v0.1.0 bundle</div><h2 id="dv-run">Make it <em>run.</em></h2></div>
+    <p>For the archived examples below, extract the <a href="downloads/SOUL-0.1.0.zip" download>original v0.1.0 ZIP</a>. Run the commands from the folder containing both <code>soul-engine</code> and <code>soul-research</code>.<br><a href="https://github.com/yochaiak/soul-research/releases/tag/v0.1.0">Research release</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.1.0">Signed Engine release</a> · <a href="downloads/SOUL-0.1.0.zip.sha256">ZIP checksum</a> · <a href="docs/site-record.md.html">Site editions</a></p>
+  </div>
+  <div class="dv-chooser" aria-label="Examples" hidden>
+    <button type="button" id="dv-t-client" aria-controls="dv-client">Rust client</button>
+    <button type="button" id="dv-t-cli" aria-controls="dv-cli">Try another point</button>
+    <button type="button" id="dv-t-transfer" aria-controls="dv-transfer">Transfer a lesson</button>
+    <button type="button" id="dv-t-trial" aria-controls="dv-trial">Read trial 131</button>
+  </div>
+  <div class="dv-case" id="dv-client">
+    <div>
+      <h3>Run the included client</h3>
+      <p>All Cargo dependencies are local. The first calculation fits the four points above. A separate learner sees just one switch setting and withholds the next answer because several explanations still fit.</p>
+      <a href="projects/soul-engine/docs/QUICKSTART.md.html">Follow the Rust walkthrough <span aria-hidden="true">↗</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the extracted folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the extracted folder"><code class="dv-sh">cargo run --offline --locked \
+  --manifest-path soul-engine/examples/embed/Cargo.toml</code></pre></div>
+      <p class="dv-output-label">Expected output</p>
+      <pre class="dv-reply"><code>x = -2 gives 13/9
+Observed 0 = 1. Unseen 1 withheld. Duplicate rejected.</code></pre>
+    </div>
+  </div>
+  <div class="dv-case" id="dv-cli">
+    <div>
+      <h3>Check the curve yourself</h3>
+      <p id="dv-prediction">For x = −2, the supplied quadratic gives 13/9. Compare that fraction with the command-line result.</p>
+      <a href="#dv-figure">Change the input on the graph <span aria-hidden="true">↑</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the extracted folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the extracted folder"><code class="dv-sh">(cd soul-engine &amp;&amp;
+  cargo build --offline --locked --release -p soul-cli &amp;&amp;
+  target/release/soul discover <span id="dv-argument">-2</span> &lt; examples/quadratic.txt)</code></pre></div>
+      <p class="dv-output-label">Try a contradiction</p>
+      <p>Replace <code>quadratic.txt</code> with <code>refusal.txt</code>. The final observation changes from (6, 5) to (6, 6). Expect exit code 1 and <code>observation refused: Inconsistent</code>.</p>
+    </div>
+  </div>
+  <div class="dv-case" id="dv-transfer">
+    <div>
+      <h3>Send four bytes</h3>
+      <p>Python 3.11+ coordinates independent native processes. This teaching example chooses 29 informative settings to show why knowing that only singles and pairs matter can be enough.</p>
+      <a href="projects/soul-engine/docs/TRANSFER.md.html">Inspect the protocol <span aria-hidden="true">↗</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the extracted folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the extracted folder"><code class="dv-sh">(cd soul-engine &amp;&amp;
+  cargo build --offline --locked --release -p soul-cli &amp;&amp;
+  python3 -B examples/transfer.py target/release/soul)</code></pre></div>
+      <p class="dv-output-label">Expected result · 99 hidden settings</p>
+      <p>The recipient initially withholds all 99. Given the relevant profile it gets all 99 right. Restore the original history and it withholds all 99 again. These observations were deliberately chosen for the example.</p>
+    </div>
+  </div>
+  <div class="dv-case" id="dv-trial">
+    <div>
+      <h3>Inspect a recorded failure</h3>
+      <p>Use Python 3.11+ alone. Read the archived comparison with 32 observed settings. Trial 131 was selected because its two outcomes are easy to compare. All 256 trials are included.</p>
+      <a href="index.html#experiment">Open the interactive replay <span aria-hidden="true">↗</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Terminal · from the extracted folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Terminal · from the extracted folder"><code class="dv-sh">python3 -B soul-research/examples/read_trial.py 131</code></pre></div>
+      <p class="dv-output-label">What to look for · 96 hidden settings</p>
+      <p>With singles and pairs, 96 predictions were correct. Switch the target family to triples and 48 were wrong. A conventional learner given the same knowledge matched the results.</p>
+    </div>
+  </div>
+</section>
+<section class="dv-dark" aria-labelledby="dv-integrate">
+  <div class="wrap dv-core">
+    <div>
+      <div class="kicker">Inside the library</div>
+      <h2 id="dv-integrate">Keep the <em>evidence.</em></h2>
+      <p>Each learner owns its observations. Your application owns the meaning of those observations, the permissions to read them and the decision to act.</p>
+      <p>To try your own Rust client, place the complete Engine source under <code>vendor/soul-engine</code> in a Rust 2021 project. Add the dependency to <code>Cargo.toml</code>. Use this short example with its known inputs in <code>src/main.rs</code>.</p>
+      <a href="projects/soul-engine/docs/API.md.html">API, limits and error handling <span aria-hidden="true">↗</span></a>
+    </div>
+    <div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>Cargo.toml · under [dependencies]</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Cargo.toml · under [dependencies]"><code class="dv-toml">soul-runtime = { path = "vendor/soul-engine/core" }</code></pre></div>
+      <div class="dv-box">
+    <div class="dv-bar"><span>src/main.rs · fixed example</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="src/main.rs · fixed example"><code class="dv-rust"><b>use</b> soul_runtime::polynomial::Learner;
+
+<b>fn</b> main() {
+    <b>let mut</b> data = Learner::default();
+    <b>for</b> (x, y) <b>in</b> [(-3, 2), (0, 1), (3, 2), (6, 5)] {
+        data.push(x, y).expect(<i>"valid example"</i>);
+    }
+    <b>let</b> law = data.infer().expect(<i>"consistent data"</i>);
+    <b>let</b> (n, d) = law.evaluate(-2).expect(<i>"in range"</i>);
+    println!(<i>"{n}/{d}"</i>);
+}</code></pre></div>
+      <p class="dv-caution">Expected output <strong>13/9</strong>. For real inputs, handle each error and withhold a conclusion if required evidence fails.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap dv-entry" id="contribute" aria-labelledby="dv-contribute">
+  <div class="dv-introduction">
+    <div><div class="kicker">Contribute</div><h2 id="dv-contribute">Where to <em>begin.</em></h2></div>
+    <p>Yochai Akoka maintains SOUL independently. Bring a question, a sharper comparison or a correction. You can participate without a research background or a financial contribution.</p>
+  </div>
+  <div class="dv-list">
+    <article>
+      <h3><a href="projects/soul-research/README.md.html">SOUL Research</a><small>First release</small></h3>
+      <p>Explain why the same four bytes can produce 96 correct predictions or 48 mistakes. Identify one assumption a first-time reader might miss.</p>
+      <a href="projects/soul-research/CONTRIBUTING.md.html">Help check a result <span aria-hidden="true">↗</span></a>
+    </article>
+    <article>
+      <h3><a href="projects/soul-engine/README.md.html">SOUL Engine</a><small>First release</small></h3>
+      <p>Try the contradictory input. Would a caller know whether to reject the observation or wait for more evidence? Propose one message with a test.</p>
+      <a href="projects/soul-engine/CONTRIBUTING.md.html">Improve the client <span aria-hidden="true">↗</span></a>
+    </article>
+    <article>
+      <h3><a href="word.html">SOULDEX</a><small>Recorded study · 0.73.0</small></h3>
+      <p>Follow a quoted field back to the recorded Word document. The application and Enterprise source will follow separately.</p>
+      <a href="retrieval.html">Trace an answer <span aria-hidden="true">↗</span></a>
+    </article>
+  </div>
+  <details class="dv-report">
+    <summary>Start a reproducible report</summary>
+    <p>Use a small synthetic example. Keep private documents, personal paths and credentials out. For sensitive information follow the project’s security policy. This template stays on your device.</p>
+    <div class="dv-box">
+    <div class="dv-bar"><span>Plain text · local template</span><button type="button" class="dv-copy" hidden>Copy</button></div>
+    <pre tabindex="0" aria-label="Plain text · local template"><code class="dv-text">Project, version and platform
+Minimal synthetic input or study ID
+Command or steps in order
+Expected result and reason
+Actual result, mistakes and withheld answers
+Costs, assumptions and any checks skipped</code></pre></div>
+  </details>
+  <nav class="dv-next" aria-label="Continue exploring">
+    <a href="science.html">Read the evidence</a>
+    <a href="payback.html">When does learning pay?</a>
+    <a href="updates.html#roadmap">See the roadmap</a>
+    <a href="support.html">Support independent work</a>
+  </nav>
+</section>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span><a href="#stable-release">Stable Engine v0.3.1</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>
