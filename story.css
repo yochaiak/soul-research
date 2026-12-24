@@ -8,8 +8,8 @@
 .story .rec-lead{max-width:42ch}
 .story .rec-pair{grid-template-columns:.84fr 1.16fr}
 .story .rec-pair>div>p{max-width:66ch}
-.story .rec-pair p+:is(.st-code,.st-days,.st-scroll,.st-drawing){margin-top:26px}
-.story .rec-pair :is(.st-code,.st-days,.st-scroll,.st-drawing)+p{margin-top:22px}
+.story .rec-pair p+:is(.st-code,.st-days,.st-scroll,.st-drawing,.st-sheet){margin-top:26px}
+.story .rec-pair :is(.st-code,.st-days,.st-scroll,.st-drawing,.st-sheet)+p{margin-top:22px}
 .story .rec-pair aside+p{margin-top:24px}
 .story .rec-lead+.quiet{margin-top:18px}
 .story .rec-pair h2{max-width:17ch}
