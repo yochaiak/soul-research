@@ -7,18 +7,18 @@
 <main id="main"><div class="dv-root">
 <section class="wrap dv-opening" id="stable-release" aria-labelledby="dv-title">
   <div class="dv-intro">
-    <div class="kicker"><span data-current="engine">Developer guide · Stable 0.4.0</span></div>
+    <div class="kicker"><span data-current="engine">Developer guide · Stable 0.5.0</span></div>
     <h1 id="dv-title">Build with<br><em>SOUL Engine.</em></h1>
-    <p>A Rust library and a command for exact answers from known values. New: find the exact rule in a table <a href="exact-rules.html">although some rows disagree</a>. Two small modules also run in the browser.</p>
+    <p>A Rust library and a command for exact answers from known values. New: find the exact rule <a href="exact-rules.html#rounded">behind rounded numbers</a>, although some rows disagree. Two small modules also run in the browser.</p>
     <div class="actions03">
-      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/SOUL-Engine-0.4.0-SOURCE.tar.gz"><span data-current="engine">Download 0.4.0 source</span> <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
+      <a class="action" href="https://github.com/yochaiak/soul-engine/releases/download/v0.5.0/SOUL-Engine-0.5.0-SOURCE.tar.gz"><span data-current="engine">Download 0.5.0 source</span> <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 2v11m-5-5 5 5 5-5M3 15v3h14v-3"/></svg></a>
       <a class="plainact" href="#install">Install it <span aria-hidden="true">↓</span></a>
-      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/soul_wasm.wasm">Browser module <span aria-hidden="true">↗</span></a>
-      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/soul_scoped_wasm.wasm">Browser module for approved knowledge <span aria-hidden="true">↗</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.5.0/soul_wasm.wasm">Browser module <span aria-hidden="true">↗</span></a>
+      <a class="plainact" href="https://github.com/yochaiak/soul-engine/releases/download/v0.5.0/soul_scoped_wasm.wasm">Browser module for approved knowledge <span aria-hidden="true">↗</span></a>
     </div>
-    <p class="quiet">The finished download passed all 67 library tests. It was also built and tried on Linux (x86-64 and ARM64), macOS (ARM64) and Windows (x64). Both browser modules are byte for byte the same as in 0.3.2, so the browser tests were not repeated. <a href="https://github.com/yochaiak/soul-engine/actions/runs/51424653911">See the four checks</a>.</p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release notes and all files</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.4.0/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
-    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md">Guide to exact rules</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/core/AUTHORIZED-TRANSFER.md">Guide to approved knowledge</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.3.2">Previous stable release</a></p>
+    <p class="quiet">The finished download passed all 75 library tests. It was also built and tried on Linux (x86-64 and ARM64), macOS (ARM64) and Windows (x64). Both browser modules are byte for byte the same as in 0.4.0, so the browser tests were not repeated. <a href="https://github.com/yochaiak/soul-engine/actions/runs/51596598615">See the four checks</a>.</p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.5.0">Release notes and all files</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.5.0/CHECKS.json">Validation record</a> · <a href="https://github.com/yochaiak/soul-engine/releases/download/v0.5.0/SHA256SUMS">Unsigned SHA-256 checksums</a></p>
+    <p class="quiet"><a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md">Guide to exact rules</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING.md">Guide to rounded numbers</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/core/AUTHORIZED-TRANSFER.md">Guide to approved knowledge</a> · <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Previous stable release</a></p>
   </div>
   <figure class="dv-plot" aria-labelledby="dv-figure" aria-describedby="dv-explain">
     <div class="dv-plot-title"><span id="dv-figure">01 &nbsp; / &nbsp; The four-point client</span><span>y = 1 + x²/9</span></div>
@@ -50,8 +50,8 @@
 </section>
 <section class="wrap dv-station" id="install" aria-labelledby="install-title">
   <div class="dv-introduction">
-    <div><div class="kicker"><span data-current="engine">Install · Version 0.4.0</span></div><h2 id="install-title">Three steps, <em>offline.</em></h2></div>
-    <p>You need Rust with Cargo, and a linker such as the one in Xcode or GCC. After the download no internet connection is needed. Put all <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">six release files</a> into one empty folder and open a terminal there.</p>
+    <div><div class="kicker"><span data-current="engine">Install · Version 0.5.0</span></div><h2 id="install-title">Three steps, <em>offline.</em></h2></div>
+    <p>You need Rust with Cargo, and a linker such as the one in Xcode or GCC. After the download no internet connection is needed. Put all <a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.5.0">six release files</a> into one empty folder and open a terminal there.</p>
   </div>
   <div class="dv-case">
     <div>
@@ -63,14 +63,14 @@
       <div class="dv-box">
     <div class="dv-bar"><span>Terminal · from the download folder</span><button type="button" class="dv-copy" hidden>Copy</button></div>
     <pre tabindex="0" aria-label="Terminal · from the download folder"><code class="dv-sh">shasum -a 256 -c SHA256SUMS
-tar -xzf SOUL-Engine-0.4.0-SOURCE.tar.gz
+tar -xzf SOUL-Engine-0.5.0-SOURCE.tar.gz
 cd soul-engine</code></pre></div>
     </div>
   </div>
   <div class="dv-case">
     <div>
       <h3>Find the day that does not add up</h3>
-      <p>This example contains twelve days of the U.S. national debt. The Engine finds the rule and names the one day that breaks it.</p>
+      <p>This example contains twelve days of the U.S. national debt. The Engine finds the rule and names the one day that breaks it. A second example, <code>census_change</code>, does the same with rounded percentages.</p>
       <a href="exact-rules.html">What the result means <span aria-hidden="true">→</span></a>
     </div>
     <div>
@@ -83,8 +83,8 @@ cd soul-engine</code></pre></div>
   <div class="dv-case">
     <div>
       <h3>Install the command</h3>
-      <p>The command reads known points and calculates new ones as exact fractions. It does not include the new search for exceptions. That is part of the Rust library.</p>
-      <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/API.md">Library and command reference <span aria-hidden="true">↗</span></a>
+      <p>The command reads known points and calculates new ones as exact fractions. It does not search tables for rules. That is part of the Rust library.</p>
+      <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/API.md">Library and command reference <span aria-hidden="true">↗</span></a>
     </div>
     <div>
       <div class="dv-box">
@@ -117,7 +117,7 @@ cd soul-engine</code></pre></div>
 <section id="wasm-js" class="wrap new-record" aria-labelledby="wasm-js-title">
   <h2 id="wasm-js-title">Use the stable Wasm in JavaScript</h2>
   <p>Load the first of the two browser modules from a local file. The dependency-free example creates separate learners and reports known values, withheld predictions and refused calls.</p>
-  <p>Both modules loaded in Node. The second one, for approved knowledge, passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.4.0/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
+  <p>Both modules loaded in Node. The second one, for approved knowledge, passed transfer, revocation and restart checks in Chromium and WebKit using the SULK v1 envelope. <a href="https://github.com/yochaiak/soul-engine/tree/v0.5.0/examples/scoped-wasm">Use the scoped JavaScript example</a>.</p>
   <p><a href="lab/stable-engine/index.html">Run the stable Engine in the browser</a> · <a href="https://github.com/yochaiak/soul-engine/tree/73be3c2cdb00d8774a7f3e891fba8c343fba6df4/examples/legacy-wasm">Use the verified offline JavaScript example</a></p>
 </section>
 <section id="run" class="wrap dv-station" aria-labelledby="dv-run">

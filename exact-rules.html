@@ -1,16 +1,16 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
-<title>Find the exact rule, even when some rows break it · SOUL Engine</title><meta name="description" content="SOUL Engine 0.4.0 finds the rule that a table follows exactly although some rows disagree, names those rows and proves that no other rule of the same kind fits as well. With its limits."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Find the exact rule, even when some rows break it · SOUL Engine"><meta property="og:description" content="SOUL Engine 0.4.0 finds the rule that a table follows exactly although some rows disagree, names those rows and proves that no other rule of the same kind fits as well. With its limits."><meta property="og:image" content="art/soul-engine.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>Find the exact rule, even when some rows break it · SOUL Engine</title><meta name="description" content="SOUL Engine finds the exact rule in a table although some rows disagree, even behind rounded percentages. It names those rows and proves whether another rule of the same kind fits as well. With its limits."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Find the exact rule, even when some rows break it · SOUL Engine"><meta property="og:description" content="SOUL Engine finds the exact rule in a table although some rows disagree, even behind rounded percentages. It names those rows and proves whether another rule of the same kind fits as well. With its limits."><meta property="og:image" content="art/soul-engine.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
 <a class="bypass" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html" aria-current="true">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
 <main id="main" class="wrap record story"><article>
 <header class="rec-intro">
   <div>
-    <div class="kicker">SOUL Engine 0.4.0 · New ability</div>
+    <div class="kicker">SOUL Engine · Exact rules in tables</div>
     <h1>Find the exact rule, <em>even when some rows break it.</em></h1>
-    <p class="rec-lead">Real tables contain typing errors, late corrections and missing cents. The Engine can now find the rule that all the other rows follow exactly. It names the rows that do not, and proves that no other rule of the same kind fits as well.</p>
-    <div class="rec-more"><a class="action" href="#try">Try it yourself <b aria-hidden="true">↓</b></a><a href="#limits">Read the limits</a><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release 0.4.0 ↗</a></div>
+    <p class="rec-lead">Real tables contain typing errors, late corrections and missing cents. The Engine finds the rule that all the other rows follow exactly. It names the rows that do not, and proves that no other rule of the same kind fits as well.</p>
+    <div class="rec-more"><a class="action" href="#try">Try it yourself <b aria-hidden="true">↓</b></a><a href="#rounded">New: rounded numbers</a><a href="#limits">Read the limits</a><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.5.0">Release 0.5.0 ↗</a></div>
   </div>
   <figure class="st-sheet">
     <table>
@@ -31,7 +31,7 @@
   <div><div class="kicker">Example</div><h2>One day <em>in 5,501.</em></h2></div>
   <div>
     <p>On every working day the U.S. Treasury publishes the national debt to the cent. The table has two parts and a total. The Engine is told to look for a fixed combination of the two parts. Nobody tells it which one.</p>
-    <p>It finds that the parts simply add up. In the file retrieved on 23 December 2026 this holds on 5,500 of 5,501 days. The one exception is 1 February 2011. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#run-it">Engine guide ↗</a> · <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/">Treasury table ↗</a></p>
+    <p>It finds that the parts simply add up. In the file retrieved on 23 December 2026 this holds on 5,500 of 5,501 days. The one exception is 1 February 2011. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md#run-it">Engine guide ↗</a> · <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/">Treasury table ↗</a></p>
     <p>The example that comes with the Engine uses twelve of those days, copied unchanged:</p>
     <ol class="st-days" aria-label="Twelve publication days in 2011">
       <li><b>25 Jan</b>adds up</li><li><b>26 Jan</b>adds up</li><li><b>27 Jan</b>adds up</li><li><b>28 Jan</b>adds up</li><li><b>31 Jan</b>adds up</li><li class="st-off"><b>1 Feb</b>3 cents off</li>
@@ -57,7 +57,45 @@
       </svg>
     </figure>
     <p>The debt table has two input columns, so the numbers are different, but the idea is the same. The rule holds on 11 of the 12 days. Any other rule of the same kind can hold on 9 at most. The Engine works this out in whole numbers, without rounding.</p>
-    <p>“The same kind” means a fixed number times each input column, plus a fixed amount. With one input column, the rule may also use its square. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#why-the-answers-hold">All proofs, step by step ↗</a></p>
+    <p>“The same kind” means a fixed number times each input column, plus a fixed amount. With one input column, the rule may also use its square. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md#why-the-answers-hold">All proofs, step by step ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="rounded">
+  <div><div class="kicker">New in version 0.5.0</div><h2>The rule behind <em>rounded numbers.</em></h2></div>
+  <div>
+    <p>Most published percentages are rounded, so an exact rule fails on most rows. The Engine can now take this into account. You tell it how the numbers were rounded, and it finds the exact rule behind them. The rule may also divide by a column, which percentages need.</p>
+    <p>Washington State lists how many people lived in its cities and towns in 2000 and in 2010, and the change in percent. The rule: divide the new number by the old one and take away 100%. Rounded to two decimals, this holds in 278 of 279 rows. The exception is the town of Albion.</p>
+    <figure class="st-sheet">
+      <table>
+        <caption>Albion, Washington</caption>
+        <tbody>
+          <tr><th scope="row">People in 2000</th><td>616</td></tr>
+          <tr><th scope="row">People in 2010, as published</th><td>800</td></tr>
+          <tr><th scope="row">Published change</th><td>−6.01%</td></tr>
+          <tr class="st-off"><th scope="row">Change from 616 to 800</th><td>+29.87%</td></tr>
+          <tr class="st-sum"><th scope="row">Only number for 2010 that gives −6.01%</th><td>579</td></tr>
+        </tbody>
+      </table>
+      <figcaption>The Census Bureau counted 579. The state’s own row also says that the town lost 37 people, and 616 minus 37 is 579. <a href="https://data.wa.gov/d/tx5i-i2ja">State table ↗</a> · <a href="https://www2.census.gov/programs-surveys/popest/datasets/2010-2019/cities/totals/sub-est2019_53.csv">Census Bureau file, CSV ↗</a></figcaption>
+    </figure>
+    <p>The Engine alone cannot say which number is wrong. It shows that the three do not fit together, and which number would fit.</p>
+    <p>We then tested it on rules that publishers state for their own columns, in two runs. No table had been used while the new part was built. The Engine was told which columns belong together and had to find the numbers in the rule.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Results of two runs on public tables with rounded numbers">
+    <table class="st-table st-small">
+      <thead><tr><th scope="col">Result</th><th scope="col">First run</th><th scope="col">Second run</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Public tables</th><td>130</td><td>61</td></tr>
+        <tr><th scope="row">Rules stated by the publishers</th><td>217</td><td>149</td></tr>
+        <tr><th scope="row">Found and proven</th><td>166</td><td>96</td></tr>
+        <tr><th scope="row">… of these, with rows that disagree</th><td>40</td><td>34</td></tr>
+        <tr><th scope="row">False alarms in shuffled columns</th><td>0&nbsp;of&nbsp;636</td><td>0&nbsp;of&nbsp;390</td></tr>
+        <tr><th scope="row">Answers on which a recheck disagreed</th><td>19</td><td>0</td></tr>
+        <tr><th scope="row">Same rule found by RANSAC</th><td>166&nbsp;of&nbsp;166</td><td>96&nbsp;of&nbsp;96</td></tr>
+      </tbody>
+    </table></div>
+    <p>The first run missed one of its own conditions: no recheck may disagree. The study program had not followed its written rule. No proof was wrong, but four rules were missed. The second run repeated the test once, with the corrected program and new tables. Every condition held.</p>
+    <p>RANSAC is a standard method from 1981. With the same tolerance it found the same rule every time. <strong>So the gain is the proof, not the discovery.</strong> RANSAC cannot show that no other rule fits. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING-STUDY.md">Both runs, with every miss ↗</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING.md#why-the-answers-hold">Proofs ↗</a></p>
   </div>
 </section>
 
@@ -65,30 +103,32 @@
   <div>
     <div class="kicker">Strengths</div><h2 id="strengths">What it gives you</h2>
     <ul>
-      <li><strong>The rule itself</strong>In exact numbers, not as an estimate.</li>
+      <li><strong>The rule itself</strong>In exact numbers, not as an estimate. Since version 0.5.0 also for rounded percentages, rates and averages.</li>
       <li><strong>The rows that break it</strong>You decide beforehand how many may disagree. The Engine lists them one by one.</li>
-      <li><strong>A proof</strong>No other rule of the same kind breaks as few rows. Or: no such rule exists within the number of exceptions you allow.</li>
+      <li><strong>A proof</strong>No other rule of the same kind breaks as few rows. Or: no such rule exists within the number of exceptions you allow. With rounded numbers this covers all rules on the step you choose, for example whole percent.</li>
       <li><strong>A clear “not proven”</strong>If it cannot prove its answer, it says so instead of guessing.</li>
-      <li><strong>Everything else stays the same</strong>The command, the saved records and both browser modules did not change in this version. The new ability is part of the Rust library.</li>
+      <li><strong>Everything else stays the same</strong>The command, the saved records and both browser modules did not change. The search for rules is part of the Rust library.</li>
     </ul>
   </div>
   <div>
     <div class="kicker">Limits</div><h2 id="limits">Where it stops</h2>
     <ul>
-      <li><strong>A faster method usually finds the same rule</strong>RANSAC, published in 1981, tests rules suggested by a few random rows. It found the same rule in 97.7% of the cases the Engine proved, about five times faster. It cannot prove that its answer is the only one. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#what-was-measured">Comparison ↗</a></li>
-      <li><strong>Some cases stay undecided</strong>In our test it gave up in 54 cases where another method had an answer. In 11,672 cases it named a rule without a proof.</li>
-      <li><strong>Rounded values are not supported yet</strong>If a tax was rounded to whole cents, the exact rule fails on most rows. The usual answer is then “no rule”, which is correct but not useful.</li>
-      <li><strong>A row that disagrees is not necessarily an error</strong>The result may be wrong, an input may be wrong, or the rule may not apply to that row.</li>
+      <li><strong>A faster method usually finds the same rule</strong>RANSAC, published in 1981, tests rules suggested by a few random rows. With exact numbers it found the same rule in 97.7% of the cases the Engine proved, about five times faster. With rounded numbers it found all 262 stated rules that the Engine proved. It cannot prove that its answer is the only one. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md#what-was-measured">Comparison ↗</a></li>
+      <li><strong>Some cases stay undecided</strong>With two or more unknown numbers it can give up, or name a rule without a proof. With rounded numbers and two unknowns, 1.7% of the questions stayed open.</li>
+      <li><strong>You have to know how the numbers were rounded</strong>To the nearest value, always down, or cut off. The Engine cannot find this out. You also choose how fine the rule may be. A wrong choice makes correct rows look wrong or hides the rule.</li>
+      <li><strong>Every row needs the same number of decimals</strong>Tables with 7.2 in one row and 13.08 in the next were the most common obstacle in the data of both runs. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING.md#limits">All limits for rounded numbers ↗</a></li>
+      <li><strong>A row that disagrees is not necessarily an error</strong>The result may be wrong, an input may be wrong, the value may have been rounded twice, or the rule may not apply to that row.</li>
+      <li><strong>A proven rule can still mean nothing</strong>If you try many combinations of columns, some fit by accident. In the two runs, 62 of 126 combinations that no description mentions looked accidental or trivial.</li>
       <li><strong>The proof ends with the last row</strong>It covers the rows you supply. It promises nothing about the next one.</li>
-      <li><strong>The rules are simple</strong>Up to three input columns, and you choose which. Products of two columns are not covered.</li>
+      <li><strong>The rules are simple</strong>Up to three input columns, and you choose which. It does not try products of two columns by itself.</li>
     </ul>
   </div>
 </section>
 
 <section class="rec-pair" id="measured">
-  <div><div class="kicker">Measured</div><h2>What happened on <em>144 public tables.</em></h2></div>
+  <div><div class="kicker">Measured with version 0.4.0</div><h2>Exact numbers in <em>144 public tables.</em></h2></div>
   <div>
-    <p>We asked 674,337 questions of this form: does this column follow exactly from those columns, if at most one row in eight may disagree?</p>
+    <p>This test came before the search behind rounded numbers. We asked 674,337 questions of this form: does this column follow exactly from those columns, if at most one row in eight may disagree?</p>
     <div class="st-scroll" tabindex="0" role="region" aria-label="Results on 144 public tables">
     <table class="st-table">
       <thead><tr><th scope="col">Result</th><th scope="col">Count</th></tr></thead>
@@ -103,26 +143,33 @@
       </tbody>
     </table></div>
     <p>Not every rule is interesting. Of the 220 with exceptions, 77 say only that two columns are mostly equal. On later rows of the same tables, rules without exceptions failed on 1.3% of the rows and rules with exceptions on 5.6%.</p>
-    <aside><strong>You cannot repeat this measurement yet.</strong> The list of tables and the scoring programs are not public. The debt example below you can repeat now. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#what-was-measured">Full measurements ↗</a></aside>
+    <p>In 54 cases version 0.4.0 gave up although another method had an answer, and 11,672 times it named a rule without a proof. Version 0.5.0 decides all 54 and leaves 110 rules without a proof. It needs about 1.5 times the computing time.</p>
+    <aside><strong>You cannot repeat these measurements.</strong> The lists of tables and the study programs are not public, here and for the two runs with rounded numbers. The two examples below you can repeat now. <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md#what-was-measured">Full measurements ↗</a></aside>
   </div>
 </section>
 
 <section class="rec-pair" id="try">
-  <div><div class="kicker">Try it</div><h2>Run the debt example <em>on your computer.</em></h2></div>
+  <div><div class="kicker">Try it</div><h2>Run both examples <em>on your computer.</em></h2></div>
   <div>
-    <p>You need Rust. <a href="build.html#install">Download and check the Engine</a>, then run this command in its folder. It works without an internet connection.</p>
+    <p>You need Rust. <a href="build.html#install">Download and check the Engine</a>, then run these commands in its folder. They work without an internet connection.</p>
     <figure class="st-code"><figcaption>Terminal</figcaption><pre><code>cargo run --locked --offline -p soul-runtime --example debt_to_the_penny</code></pre></figure>
-    <figure class="st-code"><figcaption>Expected output</figcaption><pre><code>total = public + intragovernmental on 11 of 12 days
+    <figure class="st-code"><figcaption>Expected output, U.S. debt</figcaption><pre><code>total = public + intragovernmental on 11 of 12 days
 Proven: any other such rule holds on at most 9 days
 2011-02-01 disagrees: the total is 3 cents below its parts
 Proven: no line through the public part alone holds on 10 days</code></pre></figure>
-    <p>Change one of the twelve rows and run it again to see what the Engine makes of it. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/core/examples/debt_to_the_penny.rs">Source of the example, with all twelve days ↗</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#use-it">Use it in your own program ↗</a></p>
+    <p>The second example contains the last twelve rows of the Washington State table:</p>
+    <figure class="st-code"><figcaption>Terminal</figcaption><pre><code>cargo run --locked --offline -p soul-runtime --example census_change</code></pre></figure>
+    <figure class="st-code"><figcaption>Expected output, towns in Washington State</figcaption><pre><code>change = 100% * after / before - 100% on 11 of 12 rows
+Proven: any other whole weight and constant fit at most 10
+Albion disagrees: 616 to 800 is 29.87%, not -6.01%
+Only [579] would give -6.01%</code></pre></figure>
+    <p>Change one of the rows and run it again to see what the Engine makes of it. Source with all rows: <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/core/examples/debt_to_the_penny.rs">debt ↗</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/core/examples/census_change.rs">towns ↗</a>. In your own program: <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md#use-it">exact numbers ↗</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING.md#use-it">rounded numbers ↗</a></p>
   </div>
 </section>
 
 <section class="rec-tail">
   <h2>Check the evidence</h2>
-  <nav class="rec-links" aria-label="Evidence for this page"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release notes ↗</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md">Guide, proofs and measurements ↗</a><a href="https://github.com/yochaiak/soul-engine/pull/42">The change itself ↗</a><a href="https://github.com/yochaiak/soul-engine/actions/runs/51424653911">Test runs on four systems ↗</a><a href="https://doi.org/10.1145/358669.358692">RANSAC, the 1981 paper ↗</a><a href="updates.html#engine-040">In the timeline</a></nav>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.5.0">Release notes ↗</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/EXCEPTIONS.md">Guide to exact numbers ↗</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING.md">Guide to rounded numbers ↗</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.5.0/docs/ROUNDING-STUDY.md">Study of rounded numbers ↗</a><a href="https://github.com/yochaiak/soul-engine/pull/42">The change in 0.4.0 ↗</a><a href="https://github.com/yochaiak/soul-engine/pull/46">The change in 0.5.0 ↗</a><a href="https://github.com/yochaiak/soul-engine/actions/runs/51596598615">Test runs on four systems ↗</a><a href="https://doi.org/10.1145/358669.358692">RANSAC, the 1981 paper ↗</a><a href="updates.html#engine-050">In the timeline</a></nav>
 </section>
 </article></main>
 <footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>

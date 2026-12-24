@@ -2,7 +2,7 @@
 
 **SOUL Research and SOUL Engine ship the controlled transfer experiment.** The studies on this page, Cycles 11 to 44, combine archived reports and recorded examples. None of those findings changes the scores of the switch-panel demonstration.
 
-**Note of 24 December 2026.** This page ends with Cycle 44. Where a section says that public software remains at version 0.1.0, it describes the time of that study. Since then, [SOUL Engine 0.4.0](https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0) and [SOULDEX](https://github.com/yochaiak/souldex-public/releases) have been published. The four-byte interface used here is unchanged. Later studies are under [`reproductions/`](../reproductions).
+**Note of 24 December 2026.** This page ends with Cycle 44. Where a section says that public software remains at version 0.1.0, it describes the time of that study. Since then, [SOUL Engine 0.5.0](https://github.com/yochaiak/soul-engine/releases/tag/v0.5.0) and [SOULDEX](https://github.com/yochaiak/souldex-public/releases) have been published. The four-byte interface used here is unchanged. Later studies are under [`reproductions/`](../reproductions).
 
 [Open the lab](../soul-demo.html) · [Explore the learning audit](../studies/learning/explore.html) · [Check local evidence](reproduction.md) · [Earlier studies](lineage.md) · [Cycle 11 report catalog](../catalog/cycle11.json)
 
