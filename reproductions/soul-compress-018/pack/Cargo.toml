@@ -1,0 +1,16 @@
+[workspace]
+
+[package]
+name = "tablepack"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "AGPL-3.0-only"
+description = "Study program: store tables without the columns that follow from other columns"
+
+[dependencies]
+soul-runtime = { git = "https://github.com/yochaiak/soul-engine", tag = "v0.4.0" }
+
+[profile.release]
+opt-level = 3
+lto = true
