@@ -27,35 +27,35 @@
 <section class="rec-pair" id="find">
   <div><div class="kicker">1 · Find the rule</div><h2>Eleven good pushes <em>are enough.</em></h2></div>
   <div>
-    <p>Suppose the program knows two things: the curve has at most four straight pieces, and it has no jumps. Then eleven well-placed pushes prove the complete curve. The result agreed with the simulation in all 278,528 steps we checked. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-piecewise-recovery/README.md">Study of the curve ↗</a></p>
-    <p>Finding the pieces without knowing their number takes more. For made-up curves with 4, 6 and 8 pieces the program used 20, 43 and 65 observations. Once it was told that there were no further pieces, it was right at all 259 places it had not seen. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-dynamic-hinges/README.md">Study of unknown pieces ↗</a></p>
-    <p>It can also choose its own next push. To find an unknown scale it needed five. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-active-identification/README.md">Study of chosen pushes ↗</a></p>
+    <p>Suppose the program knows two things: the curve has at most four straight pieces, and it has no jumps. Then eleven well-placed pushes prove the complete curve. The result agreed with the simulation in all 278,528 steps we checked. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/weak-piecewise-recovery/README.md">Study of the curve ↗</a></p>
+    <p>Finding the pieces without knowing their number takes more. For made-up curves with 4, 6 and 8 pieces the program used 20, 43 and 65 observations. Once it was told that there were no further pieces, it was right at all 259 places it had not seen. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-dynamic-hinges/README.md">Study of unknown pieces ↗</a></p>
+    <p>It can also choose its own next push. To find an unknown scale it needed five. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-active-identification/README.md">Study of chosen pushes ↗</a></p>
   </div>
 </section>
 
 <section class="rec-pair" id="change">
   <div><div class="kicker">2 · Notice a change</div><h2>Yesterday’s rule <em>can be wrong today.</em></h2></div>
   <div>
-    <p>In one test we changed the rule while the program kept using the old one. It was wrong in 7,830 of 9,726 cases. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-contact-identification/README.md">Study of the old rule ↗</a></p>
-    <p>Later versions check again. We gave one of them 336 periods, each with a new rule. It proved the new rule in 252 of them, with 11 to 39 observations each. In the other 84 it could not prove anything and looked up every value instead. All 26,880 answers were right. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-law-revision/README.md">Study of 336 new rules ↗</a></p>
-    <p>A change can also hide. In 24 tests the sensors had been rearranged, and still the old explanation matched the complete current reading. The program withheld its answer every time. One to five further readings settled it. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-changing-scope-replay/README.md">Study of hidden changes ↗</a></p>
+    <p>In one test we changed the rule while the program kept using the old one. It was wrong in 7,830 of 9,726 cases. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/weak-contact-identification/README.md">Study of the old rule ↗</a></p>
+    <p>Later versions check again. We gave one of them 336 periods, each with a new rule. It proved the new rule in 252 of them, with 11 to 39 observations each. In the other 84 it could not prove anything and looked up every value instead. All 26,880 answers were right. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-law-revision/README.md">Study of 336 new rules ↗</a></p>
+    <p>A change can also hide. In 24 tests the sensors had been rearranged, and still the old explanation matched the complete current reading. The program withheld its answer every time. One to five further readings settled it. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-changing-scope-replay/README.md">Study of hidden changes ↗</a></p>
   </div>
 </section>
 
 <section class="rec-pair" id="sensors">
   <div><div class="kicker">3 · Unfamiliar sensors</div><h2>Which sensor <em>shows what?</em></h2></div>
   <div>
-    <p>We gave the commands unknown names, swapped the two sensors, delayed them and moved their zero points. After six pushes the program had worked out one arrangement that fits, and no other. It had been told which direction counts as positive. Without that, the direction stays unknown. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-opaque-scope-rebinding/README.md">Study of scrambled sensors ↗</a></p>
-    <p>When the arrangement changed during a movement, the program stopped trusting the old one and asked for more pushes. One matching reading was not enough for it, because another arrangement could explain the same reading. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-live-rebinding/README.md">Study of a change in motion ↗</a></p>
+    <p>We gave the commands unknown names, swapped the two sensors, delayed them and moved their zero points. After six pushes the program had worked out one arrangement that fits, and no other. It had been told which direction counts as positive. Without that, the direction stays unknown. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-opaque-scope-rebinding/README.md">Study of scrambled sensors ↗</a></p>
+    <p>When the arrangement changed during a movement, the program stopped trusting the old one and asked for more pushes. One matching reading was not enough for it, because another arrangement could explain the same reading. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-live-rebinding/README.md">Study of a change in motion ↗</a></p>
   </div>
 </section>
 
 <section class="rec-pair" id="reuse">
   <div><div class="kicker">4 · Reuse longer moves</div><h2>Shortcuts that work, <em>but rarely apply.</em></h2></div>
   <div>
-    <p>The program can combine several pushes into one calculation. It kept 48 such shortcuts and used them 1,952 times on sequences of commands it had never seen. Every checked value was right. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-parameterized-motion/README.md">Study of shortcuts ↗</a></p>
-    <p>On entirely new command sequences, though, shortcuts covered only 1,358 of 24,576 pushes, or 5.5%. The program calculated the rest one push at a time. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-fragment-closure-replay/README.md">Study of new sequences ↗</a></p>
-    <p>We then tried to look for shortcuts more cleverly. A tiny learned filter of 49 bytes avoided three quarters of one kind of check and caused 8,975 more of another. The effort of training it did not pay off in the test. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-weak-continuation-economics/README.md">Study of the filter ↗</a></p>
+    <p>The program can combine several pushes into one calculation. It kept 48 such shortcuts and used them 1,952 times on sequences of commands it had never seen. Every checked value was right. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-parameterized-motion/README.md">Study of shortcuts ↗</a></p>
+    <p>On entirely new command sequences, though, shortcuts covered only 1,358 of 24,576 pushes, or 5.5%. The program calculated the rest one push at a time. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-fragment-closure-replay/README.md">Study of new sequences ↗</a></p>
+    <p>We then tried to look for shortcuts more cleverly. A tiny learned filter of 49 bytes avoided three quarters of one kind of check and caused 8,975 more of another. The effort of training it did not pay off in the test. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/soul-weak-continuation-economics/README.md">Study of the filter ↗</a></p>
   </div>
 </section>
 
@@ -65,8 +65,8 @@
     <ul class="st-plain">
       <li><strong>This is a simulation</strong>WEAK is a small mathematical model. No machine, material or living thing was measured.</li>
       <li><strong>People supply part of the answer</strong>In most studies the program is told something beforehand, such as the largest number of pieces. Without that it has to withhold more answers.</li>
-      <li><strong>Ordinary programs were often as fast or faster</strong>When the rule changed between known variants, a conventional check was still the fastest method we measured. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-epoch-audit/README.md">Study of known variants ↗</a></li>
-      <li><strong>A false promise leads to a wrong answer</strong>If the program is told that nothing has changed although something has, it answers with the old rule. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/weak-epoch-audit/README.md">Same study ↗</a></li>
+      <li><strong>Ordinary programs were often as fast or faster</strong>When the rule changed between known variants, a conventional check was still the fastest method we measured. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/weak-epoch-audit/README.md">Study of known variants ↗</a></li>
+      <li><strong>A false promise leads to a wrong answer</strong>If the program is told that nothing has changed although something has, it answers with the old rule. <a href="https://github.com/yochaiak/soul-research/blob/ddd6aec4c29a5eae80a1ad142c7f3555c6a6597f/reproductions/weak-epoch-audit/README.md">Same study ↗</a></li>
       <li><strong>No saving of time or energy is shown</strong>The studies of shortcuts count steps of calculation. They do not measure electricity.</li>
     </ul>
   </div>
