@@ -1,6 +1,6 @@
 # Contribute to SOUL Research
 
-**A clear disagreement is a contribution.** Yochai Akoka maintains SOUL independently. You can challenge a claim, clarify a message or test a boundary without funding the project or writing code. SOUL Research and SOUL Engine are available together. SOULDEX is published in [its own repository](https://github.com/yochaiak/souldex-public).
+**A clear disagreement is a contribution.** Yochai Akoka maintains SOUL independently. You can challenge a claim, clarify a message or test a boundary without funding the project or writing code. SOUL Research and SOUL Engine are available together. [SOULDEX](https://github.com/yochaiak/souldex-public) and [SOUL Compress](https://github.com/yochaiak/soul-compress) have their own repositories.
 
 [Read the project](README.md) · [Review decisions](GOVERNANCE.md) · [Report privately](SECURITY.md) · [Support the work](SUPPORT.md)
 
