@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Find the exact rule, even when some rows break it · SOUL Engine</title><meta name="description" content="SOUL Engine 0.4.0 finds the rule that a table follows exactly although some rows disagree, names those rows and proves that no other rule of the same kind fits as well. With its limits."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="Find the exact rule, even when some rows break it · SOUL Engine"><meta property="og:description" content="SOUL Engine 0.4.0 finds the rule that a table follows exactly although some rows disagree, names those rows and proves that no other rule of the same kind fits as well. With its limits."><meta property="og:image" content="art/soul-engine.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html">Research</a><a href="build.html" aria-current="true">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main" class="wrap record story"><article>
+<header class="rec-intro">
+  <div>
+    <div class="kicker">SOUL Engine 0.4.0 · New ability</div>
+    <h1>Find the exact rule, <em>even when some rows break it.</em></h1>
+    <p class="rec-lead">Real tables contain typing errors, late corrections and missing cents. The Engine can now find the rule that all the other rows follow exactly. It names the rows that do not, and proves that no other rule of the same kind fits as well.</p>
+    <div class="rec-more"><a class="action" href="#try">Try it yourself <b aria-hidden="true">↓</b></a><a href="#limits">Read the limits</a><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release 0.4.0 ↗</a></div>
+  </div>
+  <figure class="st-sheet">
+    <table>
+      <caption>U.S. national debt, 1 February 2011</caption>
+      <tbody>
+        <tr><th scope="row">Held by the public</th><td>$9,482,575,172,379.45</td></tr>
+        <tr><th scope="row">Held by government accounts</th><td>$4,627,267,706,524.08</td></tr>
+        <tr class="st-sum"><th scope="row">The two parts together</th><td>$14,109,842,878,903.53</td></tr>
+        <tr><th scope="row">Published total</th><td>$14,109,842,878,903.50</td></tr>
+        <tr class="st-off"><th scope="row">Difference</th><td>−$0.03</td></tr>
+      </tbody>
+    </table>
+    <figcaption>Three cents are missing in a sum of 14 trillion dollars. <a href="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2011-02-01">The Treasury’s own record for that day ↗</a></figcaption>
+  </figure>
+</header>
+
+<section class="rec-pair" id="example">
+  <div><div class="kicker">Example</div><h2>One day <em>in 5,501.</em></h2></div>
+  <div>
+    <p>On every working day the U.S. Treasury publishes the national debt to the cent. The table has two parts and a total. The Engine is told to look for a fixed combination of the two parts. Nobody tells it which one.</p>
+    <p>It finds that the parts simply add up. In the file retrieved on 23 December 2026 this holds on 5,500 of 5,501 days. The one exception is 1 February 2011. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#run-it">Engine guide ↗</a> · <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/">Treasury table ↗</a></p>
+    <p>The example that comes with the Engine uses twelve of those days, copied unchanged:</p>
+    <ol class="st-days" aria-label="Twelve publication days in 2011">
+      <li><b>25 Jan</b>adds up</li><li><b>26 Jan</b>adds up</li><li><b>27 Jan</b>adds up</li><li><b>28 Jan</b>adds up</li><li><b>31 Jan</b>adds up</li><li class="st-off"><b>1 Feb</b>3 cents off</li>
+      <li><b>2 Feb</b>adds up</li><li><b>3 Feb</b>adds up</li><li><b>4 Feb</b>adds up</li><li><b>7 Feb</b>adds up</li><li><b>8 Feb</b>adds up</li><li><b>9 Feb</b>adds up</li>
+    </ol>
+    <p>The Engine cannot say which of the three published numbers is wrong, or why. It says only that on this day they do not fit together.</p>
+  </div>
+</section>
+
+<section class="rec-pair" id="proof">
+  <div><div class="kicker">What “proven” means</div><h2>Why no other rule <em>fits as well.</em></h2></div>
+  <div>
+    <p>Think of points and straight lines. Two different lines cross at one point at most. If one line goes through 11 of 12 points, any other line can reach only two of them: the crossing, and the point that was left over.</p>
+    <figure class="st-drawing">
+      <svg viewBox="0 0 560 292" role="img" aria-labelledby="line-t line-d"><title id="line-t">One line through eleven of twelve points</title><desc id="line-d">Eleven points lie on a solid line. One point lies below it. A dashed line through that point meets the solid line at one of the eleven points and misses all the others.</desc>
+        <path d="M18 243.7 536 63" stroke="#006859" stroke-width="3" fill="none"/>
+        <path d="M150 283 525 36.600" stroke="#a7371e" stroke-width="2.500" stroke-dasharray="8 7" fill="none"/>
+        <g fill="#006859"><circle cx="40" cy="236" r="7"/><circle cx="83" cy="221" r="7"/><circle cx="126" cy="206" r="7"/><circle cx="169" cy="191" r="7"/><circle cx="212" cy="176" r="7"/><circle cx="298" cy="146" r="7"/><circle cx="341" cy="131" r="7"/><circle cx="384" cy="116" r="7"/><circle cx="427" cy="101" r="7"/><circle cx="470" cy="86" r="7"/><circle cx="513" cy="71" r="7"/></g>
+        <circle cx="255" cy="214" r="8" fill="#eaefe4" stroke="#a7371e" stroke-width="4"/>
+        <text x="36" y="140" font-size="23">11 points on one line</text>
+        <text x="276" y="234" font-size="23">the point left over</text>
+        <text x="556" y="276" font-size="23" text-anchor="end">Any other line: 2 points at most</text>
+      </svg>
+    </figure>
+    <p>The debt table has two input columns, so the numbers are different, but the idea is the same. The rule holds on 11 of the 12 days. Any other rule of the same kind can hold on 9 at most. The Engine works this out in whole numbers, without rounding.</p>
+    <p>“The same kind” means a fixed number times each input column, plus a fixed amount. With one input column, the rule may also use its square. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#why-the-answers-hold">All proofs, step by step ↗</a></p>
+  </div>
+</section>
+
+<section class="st-both" aria-label="Strengths and limits">
+  <div>
+    <div class="kicker">Strengths</div><h2 id="strengths">What it gives you</h2>
+    <ul>
+      <li><strong>The rule itself</strong>In exact numbers, not as an estimate.</li>
+      <li><strong>The rows that break it</strong>You decide beforehand how many may disagree. The Engine lists them one by one.</li>
+      <li><strong>A proof</strong>No other rule of the same kind breaks as few rows. Or: no such rule exists within the number of exceptions you allow.</li>
+      <li><strong>A clear “not proven”</strong>If it cannot prove its answer, it says so instead of guessing.</li>
+      <li><strong>Everything else stays the same</strong>The command, the saved records and both browser modules did not change in this version. The new ability is part of the Rust library.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="kicker">Limits</div><h2 id="limits">Where it stops</h2>
+    <ul>
+      <li><strong>A faster method usually finds the same rule</strong>RANSAC, published in 1981, tests rules suggested by a few random rows. It found the same rule in 97.7% of the cases the Engine proved, about five times faster. It cannot prove that its answer is the only one. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#what-was-measured">Comparison ↗</a></li>
+      <li><strong>Some cases stay undecided</strong>In our test it gave up in 54 cases where another method had an answer. In 11,672 cases it named a rule without a proof.</li>
+      <li><strong>Rounded values are not supported yet</strong>If a tax was rounded to whole cents, the exact rule fails on most rows. The usual answer is then “no rule”, which is correct but not useful.</li>
+      <li><strong>A row that disagrees is not necessarily an error</strong>The result may be wrong, an input may be wrong, or the rule may not apply to that row.</li>
+      <li><strong>The proof ends with the last row</strong>It covers the rows you supply. It promises nothing about the next one.</li>
+      <li><strong>The rules are simple</strong>Up to three input columns, and you choose which. Products of two columns are not covered.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="rec-pair" id="measured">
+  <div><div class="kicker">Measured</div><h2>What happened on <em>144 public tables.</em></h2></div>
+  <div>
+    <p>We asked 674,337 questions of this form: does this column follow exactly from those columns, if at most one row in eight may disagree?</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Results on 144 public tables">
+    <table class="st-table">
+      <thead><tr><th scope="col">Result</th><th scope="col">Count</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Proven: no rule within that limit</th><td>583,769 (86.6%)</td></tr>
+        <tr><th scope="row">Different rules proven</th><td>412</td></tr>
+        <tr><th scope="row">… of these, true on every row</th><td>192</td></tr>
+        <tr><th scope="row">… of these, with rows that disagree</th><td>220</td></tr>
+        <tr><th scope="row">Rules stated in the tables’ own descriptions and found exactly as stated</th><td>96 of 111</td></tr>
+        <tr><th scope="row">Average time per case, Engine</th><td>873 µs</td></tr>
+        <tr><th scope="row">Average time per case, RANSAC</th><td>169 µs</td></tr>
+      </tbody>
+    </table></div>
+    <p>Not every rule is interesting. Of the 220 with exceptions, 77 say only that two columns are mostly equal. On later rows of the same tables, rules without exceptions failed on 1.3% of the rows and rules with exceptions on 5.6%.</p>
+    <aside><strong>You cannot repeat this measurement yet.</strong> The list of tables and the scoring programs are not public. The debt example below you can repeat now. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#what-was-measured">Full measurements ↗</a></aside>
+  </div>
+</section>
+
+<section class="rec-pair" id="try">
+  <div><div class="kicker">Try it</div><h2>Run the debt example <em>on your computer.</em></h2></div>
+  <div>
+    <p>You need Rust. <a href="build.html#install">Download and check the Engine</a>, then run this command in its folder. It works without an internet connection.</p>
+    <figure class="st-code"><figcaption>Terminal</figcaption><pre><code>cargo run --locked --offline -p soul-runtime --example debt_to_the_penny</code></pre></figure>
+    <figure class="st-code"><figcaption>Expected output</figcaption><pre><code>total = public + intragovernmental on 11 of 12 days
+Proven: any other such rule holds on at most 9 days
+2011-02-01 disagrees: the total is 3 cents below its parts
+Proven: no line through the public part alone holds on 10 days</code></pre></figure>
+    <p>Change one of the twelve rows and run it again to see what the Engine makes of it. <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/core/examples/debt_to_the_penny.rs">Source of the example, with all twelve days ↗</a> · <a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md#use-it">Use it in your own program ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-tail">
+  <h2>Check the evidence</h2>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="https://github.com/yochaiak/soul-engine/releases/tag/v0.4.0">Release notes ↗</a><a href="https://github.com/yochaiak/soul-engine/blob/v0.4.0/docs/EXCEPTIONS.md">Guide, proofs and measurements ↗</a><a href="https://github.com/yochaiak/soul-engine/pull/42">The change itself ↗</a><a href="https://github.com/yochaiak/soul-engine/actions/runs/51424653911">Test runs on four systems ↗</a><a href="https://doi.org/10.1145/358669.358692">RANSAC, the 1981 paper ↗</a><a href="updates.html#engine-040">In the timeline</a></nav>
+</section>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span><a href="build.html#stable-release">Current Engine release</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

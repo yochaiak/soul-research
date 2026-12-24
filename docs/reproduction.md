@@ -6,9 +6,11 @@ Work from the Research root. Use Python 3.11 or later on Unix for the panel tool
 
 ## Choose your source
 
-For the current studies, [download the Research main branch](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) and extract it. Open a terminal inside the extracted folder, usually `soul-research-main`. You should see `catalog`, `tools` and `soul-demo.html`. A clone works too. For a repeatable comparison, save the revision and use that same copy throughout.
+For the studies on this page, [download the Research main branch](https://github.com/yochaiak/soul-research/archive/refs/heads/main.zip) and extract it. Open a terminal inside the extracted folder, usually `soul-research-main`. You should see `catalog`, `tools` and `soul-demo.html`. A clone works too. For a repeatable comparison, save the revision and use that same copy throughout.
 
 The [signed v0.1.0 source](https://github.com/yochaiak/soul-research/releases/tag/v0.1.0) preserves the earlier studies through Cycle 14. Its checker predates the Cycle 19 option. If the command below reports an unknown option, check which copy you opened. Keep the release unchanged in its own folder.
+
+The studies after Cycle 44 have their own instructions. They are in the folders under [`reproductions/`](https://github.com/yochaiak/soul-research/tree/main/reproductions), for example [COMPRESS-017](https://github.com/yochaiak/soul-research/blob/main/reproductions/soul-compress-017/REPORT.md).
 
 ## Inspect the later research record
 

@@ -1,43 +1,145 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-24",
   "repositories": [
     {
       "repository": "soul-engine",
       "releases": [
         {
+          "tag": "v0.4.0",
+          "kind": "stable"
+        },
+        {
+          "tag": "v0.3.2",
+          "kind": "stable"
+        },
+        {
+          "tag": "v0.3.1",
+          "kind": "stable"
+        },
+        {
           "tag": "v0.3.0",
+          "kind": "stable"
+        },
+        {
+          "tag": "v0.2.0",
           "kind": "stable"
         },
         {
           "tag": "v0.2.0-rc.2",
           "kind": "prerelease"
+        },
+        {
+          "tag": "v0.1.0",
+          "kind": "stable"
         }
       ],
       "milestones": [
         {
-          "number": 1,
-          "title": "0.2.0-rc.2 \u00b7 Exact projective workflows",
+          "number": 6,
+          "title": "0.5.0 \u00b7 Exact rules behind rounded values",
+          "state": "open",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 44,
+              "title": "Find exact rules behind rounded values",
+              "state": "open"
+            }
+          ],
+          "summary": "Many tables are rounded to whole cents, so an exact rule fails on most rows. This work asks how the Engine can still find the rule, prove it and name the rows that disagree. There is no date yet."
+        },
+        {
+          "number": 5,
+          "title": "Application-facing runtime and host examples",
           "state": "closed",
           "due_on": null,
           "issues": [
             {
-              "number": 2,
-              "title": "Qualify offline installation of the next Engine candidate from source",
+              "number": 8,
+              "title": "Reproduce a complete embedding with offline recovery",
               "state": "closed"
             },
             {
-              "number": 3,
-              "title": "Specify prefix poles and fallback for exact projective grids",
+              "number": 22,
+              "title": "Verify the published Engine 0.3.0 source on native Windows",
               "state": "closed"
             },
             {
-              "number": 4,
-              "title": "Add an offline JavaScript example for exact projective results",
+              "number": 24,
+              "title": "Verify the published Engine 0.3.0 source on native Linux ARM64",
+              "state": "closed"
+            },
+            {
+              "number": 31,
+              "title": "Qualify durable scoped knowledge across Rust and JavaScript hosts",
+              "state": "closed"
+            },
+            {
+              "number": 32,
+              "title": "Qualify one reproducible application-facing Engine embedding",
+              "state": "closed"
+            },
+            {
+              "number": 33,
+              "title": "Qualify the next Engine candidate from the exact public archive",
+              "state": "closed"
+            },
+            {
+              "number": 36,
+              "title": "Prepare release assets and compatibility notes for the qualified Engine candidate",
+              "state": "closed"
+            },
+            {
+              "number": 38,
+              "title": "Decide publication of the qualified Engine 0.3.2 artifacts",
+              "state": "closed"
+            },
+            {
+              "number": 39,
+              "title": "Align Engine default-branch installation guidance with 0.3.2",
               "state": "closed"
             }
           ],
-          "summary": "Proposed candidate. Verify clean offline source installation on macOS ARM64 and Linux ARM64, record x86-64 scope separately and demonstrate exact Rust and optional WebAssembly workflows. Retain the 0.1.0 transfer ABI. Entry gate is a reproducible package and two independently inspectable checked examples. Delivery window is the next qualification round after these gates, with medium confidence for the candidate scope."
+          "summary": "Released with 0.3.1 and 0.3.2. Complete examples for Rust and JavaScript recover after a restart. They were checked on Linux, macOS and Windows. Nobody outside the project has reviewed them yet."
+        },
+        {
+          "number": 4,
+          "title": "Measured computation reuse",
+          "state": "closed",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 7,
+              "title": "Measure exact reuse against conventional computation in one real workload",
+              "state": "closed"
+            },
+            {
+              "number": 12,
+              "title": "Measure checked projective segments on revision-prone calibration grids",
+              "state": "closed"
+            }
+          ],
+          "summary": "Finished as a measurement. Checked reuse was faster than a general recalculation on simple lists. Frequent edits reversed that, and a conventional specialised method won the comparison."
+        },
+        {
+          "number": 3,
+          "title": "0.3.0 \u00b7 Portable, revocable knowledge",
+          "state": "closed",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 6,
+              "title": "Add versioned, recoverable knowledge exchange fixtures",
+              "state": "closed"
+            },
+            {
+              "number": 11,
+              "title": "Replay portable knowledge after an interrupted host migration",
+              "state": "closed"
+            }
+          ],
+          "summary": "Released as 0.3.0. Rust programs can pass on knowledge for a stated purpose, withdraw it and recover after a restart."
         },
         {
           "number": 2,
@@ -61,69 +163,31 @@
               "state": "closed"
             }
           ],
-          "summary": "Released 0.2.0. The stable compatibility boundary covers the existing numeric CLI and learner line protocol, the four-byte interaction profile, and WebAssembly interface 1. The same source archive passed offline installation and exact replay on macOS ARM64 and Linux x86-64. Projective examples are opt-in."
+          "summary": "Released as 0.2.0. It settled which commands, messages and browser functions later versions keep."
         },
         {
-          "number": 3,
-          "title": "0.3.0 \u00b7 Portable, revocable knowledge",
+          "number": 1,
+          "title": "0.2.0-rc.2 \u00b7 Exact projective workflows",
           "state": "closed",
           "due_on": null,
           "issues": [
             {
-              "number": 6,
-              "title": "Add versioned, recoverable knowledge exchange fixtures",
+              "number": 2,
+              "title": "Qualify offline installation of the next Engine candidate from source",
               "state": "closed"
             },
             {
-              "number": 11,
-              "title": "Replay portable knowledge after an interrupted host migration",
+              "number": 3,
+              "title": "Specify prefix poles and fallback for exact projective grids",
+              "state": "closed"
+            },
+            {
+              "number": 4,
+              "title": "Add an offline JavaScript example for exact projective results",
               "state": "closed"
             }
           ],
-          "summary": "Released 0.3.0. The SULK v1 Rust wire contract, scoped refusal, revocation and restart recovery passed mixed-version replay against the published 0.2.0 source on macOS ARM64 and Linux x86-64. The separate host migration fixture passed interrupted staging and exact rollback."
-        },
-        {
-          "number": 4,
-          "title": "0.4.0 \u00b7 Measured computation reuse",
-          "state": "closed",
-          "due_on": null,
-          "issues": [
-            {
-              "number": 7,
-              "title": "Measure exact reuse against conventional computation in one real workload",
-              "state": "closed"
-            },
-            {
-              "number": 12,
-              "title": "Measure checked projective segments on revision-prone calibration grids",
-              "state": "closed"
-            }
-          ],
-          "summary": "Measurement gate completed. The checked segment was faster than general compiled recomputation on affine lists, with a reversal under frequent interior edits. Exact delta reuse and the equally informed caller specialization won the comparison. Results cover the synthetic calibration workload."
-        },
-        {
-          "number": 5,
-          "title": "0.5.0 \u00b7 Application-facing runtime",
-          "state": "open",
-          "due_on": null,
-          "issues": [
-            {
-              "number": 8,
-              "title": "Reproduce a complete embedding with offline recovery",
-              "state": "closed"
-            },
-            {
-              "number": 22,
-              "title": "Verify the published Engine 0.3.0 source on native Windows",
-              "state": "closed"
-            },
-            {
-              "number": 24,
-              "title": "Verify the published Engine 0.3.0 source on native Linux ARM64",
-              "state": "closed"
-            }
-          ],
-          "summary": "Proposed minor. Freeze practical Rust/JavaScript entry points, portable receipts and a reproducible integration example for a real application workflow. Review compatibility and fault recovery with an outside receiver. Starts after the initial reuse and SDK gates, with low timing confidence."
+          "summary": "Released for testing as 0.2.0-rc.2. Exact calculations through chains of fractions, as an optional example."
         }
       ]
     },
@@ -137,81 +201,47 @@
       ],
       "milestones": [
         {
-          "number": 1,
-          "title": "0.2.0 \u00b7 Reproducible bounded studies",
+          "number": 6,
+          "title": "January 2027 \u00b7 Public Research evidence",
           "state": "open",
-          "due_on": null,
+          "due_on": "2027-01-18",
           "issues": [
             {
-              "number": 2,
-              "title": "Package the finite workflow substitution study for offline reproduction",
-              "state": "open"
-            },
-            {
-              "number": 3,
-              "title": "Reproduce exact stream verification with an equally informed baseline",
-              "state": "open"
-            },
-            {
-              "number": 8,
-              "title": "Replay the Cycle 57 counterexample from a machine-readable transition fixture",
-              "state": "open"
-            },
-            {
-              "number": 9,
-              "title": "Grade a changed interior input in the Cycle 58 stream reproduction",
+              "number": 50,
+              "title": "Keep the Research website links tied to verified public evidence",
               "state": "open"
             }
           ],
-          "summary": "Proposed research minor. Provide offline reproducibility for finite workflow substitution and exact stream checks, with bounds, independent grader and preserved limits. Evidence gate is a separate reproduction from the released source. Expected window is the next documentation and qualification round, with medium confidence in scope."
+          "summary": "Keep the sources, results and release links on this website tied to public evidence."
         },
         {
-          "number": 2,
-          "title": "0.3.0 \u00b7 Inquiry under changing workflows",
-          "state": "open",
+          "number": 9,
+          "title": "Predictive observability and persistent state",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
-              "number": 4,
-              "title": "Test inquiry cost after independent renaming and behavior changes",
-              "state": "open"
-            },
-            {
-              "number": 10,
-              "title": "Freeze matched renamed and edited workflow pairs before scoring inquiry",
-              "state": "open"
-            }
-          ],
-          "summary": "Proposed minor. Test transfer across unseen renamed or edited workflows and preserve the inquiry cost and counterexamples. A rigorous positive or negative result can satisfy the milestone. Window is after the study kit and held protocols are reproducible, with medium confidence in the validation approach."
-        },
-        {
-          "number": 3,
-          "title": "0.4.0 \u00b7 Information and resource accounting",
-          "state": "open",
-          "due_on": null,
-          "issues": [
-            {
-              "number": 5,
-              "title": "Quantify the value of a local cue under matched information",
+              "number": 84,
+              "title": "Bound task observability from persistent state under selective readouts",
               "state": "closed"
             },
             {
-              "number": 11,
-              "title": "Record equal observation access and a matched idle ledger for local cue studies",
-              "state": "open"
+              "number": 85,
+              "title": "Test exact readout witnesses under noise and verified epochs",
+              "state": "closed"
             },
             {
-              "number": 13,
-              "title": "Independently reproduce the Cycle 81 deadline-audit bound",
-              "state": "open"
+              "number": 92,
+              "title": "Qualify a time-local independent physical reference",
+              "state": "closed"
             }
           ],
-          "summary": "Proposed minor. Compare a bounded physical or computational model against equal information controls with declared observation and maintenance work. Publish reproducible model evidence and limits after independent checks. The scientific outcome and delivery timing remain low confidence."
+          "summary": "A proof of when an exact answer is possible, and three studies on recorded measurements. None of them led to a new Engine feature."
         },
         {
           "number": 4,
-          "title": "0.5.0 \u00b7 Independent replication paths",
-          "state": "open",
+          "title": "Independent replication paths",
+          "state": "closed",
           "due_on": null,
           "issues": [
             {
@@ -222,10 +252,102 @@
             {
               "number": 14,
               "title": "Independently test Cycle 87 subtotal upkeep and overlap bounds",
-              "state": "open"
+              "state": "closed"
+            },
+            {
+              "number": 47,
+              "title": "Replay the published SOUL fragment-composition study on a clean receiver",
+              "state": "closed"
+            },
+            {
+              "number": 48,
+              "title": "Validate acquired SOUL rules across changing observation scopes",
+              "state": "closed"
+            },
+            {
+              "number": 49,
+              "title": "Independently check D1S material retention across repeated reads",
+              "state": "closed"
+            },
+            {
+              "number": 53,
+              "title": "Reduce the work of selecting acquired WEAK fragments",
+              "state": "closed"
             }
           ],
-          "summary": "Proposed minor. Package multiple narrowly scoped results for external review and ingest exact or divergent reports without losing context. Ship an independently exercised intake process and one documented end-to-end reproduction. Follows earlier reproducibility rounds, with low timing confidence."
+          "summary": "A template for reports by outside readers, four checks of earlier studies and one follow-up study. All of them were done inside the project. No outside person has repeated a study yet."
+        },
+        {
+          "number": 3,
+          "title": "Information and resource accounting",
+          "state": "closed",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 5,
+              "title": "Quantify the value of a local cue under matched information",
+              "state": "closed"
+            },
+            {
+              "number": 11,
+              "title": "Record equal observation access and a matched idle ledger for local cue studies",
+              "state": "closed"
+            },
+            {
+              "number": 13,
+              "title": "Independently reproduce the Cycle 81 deadline-audit bound",
+              "state": "closed"
+            }
+          ],
+          "summary": "What is one remembered bit worth when both sides may look at the same things? The studies count preparation and waiting as costs too."
+        },
+        {
+          "number": 2,
+          "title": "Inquiry under changing workflows",
+          "state": "closed",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 4,
+              "title": "Test inquiry cost after independent renaming and behavior changes",
+              "state": "closed"
+            },
+            {
+              "number": 10,
+              "title": "Freeze matched renamed and edited workflow pairs before scoring inquiry",
+              "state": "closed"
+            }
+          ],
+          "summary": "Does an earlier discovery help after names or steps change? The task itself got shorter. With the earlier learning included, the total was higher."
+        },
+        {
+          "number": 1,
+          "title": "Reproducible bounded studies",
+          "state": "closed",
+          "due_on": null,
+          "issues": [
+            {
+              "number": 2,
+              "title": "Package the finite workflow substitution study for offline reproduction",
+              "state": "closed"
+            },
+            {
+              "number": 3,
+              "title": "Reproduce exact stream verification with an equally informed baseline",
+              "state": "closed"
+            },
+            {
+              "number": 8,
+              "title": "Replay the Cycle 57 counterexample from a machine-readable transition fixture",
+              "state": "closed"
+            },
+            {
+              "number": 9,
+              "title": "Grade a changed interior input in the Cycle 58 stream reproduction",
+              "state": "closed"
+            }
+          ],
+          "summary": "Four small studies that anyone can repeat offline from the public repository."
         },
         {
           "number": 5,
@@ -239,7 +361,7 @@
               "state": "closed"
             }
           ],
-          "summary": "Keep the website and pinned roadmap synchronized with public GitHub milestones, published releases and the status of milestone-assigned issues."
+          "summary": "This page is generated from the public GitHub milestones and issues."
         }
       ]
     }

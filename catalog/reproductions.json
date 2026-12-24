@@ -1,0 +1,778 @@
+{
+  "schema": 1,
+  "about": "Every study package on main, with a plain-language result. tools/study-library/build.py renders library.html from this file.",
+  "commit": "f144be6a2a8c24f94568fcb71520f8e16befc76d",
+  "groups": [
+    {
+      "id": "compression",
+      "title": "Compression",
+      "intro": "Can a program find the pattern that makes a file smaller? Seventeen studies, with their losses.",
+      "story": {
+        "page": "compression.html",
+        "label": "Read the whole story"
+      },
+      "studies": [
+        {
+          "path": "reproductions/soul-compress-001",
+          "report": "README.md",
+          "title": "A rule that was given away",
+          "result": "With the rule supplied, 16,777,216 bytes became 131,081. An ordinary program with the same rule needed 9. One changed byte removed the gain.",
+          "date": "2026-12-22",
+          "pull": 59
+        },
+        {
+          "path": "reproductions/soul-compress-002",
+          "report": "held-out/REPORT.md",
+          "title": "Voltage in one household",
+          "result": "Storing only the changes saved 26.5%. The Engine’s exact formulas never helped, and ordinary methods needed little more than half as many bytes.",
+          "date": "2026-12-23",
+          "pull": 60
+        },
+        {
+          "path": "reproductions/soul-compress-003",
+          "report": "REPORT.md",
+          "title": "What do small blocks cost?",
+          "result": "Cutting 16,384 bytes of readings into blocks of 64 cost 5,106 to 5,216 extra bytes. Starting afresh in each block cost at most 192 more.",
+          "date": "2026-12-23",
+          "pull": 64
+        },
+        {
+          "path": "reproductions/soul-compress-004",
+          "report": "REPORT.md",
+          "title": "Opening one part of an archive",
+          "result": "With parts of 64 to 4,096 readings the archive took between 12,903 and 7,057 bytes. All 260 requested pieces came back exactly.",
+          "date": "2026-12-23",
+          "pull": 66
+        },
+        {
+          "path": "reproductions/soul-compress-005",
+          "report": "REPORT.md",
+          "title": "Read the list of parts only once",
+          "result": "The data read fell from 62,763 to 13,291 bytes. There was no reliable gain in total time.",
+          "date": "2026-12-23",
+          "pull": 69
+        },
+        {
+          "path": "reproductions/soul-compress-006",
+          "report": "REPORT.md",
+          "title": "Descriptions in several layers",
+          "result": "In 22 cases a layered description never beat the best single layer.",
+          "date": "2026-12-23",
+          "pull": 69
+        },
+        {
+          "path": "reproductions/soul-compress-007",
+          "report": "REPORT.md",
+          "title": "Packing the list of parts",
+          "result": "Two archives became 208 and 42 bytes smaller. Unpacking the list again for every request was slower.",
+          "date": "2026-12-23",
+          "pull": 69
+        },
+        {
+          "path": "reproductions/soul-compress-008",
+          "report": "REPORT.md",
+          "title": "Packing the starting values",
+          "result": "This saved 127 and 25 more bytes. Rules learned for each block made the archives larger. The report also documents a mistake in our time measurement.",
+          "date": "2026-12-23",
+          "pull": 72
+        },
+        {
+          "path": "reproductions/soul-compress-009",
+          "report": "REPORT.md",
+          "title": "A packed list in memory",
+          "result": "It needed the least memory, 837 instead of 1,103 bytes, but the test took longer than with ordinary number fields.",
+          "date": "2026-12-23",
+          "pull": 74
+        },
+        {
+          "path": "reproductions/soul-compress-010",
+          "report": "REPORT.md",
+          "title": "Choosing narrower number fields",
+          "result": "This saved 205 and 13 bytes against ordinary fields. Packed lists were smaller still, and ordinary fields were typically fastest.",
+          "date": "2026-12-23",
+          "pull": 76
+        },
+        {
+          "path": "reproductions/soul-compress-011",
+          "report": "REPORT.md",
+          "title": "The same comparison in Rust",
+          "result": "Narrower fields needed 632 bytes instead of 880, and packed ones 573. None was reliably faster.",
+          "date": "2026-12-23",
+          "pull": 82
+        },
+        {
+          "path": "reproductions/soul-compress-012",
+          "report": "REPORT.md",
+          "title": "A hidden rule with three states",
+          "result": "The program found the planted rule and saved 15.4% on made-up data. On real voltage it gained nothing.",
+          "date": "2026-12-23",
+          "pull": 81
+        },
+        {
+          "path": "reproductions/soul-compress-013",
+          "report": "EXTERNAL-REPORT.md",
+          "title": "Hidden links between values",
+          "result": "On made-up data the program found every planted link and saved 24.3%. On eight real inputs it lost to ordinary programs every time.",
+          "date": "2026-12-23",
+          "pull": 83
+        },
+        {
+          "path": "reproductions/soul-compress-014",
+          "report": "REPORT.md",
+          "title": "A layout learned from one photo",
+          "result": "It saved 9.4% over six new files, all of it on two pictures. Ordinary programs were smaller on all six. The Engine’s share was 0 bytes.",
+          "date": "2026-12-23",
+          "pull": 89
+        },
+        {
+          "path": "reproductions/soul-compress-015",
+          "report": "REPORT.md",
+          "title": "Finding the rows of a photo",
+          "result": "Without being told the file type, the program found the row length of one photo and beat every ordinary method on it by 6.5%. Over all five files, ordinary methods won.",
+          "date": "2026-12-23",
+          "pull": 93
+        },
+        {
+          "path": "reproductions/soul-compress-016",
+          "report": "REPORT.md",
+          "title": "Moving a layout to other files",
+          "result": "Copied unchanged, it made five files 17.3% larger. After a look at each file they became 7.6% smaller. Ordinary methods won overall.",
+          "date": "2026-12-23",
+          "pull": 96
+        },
+        {
+          "path": "reproductions/soul-compress-017",
+          "report": "REPORT.md",
+          "title": "Moving a simpler rule",
+          "result": "Five new files became 10,551 bytes smaller, all of it on one picture. Ordinary programs were smaller on every file. The report was corrected on 24 December.",
+          "date": "2026-12-23",
+          "pull": 98
+        }
+      ]
+    },
+    {
+      "id": "measurements",
+      "title": "Measurements",
+      "intro": "When does a reading settle a question, and when should a program say “I cannot tell”?",
+      "story": {
+        "page": "measurements.html",
+        "label": "Read the whole story"
+      },
+      "studies": [
+        {
+          "path": "reproductions/soul-task-observability",
+          "report": "README.md",
+          "title": "When is an exact answer possible?",
+          "result": "Only if every two cases with different answers differ in at least one permitted reading. This is known mathematics, tested on small invented systems.",
+          "date": "2026-12-23",
+          "pull": 86
+        },
+        {
+          "path": "reproductions/soul-held-hydraulic-witnesses",
+          "report": "README.md",
+          "title": "Did the pressure reach 189.98 bar?",
+          "result": "The program gave 166 answers, all right, and refused 26 flagged recordings. Stopping early saved two thirds of the reading, but that is an ordinary technique.",
+          "date": "2026-12-23",
+          "pull": 88
+        },
+        {
+          "path": "reproductions/soul-physical-mass-witness",
+          "report": "README.md",
+          "title": "Are five steel weights lighter than their label?",
+          "result": "The careful rule gave four right answers and withheld one. Simply looking at the measured value gave five right answers.",
+          "date": "2026-12-23",
+          "pull": 91
+        },
+        {
+          "path": "reproductions/soul-time-local-motion-witness",
+          "report": "README.md",
+          "title": "On which side of zero is the platform?",
+          "result": "The careful rule was right 23 times and withheld once. The simple one was right 24 times.",
+          "date": "2026-12-23",
+          "pull": 95
+        }
+      ]
+    },
+    {
+      "id": "weak",
+      "title": "WEAK: learning by pushing",
+      "intro": "A small simulated world with one hidden rule. A program finds it, notices changes, works out unfamiliar sensors and reuses longer moves.",
+      "story": {
+        "page": "weak.html",
+        "label": "Read the whole story"
+      },
+      "studies": [
+        {
+          "path": "reproductions/weak-contact-identification",
+          "report": "README.md",
+          "title": "Finding the rule from observations alone",
+          "result": "Of 9,726 new cases, 9,716 were exact and 10 withheld. After the rule changed, the old version was wrong in 7,830 cases.",
+          "date": "2026-12-21",
+          "pull": 31
+        },
+        {
+          "path": "reproductions/weak-epoch-audit",
+          "report": "README.md",
+          "title": "Checking again after a change",
+          "result": "With truthful notice of each change, all answers were exact. A conventional check was faster. A false notice produced an outdated answer.",
+          "date": "2026-12-21",
+          "pull": 33
+        },
+        {
+          "path": "reproductions/weak-piecewise-recovery",
+          "report": "README.md",
+          "title": "Eleven observations prove the curve",
+          "result": "The rebuilt curve matched all 278,528 recorded steps. A conventional program with fixed pieces stayed fastest.",
+          "date": "2026-12-22",
+          "pull": 40
+        },
+        {
+          "path": "reproductions/soul-dynamic-hinges",
+          "report": "README.md",
+          "title": "Finding bends without knowing their number",
+          "result": "Curves with 4, 6 and 8 pieces took 20, 43 and 65 observations. To be certain, the program still needs a trusted limit on the number of pieces.",
+          "date": "2026-12-22",
+          "pull": 41
+        },
+        {
+          "path": "reproductions/soul-law-revision",
+          "report": "README.md",
+          "title": "A new rule in every period",
+          "result": "The program proved 252 of 336 new rules with 11 to 39 observations each. In the other 84 periods it looked up the values.",
+          "date": "2026-12-22",
+          "pull": 41
+        },
+        {
+          "path": "reproductions/soul-composed-contacts",
+          "report": "README.md",
+          "title": "A second contact built on the first",
+          "result": "The program learned both contacts of a push and matched every checked change. People supplied the kinds of formula it could use.",
+          "date": "2026-12-22",
+          "pull": 42
+        },
+        {
+          "path": "reproductions/soul-lattice-execution",
+          "report": "README.md",
+          "title": "A learned rule as a small table",
+          "result": "The WEAK rule fits in 384 bytes. Together with twelve made-up rules it gave 17,418 exact answers and refused 4,555 requests, mostly because the result was not a whole number.",
+          "date": "2026-12-22",
+          "pull": 42
+        },
+        {
+          "path": "reproductions/soul-full-weak",
+          "report": "README.md",
+          "title": "Energy and events as well",
+          "result": "The program also learned the energy account and matched 524,288 values. Its first count at one boundary was wrong, and two more pushes corrected it.",
+          "date": "2026-12-22",
+          "pull": 43
+        },
+        {
+          "path": "reproductions/soul-scope-transport",
+          "report": "README.md",
+          "title": "Moving the rule to another scale",
+          "result": "Five pushes revealed the scale 3/8. All 262,130 later values were exact. This works only if both systems follow the same rule at different scales.",
+          "date": "2026-12-22",
+          "pull": 43
+        },
+        {
+          "path": "reproductions/soul-active-identification",
+          "report": "README.md",
+          "title": "Choosing the next push",
+          "result": "Five chosen pushes identified the scale. Some scales cannot be told apart by any allowed push, and there the program withholds its answer.",
+          "date": "2026-12-22",
+          "pull": 44
+        },
+        {
+          "path": "reproductions/soul-fused-programs",
+          "report": "README.md",
+          "title": "Shortcuts for familiar moves",
+          "result": "Seventy-two shortcuts covered 3,427 of 8,192 pushes in familiar sequences, but only 149 in new ones.",
+          "date": "2026-12-22",
+          "pull": 44
+        },
+        {
+          "path": "reproductions/soul-parameterized-motion",
+          "report": "README.md",
+          "title": "Shortcuts with free commands",
+          "result": "The program used 48 shortcuts 3,231 times, 1,952 of them with new command sequences. All 45,248 checked values were exact.",
+          "date": "2026-12-22",
+          "pull": 45
+        },
+        {
+          "path": "reproductions/soul-opaque-scope-rebinding",
+          "report": "README.md",
+          "title": "Working out scrambled sensors",
+          "result": "Six pushes settled the names, the order, the delay and the zero points. The positive direction had to be told.",
+          "date": "2026-12-22",
+          "pull": 45
+        },
+        {
+          "path": "reproductions/soul-live-rebinding",
+          "report": "README.md",
+          "title": "Sensors rearranged during a move",
+          "result": "The program noticed, withheld its answers and asked for more pushes. One matching reading was not enough to trust the new arrangement.",
+          "date": "2026-12-22",
+          "pull": 46
+        },
+        {
+          "path": "reproductions/soul-fragment-closure",
+          "report": "README.md",
+          "title": "Longer shortcuts from short ones",
+          "result": "The program built 48 longer shortcuts from checked pairs of pushes and used them 207 times. All 90,776 checked values were exact.",
+          "date": "2026-12-22",
+          "pull": 46
+        },
+        {
+          "path": "reproductions/soul-fragment-closure-replay",
+          "report": "README.md",
+          "title": "Repeating that on new sequences",
+          "result": "Rebuilt from the public archive, everything matched. Shortcuts covered only 5.5% of the new pushes.",
+          "date": "2026-12-22",
+          "pull": 51
+        },
+        {
+          "path": "reproductions/soul-changing-scope-replay",
+          "report": "README.md",
+          "title": "When the old explanation still fits",
+          "result": "In all 24 hidden changes the program withheld its answer. One to five more readings settled each case. With one sensor covered it withheld all 24 cases.",
+          "date": "2026-12-22",
+          "pull": 52
+        },
+        {
+          "path": "reproductions/soul-weak-continuation-index",
+          "report": "README.md",
+          "title": "Fewer checks for shortcuts",
+          "result": "One kind of check fell from 183,443 to 109,398 with the same results. Other work increased, and time was not measured.",
+          "date": "2026-12-22",
+          "pull": 54
+        },
+        {
+          "path": "reproductions/soul-weak-continuation-economics",
+          "report": "README.md",
+          "title": "Does a learned filter pay off?",
+          "result": "Not in this test. It avoided one kind of check, caused 8,975 more of another, and did not earn back its training.",
+          "date": "2026-12-22",
+          "pull": 62
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables that change",
+      "intro": "A saved answer is useful only while the table behind it has not changed. How can a program notice, and recheck as little as possible?",
+      "studies": [
+        {
+          "path": "reproductions/soul-self-scoped-revision",
+          "report": "README.md",
+          "title": "A changed table that looks the same",
+          "result": "In 48 cases new values were hidden between the old check points. A count inside the database revealed all of them. 31,138 answers were exact, and 62 requests for missing values were refused.",
+          "date": "2026-12-22",
+          "pull": 42
+        },
+        {
+          "path": "reproductions/soul-incremental-scope",
+          "report": "README.md",
+          "title": "Recheck only what an edit touches",
+          "result": "One edit affects three neighbouring points at most. 20,515 answers were exact and 41 requests for missing values were refused. Edits made elsewhere require a new full check.",
+          "date": "2026-12-22",
+          "pull": 43
+        },
+        {
+          "path": "reproductions/soul-interaction-scope",
+          "report": "README.md",
+          "title": "Two axes that act together",
+          "result": "The program learned how two axes of a table interact, also after 30 hidden changes. 16,169 answers were exact and 31 requests for missing values were refused.",
+          "date": "2026-12-22",
+          "pull": 44
+        },
+        {
+          "path": "reproductions/soul-dependency-retention",
+          "report": "README.md",
+          "title": "Which saved results survive an edit?",
+          "result": "In 1,440 checks, 1,260 saved results stayed valid and 180 were repaired. All 18,787 available answers were exact.",
+          "date": "2026-12-22",
+          "pull": 45
+        },
+        {
+          "path": "reproductions/soul-scope-rebinding",
+          "report": "README.md",
+          "title": "The same table under other names",
+          "result": "Columns were renamed, shifted, swapped or reversed. 3,507 answers were exact and three requests for missing values were refused. Every borrowed result had to be checked again.",
+          "date": "2026-12-22",
+          "pull": 46
+        }
+      ]
+    },
+    {
+      "id": "d1s",
+      "title": "D1S: traces in a simulated material",
+      "intro": "D1S is a simulated grid of coloured units that follow one fixed local rule. These studies ask whether the past leaves a trace that matters later. Only summary results are public, so you cannot repeat these runs from this site.",
+      "studies": [
+        {
+          "path": "reproductions/d1s-equal-inventory",
+          "report": "README.md",
+          "title": "Same colours, different arrangement",
+          "result": "In 34 comparisons two histories left different patterns inside but sent out the same first signal.",
+          "date": "2026-12-22",
+          "pull": 39
+        },
+        {
+          "path": "reproductions/d1s-late-reference",
+          "report": "README.md",
+          "title": "A colour added late",
+          "result": "It changed the activity at 1,784 of 2,186 places, but not the rule that was carried out.",
+          "date": "2026-12-22",
+          "pull": 40
+        },
+        {
+          "path": "reproductions/soul-d1s-active-readout",
+          "report": "README.md",
+          "title": "A pattern that changes a decision",
+          "result": "The kept pattern changed a later decision, but only after we had placed and exchanged material ourselves.",
+          "date": "2026-12-22",
+          "pull": 41
+        },
+        {
+          "path": "reproductions/soul-d1s-endogenous-reference",
+          "report": "README.md",
+          "title": "A comparison carried along",
+          "result": "In 30,900 of 122,312 tested placements the outcome changed. We had placed the material ourselves.",
+          "date": "2026-12-22",
+          "pull": 42
+        },
+        {
+          "path": "reproductions/soul-d1s-carrier-delivery",
+          "report": "README.md",
+          "title": "Does the pattern travel by itself?",
+          "result": "Not in these runs. Similar patterns appeared 906 times further along, never with the original material.",
+          "date": "2026-12-22",
+          "pull": 43
+        },
+        {
+          "path": "reproductions/soul-d1s-native-corridor",
+          "report": "README.md",
+          "title": "Material finds its own way",
+          "result": "In all 16 worlds material moved nine steps to a place where a decision is made. No decision differed naturally because of it.",
+          "date": "2026-12-22",
+          "pull": 44
+        },
+        {
+          "path": "reproductions/soul-d1s-intact-history",
+          "report": "README.md",
+          "title": "Two untouched worlds part ways",
+          "result": "They behaved the same for 35 steps and separated at step 36, because one unit had a different colour.",
+          "date": "2026-12-22",
+          "pull": 45
+        },
+        {
+          "path": "reproductions/soul-d1s-repeated-read",
+          "report": "README.md",
+          "title": "Does reading destroy the trace?",
+          "result": "Not here. In all 19 cases the followed material survived the reading and was still present at step 64.",
+          "date": "2026-12-22",
+          "pull": 46
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Counting in documents",
+      "intro": "How can a program count phrases in many documents exactly, and faster? Most of these tests use up to 17,948 public articles from PubMed Central.",
+      "studies": [
+        {
+          "path": "reproductions/document-frequency-holdout",
+          "report": "README.md",
+          "title": "Can totals replace the documents?",
+          "result": "Only in part. The totals fixed 4 of 16 counts. The other 12 could be different without changing any total.",
+          "date": "2026-12-21",
+          "pull": 21
+        },
+        {
+          "path": "reproductions/document-frequency-reuse",
+          "report": "README.md",
+          "title": "Reusing counts between questions",
+          "result": "Overlapping questions took 18.7% less time. Between separately started programs the gain was only 3%.",
+          "date": "2026-12-21",
+          "pull": 22
+        },
+        {
+          "path": "reproductions/document-worker-startup",
+          "report": "README.md",
+          "title": "Load only what is needed",
+          "result": "New counts took 7.2% less time and repeated answers 31.1% less.",
+          "date": "2026-12-21",
+          "pull": 23
+        },
+        {
+          "path": "reproductions/document-snapshot-batch",
+          "report": "README.md",
+          "title": "Eight questions in one go",
+          "result": "Eight waiting questions took 84 instead of 591 milliseconds. A single question took 1.9% longer.",
+          "date": "2026-12-21",
+          "pull": 23
+        },
+        {
+          "path": "reproductions/membership-atom-transfer",
+          "report": "README.md",
+          "title": "Grouping similar documents",
+          "result": "This saved 9.9% on prepared data. On real articles 47 of 48 questions fell back to the ordinary method and took 5.9% longer.",
+          "date": "2026-12-21",
+          "pull": 23
+        },
+        {
+          "path": "reproductions/native-scan-scheduling",
+          "report": "README.md",
+          "title": "Keeping helpers ready",
+          "result": "This looked good in an empty test. With real files it was 5.4% slower with three helpers and 2.9% faster with four, so there is no clear gain.",
+          "date": "2026-12-21",
+          "pull": 23
+        },
+        {
+          "path": "reproductions/closed-group-scheduling",
+          "report": "README.md",
+          "title": "Which question first?",
+          "result": "A learned order shortened waiting by 1.0% to 1.2% compared with the order of deadlines. The best ordinary ranking did at least as well.",
+          "date": "2026-12-21",
+          "pull": 24
+        },
+        {
+          "path": "reproductions/subset-frequency-transform",
+          "report": "README.md",
+          "title": "All combinations at once",
+          "result": "For 256 questions the time fell from 1.97 to 0.91 milliseconds. For eight questions the ordinary method was faster.",
+          "date": "2026-12-21",
+          "pull": 25
+        },
+        {
+          "path": "reproductions/native-posting-acquisition",
+          "report": "README.md",
+          "title": "Reading the index directly",
+          "result": "Reading took 5.9% to 62.1% less time, with identical results.",
+          "date": "2026-12-22",
+          "pull": 37
+        },
+        {
+          "path": "reproductions/pdf-posting-witnesses",
+          "report": "README.md",
+          "title": "Finding the quotation in the same pass",
+          "result": "Answers with quotations took 17.2% to 27.2% less time. In some tests an ordinary cache was better.",
+          "date": "2026-12-22",
+          "pull": 40
+        }
+      ]
+    },
+    {
+      "id": "overlaps",
+      "title": "What totals reveal",
+      "intro": "If you know only the totals of a table, what can you say for certain about a single cell?",
+      "studies": [
+        {
+          "path": "reproductions/bounded-overlap-certificates",
+          "report": "README.md",
+          "title": "When limits settle a number",
+          "result": "Limits on other cells can determine a hidden count exactly. All 225,024 checked cases were right. A counter that is kept up to date is still the cheapest way.",
+          "date": "2026-12-21",
+          "pull": 19
+        },
+        {
+          "path": "reproductions/batch-overlap-identification",
+          "report": "README.md",
+          "title": "All cells in one step",
+          "result": "All 16,430 decisions about which cells are settled were right. In time tests the method took 12.7% to 32.6% less time than a conventional one.",
+          "date": "2026-12-21",
+          "pull": 20
+        },
+        {
+          "path": "reproductions/proof-admission",
+          "report": "README.md",
+          "title": "Learning when a proof is worth trying",
+          "result": "It did not pay. The learned choice cost 1.5% to 2.6% more, and even perfect foresight could have saved only 4.8%.",
+          "date": "2026-12-21",
+          "pull": 20
+        },
+        {
+          "path": "reproductions/compound-margin-learning",
+          "report": "README.md",
+          "title": "Combining earlier repairs",
+          "result": "It worked in 164 of 165 cases. Whether it saved time varied from case to case.",
+          "date": "2026-12-21",
+          "pull": 21
+        },
+        {
+          "path": "reproductions/native-batch-overlap",
+          "report": "README.md",
+          "title": "The same method in Rust",
+          "result": "The whole job took 6.2% to 22.3% less time than a conventional method with the same input.",
+          "date": "2026-12-21",
+          "pull": 21
+        },
+        {
+          "path": "reproductions/overlap-revision-locality",
+          "report": "README.md",
+          "title": "Recheck only what changed",
+          "result": "In four of eight test series this took 43.3% to 65.3% less time. Learning from earlier changes added nothing.",
+          "date": "2026-12-21",
+          "pull": 21
+        },
+        {
+          "path": "reproductions/budgeted-cell-acquisition",
+          "report": "README.md",
+          "title": "How many cells must you look up?",
+          "result": "Six cells settled a real table of phrase counts, and no smaller set did. On irregular data the learned order lost.",
+          "date": "2026-12-21",
+          "pull": 22
+        }
+      ]
+    },
+    {
+      "id": "combinations",
+      "title": "Hidden combinations",
+      "intro": "Sometimes several inputs act through one hidden combination. If a program finds it, later tasks may need less work.",
+      "studies": [
+        {
+          "path": "reproductions/affine-recipe-transfer",
+          "report": "README.md",
+          "title": "Combining known conversions",
+          "result": "The program recognised new combinations of known conversions and gave no wrong answer. Ordinary exact calculation was faster.",
+          "date": "2026-12-21",
+          "pull": 22
+        },
+        {
+          "path": "reproductions/nonlinear-coordinate",
+          "report": "README.md",
+          "title": "A hidden combination of two inputs",
+          "result": "The program found combinations such as 7x + 3y² and was 12.6% to 13.4% faster than the strongest comparison. When its examples were too similar, all 55 predictions were wrong.",
+          "date": "2026-12-22",
+          "pull": 35
+        },
+        {
+          "path": "reproductions/affine-coordinate",
+          "report": "README.md",
+          "title": "The same combination, shifted and turned",
+          "result": "Five observations are enough if the type of rule is known. If that assumption is false, all 96 predictions can be wrong. The full check needs 28.",
+          "date": "2026-12-22",
+          "pull": 36
+        },
+        {
+          "path": "reproductions/cumulative-prerequisite-routing",
+          "report": "README.md",
+          "title": "Which known pattern to try first?",
+          "result": "It helps when old patterns return and loses when they change. Over 432 tasks it did not earn back its preparation.",
+          "date": "2026-12-22",
+          "pull": 37
+        },
+        {
+          "path": "reproductions/certified-axis-transfer",
+          "report": "README.md",
+          "title": "Recognising a known pattern early",
+          "result": "This was 12.3% to 14.1% faster when tasks were related, and 21% to 22% slower when they were not.",
+          "date": "2026-12-22",
+          "pull": 39
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "Steps, memory and chance",
+      "intro": "Smaller questions about repeated steps, renamed workflows, one remembered bit and random choices.",
+      "studies": [
+        {
+          "path": "reproductions/cycle-57",
+          "report": "README.md",
+          "title": "Repeat Cycle 57 yourself",
+          "result": "A small program checks the published example. Six observations fit two different workflows, and the seventh tells them apart.",
+          "date": "2026-12-21",
+          "pull": 15
+        },
+        {
+          "path": "reproductions/cycle-58",
+          "report": "README.md",
+          "title": "Repeat Cycle 58 yourself",
+          "result": "All 16,404 results matched exact fractions. The new method beat general code only on one long series and never beat ordinary specialised code.",
+          "date": "2026-12-21",
+          "pull": 18
+        },
+        {
+          "path": "reproductions/held-workflow-transfer",
+          "report": "README.md",
+          "title": "Does an earlier discovery help with a renamed workflow?",
+          "result": "The current task needed 14,558 commands instead of 21,596. With the earlier learning included, the total was 364 higher.",
+          "date": "2026-12-21",
+          "pull": 16
+        },
+        {
+          "path": "reproductions/equal-access-cue-ledger",
+          "report": "README.md",
+          "title": "What is one remembered bit worth?",
+          "result": "It answers one in eight questions on the spot. With preparation it cost 240 steps on average, while asking directly cost 128.",
+          "date": "2026-12-21",
+          "pull": 17
+        },
+        {
+          "path": "reproductions/late-randomization",
+          "report": "README.md",
+          "title": "A late choice reveals more memory",
+          "result": "Six hidden states are needed where four had seemed enough. An ordinary register with six states behaves exactly the same.",
+          "date": "2026-12-22",
+          "pull": 37
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": "First release",
+      "intro": "The study packages published with the first release on 20 December 2026.",
+      "studies": [
+        {
+          "path": "studies/transfer",
+          "report": "report.md",
+          "title": "A lesson in four bytes",
+          "result": "After receiving four bytes, the second program solved 255 of 256 new puzzles. An ordinary solver that knew both possible kinds of rule also solved 255.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "studies/budget",
+          "report": "report.md",
+          "title": "The same lesson with half the observations",
+          "result": "The copy solved 95 of 256 puzzles, and an ordinary solver without the lesson 32. An ordinary solver with the same lesson also solved 95.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "studies/learning",
+          "report": "FINDINGS.md",
+          "title": "What was actually learned?",
+          "result": "The program learned which sizes of interaction occur. Another learner found the same and made the same predictions. When the kind of rule changed, the lesson misled it.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "research/cycle7_emergence",
+          "report": "report.md",
+          "title": "Order matters, not only the parts",
+          "result": "In 256 small worlds the arranged material predicted all 1,536 new outputs. With the same parts shuffled, only 603 were right.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "research/cycle9_generalization",
+          "report": "challenge/protocol.md",
+          "title": "Keeping other explanations in mind",
+          "result": "The best of three versions was right 167 times, wrong 6 times and withheld 224 answers. It needed more memory.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "research/cycle10_emergence",
+          "report": "protocol.md",
+          "title": "Reading a material’s past",
+          "result": "The program recovered 5,952 values from the final state. In 192 cases a change inside the material left no trace in what can be read.",
+          "date": "2026-12-20"
+        },
+        {
+          "path": "research/cycle10_generalization",
+          "report": "protocol.md",
+          "title": "The same answers with less memory",
+          "result": "All four versions gave 297 right, 6 wrong and 615 withheld answers. Sharing saved 6.3% of the temporary memory and took 0.75% more computing time.",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}

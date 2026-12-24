@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>When is a reading enough to be sure? · SOUL Research</title><meta name="description" content="Four studies on when measurements settle a question: a mathematical limit, a hydraulic test rig, five steel weights and a moving platform. With the cases where the careful method gained nothing."><meta name="theme-color" content="#f8f6ee"><meta name="referrer" content="no-referrer"><meta property="og:title" content="When is a reading enough to be sure? · SOUL Research"><meta property="og:description" content="Four studies on when measurements settle a question: a mathematical limit, a hydraulic test rig, five steel weights and a moving platform. With the cases where the careful method gained nothing."><meta property="og:image" content="art/soul-research.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/mark.svg"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="record.css"><link rel="stylesheet" href="story.css"><script defer src="common.js"></script></head><body>
+<a class="bypass" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap topline"><a class="wordmark" href="index.html" aria-label="SOUL home"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><nav id="navigation" aria-label="Main"><a href="index.html#experiment">Experiment</a><a href="science.html" aria-current="true">Research</a><a href="build.html">Developers</a><a href="index.html#story">Story</a><a href="updates.html">Updates</a><a class="mobile-source" href="projects.html">Source &amp; repositories ↗</a></nav><div class="rightnav"><a href="projects.html" class="sourcelink">Source ↗</a><a class="give" href="support.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21 3 12C-2 6 5 -1 12 6 19 -1 26 6 21 12Z"/></svg> Sponsor</a><button class="navopen" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></div></header>
+<main id="main" class="wrap record story"><article>
+<header class="rec-intro">
+  <div>
+    <div class="kicker">Measurements · Four studies</div>
+    <h1>When is a reading <em>enough to be sure?</em></h1>
+    <p class="rec-lead">A pressure gauge, a scale and a camera all give numbers. When do those numbers settle a question, and when should a program say “I cannot tell”? One study looks for the limit. Three others test the idea on recorded measurements.</p>
+    <div class="rec-more"><a class="action" href="#limit">Start with the limit <b aria-hidden="true">↓</b></a><a href="library.html#measurements">All four reports</a></div>
+  </div>
+  <figure class="st-sheet">
+    <table>
+      <caption>Two boxes, the same readings</caption>
+      <thead><tr><th scope="col">Reading</th><th scope="col" class="st-num">Box A</th><th scope="col" class="st-num">Box B</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">First instrument</th><td>high</td><td>high</td></tr>
+        <tr><th scope="row">Second instrument</th><td>low</td><td>low</td></tr>
+        <tr><th scope="row">Third instrument</th><td>low</td><td>low</td></tr>
+        <tr class="st-sum st-off"><th scope="row">Right answer</th><td>yes</td><td>no</td></tr>
+      </tbody>
+    </table>
+    <figcaption>If these are all the instruments you may use, nobody can tell the boxes apart. More computing power does not help.</figcaption>
+  </figure>
+</header>
+
+<section class="rec-pair" id="limit">
+  <div><div class="kicker">The limit</div><h2>First ask whether an answer <em>is possible.</em></h2></div>
+  <div>
+    <p>An answer is always possible if any two cases that need different answers differ in at least one permitted reading. If a single pair looks the same everywhere, no program can be right in both cases. The study proves this for systems with a fixed list of possible states. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-task-observability/README.md">Proof and program ↗</a></p>
+    <h3>Reading in the right order saves work</h3>
+    <p>Suppose a note says which of 8 drawers holds the key. The note is written as three yes-or-no marks. Read the three marks, open one drawer, and you are done after 4 readings. A list of readings fixed beforehand must include the note and all 8 drawers, because the key could be in any of them.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Readings needed, step by step or from a fixed list">
+    <table class="st-table"><caption>Readings needed in the worst case</caption>
+      <thead><tr><th scope="col">Drawers</th><th scope="col">One step at a time</th><th scope="col">Fixed list</th></tr></thead>
+      <tbody><tr><th scope="row">2</th><td>2</td><td>3</td></tr><tr><th scope="row">4</th><td>3</td><td>6</td></tr><tr><th scope="row">8</th><td>4</td><td>11</td></tr></tbody>
+    </table></div>
+    <p>This advantage is rare. We tried all 2,048 small systems of one kind. In 290 of them the question could not be answered at all. In 1,734 the order made no difference. In 24 it helped.</p>
+    <aside>This is known mathematics, applied to small invented systems. Any ordinary program with the same readings reaches the same limit. No natural system was measured here.</aside>
+  </div>
+</section>
+
+<section class="rec-pair" id="pressure">
+  <div><div class="kicker">A hydraulic test rig</div><h2>Did the pressure reach <em>189.98 bar?</em></h2></div>
+  <div>
+    <p>A public data set contains the pressure in a hydraulic test rig, recorded cycle after cycle. We kept 192 cycles aside. For 26 of them the data carry a warning flag, and the program refused to answer. For the other 166 it gave an answer, and all 166 matched a separate check of the complete recording: 121 yes, 45 no.</p>
+    <p>A “yes” is proven by the first reading that is high enough, so the program can stop there. It read 662 blocks of data instead of 1,992, about a third.</p>
+    <aside>That saving is ordinary early stopping. We had also let the program learn which blocks to read first. It learned the plain order in time and saved nothing more.</aside>
+    <p>All answers concern recorded values from one rig. What happened between two readings is unknown. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-held-hydraulic-witnesses/README.md">Pressure study ↗</a> · <a href="https://doi.org/10.24432/C5CW21">Data by Helwig, Pignanelli and Schütze, CC BY 4.0 ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="weights">
+  <div><div class="kicker">Five steel weights</div><h2>Lighter than <em>the label says?</em></h2></div>
+  <div>
+    <p>Two laboratories measured the same five steel weights. Every measurement comes with a margin. We compared two ways to decide whether a weight is lighter than its nominal value.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Decisions about five weights">
+    <table class="st-table"><caption>Checked against the second laboratory</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Answers</th><th scope="col">Right</th><th scope="col">“I cannot tell”</th></tr></thead>
+      <tbody><tr><th scope="row">Careful: answer only if the whole margin agrees</th><td>4</td><td>4</td><td>1</td></tr><tr><th scope="row">Simple: look at the measured value only</th><td>5</td><td>5</td><td>0</td></tr></tbody>
+    </table></div>
+    <p>On these five weights, being careful cost one answer and gained nothing. Five weights are far too few to say which method is better in general. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-physical-mass-witness/README.md">Weights study ↗</a> · <a href="https://www.bipm.org/documents/20126/48150699/GULFMET.M.M-S2.pdf/8e9ac65a-7c27-ca3c-59b4-f8430c797948">Laboratory report, PDF ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="motion">
+  <div><div class="kicker">A moving platform</div><h2>Two systems watch <em>the same movement.</em></h2></div>
+  <div>
+    <p>A platform moves on rails and logs its own position. Cameras measure it independently. For 24 moments we asked on which side of the zero line the platform was, using only its own log. The cameras supplied the check.</p>
+    <div class="st-scroll" tabindex="0" role="region" aria-label="Decisions about 24 moments">
+    <table class="st-table"><caption>Checked against the cameras</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Answers</th><th scope="col">Right</th><th scope="col">“I cannot tell”</th></tr></thead>
+      <tbody><tr><th scope="row">Careful: leave a margin around zero</th><td>23</td><td>23</td><td>1</td></tr><tr><th scope="row">Simple: look at the sign only</th><td>24</td><td>24</td><td>0</td></tr></tbody>
+    </table></div>
+    <p>The two systems differed by 1.92 mm on average and by 5.69 mm at most. Their clocks were aligned with a correction published by the authors of the data. We did not test that correction, so the exact position and time remain open. <a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-time-local-motion-witness/README.md">Platform study ↗</a> · <a href="https://doi.org/10.5281/zenodo.24752871">RoboLoc-G data by Domínguez-Bolaño and colleagues, CC BY 4.0 ↗</a></p>
+  </div>
+</section>
+
+<section class="rec-pair" id="lesson">
+  <div><div class="kicker">What we take from this</div><h2>Careful was never wrong. <em>Neither was simple.</em></h2></div>
+  <div>
+    <p>In the weights and the moving platform, the careful method gave no wrong answer. The simple method gave none either, and it answered every time. These recordings contain no case in which caution paid off.</p>
+    <p>Refusing bad input worked in every test. We damaged records on purpose, for example with the wrong instrument, a missing value or an old recording. All 780 were refused: 664 in the pressure study, 20 for the weights and 96 for the platform.</p>
+  </div>
+</section>
+
+<section class="rec-tail">
+  <h2>Check the evidence</h2>
+  <nav class="rec-links" aria-label="Evidence for this page"><a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-task-observability/README.md">The limit ↗</a><a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-held-hydraulic-witnesses/README.md">Pressure ↗</a><a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-physical-mass-witness/README.md">Weights ↗</a><a href="https://github.com/yochaiak/soul-research/blob/f144be6a2a8c24f94568fcb71520f8e16befc76d/reproductions/soul-time-local-motion-witness/README.md">Moving platform ↗</a><a href="updates.html#measurements-december">In the timeline</a></nav>
+</section>
+</article></main>
+<footer class="foot"><div class="wrap"><div class="endline"><div><a class="wordmark" href="index.html"><svg aria-hidden="true" width="40" height="36" viewBox="0 0 44 36" fill="none"><path d="M3 15v6M12 8v20M21 12v12M30 3v30M39 15v6" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"/></svg>SOUL</a><p>An independent open-source research project<br>by Yochai Akoka.</p></div>
+<div><b>Explore</b><a href="index.html#experiment">Transfer a lesson</a><a href="questions.html">Ask better questions</a><a href="payback.html">The cost of learning</a><a href="retrieval.html">SOULDEX in practice</a><a href="films.html">Films &amp; transcripts</a></div>
+<div><b>Verify</b><a href="science.html">Research guide</a><a href="library.html">Study library</a><a href="studies/learning/explore.html">Learning audit</a><a href="docs/CAPABILITIES.md.html">Capabilities</a><a href="docs/corrections.md.html">Corrections</a></div>
+<div><b>Participate</b><a href="projects.html">Source &amp; repositories</a><a href="index.html#participate">Contribute</a><a href="updates.html#roadmap">Roadmap</a><a href="support.html">How support helps</a><a href="https://github.com/sponsors/yochaiak">Sponsor on GitHub ↗</a></div></div>
+<div class="colophon"><span><a href="build.html#stable-release">Current Engine release</a></span><a href="RIGHTS.md.html">Licenses &amp; attribution</a><a href="#main">Back to top ↑</a></div></div></footer></body></html>

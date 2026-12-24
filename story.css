@@ -1,0 +1,127 @@
+/* SOUL Research · AGPL-3.0-only
+   Longer story pages and the study library. Loaded after common.css and record.css. */
+.story :is(h1,h2) em{color:var(--teal);font-weight:400}
+.story [id]{scroll-margin-top:22px}
+.story p{text-wrap:pretty}
+.story .rec-intro{align-items:center}
+.story .rec-intro h1{max-width:15ch}
+.story .rec-lead{max-width:42ch}
+.story .rec-pair{grid-template-columns:.84fr 1.16fr}
+.story .rec-pair>div>p{max-width:66ch}
+.story .rec-pair p+:is(.st-code,.st-days,.st-scroll,.st-drawing){margin-top:26px}
+.story .rec-pair :is(.st-code,.st-days,.st-scroll,.st-drawing)+p{margin-top:22px}
+.story .rec-pair aside+p{margin-top:24px}
+.story .rec-lead+.quiet{margin-top:18px}
+.story .rec-pair h2{max-width:17ch}
+.story .rec-pair small{color:var(--soft)}
+.story strong{font-weight:600}
+.story .rec-more a.action{color:#fff}
+.story a:focus-visible,.story summary:focus-visible,.story [tabindex]:focus-visible{outline:3px solid #a85a00;outline-offset:4px}
+
+/* A worked sum, set like a page from a ledger. */
+.st-sheet{margin:0;background:#fffef8;border:1px solid #c5cfc3;border-top:3px solid var(--ink);padding:clamp(18px,2.4vw,36px)}
+.st-sheet table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans)}
+.st-sheet caption{text-align:left;font:400 clamp(22px,2vw,30px)/1.15 var(--serif);letter-spacing:-.025em;margin-bottom:12px}
+.st-sheet :is(th,td){padding:12px 0;border-top:1px solid var(--edge);vertical-align:baseline}
+.st-sheet th{text-align:left;font-weight:500;padding-right:12px}
+.st-sheet td{text-align:right;white-space:nowrap;font:500 clamp(13px,1.12vw,17px)/1.4 var(--mono);font-variant-numeric:tabular-nums}
+.st-sheet thead th{font-size:14px;color:var(--soft)}
+.st-sheet .st-num{text-align:right;padding-right:0}
+.st-sheet .st-sum :is(th,td){border-top:1.5px solid var(--ink)}
+.st-sheet .st-off :is(th,td){color:#a7371e;font-weight:600}
+.st-sheet figcaption{margin-top:12px;padding-top:14px;border-top:1px solid var(--edge);color:var(--soft);font-size:14px;line-height:1.5}
+
+/* Twelve days, one of them different. */
+.record .st-days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.record .st-days li{margin:0;padding:11px 9px;border:1px solid #9fb3a7;border-radius:4px;background:#e4ece1;font:14px/1.35 var(--sans)}
+.st-days b{display:block;font-weight:600;white-space:nowrap}
+.record .st-days .st-off{background:#fbe6db;border:2px solid #a7371e;padding:10px 8px;color:#7c2209}
+
+/* Commands and their output. */
+.st-code{margin:0;background:var(--ink);color:#f8f6ee;border-radius:7px;overflow:hidden}
+.st-code figcaption{padding:12px 19px;color:#bad8c9;font:13px/1.4 var(--mono);border-bottom:1px solid #395452}
+.st-code pre{margin:0;padding:19px;white-space:pre-wrap;overflow-wrap:anywhere;font:clamp(13px,1.02vw,15.5px)/1.66 var(--mono)}
+.record .st-code code{font:inherit}
+.st-code+.st-code{margin-top:16px}
+
+/* Strengths and limits get the same space. */
+.st-both{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,84px);padding-block:var(--rl);border-bottom:1px solid var(--edge)}
+.record .st-both h2{font-size:clamp(31px,3.3vw,52px);margin:14px 0 24px}
+.st-both ul,.st-plain{list-style:none;margin:0;padding:0}
+.st-both li,.st-plain li{border-top:1px solid var(--edge);padding:16px 0 17px;max-width:62ch}
+.st-both li strong,.st-plain li strong{display:block;margin-bottom:3px}
+
+/* Wide tables scroll inside their own frame on a phone. */
+.st-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.record .st-table{width:100%;border-collapse:collapse;table-layout:auto;margin:0;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}
+.record .st-table caption{text-align:left;color:var(--teal);font:12.5px/1.5 var(--mono);margin-bottom:10px}
+.record .st-table :is(th,td){padding:12px 10px;border-bottom:1px solid var(--edge);text-align:right;vertical-align:top;overflow-wrap:normal;width:auto}
+.record .st-table :is(th,td):first-child{text-align:left;padding-left:0;min-width:9.5em}
+.record .st-table :is(th,td):last-child{padding-right:2px}
+.record .st-table th{font-weight:600}
+.record .st-table tbody th{font-weight:500}
+.record .st-table .st-win{background:#deebdc;font-weight:600}
+
+/* Bars: shorter is better. The number is always printed. */
+.st-bars{margin:0}
+.record .st-set{font:600 15px/1.4 var(--sans);margin:20px 0 9px}
+.record .st-set:first-child{margin-top:0}
+.st-bars ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.st-bars li{display:grid;grid-template-columns:8.6em minmax(0,1fr) 3.8em;gap:10px;align-items:center;font:14px/1.3 var(--sans);margin:0}
+.st-bars i{display:block;height:15px;width:var(--w);background:#8aa39a}
+.st-bars .st-found i{background:var(--teal)}
+.st-bars .st-usual i{background:var(--ink)}
+.st-bars b{font:500 13.5px/1.3 var(--mono);text-align:right}
+.st-bars figcaption{color:var(--soft);font-size:14px;line-height:1.5;margin-top:18px}
+
+/* Drawings */
+.st-drawing{margin:0;background:#eaefe4;border-radius:4px;padding:clamp(15px,2vw,28px)}
+.st-drawing svg{display:block;width:100%;height:auto;overflow:visible}
+.st-drawing figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
+.st-drawing text{font-family:var(--sans);fill:var(--ink)}
+
+/* Three figures at a glance */
+.st-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,48px);padding-block:clamp(26px,3vw,42px);border-bottom:1px solid var(--edge);margin:0}
+.st-facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px}
+.st-facts dd{margin:0;font:400 clamp(34px,3.7vw,58px)/1 var(--serif);letter-spacing:-.04em;color:var(--teal)}
+.st-facts dt{font-size:16px;line-height:1.45;color:var(--soft);max-width:34ch}
+
+/* Study library */
+.st-jump{display:flex;flex-wrap:wrap;gap:6px 24px;border-block:1px solid var(--edge);padding-block:12px;font:500 15px/1.5 var(--sans)}
+.st-jump a{padding-block:5px}
+.st-group{padding-block:var(--rl) 12px}
+.record .st-group h2{font-size:clamp(31px,3.3vw,52px)}
+.st-group>p{max-width:68ch;margin-top:16px;color:var(--soft)}
+.st-studies{list-style:none;margin:28px 0 0;padding:0}
+.st-studies>li{display:grid;grid-template-columns:8.2em minmax(0,1fr) minmax(0,1.42fr);gap:6px 26px;border-top:1px solid var(--edge);padding:19px 0 20px}
+.st-studies>li:target{background:#e6ede0;box-shadow:0 0 0 12px #e6ede0}
+.st-studies time{font:500 13px/1.7 var(--mono);color:var(--soft)}
+.record .st-studies h3{font-size:clamp(20px,1.55vw,24px);line-height:1.2;letter-spacing:-.022em}
+.st-studies p{max-width:66ch}
+.st-studies .st-links{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:7px;font:500 14.5px/1.6 var(--sans)}
+.st-studies .st-links a{padding-block:3px}
+
+@media(max-width:850px){
+ .story .rec-pair,.st-both{grid-template-columns:100%;gap:30px}
+ .story .rec-intro h1{max-width:none}
+ .st-studies>li{grid-template-columns:100%}
+}
+@media(max-width:620px){
+ .st-facts{grid-template-columns:100%;gap:22px}
+ .st-facts dd{font-size:40px}
+ .record .st-days{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .st-sheet{padding:17px 14px}
+ .st-sheet table{font-size:14px}
+ .st-sheet td{font-size:12.5px;letter-spacing:-.02em}
+ .st-bars li{grid-template-columns:6.7em minmax(0,1fr) 3.3em;gap:8px;font-size:13.5px}
+ .st-code pre{padding:16px 15px}
+}
+@media(forced-colors:active){
+ .st-bars i{forced-color-adjust:none}
+ .record .st-days .st-off{border:3px double CanvasText}
+}
+@media print{
+ .st-code{background:#fff;color:#000;border:1px solid #777}
+ .st-code figcaption{color:#000}
+ .st-studies>li,.st-sheet,.st-drawing{break-inside:avoid}
+}

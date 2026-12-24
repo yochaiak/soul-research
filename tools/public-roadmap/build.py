@@ -165,7 +165,7 @@ def repository_section(raw, seen_repos):
   </div>
   <div>
     <section aria-labelledby="{repo}-releases">
-      <h3 id="{repo}-releases">Available releases</h3>
+      <h3 id="{repo}-releases">{project} releases</h3>
       {releases}
     </section>
     {milestones}
